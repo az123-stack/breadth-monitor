@@ -1,94 +1,95 @@
 {
- "for_date": "2026-11-21",
- "written": "2026-11-21T15:10Z",
- "summary": "The big news is bad: the live Lined-up buys list has now closed 41 trades and every one was stopped at -1R (11 on the entry day). All filled trades, open ones included, average -0.74R, against a +0.84R backtest. That trips the kill rule we set last week. New research this week (pairs version of 'the trade', the ratio watch, IPO supply) is promising but none of it reaches t 2. Nothing from last week's plan was built, and the playbook still says 'Press, size up' 26 sessions after two shallow thrusts while breadth has been Weak. Best next step: switch the Lined-up card to 'hold off' and find out why live fills lose when the backtest won (#1). Then split the post-thrust state into deep vs shallow (#2).",
+ "for_date": "2026-11-28",
+ "written": "2026-11-28T15:11Z",
+ "summary": "Correction first: last week's 'kill the Lined-up buys' call used a broken yardstick. A trade can only close early by being stopped (winners are held 20 sessions and none has finished yet), so 'every closed trade lost 1R' is true by construction. Counting all 63 fills at today's price, the list is -0.45R a trade (-28.7R total), still bad but not yet final; the first full 20-session results land Dec 2-10. New research this week (green-light history, which groups lead real recoveries, red light, short-period RS) points one way: the biggest missing piece is a 'is this thrust real?' check, because the old playbook card still says 'Press, size up' 30 sessions into a failed thrust while What to trade says weak. Best next step: fix the Lined-up scorecard so it can't fool us again (#1), then test\u2026",
  "items": [
   {
-   "title": "Lined-up buys: kill rule hit. Switch the card to 'hold off' and audit live fills against the backtest",
+   "title": "Lined-up buys: fix the scorecard (finished trades only) and set the real decision date",
    "verdict": "build",
    "cards": [
     "R-2026-10-27-theme-lifecycle"
    ],
-   "where": "lifecycle layer (lineupCard gate, data/lineup_ledger.csv, lined-up hourly alerts)",
-   "how": "Ledger Oct 26 to Nov 20: 54 filled, 41 stopped at -1R (11 on entry day), 13 open with +1.3R between them, so -0.74R a trade vs +0.84R backtested. Quiet build is worse (-0.92R) than Blossom (-0.63R). Last week's rule said 30 closed trades with average R under 0 means 'hold off', so the first step is to put the card and the alerts in hold-off mode and keep logging. Then replay the ledger's exact signals through the backtest code: same trigger, same fill (max of open and trigger), same stop (dip-day low), same days. That tells us whether the gap comes from the code (fill or stop handled\u2026",
-   "test": "Kill rule already met (41 closed, all -1R). Audit: the backtest's same-day stop rate and average R on these same 102 signals. If the backtest also loses on them, it's the market, and the gate should require strong or post-deep-thrust breadth. If the backtest wins on them, the live fill or stop code is wrong: fix it and re-run the 2-year backtest.",
-   "kill": "Re-enable only once the fixed rule is positive on the backtest in both halves (t 2+) AND ex-post on these 102 ledger signals is no worse than -0.2R. Otherwise retire the buy list and keep the lifecycle stages as information only.",
+   "where": "lifecycle layer: lifecycle.tracker (Lined-up card stats), data/lineup_ledger.csv, hourly lined-up alerts",
+   "how": "The tracker averages only closed trades, and with a 20-session hold the only way to close early is the stop, so it shows -1R until winners finish. Show three numbers instead: finished trades (20 sessions done or stopped, by entry week), all fills marked to today's price (-0.45R over 63 now; Nov 9-15 entries -0.28R, Nov 16-22 -0.87R), and open count. Today's open winners are mostly defensives (EG +3.0R, CON +2.3R, CB +2.1R, PG +2.1R, DLTR +1.7R). Keep the card on 'hold off' while breadth is weak, as it already does. This only changes what the scorecard shows, not who gets listed.",
+   "test": "Decision once 30+ entries have finished their full 20 sessions (Nov 9-15 cohort finishes about Dec 10). Same day, replay those exact signals through the backtest code (same fill, stop, hold) so we know whether a gap is the market or the code.",
+   "kill": "Finished-trade average below 0R over 30+ finished trades, and the backtest on the same signals also below 0R: retire the buy list, keep lifecycle stages as info. If the backtest wins where live loses: fix the live code first.",
    "effort": "S",
    "priority": 1
   },
   {
-   "title": "Post-thrust playbook: split deep vs shallow thrusts before saying 'Press'",
+   "title": "Thrust-quality check: deep vs shallow, the day-10 tell, and who leads the bounce",
    "verdict": "test_first",
    "cards": [
+    "R-2026-11-25-green-light-history",
+    "R-2026-11-27-recovery-leaders",
     "R-2026-10-16-connector-beta",
-    "R-2026-11-04-turn-leaders",
-    "R-2026-10-17-thrust-unconfirmed",
-    "R-2026-10-11-setups-by-breadth"
+    "R-2026-11-23-credit-confirm",
+    "R-2026-11-23-thrust-board"
    ],
-   "where": "playbook_state (playbook.py 'thrust' state advice + setup verdicts); washout_thrust card",
-   "how": "Carried over for the second week. Today the playbook reads 'Post-thrust, Press, size up' at 26 sessions in, while the Reviewer flags Weak breadth for 3+ sessions and ATH Magnet, Leader Pullback and VCP slumping (-0.20 to -0.27R). Round Number is Focus but -0.13R over the last 30 sessions. Both recent thrusts were shallow (Oct 15: SPY -2%; Nov 4: -3.5%). Their high-beta lists did -20% and -6% vs the market, while the deep ones (Apr 2025, Mar 2026) did +26% and +34%. Split the state into post-thrust deep and shallow. A shallow thrust gets 'Selective, normal size' and also leaves the thrust\u2026",
-   "test": "trade_bt by state, re-cut by thrust depth (deep = SPY pullback 8%+ and T2108 25 or under), clustered per thrust, both halves; confirm on the 11-year warehouse (#3), where there are many more thrusts. Build if shallow post-thrust R is below deep by t 2+ with the same sign in both halves.",
-   "kill": "Shallow and deep within 0.1R of each other, or the halves disagree: keep one post-thrust state.",
-   "effort": "S",
+   "where": "playbook_state (post-thrust verdicts), setup_selector (failing-thrust override), thrust_board ('how this thrust is going' line), washout_thrust",
+   "how": "Three separate cards found the same thing on a handful of events: real green lights came after deep washouts, had the 10-day ratio at 2+ ten sessions in (all 5 that worked; 1.5 or less for the 3 that failed, incl. Oct 15), and were led by AI hardware and high-beta groups, while failed ones were led by defensives. Credit making a new low after the bounce is the warning. Build one score from these four checks, frozen at day 10. Right now the v1 playbook card says 'Press, size up' at 30 sessions while What to trade says 'thrust failing, treat as weak': until this passes, only add an info line\u2026",
+   "test": "Pre-register the four checks and thresholds as written in the cards. On the 11-year warehouse data, every thrust signal: score at day 10 using data to that close only, then setup R and the RS 80+ high-beta basket from day 11 to day 30, next-open entry, clustered by thrust. Pass if high-score minus low-score thrusts is t 2+ with the same sign before 2024 and from 2024 on.",
+   "kill": "The day-10 tell or the depth split doesn't separate outcomes before 2024 (the cards were fitted on 2025-26): drop it and keep one post-thrust state.",
+   "effort": "M",
    "priority": 2
   },
   {
-   "title": "Re-test the core edges on 11 years (warehouse step 2), now including the lined-up dip rule and supply breaks",
+   "title": "Short-period RS (4-6 weeks) to rank names inside leading groups",
+   "verdict": "test_first",
+   "cards": [
+    "R-2026-11-24-rs-periods",
+    "R-2026-11-24-rs-fire-pullback",
+    "R-2026-10-25-what-made-them-go"
+   ],
+   "where": "rs2w layer; tiebreak inside launch.select, thrust_board stock list, rs_fire and Lined-up picks (all already limited to leading groups)",
+   "how": "Inside leading groups, the top 10% by 4-week RS beat the group by +4.3% over 20 sessions (t 3.5) and stayed positive in both halves, while the 1-year RS Rating (used everywhere now) was about 0 in the second half. Outside leading groups no RS period worked. If it holds, use 4-week RS (or 1-year RS 80+ with a rising 4-week rank, the card's next idea) to order names within a leading group. Ranking only; no new list.",
+   "test": "Non-overlapping 20-session windows only (the card's t is inflated by weekly overlap; ~8 independent periods), date-clustered, both halves; then the same on the 11-year warehouse. Also re-run Launch and rs_fire replays with the new tiebreak vs the current one.",
+   "kill": "4-week minus 1-year RS inside leading groups under +1 pt or t under 2 on non-overlapping windows or on the warehouse: keep the 1-year RS Rating.",
+   "effort": "S",
+   "priority": 3
+  },
+  {
+   "title": "Warehouse step 2: put the candidate edges on 11 years before trusting them",
    "verdict": "test_first",
    "cards": [
     "R-2026-10-27-r-stacking",
-    "R-2026-10-27-theme-lifecycle",
     "R-2026-11-07-supply-breaks",
     "R-2026-10-24-box-leaders",
     "R-2026-11-04-daily-vs-weekly-dips"
    ],
-   "where": "tools/warehouse (11-year Yahoo data on branch warehouse-data); later a stacked-R line on launchPicksCard and lineupCard",
-   "how": "Third week carried over. The lined-up failure (#1) is the clearest sign yet that edges found on about 2 bull-heavy years with 2 deep thrusts can vanish live. Put the lined-up dip, the supply-break hold (top-20% groups +0.48R, t 2.3), box longs in leading groups and the post-thrust window into the 11-year warehouse with fixed columns: thrust depth, leading group, lifecycle BUY, SPY above its 50-day, breadth state. Only lifts that survive go into a stacked expected R.",
-   "test": "Pre-register the columns (grade 85%+ before looking at outcomes). For each lift: R with minus R without, per date, clustered by month, t 2+, same sign in both halves AND before 2024 vs 2024 onward. Score the stacked R on the later half only: top fifth minus bottom fifth above 0 and rank IC 0.05+.",
-   "kill": "Post-thrust or leading-group lift about 0 before 2024: drop it from the grades and say so on the cards. Stacked R IC under 0.05: show proven single tags only.",
+   "where": "tools/warehouse (branch warehouse-data); feeds #2 and #3; later a stacked-R line on Launch picks and Lined-up buys",
+   "how": "Fourth week carried over and now the bottleneck: #2 and #3 both need more than 2 bull-heavy years. Add fixed columns (thrust depth and day-10 tell, leading group, 4-week RS rank, lifecycle BUY, breadth state, SPY above its 50-day) and the setups that passed on 2 years (Lined-up dip, box retest in leading groups, supply-break hold, rs_fire touch).",
+   "test": "Pre-register columns and grade the plan 85%+ before looking at outcomes. Each lift: with minus without, per date, clustered by month, t 2+, same sign before 2024 and from 2024 on.",
+   "kill": "A lift near 0 before 2024: remove it from grades and say so on the cards.",
    "effort": "M",
-   "priority": 3
+   "priority": 4
   },
   {
-   "title": "Launch picks: at most one open pick per sub-theme",
+   "title": "Launch picks: one open pick per sub-theme (replay test only)",
    "verdict": "test_first",
    "cards": [
     "R-2026-10-25-what-made-them-go",
     "R-2026-10-16-three-month-picks"
    ],
-   "where": "launch.select (skip sub-themes already held) and launch.replay",
-   "how": "Worse again this week. Friday's list adds EPAM, the 5th IT Services pick in 5 weeks (IT -14%, CTSH -2% stopped, CDW +11%, ACN -5% vs SPY), and IOT, the 3rd Enterprise SaaS pick. The 12 entered picks average about -3.5% vs SPY and 4 are stopped. They are early in 13-week holds, so this is not a verdict, but the concentration is a risk. Skip a sub-theme that already has an open pick (or cap it at 2) and take the next name.",
-   "test": "launch.replay both ways on every past week: 13-week return vs SPY, worst open-book drawdown, t in both halves. Build if the average is the same or better (within 1 pt) and the worst drawdown is smaller.",
-   "kill": "Average falls more than 1 pt vs SPY or a half turns negative: keep the current rule (sticking with the leading group may be the edge).",
-   "effort": "S",
-   "priority": 4
-  },
-  {
-   "title": "'The trade' as a pair, only when the winners hold up",
-   "verdict": "test_first",
-   "cards": [
-    "R-2026-11-19-trade-pair",
-    "R-2026-10-22-the-trade",
-    "R-2026-11-18-ratio-watch"
-   ],
-   "where": "the_trade layer (info card); possible context line on Breadth next to ratio_watch",
-   "how": "New card: long the winning fifth of sub-themes and short the losing fifth, picked with no hindsight, made +3.5% over 20 sessions (+2.8% on independent windows, t 1.2; worst -22.8%). Separately, winners that hold up on the losers' best days were +1.1% (t 2.0, both halves). Combine the two: enter the pair only when the winners are holding up, and test the long leg alone too, since short junk baskets carry squeeze risk. Also add the ratio watch (RSP/SPY, MAGS/SOXX tiers) as columns on the same test, so it gets a real test instead of sitting as an info tile.",
-   "test": "Signals from data up to the entry day, next-open entry, 10 and 20 sessions, non-overlapping windows, t 2+ with the same sign in both halves; report the long-only leg and the worst window. Redo on the 11-year warehouse once #3 exists.",
-   "kill": "The hold-up condition adds less than +1 pt to the pair, or t stays under 2: keep it as an info card and stop re-testing.",
+   "where": "launch.select and launch.replay",
+   "how": "Carried over, but the case has weakened: IT Services is now the best part of the book (CDW +17%, EPAM +6.7% vs SPY) and the 15 entered picks improved from about -3.5% to -1.6% vs SPY on average. Still 6 of 18 picks are IT Services. Run the replay both ways before changing anything.",
+   "test": "launch.replay with and without the cap on every past week: 13-week return vs SPY, worst open-book drawdown, both halves.",
+   "kill": "Average more than 1 pt worse or a half turns negative: keep the current rule; sticking with the leading group may be the edge.",
    "effort": "S",
    "priority": 5
   },
   {
-   "title": "Agent layers and the IPO-supply forward test: wait",
+   "title": "Agent layers: decide the catalyst agent's future in two weeks",
    "verdict": "watch",
    "cards": [
-    "R-2026-10-22-trade-stories",
+    "R-2026-11-25-ep-by-market",
+    "R-2026-10-11-setups-by-breadth",
     "R-2026-11-15-ipo-supply"
    ],
-   "where": "decision_log (catalyst, calendar, macro_brief); Trade Story ipo-supply-anthropic",
-   "how": "474 settled ideas but only 21 dates. Closest is macro tailwind at t 1.85, but its halves differ a lot (+0.6 / +8.3 pts) and the code backtest says no edge (t 0.35 on 6,783 signals), so it's probably noise. brief_low_risk still has 0 'low' rows: the macro brief's risk field never changes, so it can't be tested without a relative scale (that would be an agent prompt change, Adam's call). The IPO-supply study settles around Dec 17 (20 sessions after the Nov 18 pricing).",
-   "test": "t 2+ over 20+ dates with the same sign in both halves. IPO: AI hardware and crowded winners vs SPY at +5 and +20 sessions after pricing, compared with the SpaceX case (-13% at 20d).",
-   "kill": "No agent layer at |t| 1+ after ~100 more settled ideas: cut the catalyst agent to earnings-date checks only. IPO: no relative drop at +20 sessions means drop the story.",
+   "where": "decision_log (catalyst, calendar, macro_brief); catalyst agent",
+   "how": "554 settled ideas over 25 dates; nothing passed and the best agent layer is now weaker (catalyst positive t 0.01, red flags t -0.27, macro tailwind faded from t 1.85 to 1.2). Last week's rule cuts the catalyst agent to earnings checks if no layer reaches |t| 1 after ~100 more ideas (80 so far). One reason to keep it: the EP card found price-only EPs have no edge in any market, so the only path to an EP setup is tagging EPs with the agent's catalyst quality. brief_low_risk still has 0 low-risk days and can't be tested as built.",
+   "test": "Re-run at ~575 settled ideas (Dec 5 Reviewer). Separately log catalyst quality on every EP-screen hit from now on; test catalyst-confirmed EPs once 50+ have settled. IPO supply settles about Dec 17.",
+   "kill": "No agent layer at |t| 1+ by the Dec 5 review: cut the catalyst agent to earnings-date checks plus EP tagging (fewer searches). Macro brief risk never 'low' by then: change its prompt to a relative scale or stop testing it (Adam's call).",
    "effort": "S",
    "priority": 6
   }
@@ -97,7 +98,7 @@
  "retire": [
   {
    "target": "who_won_close",
-   "why": "Sixth week proposed: IC about 0 in both halves on two cards. Hide the tiles, keep the data columns."
+   "why": "Seventh week proposed: IC about 0 in both halves on two cards. Hide the tiles, keep the data columns."
   },
   {
    "target": "market_health",
@@ -105,19 +106,24 @@
   },
   {
    "target": "dips",
-   "why": "Repeat: its own test found no edge; RS pullbacks and Best Setups nuzzles cover the same 9/21 entry with tested group filters."
+   "why": "Repeat, and this week's intraday-pivot study found shakeout-and-reclaim entries no better than the plain daily touch; rs_fire covers the 21 EMA entry in leading groups with a passed test."
   }
  ],
  "registry_updates": [
   {
    "layer": "lifecycle",
-   "to": "info",
-   "why": "The live Lined-up buy list behind this layer is -0.74R a trade over 54 fills (41 stopped at -1R) vs +0.84R backtested: pre-set kill rule met. Keep the stages, pause the buy list until #1 is resolved."
+   "to": "live",
+   "why": "Withdraws last week's 'move to info': the kill rule was triggered by a closed-trades-only average that is -1R by construction. Decide on finished trades about Dec 10 (#1)."
+  },
+  {
+   "layer": "rs2w",
+   "to": "tested",
+   "why": "Now has a test (R-2026-11-24-rs-periods): no edge alone, strong inside leading groups but on overlapping windows. Stays tested until #3."
   },
   {
    "layer": "who_won_close",
    "to": "retired",
-   "why": "IC about 0 in both halves; descriptive only (repeat)."
+   "why": "IC about 0 in both halves (repeat)."
   },
   {
    "layer": "market_health",
@@ -128,53 +134,43 @@
    "layer": "position_exits",
    "to": "live",
    "why": "The weekly close under the 50-week EMA exit is part of the approved Launch picks (repeat)."
-  },
-  {
-   "layer": "rs2w",
-   "to": "info",
-   "why": "Built on the Stocks and Themes tabs; untested, so info rather than idea (repeat)."
   }
  ],
  "card_updates": [
   {
-   "card": "R-2026-11-08-ema-rally-short",
+   "card": "R-2026-11-25-ep-by-market",
    "integrated": "rejected",
-   "why": "No standing edge (repeat)."
+   "why": "Price-only EPs have no edge in any state, long or short; only a catalyst-tagged forward test remains (#6)."
   },
   {
-   "card": "R-2026-11-04-rs-sheet-vs-dashboard",
+   "card": "R-2026-11-25-failed-pop-shorts",
    "integrated": "rejected",
-   "why": "Kept the dashboard RS Rating (repeat)."
+   "why": "All of the edge came from one pullback (one week); flat elsewhere, t 0.2 per day."
   },
   {
-   "card": "R-2026-11-04-daily-vs-weekly-dips",
+   "card": "R-2026-11-26-intraday-pivot",
    "integrated": "rejected",
-   "why": "Pre-registered H1 failed; the leads moved into item 3 (repeat)."
+   "why": "Pivot entries net the same as the daily touch per setup; execution preference only."
   },
   {
-   "card": "R-2026-10-24-orb-subtheme",
+   "card": "R-2026-11-26-rs-dots-breakouts",
    "integrated": "rejected",
-   "why": "No usable edge, halves disagree (repeat)."
+   "why": "No edge as a breakout filter or exit; RS dots already live inside rs_fire."
   },
   {
-   "card": "R-2026-10-28-old-pivots",
-   "integrated": "rejected",
-   "why": "Old pivots fail no more than ordinary breakouts (repeat)."
+   "card": "R-2026-11-25-green-light-history",
+   "integrated": "no",
+   "why": "Feeds the thrust-quality test (#2)."
   },
   {
-   "card": "R-2026-10-27-bad-day-holders",
-   "integrated": "rejected",
-   "why": "Adds nothing beyond 30-day relative strength (repeat)."
-  },
-  {
-   "card": "R-2026-10-16-position-exits",
-   "integrated": "yes",
-   "why": "Launch picks exit on a weekly close under the 50-week EMA (repeat)."
+   "card": "R-2026-11-27-recovery-leaders",
+   "integrated": "no",
+   "why": "Feeds the thrust-quality test (#2)."
   },
   {
    "card": "R-2026-10-27-theme-lifecycle",
    "integrated": "partly",
-   "why": "Stages stay; the Lined-up buy list should pause after failing live (-0.74R over 54 fills)."
+   "why": "Stages live; Lined-up buy list on hold-off in weak breadth, verdict on finished trades about Dec 10."
   }
  ]
 }
