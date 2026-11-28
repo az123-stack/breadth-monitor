@@ -1,19 +1,20 @@
 {
- "for_date": "2026-11-20",
- "written": "2026-11-21T14:17Z",
- "summary": "No layer has passed its test this week, so nothing should change in the ranking. The macro-fit backtest (6,783 past setups) shows almost no difference between tailwind and headwind stocks (+0.58% vs +0.98%, t 0.35). The forward log now has 474 settled ideas, but they come from only 21 dates and cluster in a weak market, so it is too thin to act on. Breadth has been Weak for 3+ sessions and three setups (ATH Magnet, Leader Pullback, Minervini VCP) are slumping.",
+ "for_date": "2026-11-27",
+ "written": "2026-11-28T14:17Z",
+ "summary": "No layer passed its test this week, so nothing should change in the ranking. The forward log has grown to 554 settled ideas over 25 dates, but each individual layer test covers fewer dates and none passed. The Top 2 swing picks improved from -0.2% to +0.35% a trade on average, though most picks still lose. The setup review flag is still on: breadth is Weak and three setups are slumping.",
  "findings": [
-  "Macro fit (backtest): tailwind +0.58% (n 989) vs headwind +0.98% (n 824), t 0.35, halves +0.08% / +0.38% - not proven, information only.",
-  "Decision log: 474 settled ideas over 21 dates (candidates -4.4% vs SPY -1.8% over 5 days; picks -0.8% avg; watch +0.4%). Picks beat SPY by ~+0.5 to +1.2 pts, but n=21 per pick.",
-  "Catalyst positive: -0.02% (n 40) vs -2.34% (n 51), t 0.71 - not proven. Red flags: flagged -2.2% (n 69) vs unflagged -0.1% (n 43), t -0.48 - not proven.",
-  "Earnings in hold: +0.93% (n 34) vs -0.19% (n 25), t -0.35, halves flip sign (+3.2% / -5.1%) - not proven. More support layers: t 0.25 (only 12 well-supported) - not proven.",
-  "Macro tailwind (forward): -1.73% (n 130) vs -2.11% (n 60), t 1.85, halves +0.6% / +8.3% - close but not proven. No-warnings and brief-low-risk: too few rows to test (brief-low-risk n 0).",
-  "Top 2 scoreboard: 47 closed picks, avg -0.2% per trade, 32% winners; Round Number Magnet +2.4% (n 16), ATH Magnet -2.1% (n 13), Rotation -2.3% (n 8), Pullback -1.6% (n 6). Small samples.",
-  "Setup review flag is on: weak breadth 3+ sessions, ATH Magnet -0.27R over 127 signals, Leader Pullback -0.20R over 184, Minervini VCP -0.22R over 69, Box Spring dry 3 sessions, 4 of top 5 themes new, 41 days since review."
+  "Macro fit (backtest, 6,821 signals): tailwind +0.57% (n 1,003) vs headwind +0.89% (n 848), t 0.47, halves -0.01% / +0.66% (signs differ). Not proven. 20-day version also fails (t -0.46).",
+  "Forward log: 554 settled over 25 dates (80 new). Vs SPY over 5 days: candidates -2.2 pts (n 407), watch +1.8 (n 97), pick1 +1.8 and pick2 +1.2 (n 25 each). Overlapping holds, one market stretch.",
+  "Catalyst positive -0.06% (n 47) vs negative/none -1.78% (n 54) vs SPY, t 0.01, 10 dates. Red flags: flagged -1.90% (n 72) vs clean +0.11% (n 50), t -0.27, halves flip, 13 dates. Not proven.",
+  "Earnings in hold: avoided +0.93% (n 34) vs inside -0.19% (n 25), t -0.35, halves flip, 6 dates. More support layers: only 13 well-supported ideas, t 0.16. Not proven.",
+  "Macro tailwind (forward): -1.77% (n 133) vs headwind -0.49% (n 98), t 1.2, 11 dates. Pooled averages and the date-by-date test point opposite ways. Last week's t 1.85 faded. Not proven.",
+  "Brief risk: no low-risk days yet, so it cannot be tested (high 439 ideas, avg -2.0 pts vs SPY). No warnings (86) vs 2+ (44): +3.0% vs 0.0%, but no usable dates for a test. Not proven.",
+  "Top 2 scoreboard: 55 closed, avg +0.35% (was -0.2%), 38% winners, +3.0 pts vs candidate average. Round Number +2.9% (n 22), ATH Magnet -2.1% (13), Pullback -2.0% (7), Rotation -1.1% (9). KNSA is 14 of 55 picks (avg -0.6%).",
+  "Setup review flag on (48 days since review): Weak breadth, ATH Magnet -0.27R (118 signals), Leader Pullback -0.21R (208), Round Number -0.16R (171), 4 of top 5 themes new. VCP is no longer flagged."
  ],
  "proposals": [
-  "No changes yet: not enough data. No layer PASSED; all stay information-only and none should re-rank picks.",
-  "Consider a manual look at ATH Magnet, Leader Pullback and VCP given the slump flags and Weak breadth (the setup review is 41 days old). Any change needs Adam's approval.",
-  "Re-check the forward log once it has ~60 dates; macro tailwind (t 1.85) is the one to watch."
+  "No changes: no layer PASSED. All stay information-only and none should re-rank picks.",
+  "Worth a manual setup review (your call): ATH Magnet, Leader Pullback and Round Number are slumping. Round Number's live picks are positive but few and repetitive, while its larger backtest is slumping.",
+  "Keep collecting: re-check the layers around 60 dates. Any ranking change needs a PASSED test and Adam's approval."
  ]
 }
