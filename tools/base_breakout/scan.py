@@ -1,37 +1,43 @@
-"""Big-base breakout scan (Nov 27, 2026; Adam's Unity weekly chart: multi-year box $20-49 since 2022, now pushing through the top).
-Ceiling = highest close in the bar history (~2 years) EXCLUDING the last 20 sessions. Tested = 3+ distinct months whose high came
-within 8% of the ceiling. Now = close within -8%..+15% of the ceiling, 150-day SMA rising (stage 2), $10+, $20M+/day.
-Tag 'dead leader' when the Yahoo all-time high (data/levels.json) is 1.5x+ the close: a former leader basing for years, like Unity."""
-import sys, json, numpy as np, pandas as pd
+"""Big-base breakout scan (Nov 27, 2026; Adam's Unity weekly chart). Nov 28 fix (Adam's LFST + DIS charts: "teach you to draw the box
+better ... a little late"): the box top is where WEEKLY candle bodies cluster (basewatch.weekly_box, 90th percentile of body tops), not
+the highest close, and every name gets a phase (basewatch.phase_of): 1 setting up · 2 breakout · 3 retest · 4 trend · failed.
+Filters: $10+, $20M+/day, 150-day SMA rising, box at least 1.3x deep (top / base low), base 40+ weeks.
+Tag 'dead leader' when the Yahoo all-time high (data/levels.json) is 1.5x+ the close."""
+import sys, json, re, numpy as np, pandas as pd
 sys.path.insert(0, ".")
-from breadth import store
+from breadth import store, basewatch as BW
 b = store.apply_splits(store.load_bars(), store.load_splits()); b["date"] = pd.to_datetime(b["date"]); b = b.drop_duplicates(["date", "ticker"])
 lv = json.load(open("data/levels.json"))
 try:
-    import re
     s = open("docs/index.html").read(); D = json.loads(re.search(r'const DATA\s*=\s*(\{.*?\});\s*\n', s, re.S).group(1))
-    meta = {x["t"]: x for x in D["themes"]["stocks"]}
-except Exception: meta = {}
+    meta = {x["t"]: x for x in D["themes"]["stocks"]}; subs = {x.get("theme"): x for x in D["themes"].get("subthemes", [])}
+except Exception: meta, subs = {}, {}
 out = []
 for t, g in b.groupby("ticker"):
     g = g.sort_values("date")
     if len(g) < 300: continue
-    c, h, v = g.c.to_numpy(), g.h.to_numpy(), g.v.to_numpy()
+    c, v = g.c.to_numpy(float), g.v.to_numpy(float)
     if c[-1] < 10 or np.mean(c[-20:] * v[-20:]) < 20e6: continue
-    top = c[:-20].max(); lo = c[:-20].min()
-    m = g.iloc[:-20].assign(mo=g.date.dt.to_period("M")).groupby("mo").h.max()
-    touches = int((m >= top * 0.92).sum())
-    pos = c[-1] / top - 1
     s150 = pd.Series(c).rolling(150).mean().to_numpy()
-    if touches < 3 or not (-0.08 <= pos <= 0.15) or not (s150[-1] > s150[-21]): continue
-    depth = top / lo  # how deep the box is
-    ath = (lv.get(t) or {}).get("ath")
-    mt = meta.get(t, {})
-    out.append({"t": t, "price": round(c[-1], 2), "vs_top%": round(pos * 100, 1), "top": round(top, 2), "box_low": round(lo, 2), "depth_x": round(depth, 2),
-                "touch_months": touches, "ath": ath, "dead_leader": bool(ath and ath >= 1.5 * c[-1]), "rs": mt.get("rsr"), "rs4w": mt.get("rs4w"),
-                "sub": mt.get("sub"), "d60%": round((c[-1] / c[-61] - 1) * 100, 1), "vol_x": round(v[-5:].mean() / v[-50:].mean(), 2)})
-df = pd.DataFrame(out).sort_values(["dead_leader", "rs"], ascending=[False, False])
-pd.set_option("display.width", 250); pd.set_option("display.max_rows", 200)
-print(f"{len(df)} names; data through {b.date.max().date()}")
-print(df.to_string(index=False))
+    if not (s150[-1] > s150[-21]): continue
+    top, brk = BW.weekly_box(g)
+    if not top: continue
+    base = g[g.date < brk] if brk is not None else g
+    depth = top / base.c.min()
+    if depth < 1.3: continue
+    pos = c[-1] / top - 1
+    wk = int((g.date.iloc[-1] - brk).days // 7) if brk is not None else None
+    peak = float(g[g.date >= brk - pd.Timedelta(days=6)].c.max() / top - 1) if brk is not None else None
+    ph = BW.phase_of(pos, wk, peak)
+    if ph in ("inside", "failed"): continue
+    ath = (lv.get(t) or {}).get("ath"); mt = meta.get(t, {}); sb = subs.get(mt.get("sub"), {})
+    out.append({"t": t, "phase": ph, "price": round(c[-1], 2), "top": top, "vs_top%": round(pos * 100, 1), "breakout": brk.date() if brk is not None else None,
+                "weeks": wk, "depth_x": round(depth, 2), "dead_leader": bool(ath and ath >= 1.5 * c[-1]), "rs": mt.get("rsr"), "rs4w": mt.get("rs4w"),
+                "sub": mt.get("sub"), "sub_rank": sb.get("rank"), "vol_x": round(v[-5:].mean() / v[-50:].mean(), 2)})
+df = pd.DataFrame(out)
+order = {"setting_up": 0, "breakout": 1, "retest": 2, "trend": 3}
+df = df.assign(o=df.phase.map(order)).sort_values(["o", "rs"], ascending=[True, False]).drop(columns="o")
+pd.set_option("display.width", 250); pd.set_option("display.max_rows", 300)
+print(f"{len(df)} names; data through {b.date.max().date()}"); print(df.phase.value_counts().to_dict())
+print(df[df.phase != "trend"].to_string(index=False))
 df.to_csv("tools/base_breakout/latest.csv", index=False)

@@ -2337,25 +2337,25 @@ def test_thrust_board_states():
     return "ok"
 
 def test_base_watch():
-    """basewatch.state_of: inside / at top / breakout / retest / extended / failed from closes vs a fixed box top; build reads the csv."""
-    import tempfile, os, pandas as _pd
+    """basewatch: box top from weekly candle bodies (not the highest close), phases ① setting up → ② breakout → ③ retest → ④ trend."""
+    import tempfile, os, numpy as _np, pandas as _pd
     from breadth import basewatch as BW
-    top = 50.0
-    assert BW.state_of([40, 42, 44], top)[0] == "below"
-    assert BW.state_of([45, 47, 49], top)[0] == "at_top"
-    s, ago = BW.state_of([45, 47, 49, 51], top); assert s == "breakout" and ago == 0, (s, ago)
-    assert BW.state_of([45, 49, 51, 53, 49.5], top)[0] == "retest"
-    assert BW.state_of([45, 49, 56], top)[0] == "extended"
-    assert BW.state_of([45, 49, 51, 52, 45], top)[0] == "failed"
-    assert BW.state_of([45] + [51] * 15, top)[0] == "riding"
+    P = BW.phase_of
+    assert P(-0.02, None, None) == "setting_up" and P(-0.10, None, None) == "inside"
+    assert P(0.05, 2, 0.05) == "breakout" and P(0.20, 2, 0.20) == "trend" and P(0.05, 8, 0.05) == "trend"
+    assert P(0.01, 6, 0.15) == "retest" and P(-0.05, 3, 0.04) == "retest" and P(-0.09, 3, 0.10) == "failed" and P(0.01, 30, 0.2) == "trend"
+    # 60 weeks boxed 10-12 with one 15 spike (a wick-like outlier close), then a breakout to 13+: top must sit near 12, not 15
+    days = _pd.bdate_range("2025-01-06", periods=60 * 5 + 30)
+    rng = _np.random.default_rng(1)
+    c = list(10 + 2 * rng.random(300)); c[150] = 15.0; c += list(_np.linspace(12.6, 14.0, 30))
+    g = _pd.DataFrame({"date": days, "o": c, "c": c, "ticker": "AAA"})
+    top, brk = BW.weekly_box(g)
+    assert 11.5 < top < 12.2 and brk is not None and brk > days[299], (top, brk)
     d = tempfile.mkdtemp(); p = os.path.join(d, "w.csv")
-    open(p, "w").write("ticker,tier,added,ref_px,box_top,note\nAAA,A,2026-11-27,49,50,x\nBBB,B,2026-11-27,10,12,y\n")
-    dates = _pd.bdate_range("2026-10-01", periods=40)
-    adj = _pd.DataFrame([{"date": dt, "ticker": t, "c": c} for i, dt in enumerate(dates) for t, c in (("AAA", 45 + i * 0.2), ("BBB", 10.0))])
-    X = BW.build(adj, {"stocks": [{"t": "AAA", "rsr": 95, "sub": "G"}], "subthemes": [{"theme": "G", "rank": 3}]}, path=p)
+    open(p, "w").write("ticker,tier,added,ref_px,box_top,note\nAAA,A,2026-11-27,13,,x\n")
+    X = BW.build(g, {"stocks": [{"t": "AAA", "rsr": 95, "sub": "G"}], "subthemes": [{"theme": "G", "rank": 3}]}, path=p)
     a = X["rows"][0]
-    assert a["t"] == "AAA" and a["tier"] == "A" and a["state"] == "riding" and a["sub_rank"] == 3 and isinstance(a["brk_ago"], int), a
-    assert X["rows"][1]["state"] == "below" and X["rules"]["fail"] == 0.08
+    assert a["top_src"] == "weekly bodies" and a["breakout"] and a["state"] in ("breakout", "trend") and a["sub_rank"] == 3, a
     return "ok"
 
 
