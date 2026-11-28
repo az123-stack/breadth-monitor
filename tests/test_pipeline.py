@@ -2337,25 +2337,28 @@ def test_thrust_board_states():
     return "ok"
 
 def test_base_watch():
-    """basewatch: box top from weekly candle bodies (not the highest close), phases ① setting up → ② breakout → ③ retest → ④ trend."""
+    """basewatch: box lid from 3+ weekly body highs (not one spike), weekly-close breakouts that a weekly close back inside invalidates
+    (Adam's Unity rule), phases ① setting up → ② breakout → ③ retest → ④ trend."""
     import tempfile, os, numpy as _np, pandas as _pd
     from breadth import basewatch as BW
     P = BW.phase_of
-    assert P(-0.02, None, None) == "setting_up" and P(-0.10, None, None) == "inside"
-    assert P(0.05, 2, 0.05) == "breakout" and P(0.20, 2, 0.20) == "trend" and P(0.05, 8, 0.05) == "trend"
-    assert P(0.01, 6, 0.15) == "retest" and P(-0.05, 3, 0.04) == "retest" and P(-0.09, 3, 0.10) == "failed" and P(0.01, 30, 0.2) == "trend"
-    # 60 weeks boxed 10-12 with one 15 spike (a wick-like outlier close), then a breakout to 13+: top must sit near 12, not 15
-    days = _pd.bdate_range("2025-01-06", periods=60 * 5 + 30)
-    rng = _np.random.default_rng(1)
-    c = list(10 + 2 * rng.random(300)); c[150] = 15.0; c += list(_np.linspace(12.6, 14.0, 30))
-    g = _pd.DataFrame({"date": days, "o": c, "c": c, "ticker": "AAA"})
-    top, brk = BW.weekly_box(g)
-    assert 11.5 < top < 12.2 and brk is not None and brk > days[299], (top, brk)
+    assert P(-0.02, None, None) == "setting_up" and P(-0.10, None, None) == "inside" and P(-0.10, None, None, True) == "failed"
+    assert P(0.05, 2, 0.05) == "breakout" and P(0.20, 2, 0.20) == "trend" and P(0.05, 8, 0.05) == "trend" and P(0.01, 30, 0.2) == "trend"
+    assert P(0.01, 6, 0.15) == "retest" and P(-0.01, 1, 0.02) == "retest"
+    # weekly closes: a box 30-40 whose lid (~40) is hit 4 times, a one-week 46 spike inside the base (twice), a failed breakout, then try again (attempts 4 = 2 spikes + 2)
+    wk = [32, 35, 39, 40, 36, 33, 31, 34, 38, 40, 37, 34, 32, 46, 35, 33, 36, 39, 40, 37, 34, 33, 35, 38, 40, 36] * 2
+    wk += [41.5, 42.5, 38.0, 37.0, 39.0, 41.0, 43.0]          # out 2 weeks, back in (fails), out again (try 2)
+    fr = _pd.date_range("2025-01-03", periods=len(wk), freq="W-FRI")
+    rows = [{"date": d - _pd.Timedelta(days=k), "o": v, "c": v} for d, v in zip(fr, wk) for k in (4, 3, 2, 1, 0)]
+    g = _pd.DataFrame(rows)
+    bx = BW.weekly_box(g)
+    assert bx["src"].startswith("lid") and 39.5 <= bx["top"] <= 40.5, bx      # the lid, not the 46 spike
+    assert bx["attempts"] == 4 and bx["breakout"] == fr[-2] and bx["last_fail"] == fr[-6], bx
     d = tempfile.mkdtemp(); p = os.path.join(d, "w.csv")
-    open(p, "w").write("ticker,tier,added,ref_px,box_top,note\nAAA,A,2026-11-27,13,,x\n")
-    X = BW.build(g, {"stocks": [{"t": "AAA", "rsr": 95, "sub": "G"}], "subthemes": [{"theme": "G", "rank": 3}]}, path=p)
+    open(p, "w").write("ticker,tier,added,ref_px,box_top,note\nAAA,A,2026-11-27,40,,x\n")
+    X = BW.build(g.assign(ticker="AAA"), {"stocks": [{"t": "AAA", "rsr": 95, "sub": "G"}], "subthemes": [{"theme": "G", "rank": 3}]}, path=p)
     a = X["rows"][0]
-    assert a["top_src"] == "weekly bodies" and a["breakout"] and a["state"] in ("breakout", "trend") and a["sub_rank"] == 3, a
+    assert a["attempts"] == 4 and a["recent_fail"] and a["state"] == "breakout" and a["weeks"] == 1 and a["sub_rank"] == 3, a
     return "ok"
 
 

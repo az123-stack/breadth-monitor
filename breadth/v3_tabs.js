@@ -182,13 +182,11 @@ function renderRsFire(app) {
 /* ---------- Base watch (Nov 27, 2026; Adam: "a tab to watch these, move it to the top, Tier A and Tier B") —
    breadth/basewatch.py → DATA.themes.basewatch; list in data/base_watch.csv. Live price re-checks the state with the same rules. ---------- */
 function bwPhase(x, p) {   // mirrors basewatch.phase_of
-  const R = ((DATA.themes || {}).basewatch || {}).rules || { near: 0.03, ext: 0.1, fail: 0.08 };
   if (x.state === "nodata" || !x.top) return "nodata";
   const pos = p / x.top - 1, wk = x.weeks, peak = x.peak == null ? null : Math.max(x.peak, pos);
-  if (wk == null) return pos >= -0.05 ? "setting_up" : "inside";
-  if (pos <= -R.fail) return "failed";
+  if (wk == null) return pos >= -0.05 ? "setting_up" : (x.recent_fail ? "failed" : "inside");
   if (wk > 26) return "trend";
-  if ((peak != null && peak >= 0.06 && pos <= 0.03) || pos < -R.near) return "retest";
+  if (pos < 0 || (peak != null && peak >= 0.06 && pos <= 0.03)) return "retest";
   if (wk <= 4 && pos <= 0.15) return "breakout";
   return "trend";
 }
@@ -202,9 +200,9 @@ function renderBaseWatch(app) {
   app.append(liveBar());
   const S = { setting_up: ["① Setting up", "sow-pop", "Earliest phase: at the top of the box, not out yet. Alert at the top; starter on the first weekly close above it"],
     breakout: ["② Breakout", "sow-breakout", "Fresh (≤ 4 weeks, ≤ 15% over the top): starter (half size under the Red light); add if the first pullback holds the top"],
-    retest: ["③ Retest", "sow-nuzzle", "Back at the old top after the breakout: the add zone. Buy the hold; out on a close under the stop line"],
+    retest: ["③ Retest", "sow-nuzzle", "Back at the old top after the breakout: the add zone. It must CLOSE THE WEEK above the top; a weekly close back inside = failed"],
     trend: ["④ Trend · late for the box", "sow-riding", "Stage 2 under way: the box entry is gone. Buy pullbacks to the 10-week line (50-day) instead"],
-    inside: ["Inside the box", "sow-riding", "Wait"], failed: ["✕ Failed: back in the box", "sow-extended", "Out / don't buy; re-arm only on a new weekly close above the top"],
+    inside: ["Inside the box", "sow-riding", "Wait"], failed: ["✕ Failed: back in the box", "sow-extended", "A weekly close back inside the box invalidated the breakout. Out / don't buy; the next weekly close above the top is the new attempt"],
     nodata: ["No data yet", "sow-riding", "–"] };
   const pc = (v) => v == null ? "–" : (v >= 0 ? "+" : "") + (v * 100).toFixed(1) + "%";
   const sel = (DATA.themes || {}).selector, rl = sel && sel.redlight ? sel.redlight.level : null;
@@ -212,12 +210,12 @@ function renderBaseWatch(app) {
   const R = (X.rows || []).map(bwLive).sort((a, b) => (a.tier > b.tier) - (a.tier < b.tier) || PO[a.st] - PO[b.st]);
   const table = (tier, label, blurb) => { const rows = R.filter(r => r.tier === tier); if (!rows.length) return "";
     return `<section class="card" style="margin-top:10px"><h3 style="margin:0 0 4px">${label}</h3><p class="meta" style="margin:0 0 6px">${blurb}</p><div class="scroll"><table class="grid"><thead><tr>
-      <th class="l">Stock</th><th class="l">Phase</th><th>Price</th><th>Box top</th><th>vs top</th><th>Broke out</th><th>Stop line</th><th>10-wk line</th><th>RS</th><th>4-wk RS</th><th>6-wk RS</th><th class="l">Group (rank)</th><th>21 EMA</th><th>Since added</th><th class="l">Plan · why</th></tr></thead><tbody>
+      <th class="l">Stock</th><th class="l">Phase</th><th>Price</th><th>Box top</th><th>vs top</th><th>Broke out</th><th>Out if</th><th>10-wk line</th><th>RS</th><th>4-wk RS</th><th>6-wk RS</th><th class="l">Group (rank)</th><th>21 EMA</th><th>Since added</th><th class="l">Plan · why</th></tr></thead><tbody>
       ${rows.map(r => { const L = S[r.st] || S.below;
         return `<tr><td class="l"><b>${r.t}</b><small class="meta" style="display:block">${esc(r.name || "")}</small></td><td class="l"><span class="tg ${L[1]}">${L[0]}</span></td>
           <td class="num">$${(+r.p).toFixed(2)}${r.chg != null ? `<small class="meta" style="display:block">${pc(r.chg)}</small>` : ""}</td>
           <td class="num">$${(+r.top).toFixed(2)}<small class="meta" style="display:block">${esc(r.top_src || "")}</small></td><td class="num">${pc(r.p / r.top - 1)}</td>
-          <td class="num">${r.breakout ? shortDate(r.breakout) + `<small class="meta" style="display:block">${r.weeks} wk ago</small>` : "–"}</td><td class="num">$${(+r.stop).toFixed(2)}</td><td class="num">${r.sma50 ? "$" + r.sma50 : "–"}</td>
+          <td class="num">${r.breakout ? shortDate(r.breakout) + `<small class="meta" style="display:block">${r.weeks} wk ago${r.attempts > 1 ? ` · try #${r.attempts}` : ""}</small>` : (r.recent_fail ? `<small class="meta">failed try</small>` : "–")}</td><td class="num"><small>week closes &lt; $${(+r.top).toFixed(2)}</small><small class="meta" style="display:block">hard stop $${(+r.stop).toFixed(2)}</small></td><td class="num">${r.sma50 ? "$" + r.sma50 : "–"}</td>
           <td class="num ${rsTint(r.rs)}">${r.rs ?? "–"}</td><td class="num ${rsTint(r.rs4w)}">${r.rs4w ?? "–"}</td><td class="num ${rsTint(r.rs6w)}">${r.rs6w ?? "–"}</td>
           <td class="l"><small>${esc(r.sub || "–")}${r.sub_rank ? ` <span class="meta">#${r.sub_rank}/${r.sub_n}</span>` : ""}</small></td>
           <td class="num">${r.above21 ? "above" : "<b>below</b>"}<small class="meta" style="display:block">$${r.ema21 ?? "–"}</small></td>
@@ -226,14 +224,14 @@ function renderBaseWatch(app) {
   const card = $(`<section class="card regcard"><div class="head" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
       <h2>Base watch <span class="meta">· multi-year box breakouts · ${R.length} names · data ${shortDate(X.date)}</span></h2>
       <div class="tsbtns"><button class="bwdl">⬇ TradingView</button></div></div>
-    <p class="meta" style="margin:6px 0">Former leaders that based for years in a box (Stage 1) and are pushing through the top (Stage 2), like Unity. Ranked on what our studies say matters: <b>4–6 week RS inside a leading sub-theme</b>, a quiet base, not a defensive group. <b>Box top = where the weekly candle bodies cluster</b> (not the highest wick or close). Phases: <b>① Setting up</b> (at the top, not out yet) → <b>② Breakout</b> (≤ 4 weeks) → <b>③ Retest</b> (back at the old top: add zone) → <b>④ Trend</b> (late for the box; buy pullbacks to the 10-week line). Out on a close below the stop line (8% under the top).</p>
+    <p class="meta" style="margin:6px 0">Former leaders that based for years in a box (Stage 1) and are pushing through the top (Stage 2), like Unity. Ranked on what our studies say matters: <b>4–6 week RS inside a leading sub-theme</b>, a quiet base, not a defensive group. <b>Box top = the lid: the level where 3+ weekly candle-body highs line up</b> (not one spike or wick). A breakout counts on a <b>weekly close</b> above the lid; a weekly close back inside <b>invalidates it</b>, and the next weekly close out is the new attempt (Unity: out in Aug, Oct and Nov 6, back in each time; out again Nov 27). Phases: <b>① Setting up</b> (at the top, not out yet) → <b>② Breakout</b> (≤ 4 weeks) → <b>③ Retest</b> (back at the old top: add zone) → <b>④ Trend</b> (late for the box; buy pullbacks to the 10-week line). Out if a week closes back inside the box; hard stop 8% under the lid in case it collapses mid-week.</p>
     ${rl === "red" ? '<div class="rbanner avoid"><b>Red light on:</b> half-size starters only; let breakouts prove themselves on the retest before adding.</div>' : rl === "amber" ? '<div class="rbanner watch"><b>Amber:</b> one market warning on — keep starters small.</div>' : ""}
     </section>`);
   card.querySelector(".bwdl").addEventListener("click", () => tsDownload("base-watch", [{ name: "Base watch - Tier A", ticks: R.filter(r => r.tier === "A").map(r => r.t) }, { name: "Base watch - Tier B", ticks: R.filter(r => r.tier === "B").map(r => r.t) }, { name: "Base watch - Early phase", ticks: (X.early || []).map(r => r.t) }]));
   app.append(card);
   const E = (X.early || []).map(bwLive).filter(r => r.st === "setting_up" || r.st === "breakout");
-  const early = E.length ? `<section class="card" style="margin-top:10px"><h3 style="margin:0 0 4px">Early phase · found by the scan</h3><p class="meta" style="margin:0 0 6px">Phase ① and ② names today (RS 80+, top-half group, rising 150-day, box 1.3×+ deep). Not hand-checked: look at the weekly chart before acting. Ask Claude to promote one into Tier A/B.</p><div class="scroll"><table class="grid"><thead><tr><th class="l">Stock</th><th class="l">Phase</th><th>Price</th><th>Box top</th><th>vs top</th><th>Broke out</th><th>Stop line</th><th>RS</th><th>4-wk RS</th><th class="l">Group (rank)</th></tr></thead><tbody>${E.map(r => { const L = S[r.st];
-      return `<tr><td class="l"><b>${r.t}</b><small class="meta" style="display:block">${esc(r.name || "")}</small></td><td class="l"><span class="tg ${L[1]}">${L[0]}</span></td><td class="num">$${(+r.p).toFixed(2)}${r.chg != null ? `<small class="meta" style="display:block">${pc(r.chg)}</small>` : ""}</td><td class="num">$${(+r.top).toFixed(2)}</td><td class="num">${pc(r.p / r.top - 1)}</td><td class="num">${r.breakout ? shortDate(r.breakout) + `<small class="meta" style="display:block">${r.weeks} wk ago</small>` : "–"}</td><td class="num">$${(+r.stop).toFixed(2)}</td><td class="num ${rsTint(r.rs)}">${r.rs ?? "–"}</td><td class="num ${rsTint(r.rs4w)}">${r.rs4w ?? "–"}</td><td class="l"><small>${esc(r.sub || "–")}${r.sub_rank ? ` <span class="meta">#${r.sub_rank}/${r.sub_n}</span>` : ""}</small></td></tr>`; }).join("")}</tbody></table></div></section>` : "";
+  const early = E.length ? `<section class="card" style="margin-top:10px"><h3 style="margin:0 0 4px">Early phase · found by the scan</h3><p class="meta" style="margin:0 0 6px">Phase ① and ② names today (RS 80+, top-half group, rising 150-day, box 1.3×+ deep). Not hand-checked: look at the weekly chart before acting. Ask Claude to promote one into Tier A/B.</p><div class="scroll"><table class="grid"><thead><tr><th class="l">Stock</th><th class="l">Phase</th><th>Price</th><th>Box top</th><th>vs top</th><th>Broke out</th><th>Out if</th><th>RS</th><th>4-wk RS</th><th class="l">Group (rank)</th></tr></thead><tbody>${E.map(r => { const L = S[r.st];
+      return `<tr><td class="l"><b>${r.t}</b><small class="meta" style="display:block">${esc(r.name || "")}</small></td><td class="l"><span class="tg ${L[1]}">${L[0]}</span></td><td class="num">$${(+r.p).toFixed(2)}${r.chg != null ? `<small class="meta" style="display:block">${pc(r.chg)}</small>` : ""}</td><td class="num">$${(+r.top).toFixed(2)}</td><td class="num">${pc(r.p / r.top - 1)}</td><td class="num">${r.breakout ? shortDate(r.breakout) + `<small class="meta" style="display:block">${r.weeks} wk ago${r.attempts > 1 ? ` · try #${r.attempts}` : ""}</small>` : (r.recent_fail ? `<small class="meta">failed try</small>` : "–")}</td><td class="num"><small>week closes &lt; $${(+r.top).toFixed(2)}</small><small class="meta" style="display:block">hard stop $${(+r.stop).toFixed(2)}</small></td><td class="num ${rsTint(r.rs)}">${r.rs ?? "–"}</td><td class="num ${rsTint(r.rs4w)}">${r.rs4w ?? "–"}</td><td class="l"><small>${esc(r.sub || "–")}${r.sub_rank ? ` <span class="meta">#${r.sub_rank}/${r.sub_n}</span>` : ""}</small></td></tr>`; }).join("")}</tbody></table></div></section>` : "";
   app.append($(`<div>${table("A", "Tier A", "Best fit on every test: strong 4–6 week RS, leading group, quiet base.")}${table("B", "Tier B", "Good, but slower or defensive — second in line.")}${early}</div>`));
 }
 
