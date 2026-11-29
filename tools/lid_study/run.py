@@ -94,7 +94,11 @@ for tk, g in b.groupby("ticker"):
                 if lo[q2] <= hard: x2 = hard; break
                 if q2 - i >= 2 and c[q2] < w.sma10.iloc[q2]: x2 = c[q2]; break
             if x2 is None: x2 = c[min(i + 26, len(w) - 1)]
-            trades.append({"need": need, "rs": rs_i, "rising150": rising, "R_alt": (x2 - entry) / (entry - hard), "ret_alt": x2 / entry - 1, "t": tk, "date": d.date(), "kind": kind, "tries": tries, "lid": round(L, 2), "entry": round(entry, 2),
+            seg = c[touch[0]:i]
+            span, depth, spike = i - touch[0], L / seg.min(), seg.max() / L
+            adr_d = w.adr.iloc[i] if w.adr.iloc[i] == w.adr.iloc[i] else np.nan
+            clean = span >= 52 and depth >= 1.35 and spike <= 1.2 and 0.03 <= adr_d <= 0.10
+            trades.append({"need": need, "span": span, "depth": round(depth, 2), "spike": round(spike, 2), "adr_d": adr_d, "clean": clean, "rs": rs_i, "rising150": rising, "R_alt": (x2 - entry) / (entry - hard), "ret_alt": x2 / entry - 1, "t": tk, "date": d.date(), "kind": kind, "tries": tries, "lid": round(L, 2), "entry": round(entry, 2),
                            "over_lid_adr": round((entry - L) / a, 2) if a else None, "R": (x - entry) / risk, "ret": x / entry - 1,
                            "mfe": peak / entry - 1, "weeks": q - i, "exit": why, "state": st})
             busy = q

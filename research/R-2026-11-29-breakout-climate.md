@@ -27,3 +27,10 @@ surge ratio (vs its own 13-week average) is the cleaner version.
 
 **How it could be used.** A "Breakout climate" line on Base watch: surge = be pickier and smaller; quiet = the lonely breakouts are the
 ones to take. Re-test as weeks accumulate.
+
+**Addendum (Nov 29, clean boxes only).** Re-run on Adam-grade boxes (base_watch `box_grade`: 52+ weeks from first lid touch, 1.35x+
+deep, no close > 1.2x the lid inside, daily ADR 3–10%; 3+ touch lid): 169 trades, 27% win, avg −0.4%, 18% reached +20% (halves 38% / 17%
+win). Clean boxes did NOT beat the loose set, and the count test is too thin to read: a year-long box needs a year of bars, so with two
+years of data it only covers ~Dec 2025 onward (few-weeks bucket = 3 trades). Clean-box breakouts average 2.6 a week (median 1); the week of
+Nov 27 had 13 (4-week 28, 1.69x its 13-week average), one of the most crowded weeks in the sample. Use the broad count as the tested gauge;
+track the clean count until there is enough history.
