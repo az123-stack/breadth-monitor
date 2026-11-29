@@ -2354,6 +2354,9 @@ def test_base_watch():
     bx = BW.weekly_box(g)
     assert bx["src"].startswith("lid") and 39.5 <= bx["top"] <= 40.5, bx      # the lid, not the 46 spike
     assert bx["attempts"] == 4 and bx["breakout"] == fr[-2] and bx["last_fail"] == fr[-6], bx
+    assert BW.box_grade({"span_weeks": 60, "depth": 2.0, "spike": 1.1}, 0.06) == []
+    assert BW.box_grade({"span_weeks": 80, "depth": 2.7, "spike": 2.7}, 0.12) == ["spike inside the box", "too volatile"]   # QMCO
+    assert BW.box_grade({"span_weeks": 40, "depth": 1.3, "spike": 1.0}, 0.04) == ["box < 1 year", "shallow box"]           # BMRN
     d = tempfile.mkdtemp(); p = os.path.join(d, "w.csv")
     open(p, "w").write("ticker,tier,added,ref_px,box_top,note\nAAA,A,2026-11-27,40,,x\n")
     X = BW.build(g.assign(ticker="AAA"), {"stocks": [{"t": "AAA", "rsr": 95, "sub": "G"}], "subthemes": [{"theme": "G", "rank": 3}]}, path=p)

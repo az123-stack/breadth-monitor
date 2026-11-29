@@ -56,7 +56,29 @@ def weekly_box(g):
             i += 1
     cur = runs[-1][0] if runs and above[-1] else None
     fails = [r for r in runs if not (above[-1] and r is runs[-1])]
-    return {"top": round(top, 2), "src": src, "breakout": cur, "attempts": len(runs), "last_fail": fails[-1][1] if fails else None}
+    # box shape (Adam, Nov 29: "ICLR is the only one that really fits" vs QMCO / SWKS): from the first lid touch to the breakout (or now)
+    touch = [i for i in pk if top * (1 - BAND) <= bt[i] <= top]
+    first = touch[0] if touch else 0
+    end = w.index.get_loc(cur) if cur is not None else n
+    seg = c[first:end] if end > first else c[first:]
+    return {"top": round(top, 2), "src": src, "breakout": cur, "attempts": len(runs), "last_fail": fails[-1][1] if fails else None,
+            "span_weeks": int(end - first), "depth": round(float(top / seg.min()), 2) if len(seg) else None,
+            "spike": round(float(seg.max() / top), 2) if len(seg) else None}
+
+
+GRADE = {"span_weeks": 52, "depth": 1.35, "spike": 1.2, "adr": 0.10}
+
+
+def box_grade(bx, adr):
+    """Adam-grade box (Nov 29, 2026; his ICLR yes / QMCO + SWKS no): a year or more between the first lid touch and the break, 1.35x+ deep (DIS, a slow mega cap, is 1.41)
+    (lid / lowest close in the box), no close inside the box more than 20% over the lid (QMCO's spike = not a box), daily ADR <= 10%.
+    Returns a list of the rules it misses ([] = clean box)."""
+    miss = []
+    if (bx.get("span_weeks") or 0) < GRADE["span_weeks"]: miss.append("box < 1 year")
+    if (bx.get("depth") or 0) < GRADE["depth"]: miss.append("shallow box")
+    if (bx.get("spike") or 9) > GRADE["spike"]: miss.append("spike inside the box")
+    if adr is not None and adr > GRADE["adr"]: miss.append("too volatile")
+    return miss
 
 
 def load(path=CSV):
@@ -141,6 +163,8 @@ def build(adjusted, theme_data, path=CSV):
                     "vs_top": round(float(c[-1] / top - 1), 4), "weeks": wk, "peak": peak, "state": st, "ema21": round(float(e21), 2),
                     "above21": bool(c[-1] > e21), "sma50": round(float(s50), 2) if s50 == s50 else None,
                     "breakout": str(pd.Timestamp(brk_day).date()) if brk_day is not None else None, "attempts": attempts, "recent_fail": recent_fail,
+                    "box_miss": box_grade(bx, float((g["h"] / g["l"] - 1).tail(20).mean()) if {"h", "l"} <= set(g.columns) else None) if bx else [],
+                    "span_weeks": bx.get("span_weeks") if bx else None, "depth": bx.get("depth") if bx else None,
                     "top_src": "manual" if manual else (bx["src"] if bx else None), "stop": round(top * (1 - FAIL), 2), "rs": s.get("rsr"), "rs4w": s.get("rs4w"),
                     "rs6w": s.get("rs6w"), "sub": s.get("sub"), "sub_rank": sb.get("rank"), "sub_n": nsub, "vdry": s.get("vdry"),
                     "adr": s.get("adr"), "added": r.get("added"), "ref_px": ref, "since": round(float(c[-1] / ref - 1), 4) if ref else None,
@@ -154,7 +178,7 @@ def build(adjusted, theme_data, path=CSV):
 
 def scan_early(adjusted, theme_data, skip=()):
     """Auto list of EARLY-phase names (① setting up / ② breakout) so the box entry isn't missed: RS 80+, $10+, $20M+/day, rising 150-day,
-    box 1.3x+ deep, sub-theme in the top half. Same box + phase rules as the hand-picked list. Capped at 15, earliest phase first."""
+    a clean box (box_grade: 1 year+, 1.35x+ deep, no spike inside, ADR <= 10%) and daily ADR >= 3%, sub-theme in the top half. Same box + phase rules as the hand-picked list. Capped at 15, earliest phase first."""
     subs = {s.get("theme"): s for s in theme_data.get("subthemes", [])}; n = len(subs) or 1
     cand = [s for s in theme_data.get("stocks", []) if s.get("is_stock", True) and (s.get("rsr") or 0) >= 80 and (s.get("price") or 0) >= 10
             and s["t"] not in skip and (subs.get(s.get("sub"), {}).get("rank") or n) <= n / 2]
@@ -176,8 +200,8 @@ def scan_early(adjusted, theme_data, skip=()):
         if not bx:
             continue
         top, brk = bx["top"], bx["breakout"]
-        base = g[g["date"] < brk] if brk is not None else g
-        if top / base["c"].min() < 1.3:
+        adr = float((g["h"] / g["l"] - 1).tail(20).mean()) if {"h", "l"} <= set(g.columns) else None
+        if box_grade(bx, adr) or (adr is not None and adr < 0.03):   # < 3% daily ADR = slow / defensive (CTAS, ADP...), not this trade
             continue
         pos = float(c[-1] / top - 1)
         last_day = g["date"].iloc[-1]
@@ -192,6 +216,6 @@ def scan_early(adjusted, theme_data, skip=()):
                     "breakout": str(brk.date()) if brk is not None else None, "weeks": wk, "peak": round(peak, 4) if peak is not None else None,
                     "attempts": bx["attempts"], "recent_fail": rf, "top_src": bx["src"],
                     "rs": m.get("rsr"), "rs4w": m.get("rs4w"), "sub": m.get("sub"), "sub_rank": sb.get("rank"), "sub_n": n,
-                    "stop": round(top * (1 - FAIL), 2), "depth": round(float(top / base["c"].min()), 2)})
+                    "stop": round(top * (1 - FAIL), 2), "depth": bx["depth"], "span_weeks": bx["span_weeks"]})
     out.sort(key=lambda x: (0 if x["state"] == "setting_up" else 1, -(x["rs4w"] or 0)))
     return out[:15]
