@@ -662,6 +662,20 @@
     "R-2026-11-25-red-light"
    ],
    "notes": "rules chosen in-sample on 4 pullbacks, Mar 2025 - Nov 2026"
+  },
+  {
+   "id": "ema_cross",
+   "name": "8 / 21 EMA cross (daily) in the brief",
+   "kind": "code",
+   "owner": "daily update + story writer",
+   "status": "info",
+   "where": "emacross.py → DATA.themes.emacross; story.py facts block → morning/evening chapter + podcast",
+   "what": "Fresh 8/21 EMA crosses on SPY, QQQ, IWM, RSP, MDY (and RS 90+ leaders) called out in the story; evening chapter checks the live close",
+   "affects_picks": false,
+   "evidence": [
+    "R-2026-10-25-money-10-20-cross"
+   ],
+   "notes": "Adam, Nov 29 2026; untested as a signal, wording only"
   }
  ]
 }

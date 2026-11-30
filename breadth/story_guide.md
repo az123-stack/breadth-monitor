@@ -27,6 +27,11 @@ story he can absorb in two minutes, and it must CONTINUE the story from the prev
 
 ## Structure (keep these lead-ins so chapters read the same every day)
 **Where we are:** 2–4 sentences: the story so far + today's update (money in/out, how much, where it went, breadth, indexes).
+  **8 / 21 EMA cross (Adam, Nov 29):** when the fact sheet's "8 / 21 EMA CROSS" block shows a FRESH CROSS or CROSSING TODAY on
+  any index (SPY, QQQ, IWM, RSP, MDY), say it in Where we are in one plain sentence, e.g. "**8/21 cross:** QQQ's 8 EMA crossed
+  above its 21 yesterday, the first bull cross since Oct 30 (the short-term trend turned up)." In the evening chapter "crossing
+  today" means it only counts if the close holds. If RS 90+ leaders crossed, name the bull crosses in In play today. Never skip a
+  fresh index cross; when nothing crossed, at most a short clause ("SPY's 8 is still under its 21").
 **In play today:** (am chapter only, right after "Where we are") where the extra edge is today, so Adam knows where to focus.
   See "In play (morning chapter)" below. 3–6 bullets, best edge first, then one "Skip:" line.
 **Why it's moving:** 3–6 bullets, one per key group: the driver in one line with the key number, its type (catalyst /

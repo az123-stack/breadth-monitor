@@ -386,6 +386,10 @@ def facts(slot):
     P(f"Rules: A = latest >= {RULES['leave']}%; B = latest <= {RULES['come']}% after an outflow episode; W = paused after an episode.")
     P(f"Evidence A: {FINDINGS['heavy_day']}")
     P(f"Evidence B: {FINDINGS['comeback']}")
+    from . import emacross
+    snap_px = {k: r.get("price") for k, r in snap_rows.items()} if (snap_rows and live_share is not None) else None
+    for line in emacross.fact_lines(T.get("emacross"), snap_px):
+        P(line)
     # baskets
     B = baskets(T)
     sub_today = {}

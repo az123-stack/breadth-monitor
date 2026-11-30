@@ -396,6 +396,11 @@ def recompute_and_publish(bars, splits, universe, state):
             theme_data["selector"] = selector.build(theme_data, history)
         except Exception as e:  # optional panels; never block the page
             log.exception("rs fire / selector failed: %s", e)
+        try:   # 8 / 21 EMA cross on the daily: indexes + RS 90+ leaders, fed to the story writer (Adam, Nov 29 2026; info only)
+            from . import emacross
+            theme_data["emacross"] = emacross.build(adjusted, theme_data)
+        except Exception as e:  # optional; never block the page
+            log.exception("ema cross failed: %s", e)
         try:   # Base watch: hand-picked multi-year box breakouts, Tier A / B (Adam, Nov 27 2026; v3 Brief -> first tab; info only)
             from . import basewatch
             theme_data["basewatch"] = basewatch.build(adjusted, theme_data)

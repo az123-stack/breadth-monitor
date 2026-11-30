@@ -2406,6 +2406,31 @@ def test_rsfire_selector():
     assert any(r["key"] == "rsfire" and r["verdict"] == "Avoid" for r in S["rows"]), S["rows"]
     return "ok"
 
+
+def test_ema_cross():
+    """emacross: finds a fresh bull cross on the last bar, flags leaders, evening would_cross, fact lines shout it out."""
+    import pandas as _pd
+    from breadth import emacross as EC
+    d = _pd.bdate_range("2026-01-02", periods=120)
+    rows = []
+    for k, day in enumerate(d):
+        spy = 500 - 0.5 * k if k < 119 else 500 - 0.5 * 118 + 40     # down-trend, then a jump on the last bar -> bull cross
+        qqq = 400 + 0.5 * k                                            # steady up-trend, no fresh cross
+        for t, c in (("SPY", spy), ("QQQ", qqq), ("LDR", spy / 5)):
+            rows.append({"date": day, "ticker": t, "o": c, "h": c, "l": c, "c": c, "v": 1e7})
+    T = {"stocks": [{"t": "LDR", "is_stock": True, "rsr": 95, "price": 90.0, "v50": 1e6, "sub": "X", "e21": 0.05}]}
+    X = EC.build(_pd.DataFrame(rows), T)
+    I = {r["t"]: r for r in X["indexes"]}
+    assert I["SPY"]["fresh"] and I["SPY"]["last"]["dir"] == "up" and I["SPY"]["above"], I["SPY"]
+    assert not I["QQQ"]["fresh"] and I["QQQ"]["above"]
+    assert X["fresh"] == ["SPY"] and [r["t"] for r in X["leaders_up"]] == ["LDR"]
+    q = I["QQQ"]
+    assert EC.would_cross(q, q["close"] * 0.8) == "down" and EC.would_cross(q, q["close"]) is None
+    txt = "\n".join(EC.fact_lines(X, {"QQQ": q["close"] * 0.8}))
+    assert "FRESH CROSS: BULL" in txt and "CROSSING TODAY" in txt and "LDR" in txt
+    assert EC.fact_lines(None) == []
+    return "ok"
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
