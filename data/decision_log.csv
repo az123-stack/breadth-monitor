@@ -687,14 +687,14 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-11-27,VIA,pick2,round,thrust,Washed out,Focus,0.235,99.0,Enterprise SaaS,79.2,fading,,0.0,0.0,,,,November payrolls 2026-12-04,,,,,,medium,2,0,,,,,pending
 2026-11-27,LH,watch,vcp,thrust,Washed out,Focus,0.232,86.0,Genomics & Diagnostics,55.0,outflow,,0.72,0.33,+10bp 10-yr yield → -0.6%,,,November payrolls 2026-12-04,,,,,,medium,1,1,,,,,pending
 2026-11-27,SG,watch,kq,thrust,Washed out,Focus,0.179,96.0,Restaurants,78.9,confirmed,warming,0.0,0.0,,,,November payrolls 2026-12-04,earnings date check only,earnings_only,none,unknown,,medium,3,0,,,,,pending
-2026-11-30,AIZ,cand,vcp,thrust,Washed out,Focus,0.227,88.0,P&C Insurers,79.6,steady,,-0.06,0.03,+10bp 10-yr yield → -0.5%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-11-30,ANF,cand,round,thrust,Washed out,Focus,0.234,97.0,Consumer Brands,87.9,confirmed,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,3,0,,,,,pending
+2026-11-30,AIZ,cand,vcp,thrust,Washed out,Focus,0.227,88.0,P&C Insurers,79.6,steady,,-0.06,0.03,+10bp 10-yr yield → -0.5%,,,Nonfarm payrolls (November) 2026-12-04,earnings date check only,earnings_only,none,unknown,,medium,2,0,,,,,pending
+2026-11-30,ANF,cand,round,thrust,Washed out,Focus,0.234,97.0,Consumer Brands,87.9,confirmed,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,earnings date check only,earnings_only,none,unknown,,medium,3,0,,,,,pending
 2026-11-30,CAKE,cand,pullback,thrust,Washed out,Focus,0.216,95.0,Restaurants,82.7,confirmed,,-1.0,-4.34,+1% dollar → -1.8%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,3,0,,,,,pending
 2026-11-30,CPAY,cand,rotation,thrust,Washed out,Focus,0.311,88.0,Payments & Networks,76.2,new,,-0.08,0.04,+10bp 10-yr yield → -0.7%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,1,0,,,,,pending
 2026-11-30,EW,cand,vcp,thrust,Washed out,Focus,0.227,80.0,Medical Devices,84.2,confirmed,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
 2026-11-30,EWTX,cand,round,thrust,Washed out,Focus,0.234,92.0,Mid-cap Biotech,76.0,new,,-0.2,0.11,+10bp 10-yr yield → -1.9%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
 2026-11-30,EXEL,cand,rotation,thrust,Washed out,Focus,0.311,92.0,Mid-cap Biotech,76.0,new,,-0.12,0.07,+10bp 10-yr yield → -1.1%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-11-30,HAE,cand,vcp,thrust,Washed out,Focus,0.227,95.0,Medical Devices,84.2,confirmed,,-1.03,-4.49,+1% dollar → -1.8%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,3,0,,,,,pending
+2026-11-30,HAE,cand,vcp,thrust,Washed out,Focus,0.227,95.0,Medical Devices,84.2,confirmed,,-1.03,-4.49,+1% dollar → -1.8%,,,Nonfarm payrolls (November) 2026-12-04,earnings date check only,earnings_only,none,unknown,,medium,3,0,,,,,pending
 2026-11-30,IBTA,cand,vcp,thrust,Washed out,Focus,0.227,98.0,Social & Ad Platforms,54.7,fading,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
 2026-11-30,PRAX,cand,round,thrust,Washed out,Focus,0.234,87.0,Mid-cap Biotech,76.0,new,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,1,0,,,,,pending
 2026-11-30,REGN,cand,round,thrust,Washed out,Focus,0.234,88.0,Large-cap Biotech,79.7,confirmed,,-0.1,0.05,+10bp 10-yr yield → -0.9%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
@@ -703,7 +703,7 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-11-30,V,cand,rotation,thrust,Washed out,Focus,0.311,85.0,Payments & Networks,76.2,new,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,1,0,,,,,pending
 2026-11-30,VIA,cand,round,thrust,Washed out,Focus,0.234,98.0,Enterprise SaaS,74.4,fading,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
 2026-11-30,WING,cand,kq,thrust,Washed out,Focus,0.184,63.0,Restaurants,82.7,confirmed,,-1.67,-7.3,+1% dollar → -3.0%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,1,,,,,pending
-2026-11-30,TREX,pick1,pullback,thrust,Washed out,Focus,0.216,88.0,Building Products,88.0,confirmed,,-0.3,0.16,+10bp 10-yr yield → -2.7%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
+2026-11-30,TREX,pick1,pullback,thrust,Washed out,Focus,0.216,88.0,Building Products,88.0,confirmed,,-0.3,0.16,+10bp 10-yr yield → -2.7%,,,Nonfarm payrolls (November) 2026-12-04,earnings date check only,earnings_only,none,unknown,,medium,2,0,,,,,pending
 2026-11-30,ETON,pick2,rotation,thrust,Washed out,Focus,0.311,99.0,Mid-cap Biotech,76.0,new,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
 2026-11-30,ALL,watch,vcp,thrust,Washed out,Focus,0.227,79.0,P&C Insurers,79.6,steady,,-0.65,-2.83,+1% dollar → -1.2%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
 2026-11-30,LFST,watch,kq,thrust,Washed out,Focus,0.184,96.0,Healthcare Providers,79.8,fading,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,,,,,pending
