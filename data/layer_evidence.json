@@ -74,34 +74,34 @@
   }
  },
  "log": {
-  "asof": "2026-11-30",
-  "closed": 554,
-  "dates": 25,
+  "asof": "2026-12-01",
+  "closed": 577,
+  "dates": 26,
   "catalyst_positive": {
-   "n_good": 47,
-   "n_bad": 54,
-   "avg_good": -0.00062,
-   "avg_bad": -0.0178,
-   "dates": 10,
-   "diff": 0.01718,
-   "t": 0.01,
+   "n_good": 50,
+   "n_bad": 55,
+   "avg_good": 0.00175,
+   "avg_bad": -0.0155,
+   "dates": 11,
+   "diff": 0.01725,
+   "t": -0.31,
    "halves": [
     -0.00089,
-    0.0012
+    -0.01061
    ],
    "passed": false
   },
   "red_flags": {
-   "n_good": 72,
-   "n_bad": 50,
-   "avg_good": -0.01901,
-   "avg_bad": 0.00108,
-   "dates": 13,
-   "diff": -0.02009,
-   "t": -0.27,
+   "n_good": 75,
+   "n_bad": 51,
+   "avg_good": -0.01491,
+   "avg_bad": 0.00056,
+   "dates": 14,
+   "diff": -0.01547,
+   "t": 0.18,
    "halves": [
-    -0.02803,
-    0.0151
+    -0.02662,
+    0.03325
    ],
    "passed": false
   },
@@ -120,50 +120,50 @@
    "passed": false
   },
   "macro_tailwind": {
-   "n_good": 133,
-   "n_bad": 98,
-   "avg_good": -0.01769,
-   "avg_bad": -0.0049,
-   "dates": 11,
-   "diff": -0.01279,
-   "t": 1.2,
+   "n_good": 143,
+   "n_bad": 99,
+   "avg_good": -0.01582,
+   "avg_bad": -0.00446,
+   "dates": 12,
+   "diff": -0.01136,
+   "t": 1.07,
    "halves": [
-    0.02101,
-    0.03709
+    0.02604,
+    0.02377
    ],
    "passed": false
   },
   "more_support": {
-   "n_good": 13,
-   "n_bad": 271,
-   "avg_good": -0.01371,
-   "avg_bad": -0.00564,
-   "dates": 9,
-   "diff": -0.00807,
-   "t": 0.16,
+   "n_good": 15,
+   "n_bad": 282,
+   "avg_good": -0.00241,
+   "avg_bad": -0.00512,
+   "dates": 10,
+   "diff": 0.00271,
+   "t": 0.46,
    "halves": [
-    -0.03881,
-    0.03745
+    -0.01946,
+    0.03855
    ],
    "passed": false
   },
   "no_warnings": {
    "n_good": 86,
-   "n_bad": 44,
+   "n_bad": 47,
    "avg_good": 0.03039,
-   "avg_bad": 0.0003,
+   "avg_bad": 0.00106,
    "dates": 0,
-   "diff": 0.03009,
+   "diff": 0.02933,
    "t": null,
    "halves": [],
    "passed": false
   },
   "brief_low_risk": {
    "n_good": 0,
-   "n_bad": 439,
-   "dates": 20,
+   "n_bad": 462,
+   "dates": 21,
    "avg_good": null,
-   "avg_bad": -0.01912,
+   "avg_bad": -0.01699,
    "test": "welch over dates",
    "diff": null,
    "t": null,
