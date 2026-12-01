@@ -1,12 +1,12 @@
 {
- "for_date": "2026-11-27",
- "written": "2026-11-30T12:05Z",
- "headline": "Stocks head into jobs week with a December Fed hike priced as near certain, the 10-year near 4.95% and oil down about 20% in November despite continued Hormuz attacks.",
+ "for_date": "2026-11-30",
+ "written": "2026-12-01T12:05Z",
+ "headline": "Stocks head into jobs week with the 10-year yield near 5%, a December Fed hike seen as all but certain and Hormuz shipping attacks holding Brent around $91.",
  "risk": "medium",
- "rates": "The 10-year was 4.948% and the 2-year 4.726% in Asian trade Monday, with money markets fully pricing a 25 bp Fed hike on December 9.",
- "fed": "Fed officials are in blackout this week ahead of the December 8-9 FOMC meeting, with November CPI due December 10.",
- "oil": "Brent was about $94.94 and WTI $82.96 in early Monday trade, headed for roughly a 20% November drop on stronger Gulf exports, while OPEC+ deferred its 2027 quota decision and Hormuz tanker attacks keep it volatile.",
- "geo": "The US-Israeli war with Iran remains the main risk, with an unverified IRGC claim on Sunday that three tankers struck mines in the Strait of Hormuz.",
+ "rates": "On Dec 1 the 10-year yield was about 4.97-4.98% and the 2-year about 4.77%, both up on the day, with the dollar just below a 20-month high.",
+ "fed": "No Fed speeches this week (pre-meeting blackout), and markets see a hike at the Dec 8-9 meeting (decision Dec 9) as all but certain.",
+ "oil": "Brent was roughly $91 and WTI roughly $83 as attacks on shipping in the Strait of Hormuz offset signs of improving Middle East supply.",
+ "geo": "Attacks on tankers in the Strait of Hormuz are the main ongoing shock.",
  "events": [
   {
    "date": "2026-12-01",
@@ -17,19 +17,13 @@
   {
    "date": "2026-12-01",
    "time": "10:00 AM ET",
-   "name": "JOLTS job openings (Oct)",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "after close",
-   "name": "Marvell and CrowdStrike earnings",
+   "name": "JOLTS job openings (October)",
    "impact": "medium"
   },
   {
    "date": "2026-12-02",
    "time": "8:15 AM ET",
-   "name": "ADP employment",
+   "name": "ADP employment (November)",
    "impact": "medium"
   },
   {
@@ -41,22 +35,21 @@
   {
    "date": "2026-12-03",
    "time": "",
-   "name": "Nvidia CEO Huang Senate Banking hearing",
+   "name": "Nvidia CEO Jensen Huang testifies to Senate Banking Committee",
    "impact": "medium"
   },
   {
    "date": "2026-12-04",
    "time": "8:30 AM ET",
-   "name": "November payrolls",
+   "name": "Nonfarm payrolls (November)",
    "impact": "high"
   }
  ],
  "sources": [
-  "https://wisevoter.com/world/2026/11/30/treasury-yields-rise-asia-risk-sentiment-improves",
-  "https://www.iranintl.com/en/202611304302",
-  "https://www.iranintl.com/en/202611302813",
   "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/",
-  "https://theweekendspread.substack.com/p/the-week-ahead-november-30-to-december",
-  "https://finance.yahoo.com/economy/policy/articles/rate-hike-bets-nvidia-testimony-180002642.html"
+  "https://in.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5730980",
+  "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact",
+  "https://www.yerepouni-news.com/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus/",
+  "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
  ]
 }
