@@ -1,96 +1,150 @@
 {
- "for_date": "2026-11-27",
- "written": "2026-11-30T12:16Z",
+ "for_date": "2026-11-30",
+ "written": "2026-12-01T12:15Z",
  "stocks": {
-  "WING": {
-   "why": "Q3 (Oct 28) showed domestic same-store sales down 5.4% with the 2026 comp outlook at about -6.5% to -7%; a headline about strategic buyer interest could not be verified.",
-   "direction": "mixed",
-   "quality": "weak",
+  "CCL": {
+   "why": "No clear fresh catalyst found. The latest item is a Nov 27 filing amending the CEO's performance stock award (lower maximum payout, harder targets), which is not a stock driver on its own.",
+   "direction": "none",
+   "quality": "none",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0000815097/000081509726000117/ccl-20261124.htm",
+    "https://www.fool.com/investing/2026/11/27/carnival-just-filed-something-revealing-the-day-after-thanksgiving-should-you-buy-the-stock/"
+   ]
+  },
+  "RBLX": {
+   "why": "DA Davidson upgraded Roblox to Buy with a $70 target, citing AI creation tools and saying the GTA VI competition risk is well understood.",
+   "direction": "positive",
+   "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "same-store sales declining; weak 2026 comp outlook"
+    "GTA VI competition risk"
    ],
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001636222/000162828026067723/a991wingearningsreleasedra.htm",
-    "https://www.gurufocus.com/news/9208297/wingstop-wing-draws-strategic-buyer-interest-amid-samestore-sales-outlook"
+    "https://stocktwits.com/news-articles/markets/equity/rblx-stock-upgraded-da-davidson-says-gta-vi-concerns-feel-well-understood-sees-ai-driven-growth-ahead/cNR4Wc9R9FA",
+    "https://www.gurufocus.com/news/9229975/rblx-upgraded-to-buy-by-da-davidson-price-target-raised-to-70"
    ]
   },
-  "RSG": {
-   "why": "Q3 (Oct 29) revenue up 8%, 2026 guidance raised and a $5B buyback authorized for 2027-2029; no fresh news since.",
+  "GEHC": {
+   "why": "Follow-through from the late-October Q3 report: earnings beat, better margins and a raised full-year outlook. No newer hard news found.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://investor.republicservices.com/node/30836/pdf",
-    "https://www.trefis.com/stock/rsg/articles/626259/is-republic-services-stock-a-mistake-at-its-high/2026-11-18"
+    "https://investor.gehealthcare.com/news-releases/news-release-details/ge-healthcare-reports-third-quarter-2026-financial-results",
+    "https://in.investing.com/news/stock-market-news/ge-healthcare-q3-2026-slides-margin-gains-fuel-guidance-raise-93CH-5660744"
    ]
   },
-  "RCL": {
-   "why": "Q3 beat and raised 2026 EPS guidance (Oct 27), with falling oil lifting cruise stocks in early November.",
-   "direction": "positive",
-   "quality": "real",
+  "LIND": {
+   "why": "Agreed on Nov 30 to be acquired by Advance (Conde Nast's owner) for $41 a share in cash. The stock trades near that price, so upside is capped.",
+   "direction": "negative",
+   "quality": "strong",
    "depth": "full",
    "earnings_date": null,
-   "red_flags": [],
+   "red_flags": [
+    "pending cash takeover at $41: upside capped",
+    "director share sale reported Nov 2026"
+   ],
    "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-cruises-stock-outlook-114921431.html",
-    "https://www.gurufocus.com/news/9185624/royal-caribbean-stocks-rise-336-as-oil-slide-lifts-cruise-shares"
+    "https://investors.expeditions.com/press-releases/news-details/2026/Lindblad-Expeditions-Announces-Agreement-to-be-Acquired-by-Advance/default.aspx",
+    "https://www.sec.gov/Archives/edgar/data/0001512499/000110465926132610/tm2630824d1_ex99-1.htm",
+    "https://www.marketbeat.com/instant-alerts/insider-lindblad-expeditions-nasdaq-lind-director-sells-171678288-in-stock-2026-11-30/"
    ]
   },
   "ORKA": {
-   "why": "Strong ORKA-001 psoriasis Phase 2b Week 16 data (Oct 26); 52-week data expected in December is the next event.",
+   "why": "Positive Week 16 Phase 2b psoriasis data for ORKA-001 on Oct 26 (61% complete skin clearance at the top dose vs 0% on placebo).",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
-   "red_flags": [
-    "52-week data readout due December (binary event)",
-    "insider (CMO) share sale"
-   ],
+   "red_flags": [],
    "sources": [
-    "https://www.globenewswire.com/news-release/2026/11/09/3398930/0/en/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
-    "https://www.investing.com/news/insider-trading-news/oruka-therapeutics-cmo-sells-706699-in-shares-after-option-exercises-93CH-5031331"
-   ]
-  },
-  "CBRL": {
-   "why": "New 52-week high after an analyst upgrade on the turnaround story; fiscal Q1 results are due before the open Dec 2.",
-   "direction": "mixed",
-   "quality": "real",
-   "depth": "full",
-   "earnings_date": "2026-12-02",
-   "red_flags": [
-    "earnings Dec 2 before the open"
-   ],
-   "sources": [
-    "https://investor.crackerbarrel.com/news-releases/news-release-details/cracker-barrel-fiscal-2027-first-quarter-conference-call",
-    "https://www.marketbeat.com/instant-alerts/price-cracker-barrel-old-country-store-nasdaq-cbrl-sets-new-12-month-high-following-analyst-upgrade-2026-11-24/"
+    "https://www.sec.gov/Archives/edgar/data/0000907654/000121390026112281/ea0309594-8k_oruka.htm"
    ]
   },
   "GKOS": {
-   "why": "Q3 (Oct 28) sales up 58% with 2026 guidance raised on iDose and Epioxa; Stifel lifted its target to $280 last week.",
+   "why": "Strong Q3 (record sales, raised full-year guidance) followed by higher analyst targets; hit a new 52-week high in late November.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "iDose Medicare coverage rules not yet final"
+    "director sold 15,000 shares (reported Nov 30)"
    ],
    "sources": [
-    "https://www.trefis.com/stock/gkos/articles/629165/daily-glaucoma-drops-or-one-implant-glaukos-stock-is-up-45-this-fall/2026-11-27",
-    "https://www.gurufocus.com/news/9217708/gkos-maintained-by-stifel-price-target-raised-to-280"
+    "https://investors.glaukos.com/news/news-details/2026/Glaukos-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+    "https://www.marketbeat.com/instant-alerts/price-glaukos-nyse-gkos-hits-new-1-year-high-after-analyst-upgrade-2026-11-24/",
+    "https://www.marketbeat.com/instant-alerts/insider-glaukos-nyse-gkos-director-sells-15000-shares-of-company-stock-2026-11-30/"
+   ]
+  },
+  "OKTA": {
+   "why": "Run-up into its fiscal Q3 report due today, Dec 1. The result is a two-way event; options imply a large move.",
+   "direction": "mixed",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": "2026-12-01",
+   "red_flags": [
+    "earnings today (Dec 1): large gap risk"
+   ],
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/okta-announce-third-quarter-fiscal-130000166.html",
+    "https://earnings-watcher.com/wiki/okta-implied-move"
+   ]
+  },
+  "RSKD": {
+   "why": "Q3 beat with 41% revenue growth and a raised 2026 outlook on Nov 11.",
+   "direction": "positive",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [
+    "director and CTO share sales reported Nov 30"
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001851112/000162828026073122/exhibit991-q32026.htm",
+    "https://www.chartmill.com/news/RSKD/Chartmill-58521-Riskified-NYSERSKD-Q3-Beat-and-Raised-Outlook-Send-Shares-Up-246-Premarket",
+    "https://www.marketbeat.com/instant-alerts/insider-insider-selling-riskified-nyse-rskd-cto-sells-15000-shares-of-company-stock-2026-11-30/"
+   ]
+  },
+  "CBRL": {
+   "why": "Rallying to 52-week highs ahead of its Dec 2 pre-market report; no fresh company news found.",
+   "direction": "mixed",
+   "quality": "weak",
+   "depth": "full",
+   "earnings_date": "2026-12-02",
+   "red_flags": [
+    "earnings Dec 2: large gap risk"
+   ],
+   "sources": [
+    "https://investor.crackerbarrel.com/news-releases/news-release-details/cracker-barrel-fiscal-2027-first-quarter-conference-call",
+    "https://www.investing.com/news/company-news/cracker-barrel-stock-hits-52week-high-at-7596-usd-93CH-5053585"
+   ]
+  },
+  "SG": {
+   "why": "Momentum since the Nov 5 Q3 report (October same-store sales turned positive) and an analyst upgrade.",
+   "direction": "positive",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/sweetgreen-inc-sg-q3-2026-075237737.html",
+    "https://www.marketbeat.com/instant-alerts/price-sweetgreen-nyse-sg-hits-new-1-year-high-on-analyst-upgrade-2026-11-06/"
    ]
   },
   "KNSA": {
-   "why": "Q3 (Oct 27) ARCALYST revenue up 58% and 2026 guidance raised above $1B.",
+   "why": "Late-October Q3: ARCALYST revenue up about 58% and a raised sales outlook above $1B.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "officer filed to sell about $3.4M (10b5-1)"
+    "officer share sale notice filed"
    ],
    "sources": [
     "https://www.rttnews.com/3703654/kiniksa-q3-revenue-jumps-58-raises-arcalyst-2026-sales-outlook-stock-up.aspx",
@@ -98,111 +152,100 @@
    ]
   },
   "KYMR": {
-   "why": "Positive Phase 2b atopic dermatitis data for KT-621 (Nov 23) sent shares up about 30%, followed at once by a large stock offering.",
+   "why": "Positive BROADEN2 drug data in November, followed by a very large follow-on stock sale priced at $150.37 on Nov 23; the stock then made new highs.",
    "direction": "mixed",
    "quality": "strong",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "$1.5B+ stock offering (Nov 23)",
-    "large director share sale"
+    "large share offering (about $1.9B net, Nov 2026): dilution"
    ],
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001815442/000119312526476205/d94169dex991.htm",
-    "https://www.metatrader.com/en/news/zacks/5090876-kymera-shares-soar-30-after-positive-atopic-dermatitis",
-    "https://www.defenseworld.net/2026/11/30/insider-selling-kymera-therapeutics-nasdaqkymr-director-sells-92569002-11-in-stock.html"
+    "https://www.sec.gov/Archives/edgar/data/0001815442/000119312526476205/d94169d8k.htm",
+    "https://tickeron.com/blogs/kymera-therapeutics-kymr-rises-38-6-on-positive-broaden2-data-and-new-financing-50914/"
    ]
   },
   "SYRE": {
-   "why": "Positive bowel-disease (UC) data and a funded pipeline; no fresh hard news found for the latest move.",
-   "direction": "mixed",
+   "why": "Strength rests on earlier positive IBD data for SPY003 and a well-funded balance sheet (Nov 3 update); next major data is not until Q3 2027.",
+   "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "October stock offering over $400M plus ATM sales",
-    "SPY072 missed endpoints in two rheumatic diseases"
+    "October 2026 share offering (over $400M): dilution",
+    "SPY072 missed in two arthritis sub-studies"
    ],
    "sources": [
-    "https://www.globenewswire.com/news-release/2026/11/03/3394730/0/en/spyre-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html"
+    "https://www.globenewswire.com/news-release/2026/11/03/3394730/0/en/spyre-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html",
+    "https://www.biopharminternational.com/view/spyre-s-anti-tl1a-antibody-spy072-misses-in-psoriatic-arthritis-and-axial-spondyloarthritis-shifts-focus-to-hidradenitis-suppurativa"
    ]
   },
   "PRCH": {
-   "why": "Q3 (Oct 28) beat with 2026 guidance raised; also agreed to buy Allied Trust businesses.",
-   "direction": "positive",
-   "quality": "real",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "officer filed to sell about $5.5M (10b5-1)",
-    "part of the acquisition paid in new shares"
-   ],
-   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/1784535/000178453526000058/prch-20261028xexx991.htm",
-    "https://www.stocktitan.net/sec-filings/PRCH/144-porch-group-inc-sec-filing-b5becaf0b5ca.html"
-   ]
-  },
-  "GDYN": {
-   "why": "Record Q3 (Oct 29) above guidance with AI work 31% of revenue; Wedbush recently started coverage.",
-   "direction": "positive",
-   "quality": "real",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "director share sale"
-   ],
-   "sources": [
-    "https://finance.yahoo.com/technology/ai/articles/grid-dynamics-reports-record-third-200500526.html",
-    "https://www.marketbeat.com/instant-alerts/insider-grid-dynamics-nasdaq-gdyn-director-sells-20293884-in-stock-2026-11-09/"
-   ]
-  },
-  "TBBB": {
-   "why": "Q3 (early Nov) turned profitable with same-store sales up about 20%.",
-   "direction": "positive",
-   "quality": "real",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "CEO-managed entity filed to sell about $4.1M"
-   ],
-   "sources": [
-    "https://simplywall.st/stocks/us/consumer-retailing/nyse-tbbb/bbb-foods/news/bbb-foods-nysetbbb-stock-jumps-as-q3-results-turn-profitable",
-    "https://www.stocktitan.net/sec-filings/TBBB/144-bbb-foods-inc-sec-filing-07209ac4db6c.html"
-   ]
-  },
-  "TGTX": {
-   "why": "Q3 (Nov 9) BRIUMVI sales up about 52% in the US, revenue guidance raised to about $1B, shares bought back.",
+   "why": "Late-October Q3 beat with a raised outlook (shares jumped about 20%); new 52-week high in late November.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://ir.tgtherapeutics.com/news-releases/news-release-details/tg-therapeutics-reports-third-quarter-2026-financial-results-and"
+    "https://ir.porchgroup.com/investors/news/news-details/2026/Porch-Group-Reports-Third-Quarter-2026-Results/default.aspx",
+    "https://www.chartmill.com/news/PRCH/Chartmill-57115-Porch-Group-Inc-NASDAQPRCH-Q3-2026-Earnings-Beat-and-Raised-Outlook-Drive-21-After-Hours-Surge"
+   ]
+  },
+  "RPD": {
+   "why": "Early-November Q3 beat (shares jumped after hours) and a higher price target; no newer hard news found.",
+   "direction": "positive",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.gurufocus.com/news/9171685/rapid7-rpd-q3-earnings-beat-expectations-shares-jump-18-after-hours",
+    "https://www.dailypolitical.com/2026/11/06/rapid7-nasdaqrpd-price-target-raised-to-16-00.html"
+   ]
+  },
+  "TENB": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://seekingalpha.com/symbol/TENB/earnings"
    ]
   },
   "STGW": {
-   "why": "Q3 (Oct 29) growth with 2026 profit guidance raised, plus a StoneX upgrade to Buy in mid-November.",
-   "direction": "positive",
-   "quality": "real",
-   "depth": "full",
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0000876883/000087688326000030/stgw2026930pr.htm",
-    "https://www.defenseworld.net/2026/11/17/stagwell-nasdaqstgw-upgraded-to-buy-at-stonex.html"
+    "https://www.tipranks.com/stocks/STGW/earnings"
+   ]
+  },
+  "TGTX": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/TGTX/earnings"
    ]
   },
   "ANF": {
-   "why": "Q3 beat and raised outlook on Nov 24; shares jumped over 20%.",
-   "direction": "positive",
-   "quality": "strong",
-   "depth": "full",
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/why-abercrombie-fitch-anf-stock-150033497.html",
-    "https://www.sec.gov/Archives/edgar/data/0001018840/000101884026000052/q32026pressrelease.htm"
+    "https://finviz.com/news/412527/abercrombie-fitch-co-to-report-third-quarter-2026-results-on-november-24-2026"
    ]
   },
   "FIGS": {
@@ -213,7 +256,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finviz.com/news/418105/figs-beats-and-raises-for-a-fourth-straight-call-but-a-jordan-supply-squeeze-caps-near-term-upside"
+    "https://walnutinvest.com/stocks/figs/earnings"
    ]
   },
   "SN": {
@@ -224,10 +267,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.nextearningsdate.com/sharkninja.html"
+    "https://www.benzinga.com/quote/SN/earnings"
    ]
   },
-  "HELE": {
+  "TBBB": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -235,7 +278,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finviz.com/news/400185/helen-of-troy-reports-second-quarter-fiscal-2027-results"
+    "https://www.tipranks.com/stocks/TBBB/earnings"
    ]
   },
   "U": {
@@ -246,10 +289,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.earningswhispers.com/stocks/u"
+    "https://www.investing.com/equities/unity-software-inc-earnings"
    ]
   },
-  "SG": {
+  "HELE": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -257,10 +300,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.benzinga.com/quote/SG/earnings"
+    "https://walnutinvest.com/stocks/hele/earnings"
    ]
   },
-  "AZTA": {
+  "QLYS": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -268,29 +311,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finviz.com/news/420628/azenta-reports-fourth-quarter-and-full-year-results-for-fiscal-2026-ended-september-30-2026"
-   ]
-  },
-  "ARHS": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://finviz.com/news/412223/arhaus-to-announce-third-quarter-2026-financial-results-on-november-5-2026"
-   ]
-  },
-  "AMRX": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://finviz.com/news/414506/amneal-beats-and-raises-again-but-cash-flow-leverage-and-a-pulled-forward-quarter-temper-the-story"
+    "https://www.tipranks.com/stocks/QLYS/earnings"
    ]
   },
   "HAE": {
@@ -301,10 +322,21 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.tipranks.com/stocks/hae/earnings"
+    "https://www.tipranks.com/stocks/HAE/earnings"
    ]
   },
-  "CYRX": {
+  "S": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": "2026-12-03",
+   "red_flags": [],
+   "sources": [
+    "https://www.marketscreener.com/news/sentinelone-announces-date-of-fiscal-third-quarter-2027-financial-results-conference-call-and-partic-ce785ed9d989ff20"
+   ]
+  },
+  "VRNS": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -312,7 +344,18 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finviz.com/news/418113/cryoport-misses-on-eps-but-beats-on-revenue-and-raises-guidance-again-while-its-regulatory-catalyst-calendar-keeps-shrinking"
+    "https://www.tipranks.com/stocks/VRNS/earnings"
+   ]
+  },
+  "AMRX": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/AMRX/earnings"
    ]
   },
   "SIBN": {
@@ -323,40 +366,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finviz.com/news/413814/si-bone-beats-on-earnings-as-procedure-volume-accelerates-but-flat-revenue-growth-and-a-held-guide-leave-q4-carrying-the-story"
-   ]
-  },
-  "TGT": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/expect-target-corporations-next-quarterly-174919937.html"
-   ]
-  },
-  "RPRX": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://finviz.com/news/415238/royalty-pharma-reports-third-quarter-2026-results"
-   ]
-  },
-  "VTRS": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.earningswhispers.com/stocks/VTRS"
+    "https://www.tipranks.com/stocks/SIBN/earnings"
    ]
   },
   "ELF": {
@@ -367,10 +377,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/e-l-f-beauty-tops-140900667.html"
+    "https://seekingalpha.com/symbol/ELF/earnings"
    ]
   },
-  "BBY": {
+  "TGT": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -378,10 +388,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.tipranks.com/stocks/BBY/earnings"
+    "https://seekingalpha.com/symbol/TGT/earnings"
    ]
   },
-  "TREX": {
+  "VTRS": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -389,10 +399,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finviz.com/news/415172/trex-company-reports-strong-third-quarter-2026-results-delivering-back-to-back-record-quarters"
+    "https://www.tipranks.com/stocks/VTRS/earnings"
    ]
   },
-  "REGN": {
+  "RPRX": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -400,62 +410,18 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://walnutinvest.com/stocks/regn/earnings"
+    "https://www.tipranks.com/stocks/RPRX/earnings"
    ]
   },
-  "RVTY": {
+  "SAIL": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
    "depth": "earnings_only",
-   "earnings_date": null,
+   "earnings_date": "2026-12-08",
    "red_flags": [],
    "sources": [
-    "https://finviz.com/news/398253/revvity-to-hold-earnings-call-on-november-3-2026"
-   ]
-  },
-  "CDW": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.earningswhispers.com/stocks/CDW"
-   ]
-  },
-  "TFX": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://finviz.com/news/417242/teleflex-crushes-eps-estimates-and-raises-guidance-again-but-slowing-top-line-a-thin-q4-outlook-and-divestiture-timing-cloud-the-setup"
-   ]
-  },
-  "BIIB": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.nextearningsdate.com/biogen.html"
-   ]
-  },
-  "CAH": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://finviz.com/news/416625/cardinal-health-reports-first-quarter-fiscal-year-2027-results-and-raises-outlook"
+    "https://www.sailpoint.com/press-releases/sailpoint-fiscal-q3-2027-earnings-call"
    ]
   },
   "AIZ": {
@@ -466,18 +432,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.chartmill.com/stock/quote/AIZ/estimates"
-   ]
-  },
-  "EPAM": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://finviz.com/news/416545/epam-reports-results-for-third-quarter-2026"
+    "https://www.tipranks.com/stocks/AIZ/earnings"
    ]
   },
   "LIVN": {
@@ -488,10 +443,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finviz.com/news/415567/livanova-beats-and-raises-a-third-time-as-epilepsy-accelerates-but-flat-cash-guidance-and-a-q4-reset-temper-the-upgrade"
+    "https://www.tipranks.com/stocks/LIVN/earnings"
    ]
   },
-  "INSM": {
+  "TFX": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -499,7 +454,40 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.earningswhispers.com/stocks/insm"
+    "https://www.tipranks.com/stocks/TFX/earnings"
+   ]
+  },
+  "TREX": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/TREX/earnings"
+   ]
+  },
+  "CAH": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/CAH/earnings"
+   ]
+  },
+  "LLY": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://seekingalpha.com/symbol/LLY/earnings"
    ]
   },
   "GILD": {
@@ -510,7 +498,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://investors.gilead.com/news/news-details/2026/Gilead-Sciences-to-Release-Fourth-Quarter--Full-Year-2025-Financial-Results-on-Tuesday-February-10-2026/default.aspx"
+    "https://www.tipranks.com/stocks/gild/earnings"
    ]
   },
   "EG": {
@@ -521,7 +509,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://investors.everestglobal.com/events-and-presentations/default.aspx"
+    "https://www.tipranks.com/stocks/EG/earnings"
    ]
   },
   "TRV": {
@@ -533,6 +521,17 @@
    "red_flags": [],
    "sources": [
     "https://quartr.com/events/the-travelers-companies-inc-trv-q3-2026_3YNvLOYt"
+   ]
+  },
+  "ALLE": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/ALLE/earnings"
    ]
   }
  }
