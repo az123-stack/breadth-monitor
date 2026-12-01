@@ -4650,11 +4650,14 @@ function renderPremarketCards(app, I, T, R) {
     <td class="l meta">${esc(x.r.last || "")}</td><td class="num ${rsTint(x.rsr)}">${x.rsr ?? "–"}</td></tr>`).join("") || '<tr><td class="l meta" colspan="6">None.</td></tr>'}</tbody></table></div>`;
   const gU = pool.filter(x => liquid(x) && real(x) && x.r.chg >= 0.02).sort((a, b) => b.r.chg - a.r.chg).slice(0, 20);
   const gD = pool.filter(x => liquid(x) && real(x) && x.r.chg <= -0.02).sort((a, b) => a.r.chg - b.r.chg).slice(0, 15);
-  app.append($(`<section class="icard card regcard"><div class="kicker">Gappers</div>
+  const gcard = $(`<section class="icard card regcard"><div class="kicker">Gappers</div>
     <h3 class="ih">Gapping up 2%+ <small class="meta">steady pre-market trading, $5+, liquid</small></h3>${gl(gU)}
     <h3 class="ih">Gapping down 2%+</h3>${gl(gD)}
-    ${eps.length ? `<h3 class="ih">Possible episodic pivots <small class="meta">gap 8%+ with steady trading: check the catalyst (earnings, news) before treating it as an EP</small></h3>${gl(eps.slice(0, 10))}` : ""}
-    <div class="note" style="padding:8px 0 0">Your theme stocks plus the S&P 500 and Nasdaq-100. Liquid = $5M+ average daily dollar volume. Moves that only printed a few times often reverse at the open, so check the activity column before the gap. In ADRs = the gap divided by the stock's average daily range. "pick" / "setup" = on today's Trade Setups.</div></section>`));
+    ${eps.length ? `<h3 class="ih" style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap"><span>Possible episodic pivots <small class="meta">gap 8%+ with steady trading: check the catalyst (earnings, news) before treating it as an EP</small></span><button class="epdl" title="Download all ${eps.length} as a TradingView watchlist (.txt)">⬇ EP list (${eps.length})</button></h3>${gl(eps.slice(0, 10))}` : ""}
+    <div class="note" style="padding:8px 0 0">Your theme stocks plus the S&P 500 and Nasdaq-100. Liquid = $5M+ average daily dollar volume. Moves that only printed a few times often reverse at the open, so check the activity column before the gap. In ADRs = the gap divided by the stock's average daily range. "pick" / "setup" = on today's Trade Setups.</div></section>`);
+  const epb = gcard.querySelector(".epdl");   // Adam, Dec 1 2026: "a button that lets me download the list of episodic pivots on the premarket"
+  if (epb) epb.addEventListener("click", () => tsDownload("premarket-eps", [{ name: "Pre-market EPs (gap 8%+)", ticks: eps.map(x => x.t) }]));
+  app.append(gcard);
   // Your trades
   app.append(yourTradesCard("Your trades vs pre-market", `Prices are the latest pre-market trade. "Triggered" means it's indicated through the pivot; the trigger only counts once it trades there after the open. Scoreboard stops are checked against the pre-market price too.`));
 }
@@ -4971,14 +4974,22 @@ function renderIntraday(app) {
   const rv = P.filter(x => x.avg && pace && x.r.volume >= 100000).map(x => ({ ...x, rv: x.r.volume / (x.avg * pace) })).sort((a, b) => b.rv - a.rv).slice(0, 15);
   const gapsU = P.filter(x => x.r.gap != null && x.r.gap >= 0.02).sort((a, b) => b.r.gap - a.r.gap).slice(0, 10);
   const gapsD = P.filter(x => x.r.gap != null && x.r.gap <= -0.02).sort((a, b) => a.r.gap - b.r.gap).slice(0, 10);
+  // Possible EPs today (Adam, Dec 1 2026: download the EP list on Intraday too): gapped 8%+ at the open, $5+, $5M+/day; paced rel. volume shown
+  const epsI = P.filter(x => x.r.gap != null && x.r.gap >= 0.08 && (!x.avg || x.avg * x.r.price >= 5e6)).map(x => ({ ...x, rv: x.avg && pace && x.r.volume ? x.r.volume / (x.avg * pace) : null }))
+    .sort((a, b) => b.r.gap - a.r.gap);
   const nm = (x) => `<td class="l"><b>${x.t}</b> <small class="meta">${esc(x.sub || "")}</small></td>`;
   const gt = (rs) => `<div class="scroll"><table class="grid"><thead><tr><th class="l">Stock</th><th>Gap</th><th>Since open</th><th>Change</th><th class="l">Holding?</th></tr></thead><tbody>${rs.map(x => `<tr>${nm(x)}<td class="num ${cls(x.r.gap)}">${pc(x.r.gap, 1)}</td><td class="num ${cls(x.r.fromOpen)}">${pc(x.r.fromOpen, 1)}</td><td class="num ${cls(x.r.chg)}">${pc(x.r.chg, 1)}</td><td class="l">${x.r.fromOpen == null ? "" : (x.r.gap > 0) === (x.r.fromOpen > 0) ? "Gap and go" : "Fading"}</td></tr>`).join("") || '<tr><td class="l meta" colspan="5">None yet.</td></tr>'}</tbody></table></div>`;
-  app.append($(`<section class="icard card regcard"><div class="kicker">In play</div>
+  const ipcard = $(`<section class="icard card regcard"><div class="kicker">In play</div>
     <h3 class="ih">Heaviest relative volume ${pace ? "" : '<small class="meta">(starts once the session opens)</small>'}</h3>
     <div class="scroll"><table class="grid"><thead><tr><th class="l">Stock</th><th>Rel. volume<small>paced</small></th><th>Change</th><th>Gap</th><th>Since open</th></tr></thead><tbody>
       ${rv.map(x => `<tr>${nm(x)}<td class="num"><b>${x.rv.toFixed(1)}×</b></td><td class="num ${cls(x.r.chg)}">${pc(x.r.chg, 1)}</td><td class="num ${cls(x.r.gap)}">${pc(x.r.gap, 1)}</td><td class="num ${cls(x.r.fromOpen)}">${pc(x.r.fromOpen, 1)}</td></tr>`).join("") || '<tr><td class="l meta" colspan="5">No volume data yet.</td></tr>'}</tbody></table></div>
     <div class="isplit"><div><h3 class="ih">Gapped up 2%+</h3>${gt(gapsU)}</div><div><h3 class="ih">Gapped down 2%+</h3>${gt(gapsD)}</div></div>
-    <div class="note" style="padding:8px 0 0">Our tracked stocks plus the S&P 500 and Nasdaq-100, $5+. Relative volume compares volume so far with the 50-day average, scaled to the share of a normal day done by now (your tracker's volume curve). "Gap and go" = still moving in the gap's direction since the open.</div></section>`));
+    <h3 class="ih" style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap"><span>Possible episodic pivots today <small class="meta">gapped 8%+ at the open, $5+, liquid: check the catalyst; a real EP usually trades 3×+ normal volume</small></span>${epsI.length ? `<button class="epdl" title="Download all ${epsI.length} as a TradingView watchlist (.txt)">⬇ EP list (${epsI.length})</button>` : ""}</h3>
+    <div class="scroll"><table class="grid"><thead><tr><th class="l">Stock</th><th>Gap</th><th>Change</th><th>Since open</th><th>Rel. volume<small>paced</small></th></tr></thead><tbody>${epsI.slice(0, 15).map(x => `<tr>${nm(x)}<td class="num ${cls(x.r.gap)}"><b>${pc(x.r.gap, 1)}</b></td><td class="num ${cls(x.r.chg)}">${pc(x.r.chg, 1)}</td><td class="num ${cls(x.r.fromOpen)}">${pc(x.r.fromOpen, 1)}</td><td class="num">${x.rv != null ? `<b>${x.rv.toFixed(1)}×</b>` : "–"}</td></tr>`).join("") || '<tr><td class="l meta" colspan="5">None gapped 8%+ today.</td></tr>'}</tbody></table></div>
+    <div class="note" style="padding:8px 0 0">Our tracked stocks plus the S&P 500 and Nasdaq-100, $5+. Relative volume compares volume so far with the 50-day average, scaled to the share of a normal day done by now (your tracker's volume curve). "Gap and go" = still moving in the gap's direction since the open.</div></section>`);
+  const ipb = ipcard.querySelector(".epdl");
+  if (ipb) ipb.addEventListener("click", () => tsDownload("intraday-eps", [{ name: "Intraday EPs (gap 8%+)", ticks: epsI.map(x => x.t) }]));
+  app.append(ipcard);
   // 5b. Second-half movers (since 10:00 / 11:00 ET)
   app.append(lateMoversCard(clk, pace));
   // 6. Your trades, live
