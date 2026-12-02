@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-01T16:54",
+ "updated": "2026-12-02T16:54",
  "stories": [
   {
    "id": "ai-spending-repriced",
    "title": "AI spending gets repriced",
    "status": "peaking",
    "started": "2026-10-02",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "Investors now want proof that AI spending pays back in cash, so money is leaving AI hardware and, as of Oct 29, software too.",
-   "changed": "Dec 1: the AI bounce held a third day (QQQ +1.80%), but the story is not over: Marvell tonight and Salesforce/Snowflake tomorrow are the next tests.",
+   "changed": "Dec 2: chips gave back ground on China-probe news, and software split on earnings; Salesforce fell after hours while Snowflake rose.",
    "thesis": {
     "what": "Since early October the AI-hardware groups (chip equipment, optical, AI servers, custom chips, memory, neoclouds, data-center power) fell about 18% over 20 sessions while IT services, enterprise software and steady consumer names rose about 10%: a 28-point swing. On Oct 22 the S&P 500 fell 1.2% but the equal-weight S&P rose 0.7%: the money moved, it didn't leave.",
     "why": "Two worries feed each other. **Cost:** Meta announced non-voting shares to help fund its AI spending and fell 5%; Tesla cut capex; Lam Research guided below consensus ([Korea Times](https://www.koreatimes.co.kr/world/20261023/wall-street-sinks-as-nasdaq-falls-over-2-on-ai-cost-worries), [Investrade](https://investrade.com/market-review-october-22-2026/)). **Financing:** hot CPI pushed the 10-year to 5.26% and CoreWeave's credit spread past 1,000 bp, so borrowing to build data centers got expensive ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262218623-us-premarket-tsmc-record-profit-chip-stocks-fall-nvidia-micron-ppi-tradingkey)). Funding is the newest strain: Meta plans to raise up to $95B, starting with $35B in stock ([MarketScreener](https://www.marketscreener.com/news/wall-st-rises-as-anthropic-s-ipo-filing-sharpens-focus-on-ai-trade-ce785cdcdd8ff22d)), and Anthropic's filing adds a large new AI listing to the supply.",
     "how": "Funds were crowded in AI hardware after a huge run. When the spending story wobbles they trim those winners first and park the money in businesses that grow without AI capex (software, IT services, staples). The giants' weight drags the S&P down while the average stock holds up.",
-    "real": "A seesaw, and today it ran against the trade again: sold-hardest groups +3.8% vs held-up +0.4% on Google closing prices. Over 20 days price still agrees, but the code calls the trade cooling. In 4 of 5 past stretches like this the losing side (AI hardware) won the next 10 sessions.",
-    "confirm": "Confirm: AI hardware gives the two-day bounce back and software steadies. Break: chips and memory keep building after Marvell (Dec 1) while software keeps sliding. Then jobs Dec 4 and the Fed Dec 9."
+    "real": "A seesaw. The 20-day call still shows in the price check but the last 5 days wobbled, and today ran both ways: chips fell while software split name by name. The equal-weight S&P rose, so money moved inside the market.",
+    "confirm": "Confirm: AI hardware keeps giving the bounce back after Huang's testimony (Dec 3) and software steadies after Salesforce and Snowflake. Break: chips reclaim their 21 EMAs and hold. Then jobs Dec 4 and the Fed Dec 9."
    },
    "timeline": [
     {
@@ -324,6 +324,27 @@
      "url": "https://www.inquirer.com/business/stock-markets-ai-earnings-oil-nvidia-20261201.html",
      "source": "AP via Inquirer",
      "reaction": "QQQ +1.80%, SPY +0.84%; Memory +5.2%, Custom Silicon +3.8%, Optical +7.8% (Google closes)"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Chips sold on reports of a federal subpoena to Nvidia in China smuggling probes and unease before its CEO's Senate testimony; Marvell's raised long-range outlook did not lift the group",
+     "url": "https://247wallst.com/investing/2026/12/02/applied-materials-drops-5-as-chip-stocks-retreat-marvell-declines-4-despite-raised-outlook-arm-falls-3/",
+     "source": "24/7 Wall St.",
+     "reaction": "QQQ -0.52%, custom silicon -4.3%, memory -2.3% net flow; RSP +0.56% (Google close estimates)"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Software splits on earnings: GitLab up about 13% on record bookings, MongoDB down about 19% despite raising guidance",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+     "source": "StockTitan",
+     "reaction": "Developer and data names moved name by name"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Salesforce beats but guides Q4 light (near-term backlog growth about 9% vs 14%) and falls about 9% after hours; Snowflake rises about 8% with product revenue up 45%",
+     "url": "https://www.techi.com/salesforce-snowflake-q3-results-after-hours-forecast-informatica-product-revenue/",
+     "source": "TECHi",
+     "reaction": "After the close; first full-session reaction is Dec 3"
     }
    ],
    "groups": {
@@ -364,22 +385,10 @@
    },
    "catalysts": [
     {
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "time": "",
-     "name": "Nvidia CEO testifies to Congress (next Tuesday, per press reports)",
-     "why": "Chip export questions hang over the AI rebound."
-    },
-    {
-     "date": "2026-12-01",
-     "time": "after close",
-     "name": "Marvell and Okta report",
-     "why": "Tests the custom-chip rebound and the cyber spike."
-    },
-    {
-     "date": "2026-12-02",
-     "time": "after close",
-     "name": "Salesforce and Snowflake report",
-     "why": "Does software demand hold up against the AI-replacement worry?"
+     "name": "Nvidia's Jensen Huang testifies to the Senate",
+     "why": "China chip-export questions, now with a reported subpoena."
     },
     {
      "date": "2026-12-04",
@@ -394,7 +403,7 @@
      "why": "A December hike would hit long-duration growth."
     }
    ],
-   "trade": "- **Software longs:** today showed a new risk (AI replacing tools). Wait for them to steady; don't add into the slide. Respect pullback lows (VIA fell 4%).\n- **AI hardware:** a two-day snapback, mostly under falling averages. Wait for a reclaim of the 21 EMA that holds; don't chase.\n- **Into Marvell (Dec 1 after close):** no new AI-hardware size ahead of the report.\n- **Counter-trade:** MU, MRVL, LITE reclaiming and holding their 21 EMA would say the selling was overdone.",
+   "trade": "- **Software:** buy only the names whose own report is being rewarded (see GitLab vs MongoDB); wait for the day-one gap to hold. Salesforce is a stay-away until it bases.\n- **AI hardware:** no new size into Huang's testimony. Wait for a reclaim of the 21 EMA that holds.\n- **Stop:** the pullback or gap-day low.\n- **Counter-trade:** MU back over its 21 EMA is on the watch list; it needs to hold.",
    "related": [
     "rates-near-5",
     "it-services-rerating",
@@ -1010,6 +1019,27 @@
       "Memory & Storage Media"
      ],
      "note": "Dec 1: the AI bounce held a third day (QQQ +1.80%), but the story is not over: Marvell tonight and Salesforce/Snowflake tomorrow are the next tests."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "peaking",
+     "long": [
+      "IT Services & Consulting",
+      "Enterprise SaaS",
+      "Business Services & Data",
+      "Household & Personal Care",
+      "Packaged Foods"
+     ],
+     "short": [
+      "Semicap Equipment",
+      "Optical Components & Transceivers",
+      "AI Servers & Integrators",
+      "Custom Silicon & Networking Chips",
+      "Neoclouds & GPU Hosting",
+      "Data Center Power & Cooling",
+      "Memory & Storage Media"
+     ],
+     "note": "Dec 2: chips gave back ground on China-probe news, and software split on earnings; Salesforce fell after hours while Snowflake rose."
     }
    ]
   },
@@ -1018,9 +1048,9 @@
    "title": "AI credit squeeze: data-center debt is the tell",
    "status": "building",
    "started": "2026-10-15",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "Lenders are pulling back from AI data-center debt; the stocks most dependent on borrowing (neoclouds, Oracle) bounce hardest and fail fastest, and credit hasn't confirmed any bounce yet.",
-   "changed": "Nov 30: neoclouds rose again, two days up. I found no news that credit has eased; the test is 3+ sessions.",
+   "changed": "Dec 2: a split signal: strong demand for CoreWeave's contract-backed loan, while its unsecured debt still prices heavy stress.",
    "thesis": {
     "what": "The cost of insuring AI borrowers against default has hit records (Oracle five-year CDS 288 bp, CoreWeave past 1,000 bp in mid-October), single-B junk spreads widened to 367 bp in the Nov 5 selloff, and banks are now stress-testing data-center cash flows and contract cancellation clauses. On the dashboard: neoclouds −22% since the Nov 4 thrust eve; HYG/IEI −1.1% over 5 sessions and just 0.1% off its 25-day low. On Nov 25 the records widened again: Oracle 356 bp and CoreWeave 1,314 bp ([Disruption Banking](https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/)).",
     "why": "The build-out needs far more money than hyperscaler cash flow covers; the gap is filled by bonds, private credit and data-center ABS. When lenders get picky, the borrowers that need the next loan to finish a project (neoclouds, Oracle's leased campuses) get repriced first; cash-rich hyperscalers much less.",
@@ -1077,6 +1107,13 @@
      "url": "https://www.fool.com/investing/2026/11/30/why-alphabet-stock-popped-today-and-why-it-could-win-out-in-an-ai-related-shakeout/",
      "source": "Motley Fool",
      "reaction": "Neoclouds +7.6%; Hyperscalers +2.4%"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "CoreWeave speeds up a $4.3B loan backed by chips serving a Meta contract after more than $8B of orders; its unsecured 2032 notes trade below 75 cents (about 16.7% yield), Startup Fortune reports citing Bloomberg",
+     "url": "https://startupfortune.com/coreweave-speeds-up-43-billion-loan-sale-after-lenders-offer-more-than-8-billion/",
+     "source": "Startup Fortune",
+     "reaction": "Lenders fund the contract-backed deal, not the unsecured balance sheet"
     }
    ],
    "groups": {
@@ -1099,19 +1136,13 @@
    },
    "catalysts": [
     {
-     "date": "2026-12-01",
-     "time": "after close",
-     "name": "Marvell reports",
-     "why": "A read on whether AI orders still hold while financing is tight."
-    },
-    {
      "date": "2026-12-09",
      "time": "2:00 PM ET",
      "name": "FOMC decision",
      "why": "A December hike would hit long-duration growth."
     }
    ],
-   "trade": "- **Don't trust neocloud bounces until credit confirms.** Monday's +20% was gone in a day.\n- **Watch HYG/IEI** (Breadth tab macro strip, and the credit light on the Post-thrust board): rising for a week = the squeeze is easing; under 0.6626 = it's getting worse.\n- **Prefer cash-funded AI names** over debt-funded builders when the AI trade comes back.\n- This is context, not a short signal: the dashboard's short setups have not proven out.",
+   "trade": "- **Don't trust neocloud bounces until credit confirms.** A well-bid secured loan is not the same as easier unsecured credit.\n- **Watch HYG/IEI** (Breadth tab macro strip): rising for a week = the squeeze is easing.\n- **Prefer cash-funded AI names** over debt-funded builders.\n- This is context, not a short signal.",
    "related": [
     "ai-spending-repriced",
     "ipo-supply-anthropic",
@@ -1157,6 +1188,16 @@
       "AI Servers & Integrators"
      ],
      "note": "Nov 30: neoclouds rose again, two days up. I found no news that credit has eased; the test is 3+ sessions."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "building",
+     "long": [],
+     "short": [
+      "Neoclouds & GPU Hosting",
+      "AI Servers & Integrators"
+     ],
+     "note": "Dec 2: a split signal: strong demand for CoreWeave's contract-backed loan, while its unsecured debt still prices heavy stress."
     }
    ]
   },
@@ -1165,9 +1206,9 @@
    "title": "Hot inflation keeps the 10-year near 5%",
    "status": "peaking",
    "started": "2026-10-14",
-   "updated": "2026-12-01",
-   "summary": "Hot inflation pushed the 10-year past 5%; it has eased to about 4.9% but a December hike is still heavily priced, so long-dated growth stays under pressure.",
-   "changed": "Dec 1: the 10-year pushed back above 5% (5.05%) on strong data and an oil jump, undoing Monday's ease. Rate-sensitive groups fell; big tech ignored it.",
+   "updated": "2026-12-02",
+   "summary": "Hot inflation and firm data keep the 10-year around 5% with a December hike expected, so long-dated growth stays under pressure.",
+   "changed": "Dec 2: the 10-year held near 5.08% after a slightly soft ADP count, with oil firm; jobs Friday is the next test.",
    "thesis": {
     "what": "Since the Oct 14 CPI the groups that need cheap money or are years from profits (small nuclear reactors, quantum, homebuilders, REITs, residential solar) fell about 13% vs SPY over 20 sessions.",
     "why": "September CPI came in at 3.7% vs 3.6% and PPI was hot the next day, reviving rate-hike bets; the 10-year hit 5.26% ([24/7 Wall St.](https://247wallst.com/investing/2026/10/14/nuscale-power-falls-7-as-10-year-treasury-yield-climbs-to-5-26-energy-fuels-drops-9-oklo-slides-5/)). Oil above $100 feeds inflation worries too (see the Gulf oil story).",
@@ -1350,6 +1391,20 @@
      "url": "https://www.inquirer.com/business/stock-markets-ai-earnings-oil-nvidia-20261201.html",
      "source": "AP via Inquirer",
      "reaction": "TLT -1.6%; homebuilders fell (Lennar -1.7%, PulteGroup -1.6%); QQQ still +1.80%"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "ADP private payrolls +76,000 (80,000 expected), October revised down to 67,000; 10-year about 5.08% and a December hike still expected",
+     "url": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls",
+     "source": "Wisevoter",
+     "reaction": "TLT +0.03%, RSP +0.56%, IWM +0.38% (Google close estimates)"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Oil extends its jump after tankers hit sea mines in the Strait of Hormuz; Brent about $95.69 in early trade",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+     "source": "Reuters via Yahoo Finance",
+     "reaction": "USO +0.59%, gold +0.88%"
     }
    ],
    "groups": {
@@ -1373,12 +1428,6 @@
    },
    "catalysts": [
     {
-     "date": "2026-12-01",
-     "time": "10:00 AM ET",
-     "name": "ISM manufacturing and job openings",
-     "why": "First data of the week before the Fed."
-    },
-    {
      "date": "2026-12-04",
      "time": "8:30 AM ET",
      "name": "November jobs report",
@@ -1391,7 +1440,7 @@
      "why": "A hike is heavily priced."
     }
    ],
-   "trade": "- **Don't add pressure-side bets** on one day of rising yields.\n- **Homebuilders and building products:** held up through the washout; wait for pullbacks or a group buy signal.\n- **Gold and silver:** today's jump is a bounce, not a long, until yields and the dollar turn.\n- **Next test:** jobs report next week, then the Fed on Dec 9.",
+   "trade": "- **Don't add pressure-side bets** ahead of Friday's jobs report; either surprise can swing them.\n- **Homebuilders and building products:** wait for pullbacks or a group buy signal.\n- **Entry/stop:** setup entries only, stop at the pullback low; smaller size into Dec 4 and Dec 9.",
    "related": [
     "ai-spending-repriced",
     "gulf-oil-shock"
@@ -1773,6 +1822,19 @@
       "Residential Solar & Yieldcos"
      ],
      "note": "Dec 1: the 10-year pushed back above 5% (5.05%) on strong data and an oil jump, undoing Monday's ease. Rate-sensitive groups fell; big tech ignored it."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "peaking",
+     "long": [],
+     "short": [
+      "Nuclear Reactors (SMR)",
+      "Quantum Computing",
+      "Homebuilders",
+      "REITs",
+      "Residential Solar & Yieldcos"
+     ],
+     "note": "Dec 2: the 10-year held near 5.08% after a slightly soft ADP count, with oil firm; jobs Friday is the next test."
     }
    ]
   },
@@ -1781,15 +1843,15 @@
    "title": "Deals and trial data pull money into biotech",
    "status": "building",
    "started": "2026-11-23",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "Strong trial data and a $41B takeover are drawing money into biotech and pharma while AI hardware swings.",
-   "changed": "Nov 30: another big trial result (Summit). The groups held while AI hardware rallied, so the first test passed.",
+   "changed": "Dec 2: health care took the money again while chips fell, with a trial win at argenx and news at Lilly; pharma and tools led.",
    "thesis": {
     "what": "Immunology & Inflammation rose 8.0% today and is #3 on Strength (from #22 five sessions earlier), 19.4% ahead of SPY over a month. Large-cap Biotech rose 5.9% and Oncology Biotech 6.1%.",
     "why": "Company news with hard numbers: Kymera's mid-stage eczema trial ([Investing.com](https://www.investing.com/news/stock-market-news/kymera-shares-jump-29-after-positive-midstage-eczema-trial-5045346)) and Sanofi agreeing to buy Insmed for about $41B in cash ([CNBC](https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html)).",
     "how": "A big cash takeover tells investors drugmakers will pay up for growth, which lifts peers. These earnings and trial results do not depend on AI spending, so money leaving tech has a place to go.",
-    "real": "Price agrees so far: the groups held up through the washout and led again today. Two news days is early, and part of this is shelter money that could leave if tech turns.",
-    "confirm": "Confirm: the groups hold their gains for the rest of this week while AI hardware rallies, with more deals or approvals. Break: they give back the Nov 23-24 move. Monday, the first test, held."
+    "real": "Price agrees on 5 and 20 days, and today health care led again as chips fell. Part of this is shelter money that could leave if tech turns.",
+    "confirm": "Confirm: the groups keep their gains through the Dec 4 jobs report with more trial wins or deals. Break: they give back the Nov 23-24 move while AI hardware rallies."
    },
    "timeline": [
     {
@@ -1826,6 +1888,20 @@
      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
      "source": "Vista Partners",
      "reaction": "Summit about +80%; Immunology group +0.3%"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "argenx jumps about 16% after a Phase 3 study meets its main goal; Amgen +3.4% as health care rallies into the close",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+     "source": "StockTitan",
+     "reaction": "CROs +4.1%, Life Science Tools +2.6%, Large-cap Pharma +2.2% (Google close estimates)"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Lilly rises about 2.7% on a higher UBS target, an AI drug-discovery deal and cancer-drug data due at the ASH meeting",
+     "url": "https://api.finexus.net/api/news/earnings/131383/html",
+     "source": "Finexus",
+     "reaction": "Largest net dollar inflow group: Large-cap Pharma"
     }
    ],
    "groups": {
@@ -1920,22 +1996,35 @@
      ],
      "short": [],
      "note": "Nov 30: another big trial result (Summit). The groups held while AI hardware rallied, so the first test passed."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "building",
+     "long": [
+      "Immunology & Inflammation",
+      "Large-cap Biotech",
+      "Oncology Biotech",
+      "Large-cap Pharma",
+      "Gene Editing"
+     ],
+     "short": [],
+     "note": "Dec 2: health care took the money again while chips fell, with a trial win at argenx and news at Lilly; pharma and tools led."
     }
    ]
   },
   {
    "id": "holiday-offprice",
    "title": "Holiday shopper picks value: off-price and teen retail beat",
-   "status": "building",
+   "status": "fading",
    "started": "2026-11-18",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "Retail earnings week is pointing to a solid, value-led holiday: TJX beat and expects sales to accelerate, Abercrombie jumped ~20% on results, and off-price retail was a top group on Nov 24.",
-   "changed": "Nov 30: online spending reads and forecasts are strong, but TJX and Ross fell more than 3%. Price is not confirming the off-price angle today.",
+   "changed": "Dec 2: Macy's fell hard on stretched lower-income shoppers, which fits the value-and-brand split but warns on the consumer. Price-check groups updated to current sub-theme names.",
    "thesis": {
     "what": "TJX rose 11% on Nov 18 after 4% comparable sales and a beat on its own plan, and expects holiday sales momentum to accelerate. The NRF forecasts November–December sales up 4.2% to $1.013 trillion, faster than 2025's 3.1%. Abercrombie reported before the open Nov 24 and rose ~20% (Google close estimate); off-price retail was among the top groups (+3.8%).",
     "why": "Shoppers pressured by inflation and 5% rates trade down to value; branded inventory is plentiful, which feeds off-price buyers. Retail sits far from AI credit stress, so it is a place money can go during the AI unwind.",
     "how": "Off-price (TJX, Ross, Burlington) and brands with momentum (Abercrombie/Hollister) gain; full-price department stores and weaker mall brands lag.",
-    "real": "Early: one earnings week. Burlington guided Q4 comps only 0–2%, and homebuilder and consumer-confidence data show stretched lower-income shoppers. Treat it as a rotation home for money, not a boom.",
+    "real": "Weakening: off-price leaders fell on Nov 30 despite strong online reads, and Macy's now flags lower-income stress. Winners are name by name, not a whole-retail move.",
     "confirm": "**Confirms:** strong Black Friday / Cyber Monday reads, off-price holding gains into December, more retailers raising guidance. **Breaks:** weak holiday sales data or off-price giving back the earnings gaps."
    },
    "timeline": [
@@ -1987,11 +2076,20 @@
      "url": "https://money.usnews.com/investing/news/articles/2026-11-30/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts",
      "source": "Reuters via US News",
      "reaction": "TJX and ROST down more than 3%"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Macy's falls about 14%: raised outlook still short of estimates, with the weakest sales among lower-income shoppers",
+     "url": "https://lufkindailynews.com/news_reuters/business/macys-shares-fall-despite-forecast-boost-as-cash-strapped-holiday-shoppers-retreat/article_3b449c13-58e8-5983-9074-e8b8ad4d7702.html",
+     "source": "Reuters via Lufkin Daily News",
+     "reaction": "Macy's about -14%"
     }
    ],
    "groups": {
     "long": [
-     "Off-price Retail"
+     "Apparel & Footwear Brands",
+     "Mass Merchants & Grocers",
+     "Consumer Brands"
     ],
     "short": []
    },
@@ -2006,7 +2104,7 @@
     ]
    },
    "catalysts": [],
-   "trade": "- **Watch off-price leaders for the first pullback** after the earnings gaps (Fresh RS → 21 EMA and Episodic pivots lists in Setups).\n- **Don't chase gap-ups in weak breadth**; the What to trade tab currently says small size only.\n- **ANF** is an earnings gap: if it holds the gap-day low for a few sessions it becomes an episodic-pivot candidate.",
+   "trade": "- **Only the strongest brands and value names** near their 21 EMA; skip department stores.\n- **Entry:** a pullback or tight flag that holds.\n- **Stop:** the pullback low.\n- **Don't chase** gap-ups; ANF is flagged as extended on the dashboard.",
    "related": [
     "rates-near-5"
    ],
@@ -2046,6 +2144,17 @@
      ],
      "short": [],
      "note": "Nov 30: online spending reads and forecasts are strong, but TJX and Ross fell more than 3%. Price is not confirming the off-price angle today."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "fading",
+     "long": [
+      "Apparel & Footwear Brands",
+      "Mass Merchants & Grocers",
+      "Consumer Brands"
+     ],
+     "short": [],
+     "note": "Dec 2: Macy's fell hard on stretched lower-income shoppers, which fits the value-and-brand split but warns on the consumer. Price-check groups updated to current sub-theme names."
     }
    ]
   },
@@ -2054,9 +2163,9 @@
    "title": "Bitcoin cracks $60K: crypto's liquidity drain",
    "status": "building",
    "started": "2026-11-05",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "Bitcoin has lost about a quarter in three weeks and is back near $59–60K as ETF money leaves, leveraged longs get liquidated and stablecoin supply shrinks. Crypto is the market's purest read on spare cash, and it's saying cash is tight.",
-   "changed": "Nov 30: bitcoin slipped to about $58,500, just under the $58.6K line, while tech rallied. Miners rose with the AI-hosting names, not with bitcoin.",
+   "changed": "Dec 2: bitcoin stayed pinned near $60K with ETF money still leaving; oversold, but no confirmed reversal.",
    "thesis": {
     "what": "Bitcoin closed at $80,443 on Nov 5 and fell to about $62,000 by Nov 15, roughly 23% in ten days, with more than $2 billion of liquidations that weekend. US bitcoin ETFs have seen sustained outflows and stablecoin supply shrank about $14 billion in 30 days, the fastest since June 2022. It is now just above its 12-month low of $58,566.",
     "why": "Crypto has no earnings or yield, so its price is mostly about how much spare money and leverage is in the system. With 5% rates, hike odds rising and AI absorbing the speculative crowd, money is leaving; falling prices then force leveraged longs to sell, which pushes prices lower.",
@@ -2106,13 +2215,20 @@
      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
      "source": "Vista Partners",
      "reaction": "IBIT about -3% while Nasdaq rose"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Bitcoin about $59,800, with spot ETF outflows running 10 days and sentiment at extreme fear",
+     "url": "https://en.cryptonomist.ch/2026/12/02/bitcoin-price-rsi-hits-oversold-etf-outflows-december-2-2026/",
+     "source": "Cryptonomist",
+     "reaction": "Bitcoin stuck near $60K"
     }
    ],
    "groups": {
     "long": [],
     "short": [
      "Crypto Exchanges & Brokers",
-     "Bitcoin Treasury Companies"
+     "Ethereum Treasury Companies"
     ]
    },
    "tickers": {
@@ -2172,6 +2288,16 @@
       "Bitcoin Treasury Companies"
      ],
      "note": "Nov 30: bitcoin slipped to about $58,500, just under the $58.6K line, while tech rallied. Miners rose with the AI-hosting names, not with bitcoin."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "building",
+     "long": [],
+     "short": [
+      "Crypto Exchanges & Brokers",
+      "Ethereum Treasury Companies"
+     ],
+     "note": "Dec 2: bitcoin stayed pinned near $60K with ETF money still leaving; oversold, but no confirmed reversal."
     }
    ]
   },
@@ -2180,7 +2306,7 @@
    "title": "Gulf attacks keep oil above $100",
    "status": "resolved",
    "started": "2026-10-09",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "Houthi attacks on Saudi sites and Hormuz shipping pushed Brent from about $98 to over $110 in two weeks; refiners and drillers lead, airlines lose.",
    "changed": "Resolved Nov 6: Brent is back under $100 and price has disagreed with the story for 5+ sessions (long groups −19% over 5 days). The shock premium is gone; a new attack would reopen it.",
    "thesis": {
@@ -2768,6 +2894,21 @@
       "Airlines"
      ],
      "note": "Resolved Nov 6: Brent is back under $100 and price has disagreed with the story for 5+ sessions (long groups −19% over 5 days). The shock premium is gone; a new attack would reopen it."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "resolved",
+     "long": [
+      "Refiners",
+      "Shale E&P",
+      "Integrated & Large-cap Oil",
+      "Tankers & Shipping",
+      "Oil Services & Drillers"
+     ],
+     "short": [
+      "Airlines"
+     ],
+     "note": "Resolved Nov 6: Brent is back under $100 and price has disagreed with the story for 5+ sessions (long groups −19% over 5 days). The shock premium is gone; a new attack would reopen it."
     }
    ],
    "resolved": "2026-11-06"
@@ -2777,7 +2918,7 @@
    "title": "Managed care repairs on better Medicare ratings",
    "status": "resolved",
    "started": "2026-10-09",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "Better Medicare star ratings and UnitedHealth's beat-and-raise are pulling managed care out of its slump.",
    "changed": "Resolved Nov 24: price has disagreed for 5+ sessions (the group is about -14% vs SPY over 5 days). Today's +2.5% bounce with no driver found does not restore the repair story.",
    "thesis": {
@@ -3097,6 +3238,15 @@
      ],
      "short": [],
      "note": "Resolved Nov 24: price has disagreed for 5+ sessions (the group is about -14% vs SPY over 5 days). Today's +2.5% bounce with no driver found does not restore the repair story."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "resolved",
+     "long": [
+      "Managed Care"
+     ],
+     "short": [],
+     "note": "Resolved Nov 24: price has disagreed for 5+ sessions (the group is about -14% vs SPY over 5 days). Today's +2.5% bounce with no driver found does not restore the repair story."
     }
    ],
    "resolved": "2026-11-24"
@@ -3106,7 +3256,7 @@
    "title": "SpaceX eyes cell sites; towers up, carriers down",
    "status": "resolved",
    "started": "2026-10-23",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "Reports that SpaceX wants about 80,000 US cell sites for a wireless network lift tower landlords and hit AT&T and T-Mobile.",
    "changed": "Resolved Nov 24: price has disagreed for weeks (long groups lagging the carriers) and no deal or follow-up confirmation was added.",
    "thesis": {
@@ -3495,6 +3645,18 @@
       "Wireless Carriers"
      ],
      "note": "Resolved Nov 24: price has disagreed for weeks (long groups lagging the carriers) and no deal or follow-up confirmation was added."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "resolved",
+     "long": [
+      "Tower REITs",
+      "Launch & Space Systems"
+     ],
+     "short": [
+      "Wireless Carriers"
+     ],
+     "note": "Resolved Nov 24: price has disagreed for weeks (long groups lagging the carriers) and no deal or follow-up confirmation was added."
     }
    ],
    "resolved": "2026-11-24"
@@ -3504,7 +3666,7 @@
    "title": "Making room for Anthropic: the IPO supply test",
    "status": "resolved",
    "started": "2026-10-26",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "A record ~$90B Anthropic offering prices Nov 18. The theory says funds sell AI winners to pay for it; the one pattern the data shows (SpaceX, n=1) is that stand-in stocks get dumped once the real one trades.",
    "changed": "Resolved Nov 24: the story's own break test fired - after pricing, AI hardware kept falling and Anthropic closed under its $83 issue price, so the selling was about AI itself, not making room for the IPO. Followed by the AI credit squeeze story.",
    "thesis": {
@@ -3785,6 +3947,17 @@
       "AI Servers & Integrators"
      ],
      "note": "Resolved Nov 24: the story's own break test fired - after pricing, AI hardware kept falling and Anthropic closed under its $83 issue price, so the selling was about AI itself, not making room for the IPO. Followed by the AI credit squeeze story."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "resolved",
+     "long": [],
+     "short": [
+      "Neoclouds & GPU Hosting",
+      "Custom Silicon & Networking Chips",
+      "AI Servers & Integrators"
+     ],
+     "note": "Resolved Nov 24: the story's own break test fired - after pricing, AI hardware kept falling and Anthropic closed under its $83 issue price, so the selling was about AI itself, not making room for the IPO. Followed by the AI credit squeeze story."
     }
    ],
    "resolved": "2026-11-25"
@@ -3794,7 +3967,7 @@
    "title": "IT services: from AI loser to AI implementer",
    "status": "resolved",
    "started": "2026-10-02",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "After being sold as AI losers, IT services and consulting are being re-rated as the firms that will implement AI, and they're absorbing money leaving AI hardware.",
    "changed": "Resolved Nov 27: merged into 'AI spending gets repriced'. It traded as the other side of the AI seesaw, not as its own story.",
    "thesis": {
@@ -4173,6 +4346,16 @@
      ],
      "short": [],
      "note": "Resolved Nov 27: merged into 'AI spending gets repriced'. It traded as the other side of the AI seesaw, not as its own story."
+    },
+    {
+     "date": "2026-12-02",
+     "status": "resolved",
+     "long": [
+      "IT Services & Consulting",
+      "India IT Services"
+     ],
+     "short": [],
+     "note": "Resolved Nov 27: merged into 'AI spending gets repriced'. It traded as the other side of the AI seesaw, not as its own story."
     }
    ],
    "resolved": "2026-11-27"
@@ -4182,7 +4365,7 @@
    "title": "Gold and silver lose the safe-haven bid",
    "status": "resolved",
    "started": "2026-11-05",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "summary": "With the 10-year near 5%, a December Fed hike priced and the dollar at a 1-year high, gold and silver are being sold even on fear days: holding a metal that pays nothing has got expensive, and leveraged funds are unwinding.",
    "changed": "Resolved Nov 27: merged into the rates story, which drives it. Gold's +2% bounce today did not confirm a turn.",
    "thesis": {
@@ -4285,6 +4468,16 @@
     },
     {
      "date": "2026-12-01",
+     "status": "resolved",
+     "long": [],
+     "short": [
+      "Gold Majors & Royalties",
+      "Silver Miners"
+     ],
+     "note": "Resolved Nov 27: merged into the rates story, which drives it. Gold's +2% bounce today did not confirm a turn."
+    },
+    {
+     "date": "2026-12-02",
      "status": "resolved",
      "long": [],
      "short": [
