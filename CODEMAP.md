@@ -882,7 +882,7 @@ Read the entry for the module you're working on (grep for its file name). Add ne
 - **Morning podcast** (Nov 15, 2026; Adam: "turn the brief and its sub tabs into a podcast so it's easy to intake on the go" +
   "make it interesting and not lame" + "try different formats each day until I tell you which I like best"). `breadth/podcast.py`
   + `.github/workflows/podcast.yml`. Source = the Brief: latest AM chapter (story.json), agent/macro_brief.json, open stories.json.
-  Claude scheduled task "Market Monitor · podcast" (Sonnet, ~8:07 AM ET Mon–Fri, after the morning story): `facts` (format guide +
+  FORMAT LOCKED Dec 2, 2026: `FIXED_FORMAT = "two_host"` (Maya + Jake; Adam: "today's format is the best with Maya, keep this"); `ear()` says every S&P 500 spelling (S&P 500, S&P500, SP500, SPX) as "S and P five hundred", Nasdaq-100/NDX and Russell 2000/RUT in words. Claude scheduled task "Market Monitor · podcast" (Sonnet, ~8:07 AM ET Mon–Fri, after the morning story): `facts` (format guide +
   COMMON_RULES + source bundle) → writes a speaker-tagged script ("MAYA: …") → `check` → `publish --push` (gzip+b64 → podcast.yml).
   Workflow: edge-tts (free Microsoft neural voices, `VOICES` per speaker tag, chunks concatenated) → asset on release `podcast`
   (`--prerelease`, keeps git small; unique file name per build) → `feed --add` rewrites docs/podcast/episodes.json + feed.xml (KEEP 30,

@@ -59,7 +59,7 @@ VOICES = {
     "DATA": "en-US-EmmaMultilingualNeural",     # narrative: the short "what the numbers say" cameo
 }
 
-FIXED_FORMAT = None       # Adam picks a favourite → e.g. "two_host"; None = rotate
+FIXED_FORMAT = "two_host"  # Adam, Dec 2 2026: "today's format is the best with Maya, keep this for future episodes" (None = rotate)
 ROTATION_START = dt.date(2026, 11, 16)
 
 COMMON_RULES = """RULES FOR EVERY FORMAT
@@ -184,6 +184,10 @@ def _ticker(m: re.Match) -> str:
 
 def ear(t: str, spell_tickers: bool = True) -> str:
     """Last-mile normalisation of a spoken line (symbols → words). Safe on agent-written scripts too."""
+    # index names (Adam, Dec 2 2026: fix how "S&P 500" is said): every spelling → words the voice reads cleanly
+    t = re.sub(r"\bS\s*&\s*P\s*-?\s*500\b|\bSP\s?500\b|\bSPX\b|\bS and P 500\b", "S and P five hundred", t)
+    t = re.sub(r"\bNasdaq[\s-]?100\b|\bNDX\b", "Nasdaq one hundred", t)
+    t = re.sub(r"\bRussell[\s-]?2000\b|\bRUT\b", "Russell two thousand", t)
     t = t.replace("S&P", "S and P").replace("&", " and ")
     t = re.sub(r"\$([\d.,]+)\s?([KMBT])\b", _money, t)
     t = re.sub(r"\$([\d.,]+)", r"\1 dollars", t)

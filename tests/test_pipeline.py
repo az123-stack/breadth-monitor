@@ -2264,9 +2264,17 @@ def test_podcast():
     import json as _json, tempfile, shutil
     from pathlib import Path as _P
     from breadth import podcast as PC
-    assert [PC.format_for(d) for d in ("2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20")] == \
-        ["two_host", "huddle", "narrative", "radio", "two_host"]
+    assert PC.FIXED_FORMAT == "two_host" and PC.format_for("2026-12-03") == "two_host"     # Adam picked it Dec 2, 2026
+    fixed, PC.FIXED_FORMAT = PC.FIXED_FORMAT, None
+    try:
+        assert [PC.format_for(d) for d in ("2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20")] == \
+            ["two_host", "huddle", "narrative", "radio", "two_host"]
+    finally:
+        PC.FIXED_FORMAT = fixed
     assert PC.ear("SPY -2.5% vs $1.2B", True) == "S P Y minus 2.5 percent versus 1.2 billion dollars"
+    for spelt in ("S&P 500", "S&P500", "SP500", "SPX", "S and P 500"):
+        assert PC.ear(f"The {spelt} fell", True) == "The S and P five hundred fell", spelt
+    assert PC.ear("Nasdaq-100 and Russell 2000", True) == "Nasdaq one hundred and Russell two thousand"
     good = "MAYA: Hook line here.\n\nJAKE: " + "word " * 1000 + "\n\nMAYA: This is information, not advice."
     assert PC.check(good, "two_host") and any("90 words" in e for e in PC.check(good, "two_host"))
     ok = "\n\n".join(("MAYA: " if i % 2 else "JAKE: ") + "word " * 40 for i in range(26)) + "\n\nMAYA: information, not advice."
