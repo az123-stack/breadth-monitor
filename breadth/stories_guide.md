@@ -18,7 +18,10 @@ without a one-clause explanation.
    - Update each open story that moved: add today's timeline items (with sources and the price reaction), rewrite the parts of
      the thesis that changed, set `changed` (one sentence: what changed today, or "" if nothing), update status, catalysts
      (move any that happened into the timeline with the result) and `trade`.
-   - Start a new story only when a real, sourced narrative is driving several groups (or a big group) for more than a day.
+   - Start a new story when a real, sourced narrative is driving several groups (or a big group). Don't wait a day when the
+     cause is a dated, named event (a government directive, a big deal, an earnings cluster) and the group moved 3%+ on it.
+   - Work through the fact sheet's **UNCOVERED** block every day (Adam, Dec 3 2026: cyber led the board for weeks with deals,
+     beats and the post-quantum directive, and had no story). A top-10 group with a sourced driver gets a story.
    - Resolve a story when it has played out or price has disagreed for 5+ sessions (status "resolved", say how it ended in
      `changed`). Merge stories that turned out to be the same thing. Max 8 open.
 4. `python3 -m breadth.stories check --file /tmp/stories.json` (fix every warning), then

@@ -948,3 +948,8 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   fresh, leaders_up / leaders_down (RS 90+, $10+, $20M+/day, fresh cross)}. `fact_lines(X, snap)` adds the "8 / 21 EMA CROSS" block to
   `story.py facts` (after the scenario engine); the PM slot passes the close snapshot so `would_cross` flags "CROSSING TODAY". story_guide.md
   Where we are rule: never skip a fresh index cross. EMAs = ewm(span, adjust=False) on split-adjusted closes. Test `test_ema_cross`.
+
+- **Uncovered groups → new Trade Stories** (Dec 3, 2026; Adam: "Why aren't these being added automatically?" after cyber sat #1/#2
+  on Strength with no story) `stories.uncovered(T, S, top=10)`: top-10 sub-themes by Strength rank (s_rank) plus groups moving 3%+
+  today that no open story covers → "UNCOVERED" block in `stories facts`; stories_guide.md: check each, start a story the same day
+  when a dated event drove a 3%+ move. Test `test_stories_uncovered`.

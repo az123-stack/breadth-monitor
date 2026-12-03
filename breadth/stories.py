@@ -232,6 +232,21 @@ def save_b64(b):
 
 
 # ---------------------------------------------------------------- fact sheet for the writer
+def uncovered(T, S, top=10):
+    """Top sub-themes by Strength rank (and today's biggest group moves) that no open story covers (Adam, Dec 3 2026: cyber was
+    #1 and #2 for weeks and the post-quantum news hit, but no story existed; "why aren't these being added automatically?")."""
+    cov = set()
+    for s in S.get("stories", []):
+        if s.get("status") != "resolved":
+            cov |= set((s.get("groups") or {}).get("long") or []) | set((s.get("groups") or {}).get("short") or [])
+    subs = [r for r in (T.get("subthemes") or []) if (r.get("n") or 0) >= 3]
+    rk = lambda r: r.get("s_rank") or r.get("rank") or 999
+    lead = [r for r in sorted(subs, key=rk)[:top] if r["theme"] not in cov]
+    d1 = [r for r in subs if r.get("today") is not None and abs(r["today"]) >= 0.03 and r["theme"] not in cov]
+    d1.sort(key=lambda r: -abs(r["today"]))
+    return lead, d1[:8]
+
+
 def facts():
     D = load_data()
     T = D["themes"]
@@ -277,6 +292,15 @@ def facts():
         if past:
             P("- Catalysts that have now HAPPENED (research the result, add it to the timeline, drop it from catalysts): "
               + "; ".join(f"{c['date']} {c['name']}" for c in past))
+    lead, mv = uncovered(T, S)
+    if lead or mv:
+        P("\n## UNCOVERED: strong or fast-moving groups with NO open story (check each one)")
+        P("RULE: for each, search for the driver. If a sourced narrative explains it (news, policy, deals, an earnings cluster), "
+          "START a story today (resolve or merge a weaker one if at 8). If you find no driver, leave it; never invent one.")
+        for r in lead:
+            P(f"- #{r.get('s_rank') or r.get('rank')} {r['theme']} ({r.get('group')}): Strength {r.get('strength', 0):.0f}, 30 days {pct(r.get('d30'))}")
+        for r in mv:
+            P(f"- Today {pct(r['today'])}: {r['theme']} ({r.get('group')})")
     P("\n## Sub-theme names (use exactly), by sector")
     by = {}
     for r in T.get("subthemes") or []:

@@ -2439,6 +2439,21 @@ def test_ema_cross():
     assert EC.fact_lines(None) == []
     return "ok"
 
+
+def test_stories_uncovered():
+    """stories.uncovered: lists top Strength sub-themes and big movers that no open story covers."""
+    from breadth import stories as ST
+    T = {"subthemes": [{"theme": "Cyber", "group": "Software", "n": 5, "s_rank": 1, "strength": 98, "today": 0.01},
+                       {"theme": "Biotech", "group": "Health", "n": 5, "s_rank": 2, "strength": 90, "today": 0.05},
+                       {"theme": "Miners", "group": "Crypto", "n": 5, "s_rank": 50, "strength": 15, "today": -0.06},
+                       {"theme": "Tiny", "group": "X", "n": 1, "s_rank": 3, "strength": 99, "today": 0.0}]}
+    S = {"stories": [{"status": "building", "groups": {"long": ["Biotech"], "short": []}},
+                     {"status": "resolved", "groups": {"long": ["Cyber"], "short": []}}]}
+    lead, mv = ST.uncovered(T, S, top=2)
+    assert [r["theme"] for r in lead] == ["Cyber"], lead
+    assert [r["theme"] for r in mv] == ["Miners"], mv
+    return "ok"
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
