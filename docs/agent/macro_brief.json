@@ -1,49 +1,50 @@
 {
- "for_date": "2026-12-01",
- "written": "2026-12-02T12:04Z",
- "headline": "Stocks rebounded Dec 1 after a rough November, led by AI and chips, but a priced-in Fed hike on Dec 9 and Friday's payrolls keep rates the main risk.",
- "risk": "medium",
- "rates": "The 10-year yield eased to about 4.93% after strong ISM (55.4) and JOLTS (7.74M) data, with a quarter-point Fed hike priced at roughly 98%.",
- "fed": "The FOMC meets Dec 8-9 (decision and Warsh press conference Dec 9); Waller has argued for a half-point hike and officials are in the pre-meeting quiet period.",
- "oil": "No reliable oil level or driver found this run; OPEC+ held output unchanged for December.",
- "geo": "Nothing major found; a US government funding deadline falls on Dec 11.",
+ "for_date": "2026-12-02",
+ "written": "2026-12-03T12:04Z",
+ "headline": "With the 10-year yield above 5% and a December Fed hike priced as nearly certain, futures were lower this morning as Iran's renewed Hormuz attacks keep oil elevated ahead of Friday's payrolls.",
+ "risk": "high",
+ "rates": "The 10-year Treasury yield was about 5.05% and the 2-year about 4.84% on Dec 2, with futures treating a quarter-point hike to 4.00%-4.25% on Dec 9 as nearly certain.",
+ "fed": "The next FOMC decision, with new projections, is Wednesday Dec 9 at 2:00 PM ET, and Friday's jobs report and the Dec 10 CPI bracket it.",
+ "oil": "Brent rose to above $95 on Dec 2 (WTI settled at $86.99) after Iran's Revolutionary Guards said tankers hit mines near the Strait of Hormuz.",
+ "geo": "Iran has threatened regional energy facilities if its own are attacked, and Nvidia CEO Jensen Huang faces the Senate Banking Committee today on AI chip export controls.",
  "events": [
+  {
+   "date": "2026-12-03",
+   "time": "10:00 AM ET",
+   "name": "ISM Services (Nov)",
+   "impact": "medium"
+  },
   {
    "date": "2026-12-04",
    "time": "8:30 AM ET",
-   "name": "November jobs report (nonfarm payrolls)",
+   "name": "Nonfarm payrolls (Nov)",
    "impact": "high"
   },
   {
    "date": "2026-12-09",
    "time": "2:00 PM ET",
-   "name": "FOMC rate decision (press conference 2:30 PM ET)",
+   "name": "FOMC decision and projections",
    "impact": "high"
   },
   {
    "date": "2026-12-09",
-   "time": "After close",
-   "name": "Adobe earnings (date unconfirmed)",
-   "impact": "medium"
+   "time": "5:00 PM ET",
+   "name": "Broadcom earnings call (results after close)",
+   "impact": "high"
   },
   {
    "date": "2026-12-10",
    "time": "8:30 AM ET",
-   "name": "November CPI",
-   "impact": "high"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "After close",
-   "name": "Broadcom earnings (date unconfirmed)",
+   "name": "CPI (Nov)",
    "impact": "high"
   }
  ],
  "sources": [
-  "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
-  "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds",
-  "https://fedratecalc.com/us-economic-calendar/december-2026/",
-  "https://pro.thestreet.com/earnings/week/2026-12-07",
-  "https://worldoil.com/news/2026/11/1/opec-subgroup-keeps-oil-production-quotas-unchanged-for-december/"
+  "https://thecudaily.com/10-year-treasury-climbs-above-5-fuels-expectations-of-fed-rate-increase-next-week/",
+  "https://www.nationthailand.com/news/world/40074201",
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+  "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-27/upcoming.htm",
+  "https://fxnx.com/en/blog/december-2026-economic-calendar-jobs-4-dec-fomc-9-dec-cpi-10",
+  "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026"
  ]
 }
