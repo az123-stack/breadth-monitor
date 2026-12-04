@@ -74,16 +74,16 @@
   }
  },
  "log": {
-  "asof": "2026-12-03",
-  "closed": 621,
-  "dates": 28,
+  "asof": "2026-12-04",
+  "closed": 641,
+  "dates": 29,
   "catalyst_positive": {
-   "n_good": 59,
+   "n_good": 63,
    "n_bad": 56,
-   "avg_good": 0.00712,
+   "avg_good": 0.00658,
    "avg_bad": -0.01458,
    "dates": 12,
-   "diff": 0.0217,
+   "diff": 0.02116,
    "t": -0.34,
    "halves": [
     0.00926,
@@ -92,12 +92,12 @@
    "passed": false
   },
   "red_flags": {
-   "n_good": 84,
+   "n_good": 88,
    "n_bad": 54,
-   "avg_good": -0.01077,
+   "avg_good": -0.01035,
    "avg_bad": 0.00013,
    "dates": 16,
-   "diff": -0.0109,
+   "diff": -0.01048,
    "t": 0.44,
    "halves": [
     -0.02691,
@@ -120,50 +120,50 @@
    "passed": false
   },
   "macro_tailwind": {
-   "n_good": 157,
-   "n_bad": 101,
-   "avg_good": -0.01468,
-   "avg_bad": -0.00476,
-   "dates": 14,
-   "diff": -0.00992,
-   "t": 1.17,
+   "n_good": 167,
+   "n_bad": 103,
+   "avg_good": -0.01613,
+   "avg_bad": -0.00591,
+   "dates": 15,
+   "diff": -0.01022,
+   "t": 1.26,
    "halves": [
     0.04345,
-    0.00444
+    0.00701
    ],
    "passed": false
   },
   "more_support": {
-   "n_good": 23,
-   "n_bad": 296,
-   "avg_good": 0.00611,
-   "avg_bad": -0.00455,
-   "dates": 12,
-   "diff": 0.01066,
-   "t": 0.6,
+   "n_good": 27,
+   "n_bad": 304,
+   "avg_good": 0.005,
+   "avg_bad": -0.00501,
+   "dates": 13,
+   "diff": 0.01001,
+   "t": 0.7,
    "halves": [
     -0.00142,
-    0.02195
+    0.02179
    ],
    "passed": false
   },
   "no_warnings": {
    "n_good": 86,
-   "n_bad": 48,
+   "n_bad": 49,
    "avg_good": 0.03039,
-   "avg_bad": 0.00115,
+   "avg_bad": 0.00026,
    "dates": 0,
-   "diff": 0.02924,
+   "diff": 0.03013,
    "t": null,
    "halves": [],
    "passed": false
   },
   "brief_low_risk": {
    "n_good": 0,
-   "n_bad": 506,
-   "dates": 23,
+   "n_bad": 526,
+   "dates": 24,
    "avg_good": null,
-   "avg_bad": -0.01399,
+   "avg_bad": -0.01417,
    "test": "welch over dates",
    "diff": null,
    "t": null,
