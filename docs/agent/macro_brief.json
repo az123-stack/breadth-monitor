@@ -1,50 +1,62 @@
 {
- "for_date": "2026-12-02",
- "written": "2026-12-03T12:04Z",
- "headline": "With the 10-year yield above 5% and a December Fed hike priced as nearly certain, futures were lower this morning as Iran's renewed Hormuz attacks keep oil elevated ahead of Friday's payrolls.",
+ "for_date": "2026-12-03",
+ "written": "2026-12-04T12:04Z",
+ "headline": "The 8:30 AM November jobs report is the last major labor test before a Dec 9 Fed meeting where a hike is already heavily priced, with the 10-year above 5% and Strait of Hormuz attacks still live.",
  "risk": "high",
- "rates": "The 10-year Treasury yield was about 5.05% and the 2-year about 4.84% on Dec 2, with futures treating a quarter-point hike to 4.00%-4.25% on Dec 9 as nearly certain.",
- "fed": "The next FOMC decision, with new projections, is Wednesday Dec 9 at 2:00 PM ET, and Friday's jobs report and the Dec 10 CPI bracket it.",
- "oil": "Brent rose to above $95 on Dec 2 (WTI settled at $86.99) after Iran's Revolutionary Guards said tankers hit mines near the Strait of Hormuz.",
- "geo": "Iran has threatened regional energy facilities if its own are attacked, and Nvidia CEO Jensen Huang faces the Senate Banking Committee today on AI chip export controls.",
+ "rates": "The 10-year Treasury yield was about 5.06% early Friday, slightly lower ahead of payrolls (consensus estimates run roughly 80,000 to 92,000 jobs, unemployment 4.1%).",
+ "fed": "Polymarket priced about a 94% chance of a quarter-point hike at the Dec 8-9 meeting, with January far less certain on that market (about 59%).",
+ "oil": "Brent traded around $91-92 and WTI around $83-84 early Friday, pressured by rising US crude stocks and supply-glut talk despite continuing Gulf shipping attacks.",
+ "geo": "Iran says the Strait of Hormuz stays closed until its conditions are met and its Revolutionary Guard claims tankers hit mines, while AI-driven encryption warnings and China AI-chip scrutiny of Nvidia weighed on tech Thursday.",
  "events": [
-  {
-   "date": "2026-12-03",
-   "time": "10:00 AM ET",
-   "name": "ISM Services (Nov)",
-   "impact": "medium"
-  },
   {
    "date": "2026-12-04",
    "time": "8:30 AM ET",
-   "name": "Nonfarm payrolls (Nov)",
+   "name": "November nonfarm payrolls and unemployment",
    "impact": "high"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00 AM ET",
+   "name": "University of Michigan sentiment (December preliminary)",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "",
+   "name": "10-year Treasury note reopening auction",
+   "impact": "medium"
   },
   {
    "date": "2026-12-09",
    "time": "2:00 PM ET",
-   "name": "FOMC decision and projections",
+   "name": "FOMC rate decision and projections (Chair press conference 2:30 PM)",
    "impact": "high"
   },
   {
    "date": "2026-12-09",
-   "time": "5:00 PM ET",
-   "name": "Broadcom earnings call (results after close)",
+   "time": "After close",
+   "name": "Broadcom earnings (call 5:00 PM ET)",
    "impact": "high"
   },
   {
    "date": "2026-12-10",
    "time": "8:30 AM ET",
-   "name": "CPI (Nov)",
+   "name": "November CPI",
    "impact": "high"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "",
+   "name": "30-year Treasury bond reopening auction",
+   "impact": "medium"
   }
  ],
  "sources": [
-  "https://thecudaily.com/10-year-treasury-climbs-above-5-fuels-expectations-of-fed-rate-increase-next-week/",
-  "https://www.nationthailand.com/news/world/40074201",
-  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
-  "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-27/upcoming.htm",
-  "https://fxnx.com/en/blog/december-2026-economic-calendar-jobs-4-dec-fomc-9-dec-cpi-10",
+  "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---4th-december-2026",
+  "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03",
+  "https://thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption",
+  "https://www.schwab.com/learn/story/stock-market-update-open",
+  "https://jorgai.com/blog/stock-market-week-december-7-2026",
   "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026"
  ]
 }
