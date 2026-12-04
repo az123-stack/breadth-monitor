@@ -326,12 +326,36 @@ def picks(g, members, P, stocks, extra):
     return out[:CFG["picks"]], wait[:3]
 
 
+def watchlist():
+    """Adam's buy-alert watchlist (data/watchlist.json); [] if missing."""
+    try:
+        import json
+        from . import config
+        return [str(t).upper() for t in json.loads((config.ROOT / "data" / "watchlist.json").read_text()).get("tickers") or []]
+    except Exception:
+        return []
+
+
+def flag(h, l, c, a, kmin=3, kmax=10, width=1.5, near=1.0):
+    """Tightest recent flag: the longest run of the last 3-10 sessions whose high-low range is within `width` ADRs and whose
+    close sits within `near` ADR of that run's high. Returns {fhi, flo, fk} (fhi None when there is no flag)."""
+    out = {"fhi": None, "flo": None, "fk": 0}
+    if not a or a != a or len(h) < kmax:
+        return out
+    for k in range(kmax, kmin - 1, -1):
+        hi, lo = float(h.iloc[-k:].max()), float(l.iloc[-k:].min())
+        if hi - lo <= width * a * c and c >= hi * (1 - near * a):
+            return {"fhi": _r(hi, 4), "flo": _r(lo, 4), "fk": k}
+    return out
+
+
 def build(adjusted, theme_data, history, evidence_on=True, ledger=False):
     from . import config
     T = theme_data or {}
     subs = {r["theme"]: r for r in T.get("subthemes") or []}
     members = {g: r.get("members") or [] for g, r in subs.items()}
-    tick = sorted({t for v in members.values() for t in v} | {config.BENCHMARK})
+    mine = watchlist()
+    tick = sorted({t for v in members.values() for t in v} | {config.BENCHMARK} | set(mine))
     w = _wide(adjusted, tick)
     close, vol = w["c"], w["v"]
     if config.BENCHMARK not in close.columns or len(close) < CFG["warm"] + 30:
@@ -412,6 +436,22 @@ def build(adjusted, theme_data, history, evidence_on=True, ledger=False):
                        "t3": bool(P["touch"][t].iloc[i - CFG["fresh"] + 1:i + 1].any()), "t0": bool(P["touch"][t].iat[i]),
                        "f0": bool(P["touch"][t].iat[i]) and not bool(P["touch"][t].iloc[max(0, i - 5):i].any()),
                        "earn": earn.get(t)}
+    # Adam's own watchlist (data/watchlist.json, Dec 4 2026): always listed (kind "buy", mine=True) with a tight-flag high, so the
+    # live pass alerts on a dip into the 9/21 EMAs, a move over yesterday's high, or a break out of the flag.
+    g_of = {t: g for g, v in members.items() for t in v}
+    for t in mine:
+        if t not in P["c"].columns or P["c"][t].iloc[:i + 1].dropna().empty or P["adr"][t].iat[i] != P["adr"][t].iat[i]:
+            continue
+        a = P["adr"][t].iat[i]
+        if t not in live:
+            rs = (stocks.get(t) or {}).get("rsr")
+            live[t] = {"t": t, "g": g_of.get(t) or "Watchlist", "kind": "buy", "lead": False, "stage": "", "rs": _r(rs, 0) if rs is not None else None,
+                       "c": _r(P["c"][t].iat[i], 4), "hi": _r(P["h"][t].iat[i], 4), "lo": _r(P["l"][t].iat[i], 4),
+                       "e9": _r(P["e9"][t].iat[i], 4), "e21": _r(P["e21"][t].iat[i], 4), "adr": _r(a, 4),
+                       "t3": bool(P["touch"][t].iloc[i - CFG["fresh"] + 1:i + 1].any()), "t0": bool(P["touch"][t].iat[i]),
+                       "f0": False, "earn": earn.get(t)}
+        live[t]["mine"] = True
+        live[t].update(flag(P["h"][t].iloc[:i + 1], P["l"][t].iloc[:i + 1], P["c"][t].iat[i], a))
     rows.sort(key=lambda r: (not r["ready"], not r["watch"], not r["new"], -(r["strength"] or 0)))
     # Compact stage map for EVERY sub-theme (Adam, Oct 28 2026: a "Stage" column on the stair-step table). Groups that fit no
     # stage today get "Between stages" plus the last stage they held (within 60 sessions) and how long ago, so a leader that

@@ -953,3 +953,10 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   on Strength with no story) `stories.uncovered(T, S, top=10)`: top-10 sub-themes by Strength rank (s_rank) plus groups moving 3%+
   today that no open story covers → "UNCOVERED" block in `stories facts`; stories_guide.md: check each, start a story the same day
   when a dated event drove a 3%+ move. Test `test_stories_uncovered`.
+
+- **Adam's buy-alert watchlist** (Dec 4, 2026: "set an alert to let me know when to buy tenb, qlys ospn and rpd") `data/watchlist.json`
+  {tickers}. `lifecycle.watchlist()` + `lifecycle.flag(h, l, c, adr)` (longest 3–10 session run with range ≤ 1.5 ADR and close within
+  1 ADR of its high → fhi/flo/fk): watchlist names are always in `lifecycle.live` (kind buy, `mine: true`, + fhi/flo/fk). `lineup.state`
+  adds state "flag" for mine names (live price over fhi, at most 1 ADR above; stop = max(flo, fhi − 1.5 ADR); Python only, not in the
+  page's lineupState). `lineup.run`: mine names alert on zone / over / flag every day (no BUY-group or hold-off gate; event carries
+  mine, fk, gate). ntfy + the hourly "lined-up alerts" task prefix ⭐. Test `test_watchlist_alerts`.

@@ -85,14 +85,20 @@ def state(x, L):
     over = zone and live and p > trig
     near = (not zone) and p > rib and p <= rib * (1 + a)
     stop = max(low if touch_now else x["lo"], trig * (1 - a))
-    st = "over" if over else "zone" if zone else "near" if near else None
+    fhi = x.get("fhi")   # watchlist names only: break out of a tight flag (not in the page's lineupState)
+    brk = bool(x.get("mine") and fhi and live and p > fhi and p <= fhi * (1 + a) and not over)
+    st = "over" if over else "flag" if brk else "zone" if zone else "near" if near else None
+    if brk:
+        stop = max(x.get("flo") or 0, fhi * (1 - 1.5 * a))
+        trig = fhi
     d9 = (p - x9) / (a * p) if a else 0.0
     d21 = (p - x21) / (a * p) if a else 0.0
     loc = ("reclaim21" if low < x21 and p >= x21 and d21 <= 0.5 else "reclaim9" if low < x9 and p >= x9 and d9 <= 0.5 else "on21" if abs(d21) <= 0.3
            else "on9" if abs(d9) <= 0.3 else "under21" if p < x21 else "between" if p < x9 else "above")
     return {"t": x["t"], "g": x["g"], "kind": x["kind"], "st": st, "live": live, "price": round(p, 2), "trigger": round(trig, 2),
             "stop": round(stop, 2), "x9": round(x9, 2), "x21": round(x21, 2), "rs": x.get("rs"), "earn": x.get("earn"),
-            "loc": loc, "precise": loc in PRECISE, "d9": round(d9, 2), "d21": round(d21, 2)}
+            "loc": loc, "precise": loc in PRECISE, "d9": round(d9, 2), "d21": round(d21, 2), "mine": bool(x.get("mine")),
+            "fk": x.get("fk")}
 
 
 def run(text, lc, doc, now, D=None):
@@ -113,14 +119,17 @@ def run(text, lc, doc, now, D=None):
     seen = {(e["t"], e["state"]) for e in doc.get("events") or [] if e.get("type") != "group"}
     new = []
     for c in cur:
-        if c["st"] not in ("zone", "over") or c["kind"] != "buy" or gate == "hold" or not c["live"]:
+        if not c["live"] or c["st"] not in ("zone", "over", "flag"):
+            continue
+        if not c["mine"] and (c["st"] == "flag" or c["kind"] != "buy" or gate == "hold"):   # watchlist names alert every day
             continue
         if c["st"] == "zone" and not c["precise"]:     # bounced well above the EMAs: no alert until it's on the line
             continue
         if (c["t"], c["st"]) in seen:
             continue
         new.append({"time": now.strftime("%H:%M"), "t": c["t"], "g": c["g"], "state": c["st"], "price": c["price"],
-                    "trigger": c["trigger"], "stop": c["stop"], "rs": c["rs"], "earn": c["earn"], "where": LOC_TEXT.get(c["loc"], f"{c['d9']:+.1f} ADR from the 9")})
+                    "trigger": c["trigger"], "stop": c["stop"], "rs": c["rs"], "earn": c["earn"], "where": LOC_TEXT.get(c["loc"], f"{c['d9']:+.1f} ADR from the 9"),
+                    "mine": c["mine"], "fk": c["fk"], "gate": gate})
     # Groups running together (Oct 28, 2026): every sub-theme's live checks + alert events (once per group, again on +1 ADR)
     gnew, groups = [], []
     if D:
@@ -168,7 +177,9 @@ def _ntfy(events):
             except Exception as ex:
                 print("ntfy failed:", ex)
             continue
-        title = f"{e['t']} {'BUY: over yesterday high' if e['state'] == 'over' else e.get('where') or 'in its 9/21 EMAs'}"
+        what = ("BUY: over yesterday high" if e["state"] == "over" else f"BUY: broke its {e.get('fk')}-day flag" if e["state"] == "flag"
+                else e.get("where") or "in its 9/21 EMAs")
+        title = f"{'⭐ ' if e.get('mine') else ''}{e['t']} {what}"
         body = f"{e['g']} · ${e['price']} · buy over ${e['trigger']}, stop ${e['stop']}"
         try:
             req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode(), headers={"Title": title, "Tags": "chart_with_upwards_trend",

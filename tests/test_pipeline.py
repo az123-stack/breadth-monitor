@@ -2454,6 +2454,32 @@ def test_stories_uncovered():
     assert [r["theme"] for r in mv] == ["Miners"], mv
     return "ok"
 
+
+def test_watchlist_alerts():
+    """Watchlist names (data/watchlist.json): flag() finds a tight flag; the live pass alerts on a flag break, a dip and a move over
+    yesterday's high even on a hold-off day and outside BUY groups; non-watchlist names still follow the gate."""
+    import pandas as _pd
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    from breadth import lineup, lifecycle as LC
+    h = _pd.Series([90, 95, 100, 101, 100.5, 101, 100.8, 101.2, 100.9, 101.0, 101.1, 100.7])
+    l = _pd.Series([85, 90, 96, 99, 99.2, 99.5, 99.3, 99.6, 99.4, 99.5, 99.7, 99.4])
+    F = LC.flag(h, l, 100.9, 0.03)
+    assert F["fhi"] == 101.2 and F["fk"] >= 3, F
+    assert LC.flag(h, l, 90.0, 0.03)["fhi"] is None            # close far under the high: no flag
+    base = {"g": "Cyber", "kind": "ready", "rs": 97, "c": 100.9, "hi": 101.1, "lo": 99.4, "e9": 95.0, "e21": 92.0, "adr": 0.03,
+            "t3": False, "t0": False, "mine": True, **F}
+    lc = {"size": "hold off", "live": [dict(base, t="FLG"), dict(base, t="OTH", mine=False, kind="buy")]}
+    hdr = "ticker,index,symbol,price,closeyest,open,low\n_spytime,12/4/2026 11:00:00\n"
+    text = hdr + "FLG,,,101.9,100.9,101,100.8\nOTH,,,101.9,100.9,101,100.8\n"
+    now = datetime(2026, 12, 4, 11, 0, tzinfo=ZoneInfo("America/New_York"))
+    doc, new = lineup.run(text, lc, {}, now)
+    assert [(e["t"], e["state"], e["mine"]) for e in new] == [("FLG", "flag", True)], new
+    assert new[0]["trigger"] == 101.2 and new[0]["stop"] == 99.0
+    doc2, new2 = lineup.run(text, lc, doc, now)
+    assert new2 == []                                           # never twice
+    return "ok"
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
