@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-03T13:13:07Z",
+ "updated": "2026-12-04T13:17:38Z",
  "episodes": [
+  {
+   "id": "2026-12-04-am",
+   "date": "2026-12-04",
+   "slot": "am",
+   "format": "two_host",
+   "format_name": "Two-host show",
+   "title": "OpenAI miss hits AI chips; software beats gap up",
+   "name": "2026-12-04-am-two_host-130858.mp3",
+   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-04-am-two_host-130858.mp3",
+   "bytes": 3064032,
+   "seconds": 511,
+   "words": 1309,
+   "summary": "Data today. 8:30 AM November jobs report: about 93K jobs expected, unemployment 4.1 percent, wages plus 0.3 percent. Written before it; a Dec 9 hike is priced near certain so a hot number would press growth and small caps further. Where we are. Still W: selling paused, and a new AI shock hits this morning. Thursday: 44.6 percent of dollar volume in falling stocks (net plus 74 billion dollars), 192 up 4 percent+ versus 129 down. Pre-market: Nasdaq one hundred futures minus 1.60 percent, S and P",
+   "published": "2026-12-04T13:17:38Z"
+  },
   {
    "id": "2026-12-03-am",
    "date": "2026-12-03",
@@ -195,21 +210,6 @@
    "words": 1302,
    "summary": "Data today. 12:00 PM Fed Chair Warsh speaks. Markets already price a December hike as certain, so the question is size and pace. Nvidia reports Tuesday after the close and FOMC minutes land Wednesday at 2:00 PM. Where we are. Scenario A (money is still leaving) holds on official numbers for Nov 13: 61.9 percent of dollar volume in falling stocks, net minus 145 billion dollars, 75 stocks up 4 percent+ versus 145 down, T2108 52.5. Friday's pharma-and-consumer shelter was real, but it did not stop",
    "published": "2026-11-16T13:15:03Z"
-  },
-  {
-   "id": "2026-11-13-am",
-   "date": "2026-11-13",
-   "slot": "am",
-   "format": "two_host",
-   "format_name": "Two-host show",
-   "title": "Nvidia CEO exits; Modine bid lifts data-center power",
-   "name": "2026-11-13-am-two_host-223548.mp3",
-   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-11-13-am-two_host-223548.mp3",
-   "bytes": 2598912,
-   "seconds": 433,
-   "words": 1188,
-   "summary": "Data today. 8:30 AM October PPI (producer prices). Tuesday's hot CPI put a December hike in play, so a hot PPI would press growth and small caps again. The data card at about 8:45 covers the reaction. Where we are. Scenario A (money still leaving) holds on official numbers for Nov 12: 69.5 percent of dollar volume in falling stocks, net minus 273 billion dollars, 52 stocks up 4 percent+ versus 288 down, T2108 53.2. That is the third heavy-selling day in a week, between calm days. Pre-market (7:",
-   "published": "2026-11-15T22:36:41Z"
   }
  ]
 }
