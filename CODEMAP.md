@@ -968,3 +968,9 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   (`reporters`, cached per day) + catalyst agent dates. Driver baskets `data/exposure.json` (OpenAI, Anthropic, Bitcoin) fire at a 2%+
   joint gap. Readers: Pre-market tab `epBoardCard` (v3 via REL_FILES), story facts "EP BOARD" block + story_guide In play rule, catalyst
   worklist role "ep" (allowed set includes the board's `seen`), 9:12 AM ET phone alert task. Test `test_ep_board`.
+
+- **Brief → Trade now** (Dec 5, 2026; Adam: "combine the base watch tab with these results to show what I should be trading ... collapsible
+  so I only look at one section at a time") `renderTradeNow` in v3_tabs.js replaces the Base watch sub-tab (key `bbase`): exclusive
+  `<details name="tradenow">` sections (open one remembered in localStorage `v3-tradenow-open`): EP longs, EP shorts + drivers
+  (`epParts` in template.html, docs/epboard.json via fetchPM), Your watchlist (lifecycle live `mine` rows through `lineupState` + flag high),
+  How to read Base watch, Tier A, Tier B, Early-phase bases (`renderBaseWatch(app, sink)` collects its pieces).

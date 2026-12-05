@@ -4531,7 +4531,7 @@ async function fetchPM() {
     EPB = r.ok ? await r.json() : null;
   } catch (e) { EPB = null; }
   PM_BUSY = false;
-  if (TAB === "premarket" || TAB === "readout" || TAB === "oracle") rerenderPanel();
+  if (TAB === "premarket" || TAB === "readout" || TAB === "oracle" || TAB === "bbase") rerenderPanel();
 }
 setInterval(() => { if (document.visibilityState === "visible" && (TAB === "premarket" || (TAB === "readout" && roPhase() === "pre") || (TAB === "oracle" && nyClock().mins < 0))) fetchPM(); }, 2 * 60 * 1000);
 
@@ -4572,20 +4572,25 @@ function renderPremarket(app) {
   const R = pmRows(); ROWS_OVERRIDE = R;
   try { renderPremarketCards(app, I, T, R); } finally { ROWS_OVERRIDE = null; }
 }
-function epBoardCard(B) {
+function epParts(B) {   // pieces of the EP board, shared by the Pre-market card and Brief → Trade now
   const pc = pcI, cls = clsI;
   const row = (r) => `<tr><td><b>${esc(r.t)}</b><br><small class="meta">${esc(r.sub || "")}</small></td><td class="${cls(r.gap)}" style="font-weight:600">${pc(r.gap, 1)}${r.gap_adr != null ? `<br><small class="meta">${r.gap_adr > 0 ? "+" : ""}${r.gap_adr.toFixed(1)} ADR</small>` : ""}</td>
     <td style="text-align:center"><b>${r.score}</b></td><td>${r.rs != null ? Math.round(r.rs) : "–"}</td>
     <td style="font-size:12px;line-height:1.4;white-space:normal;text-align:left;min-width:260px">${r.why.map(esc).join(" · ")}${r.warn && r.warn.length ? `<br><span class="dn">⚠ ${r.warn.map(esc).join(" · ")}</span>` : ""}${r.news ? `<br><small class="meta">${esc(r.news)}</small>` : ""}</td></tr>`;
-  const tbl = (rows, label) => rows.length ? `<table class="grid" style="width:100%;margin-top:6px"><thead><tr><th>${label}</th><th>Gap</th><th>Score</th><th>RS</th><th style="text-align:left">Why it scored</th></tr></thead><tbody>${rows.slice(0, 6).map(row).join("")}</tbody></table>`
-    : `<div class="note" style="padding:6px 0">No ${label.toLowerCase()} qualify yet.</div>`;
-  const drv = (B.drivers || []).map(d => `<li><b>${esc(d.name)}</b> basket gapping <b class="${cls(d.gap)}">${pc(d.gap, 1)}</b> (${Math.round(d.same * 100)}% of ${d.n} the same way): ${
+  const tbl = (rows, label) => rows.length ? `<div class="scroll"><table class="grid" style="width:100%;margin-top:6px"><thead><tr><th>${label}</th><th>Gap</th><th>Score</th><th>RS</th><th style="text-align:left">Why it scored</th></tr></thead><tbody>${rows.slice(0, 8).map(row).join("")}</tbody></table></div>`
+    : `<div class="note" style="padding:6px 0">No ${label.toLowerCase()} EPs qualify.</div>`;
+  const drivers = (B.drivers || []).map(d => `<li><b>${esc(d.name)}</b> basket gapping <b class="${cls(d.gap)}">${pc(d.gap, 1)}</b> (${Math.round(d.same * 100)}% of ${d.n} the same way): ${
     (d.dir === "down" ? d.names : d.names.slice().reverse()).slice(0, 6).map(r => `${esc(r.t)} ${pc(r.gap, 1)}`).join(", ")}</li>`).join("");
+  return { drivers: drivers ? `<div style="margin-top:6px"><b>Drivers moving baskets of stocks:</b><ul style="margin:4px 0 0;padding-left:18px">${drivers}</ul></div>` : "",
+    longs: tbl(B.longs || [], "Long"), shorts: tbl(B.shorts || [], "Short"),
+    note: `<div class="note" style="padding:8px 0 0">Score = Kristjan's EP checklist as points (gap size, earnings or news, RS, group, near the high, a second catalyst; shorts: driver ties, weak RS, downtrend, liquidity). Not a tested edge yet. Long: buy the opening-range high after 5–30 min, stop the day's low, skip if half the gap fills. Short: a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first.</div>` };
+}
+function epBoardCard(B) {
+  const X = epParts(B);
   return $(`<section class="icard card regcard"><div class="kicker">EP board · best episodic pivots, long and short · ${B.asof ? B.asof.slice(11, 16) + " ET" : ""}</div>
-    ${drv ? `<div style="margin-top:6px"><b>Drivers moving baskets of stocks:</b><ul style="margin:4px 0 0;padding-left:18px">${drv}</ul></div>` : ""}
-    <div style="margin-top:8px"><b class="up">Long EPs</b> <small class="meta">gap up 8%+ (or 4%+ and 1.5+ ADRs) on a catalyst</small>${tbl(B.longs || [], "Long")}</div>
-    <div style="margin-top:10px"><b class="dn">Short EPs</b> <small class="meta">gap down on bad news or a firing driver, weak stocks</small>${tbl(B.shorts || [], "Short")}</div>
-    <div class="note" style="padding:8px 0 0">Score = Kristjan's EP checklist as points (gap size, earnings or news, RS, group, near the high, a second catalyst; shorts: driver ties, weak RS, downtrend, liquidity). Not a tested edge yet. Long: buy the opening-range high after 5–30 min, stop the day's low, skip if half the gap fills. Short: a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first.</div></section>`);
+    ${X.drivers}
+    <div style="margin-top:8px"><b class="up">Long EPs</b> <small class="meta">gap up 8%+ (or 4%+ and 1.5+ ADRs, or an earnings report)</small>${X.longs}</div>
+    <div style="margin-top:10px"><b class="dn">Short EPs</b> <small class="meta">gap down on bad news or a firing driver, weak stocks</small>${X.shorts}</div>${X.note}</section>`);
 }
 function renderPremarketCards(app, I, T, R) {
   const pc = pcI, cls = clsI, F = PM.futures || {}, FL = PM.futures_labels || {};

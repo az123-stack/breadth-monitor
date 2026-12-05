@@ -194,10 +194,10 @@ function bwLive(x) {
   const L = liveActive() ? liveRow(x.t) : null, p = L && L.price > 0 ? L.price : x.price;
   return { ...x, p, chg: L ? L.chg : null, st: bwPhase(x, p) };
 }
-function renderBaseWatch(app) {
+function renderBaseWatch(app, sink) {   // sink (Brief → Trade now): collect [key, title, count, element] instead of appending
   const X = (DATA.themes || {}).basewatch;
-  if (!X) { app.append($('<div class="card empty">Base watch appears after the next data run.</div>')); return; }
-  app.append(liveBar());
+  if (!X) { if (!sink) app.append($('<div class="card empty">Base watch appears after the next data run.</div>')); return; }
+  if (!sink) app.append(liveBar());
   const S = { setting_up: ["① Setting up", "sow-pop", "Earliest phase: at the top of the box, not out yet. Alert at the top; starter on the first weekly close above it"],
     breakout: ["② Breakout", "sow-breakout", "Fresh (≤ 4 weeks, ≤ 15% over the top): starter (half size under the Red light); add if the first pullback holds the top"],
     retest: ["③ Retest", "sow-nuzzle", "Back at the old top after the breakout: the add zone. It must CLOSE THE WEEK above the top; a weekly close back inside = failed"],
@@ -228,11 +228,65 @@ function renderBaseWatch(app) {
     ${rl === "red" ? '<div class="rbanner avoid"><b>Red light on:</b> half-size starters only; let breakouts prove themselves on the retest before adding.</div>' : rl === "amber" ? '<div class="rbanner watch"><b>Amber:</b> one market warning on — keep starters small.</div>' : ""}
     </section>`);
   card.querySelector(".bwdl").addEventListener("click", () => tsDownload("base-watch", [{ name: "Base watch - Tier A", ticks: R.filter(r => r.tier === "A").map(r => r.t) }, { name: "Base watch - Tier B", ticks: R.filter(r => r.tier === "B").map(r => r.t) }, { name: "Base watch - Early phase", ticks: (X.early || []).map(r => r.t) }]));
-  app.append(card);
+  if (sink) sink.push(["bw-about", "How to read Base watch", null, card]); else app.append(card);
   const E = (X.early || []).map(bwLive).filter(r => r.st === "setting_up" || r.st === "breakout");
   const early = E.length ? `<section class="card" style="margin-top:10px"><h3 style="margin:0 0 4px">Early phase · found by the scan</h3><p class="meta" style="margin:0 0 6px">Phase ① and ② names today with a clean box (a year+ long, 1.35×+ deep, no spike inside, daily ADR 3–10%), RS 80+, top-half group, rising 150-day. Not hand-checked: look at the weekly chart before acting. Ask Claude to promote one into Tier A/B.</p><div class="scroll"><table class="grid"><thead><tr><th class="l">Stock</th><th class="l">Phase</th><th>Price</th><th>Box top</th><th>vs top</th><th>Broke out</th><th>Out if</th><th>RS</th><th>4-wk RS</th><th class="l">Group (rank)</th></tr></thead><tbody>${E.map(r => { const L = S[r.st];
       return `<tr><td class="l"><b>${r.t}</b><small class="meta" style="display:block">${esc(r.name || "")}</small></td><td class="l"><span class="tg ${L[1]}">${L[0]}</span></td><td class="num">$${(+r.p).toFixed(2)}${r.chg != null ? `<small class="meta" style="display:block">${pc(r.chg)}</small>` : ""}</td><td class="num">$${(+r.top).toFixed(2)}</td><td class="num">${pc(r.p / r.top - 1)}</td><td class="num">${r.breakout ? shortDate(r.breakout) + `<small class="meta" style="display:block">${r.weeks} wk ago${r.attempts > 1 ? ` · try #${r.attempts}` : ""}</small>` : (r.recent_fail ? `<small class="meta">failed try</small>` : "–")}</td><td class="num"><small>week closes &lt; $${(+r.top).toFixed(2)}</small><small class="meta" style="display:block">hard stop $${(+r.stop).toFixed(2)}</small></td><td class="num ${rsTint(r.rs)}">${r.rs ?? "–"}</td><td class="num ${rsTint(r.rs4w)}">${r.rs4w ?? "–"}</td><td class="l"><small>${esc(r.sub || "–")}${r.sub_rank ? ` <span class="meta">#${r.sub_rank}/${r.sub_n}</span>` : ""}</small></td></tr>`; }).join("")}</tbody></table></div></section>` : "";
+  if (sink) {
+    const A = R.filter(r => r.tier === "A"), Bt = R.filter(r => r.tier === "B"), hot = (rows) => rows.filter(r => ["setting_up", "breakout", "retest"].includes(r.st)).length;
+    sink.push(["bw-a", "Base watch Tier A", `${A.length} names · ${hot(A)} in phase ①–③`, $(`<div>${table("A", "Tier A", "Best fit on every test: strong 4–6 week RS, leading group, quiet base.")}</div>`)]);
+    sink.push(["bw-b", "Base watch Tier B", `${Bt.length} names · ${hot(Bt)} in phase ①–③`, $(`<div>${table("B", "Tier B", "Good, but slower or defensive — second in line.")}</div>`)]);
+    if (early) sink.push(["bw-early", "Early-phase bases (scan)", `${E.length} names`, $(`<div>${early}</div>`)]);
+    return;
+  }
   app.append($(`<div>${table("A", "Tier A", "Best fit on every test: strong 4–6 week RS, leading group, quiet base.")}${table("B", "Tier B", "Good, but slower or defensive — second in line.")}${early}</div>`));
+}
+
+/* ---------- Trade now (Dec 5, 2026; Adam: "combine the base watch tab with these results [the EP board] to show what I should be
+   trading, and have them be collapsible so I only look at one section at a time") — Brief → Trade now. One section open at a time;
+   the open one is remembered. Sections: EP longs, EP shorts (+ drivers), your watchlist (data/watchlist.json), Base watch tiers. ---------- */
+function renderTradeNow(app) {
+  if (!PM && !PM_ERR && !PM_BUSY) fetchPM();   // also loads the EP board (docs/epboard.json)
+  app.append(liveBar());
+  const today = etToday(), B = EPB;
+  const fresh = B && B.date === today;
+  const when = B ? `${fresh ? "today" : "last board " + shortDate(B.date)} ${B.asof ? B.asof.slice(11, 16) + " ET" : ""}` : "";
+  const secs = [];
+  if (B) {
+    const X = epParts(B), nl = (B.longs || []).filter(r => r.score >= 5).length, ns = (B.shorts || []).filter(r => r.score >= 5).length;
+    secs.push(["ep-long", "EP longs · gap-ups on a catalyst", `${(B.longs || []).length} names · ${nl} score 5+ · ${when}`, $(`<div>${X.longs}${X.note}</div>`)]);
+    secs.push(["ep-short", "EP shorts · gap-downs on bad news or a driver", `${(B.shorts || []).length} names · ${ns} score 5+${(B.drivers || []).length ? " · driver: " + B.drivers.map(d => d.name).join(", ") : ""} · ${when}`,
+      $(`<div>${X.drivers}${X.shorts}${X.note}</div>`)]);
+  } else {
+    secs.push(["ep-long", "EP board", "loads from the pre-market workflow (4:00–9:31 AM ET)", $(`<div class="note">${PM_ERR ? "No EP board file yet." : "Loading…"}</div>`)]);
+  }
+  // your watchlist: live buy states from the Lined-up rules + flag highs (breadth/lifecycle.py, data/watchlist.json)
+  const LC = (DATA.themes || {}).lifecycle || {}, W = (LC.live || []).filter(x => x.mine).map(lineupState);
+  if (W.length) {
+    const stT = (r) => { const fl = r.fhi && r.live && r.p > r.fhi && r.p <= r.fhi * (1 + (r.adr || 0));
+      return r.over ? '<span class="tg sow-breakout">🟢 BUY: over yesterday\'s high</span>' : fl ? `<span class="tg sow-breakout">🟢 BUY: broke its ${r.fk}-day flag</span>`
+        : r.zone ? '<span class="tg sow-nuzzle">🔵 In the 9/21 EMAs: buy-stop set</span>' : r.near ? '<span class="tg sow-pop">Near the EMAs</span>' : '<span class="tg sow-riding">Wait</span>'; };
+    const buyN = W.filter(r => r.over || r.zone).length;
+    secs.push(["mine", "Your watchlist", `${W.length} names · ${buyN} in a buy zone`, $(`<div class="scroll"><table class="grid"><thead><tr><th class="l">Stock</th><th class="l">State</th><th>Price</th><th>Buy over</th><th>Stop</th><th>Flag high</th><th>vs 9 EMA</th><th>vs 21 EMA</th><th>RS</th></tr></thead><tbody>${
+      W.map(r => `<tr><td class="l"><b>${r.t}</b><small class="meta" style="display:block">${esc(r.g || "")}</small></td><td class="l">${stT(r)}</td><td class="num">$${(+r.p).toFixed(2)}</td>
+        <td class="num">$${(+(r.fhi && r.p > r.fhi ? r.fhi : r.trig)).toFixed(2)}</td><td class="num">$${(+r.stop).toFixed(2)}</td><td class="num">${r.fhi ? "$" + (+r.fhi).toFixed(2) + `<small class="meta" style="display:block">${r.fk} days</small>` : "–"}</td>
+        <td class="num">${r.d9 != null ? (r.d9 >= 0 ? "+" : "") + r.d9.toFixed(1) + " ADR" : "–"}</td><td class="num">${r.d21 != null ? (r.d21 >= 0 ? "+" : "") + r.d21.toFixed(1) + " ADR" : "–"}</td><td class="num ${rsTint(r.rs)}">${r.rs ?? "–"}</td></tr>`).join("")
+    }</tbody></table></div><p class="meta" style="margin:6px 0 0">Alerts reach your phone (⭐) when one dips into its 9/21 EMAs, clears yesterday's high, or breaks out of a tight flag. Edit the list in data/watchlist.json.</p>`)]);
+  }
+  renderBaseWatch(app, secs);
+  const KEY = "v3-tradenow-open", openKey = lsGet(KEY, "ep-long");
+  const wrap = $(`<div class="tradenow"></div>`);
+  secs.forEach(([k, title, sub, el]) => {
+    const d = $(`<details class="card tnsec" name="tradenow" data-k="${k}" style="margin-top:10px;padding:0"><summary style="cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline">
+      <b style="font-size:15px">${esc(title)}</b><span class="meta">${sub ? esc(sub) : ""}</span></summary><div style="padding:0 14px 12px"></div></details>`);
+    d.querySelector("div").append(el);
+    if (k === openKey) d.open = true;
+    d.addEventListener("toggle", () => { if (!d.open) return; lsSet(KEY, k);
+      wrap.querySelectorAll("details.tnsec").forEach(o => { if (o !== d) o.open = false; }); });
+    wrap.append(d);
+  });
+  app.append($(`<section class="card regcard"><h2 style="margin:0">Trade now <span class="meta">· EP board, your watchlist and Base watch in one place · one section open at a time</span></h2></section>`));
+  app.append(wrap);
 }
 
 /* ---------- What to trade (Nov 24, 2026; Adam: "tell me what type of setup I should be trading in any given market condition") —
