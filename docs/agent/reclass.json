@@ -1,7 +1,7 @@
 {
- "for_date": "2026-11-27",
- "written": "2026-11-28T13:39Z",
- "summary": "Checked 48 tickers: 2 dead, 21 poor fits and the top 25 unclassified. Most important: remove ITGR (bought by KKR Nov 17) and ROKU (bought by Fox Nov 6). Two moves (APP, TMDX) and 22 additions; HZO (agreed takeover), VEEA and AEHL (tiny, unclear) were left out. Last week's changes do not appear to have been applied yet.",
+ "for_date": "2026-12-04",
+ "written": "2026-12-05T13:39Z",
+ "summary": "Checked 55 tickers: 2 dead, 20 poor fits and 33 unclassified. Most important: remove ITGR (bought by KKR) and ROKU (bought by Fox); also 2 moves and 32 additions. Last week's proposals still have not been applied, so they are repeated here with this week's new names; VEEA (tiny, unclear fit) was left out.",
  "moves": [
   {
    "t": "ITGR",
@@ -109,19 +109,6 @@
    "id": 8
   },
   {
-   "t": "ASO",
-   "action": "add",
-   "from": null,
-   "to": "Home Improvement & Specialty Retail",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Sporting goods and outdoor retailer.",
-   "sources": [
-    "https://stockanalysis.com/stocks/aso/company/"
-   ],
-   "id": 9
-  },
-  {
    "t": "AXGN",
    "action": "add",
    "from": null,
@@ -132,7 +119,7 @@
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0000805928/000080592826000104/ex991axgnpressreleasedated.htm"
    ],
-   "id": 10
+   "id": 9
   },
   {
    "t": "GCT",
@@ -145,7 +132,7 @@
    "sources": [
     "https://stockanalysis.com/stocks/gct/company/"
    ],
-   "id": 11
+   "id": 10
   },
   {
    "t": "FLYW",
@@ -158,7 +145,7 @@
    "sources": [
     "https://www.flywire.com/about-us"
    ],
-   "id": 12
+   "id": 11
   },
   {
    "t": "CGON",
@@ -171,7 +158,7 @@
    "sources": [
     "https://cgoncology.com/about/"
    ],
-   "id": 13
+   "id": 12
   },
   {
    "t": "VOR",
@@ -184,20 +171,85 @@
    "sources": [
     "https://www.barchart.com/story/news/1903049/vor-bio-reports-first-quarter-2026-financial-results-and-provides-corporate-update"
    ],
+   "id": 13
+  },
+  {
+   "t": "SMMT",
+   "action": "add",
+   "from": null,
+   "to": "Oncology Biotech",
+   "theme_add": null,
+   "confidence": "high",
+   "why": "Develops ivonescimab, a cancer antibody in lung and colorectal cancer trials.",
+   "sources": [
+    "https://stockanalysis.com/stocks/smmt/company/"
+   ],
    "id": 14
   },
   {
-   "t": "FET",
+   "t": "DCTH",
    "action": "add",
    "from": null,
-   "to": "Oil Services & Drillers",
-   "theme_add": "ENERGY - Oil Services",
+   "to": "Oncology Biotech",
+   "theme_add": null,
    "confidence": "high",
-   "why": "Makes oilfield equipment.",
+   "why": "Sells HEPZATO, a treatment for cancers in the liver.",
    "sources": [
-    "https://stockanalysis.com/stocks/fet/company/"
+    "https://stockanalysis.com/stocks/dcth/company/"
    ],
    "id": 15
+  },
+  {
+   "t": "ELVN",
+   "action": "add",
+   "from": null,
+   "to": "Oncology Biotech",
+   "theme_add": null,
+   "confidence": "high",
+   "why": "Clinical-stage developer of small-molecule cancer drugs.",
+   "sources": [
+    "https://stockanalysis.com/stocks/elvn/company/"
+   ],
+   "id": 16
+  },
+  {
+   "t": "RDWR",
+   "action": "add",
+   "from": null,
+   "to": "Cybersecurity Platforms",
+   "theme_add": "TECH - Cybersecurity",
+   "confidence": "high",
+   "why": "Application and API security and DDoS protection.",
+   "sources": [
+    "https://www.radware.com/newsevents/pressreleases/2026/radware-acquires-pynt/"
+   ],
+   "id": 17
+  },
+  {
+   "t": "CVLT",
+   "action": "add",
+   "from": null,
+   "to": "Cybersecurity Platforms",
+   "theme_add": "TECH - Cybersecurity",
+   "confidence": "high",
+   "why": "Cyber-resilience, backup and ransomware recovery software; peer Rubrik sits here.",
+   "sources": [
+    "https://stockanalysis.com/stocks/cvlt/company/"
+   ],
+   "id": 18
+  },
+  {
+   "t": "PEB",
+   "action": "add",
+   "from": null,
+   "to": "REITs",
+   "theme_add": null,
+   "confidence": "high",
+   "why": "Hotel REIT that owns urban and resort hotels.",
+   "sources": [
+    "https://stockanalysis.com/stocks/peb/company/"
+   ],
+   "id": 19
   },
   {
    "t": "EVC",
@@ -210,7 +262,7 @@
    "sources": [
     "https://stockanalysis.com/stocks/evc/company/"
    ],
-   "id": 16
+   "id": 20
   },
   {
    "t": "NAVN",
@@ -223,7 +275,7 @@
    "sources": [
     "https://navan.com/llm-info"
    ],
-   "id": 17
+   "id": 21
   },
   {
    "t": "VCEL",
@@ -236,7 +288,7 @@
    "sources": [
     "https://stockanalysis.com/stocks/vcel/company/"
    ],
-   "id": 18
+   "id": 22
   },
   {
    "t": "LIFE",
@@ -249,7 +301,7 @@
    "sources": [
     "https://techcrunch.com/2026/01/29/how-sequoia-backed-ethos-reached-the-public-market-while-rivals-fell-short/"
    ],
-   "id": 19
+   "id": 23
   },
   {
    "t": "PGNY",
@@ -262,20 +314,7 @@
    "sources": [
     "https://stockanalysis.com/stocks/pgny/company/"
    ],
-   "id": 20
-  },
-  {
-   "t": "HOG",
-   "action": "add",
-   "from": null,
-   "to": "Consumer Brands",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "Motorcycle maker.",
-   "sources": [
-    "https://stockanalysis.com/stocks/hog/company/"
-   ],
-   "id": 21
+   "id": 24
   },
   {
    "t": "MBX",
@@ -288,7 +327,7 @@
    "sources": [
     "https://stockanalysis.com/stocks/mbx/company/"
    ],
-   "id": 22
+   "id": 25
   },
   {
    "t": "GRDN",
@@ -301,7 +340,7 @@
    "sources": [
     "https://stockanalysis.com/stocks/grdn/company/"
    ],
-   "id": 23
+   "id": 26
   },
   {
    "t": "LBRX",
@@ -314,7 +353,72 @@
    "sources": [
     "https://www.nasdaq.com/articles/lb-pharmaceuticals-accelerates-lb-102-schizophrenia-program-phase-3-data-expected-1h27"
    ],
-   "id": 24
+   "id": 27
+  },
+  {
+   "t": "ATEN",
+   "action": "add",
+   "from": null,
+   "to": "Cybersecurity Platforms",
+   "theme_add": "TECH - Cybersecurity",
+   "confidence": "medium",
+   "why": "Sells DDoS and web application security plus application delivery gear.",
+   "sources": [
+    "https://www.a10networks.com/company/"
+   ],
+   "id": 28
+  },
+  {
+   "t": "AVPT",
+   "action": "add",
+   "from": null,
+   "to": "Identity & Security Tools",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Software for data governance, access control and Microsoft 365 backup.",
+   "sources": [
+    "https://avepoint.com/about"
+   ],
+   "id": 29
+  },
+  {
+   "t": "SLGL",
+   "action": "add",
+   "from": null,
+   "to": "Mid-cap Biotech",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Develops and sells prescription skin drugs.",
+   "sources": [
+    "https://stockanalysis.com/stocks/slgl/company/"
+   ],
+   "id": 30
+  },
+  {
+   "t": "IRWD",
+   "action": "add",
+   "from": null,
+   "to": "Mid-cap Biotech",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Drug company built on LINZESS for constipation and bowel syndrome.",
+   "sources": [
+    "https://stockanalysis.com/stocks/irwd/company"
+   ],
+   "id": 31
+  },
+  {
+   "t": "SRZN",
+   "action": "add",
+   "from": null,
+   "to": "Mid-cap Biotech",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Develops antibody drugs, mainly for retinal disease.",
+   "sources": [
+    "https://stockanalysis.com/stocks/srzn/company"
+   ],
+   "id": 32
   },
   {
    "t": "KSS",
@@ -327,7 +431,7 @@
    "sources": [
     "https://stockanalysis.com/stocks/kss/company/"
    ],
-   "id": 25
+   "id": 33
   },
   {
    "t": "UPBD",
@@ -340,7 +444,33 @@
    "sources": [
     "https://investor.upbound.com/"
    ],
-   "id": 26
+   "id": 34
+  },
+  {
+   "t": "LTH",
+   "action": "add",
+   "from": null,
+   "to": "Consumer Brands",
+   "theme_add": null,
+   "confidence": "low",
+   "why": "Runs fitness and wellness clubs; closest consumer group.",
+   "sources": [
+    "https://stockanalysis.com/stocks/lth/company"
+   ],
+   "id": 35
+  },
+  {
+   "t": "GEO",
+   "action": "add",
+   "from": null,
+   "to": "Waste & Facility Services",
+   "theme_add": null,
+   "confidence": "low",
+   "why": "Operates detention centers and prisons for governments; facility services is the closest group.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/GEO_Group"
+   ],
+   "id": 36
   },
   {
    "t": "JCI",
@@ -351,7 +481,7 @@
    "confidence": "high",
    "why": "Building systems and HVAC, including data-center chillers.",
    "sources": [],
-   "id": 27
+   "id": 37
   },
   {
    "t": "ITRI",
@@ -362,7 +492,7 @@
    "confidence": "high",
    "why": "Smart meters and utility grid networks.",
    "sources": [],
-   "id": 28
+   "id": 38
   },
   {
    "t": "GSAT",
@@ -373,7 +503,7 @@
    "confidence": "high",
    "why": "Satellite operator; Amazon agreed to buy it, so it now trades on the deal. Remove once the deal closes.",
    "sources": [],
-   "id": 29
+   "id": 39
   },
   {
    "t": "DGX",
@@ -384,7 +514,7 @@
    "confidence": "high",
    "why": "Clinical diagnostic labs.",
    "sources": [],
-   "id": 30
+   "id": 40
   },
   {
    "t": "LH",
@@ -395,7 +525,7 @@
    "confidence": "high",
    "why": "Clinical diagnostic labs.",
    "sources": [],
-   "id": 31
+   "id": 41
   },
   {
    "t": "LIN",
@@ -406,7 +536,7 @@
    "confidence": "high",
    "why": "Industrial gas producer.",
    "sources": [],
-   "id": 32
+   "id": 42
   },
   {
    "t": "AXON",
@@ -417,7 +547,7 @@
    "confidence": "high",
    "why": "Public-safety technology (TASER, body cameras, software).",
    "sources": [],
-   "id": 33
+   "id": 43
   },
   {
    "t": "NTNX",
@@ -428,7 +558,7 @@
    "confidence": "high",
    "why": "Hyperconverged infrastructure software, which the sub-theme names.",
    "sources": [],
-   "id": 34
+   "id": 44
   },
   {
    "t": "ORCL",
@@ -439,7 +569,7 @@
    "confidence": "high",
    "why": "Large cloud infrastructure builder.",
    "sources": [],
-   "id": 35
+   "id": 45
   },
   {
    "t": "DUOL",
@@ -450,7 +580,7 @@
    "confidence": "high",
    "why": "Language-learning app.",
    "sources": [],
-   "id": 36
+   "id": 46
   },
   {
    "t": "HIMS",
@@ -461,7 +591,7 @@
    "confidence": "high",
    "why": "Direct-to-consumer telehealth app.",
    "sources": [],
-   "id": 37
+   "id": 47
   },
   {
    "t": "HALO",
@@ -472,18 +602,7 @@
    "confidence": "high",
    "why": "Drug-delivery technology royalties.",
    "sources": [],
-   "id": 38
-  },
-  {
-   "t": "HDB",
-   "action": "keep",
-   "from": "Global & EM Banks",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Indian bank.",
-   "sources": [],
-   "id": 39
+   "id": 48
   },
   {
    "t": "ERIC",
@@ -494,7 +613,7 @@
    "confidence": "high",
    "why": "Mobile network equipment.",
    "sources": [],
-   "id": 40
+   "id": 49
   },
   {
    "t": "IRTC",
@@ -505,7 +624,7 @@
    "confidence": "high",
    "why": "Zio heart-rhythm monitors.",
    "sources": [],
-   "id": 41
+   "id": 50
   },
   {
    "t": "MRNA",
@@ -516,7 +635,7 @@
    "confidence": "high",
    "why": "mRNA drug and vaccine developer.",
    "sources": [],
-   "id": 42
+   "id": 51
   },
   {
    "t": "NRIX",
@@ -527,7 +646,7 @@
    "confidence": "high",
    "why": "Clinical-stage drug developer with a cancer lead program.",
    "sources": [],
-   "id": 43
+   "id": 52
   },
   {
    "t": "MSI",
@@ -538,7 +657,7 @@
    "confidence": "medium",
    "why": "Public-safety radios, video security and dispatch software; communications equipment is still a fair home.",
    "sources": [],
-   "id": 44
+   "id": 53
   },
   {
    "t": "IBM",
@@ -549,8 +668,8 @@
    "confidence": "medium",
    "why": "Software is a core IBM segment next to consulting and mainframes; no clearly better single home.",
    "sources": [],
-   "id": 45
+   "id": 54
   }
  ],
- "checked": 48
+ "checked": 55
 }
