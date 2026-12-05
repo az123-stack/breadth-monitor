@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-04",
+ "asof": "2026-12-04T09:28",
+ "data_date": "2026-12-04",
+ "longs": [
+  {
+   "t": "DOCU",
+   "name": "DocuSign, Inc.",
+   "sub": "Enterprise SaaS",
+   "gap": 0.1417,
+   "gap_adr": 3.4,
+   "rs": 93.0,
+   "off_hi": -0.0542,
+   "adr": 4.17,
+   "dv": 238,
+   "score": 6,
+   "why": [
+    "EP-size gap +14%",
+    "3.4 ADRs",
+    "RS 93",
+    "near its high"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "PD",
+   "name": "PagerDuty, Inc.",
+   "sub": "Data & Observability",
+   "gap": 0.1266,
+   "gap_adr": 2.75,
+   "rs": 92.0,
+   "off_hi": -0.1395,
+   "adr": 4.61,
+   "dv": 24,
+   "score": 5,
+   "why": [
+    "EP-size gap +13%",
+    "RS 92",
+    "near its high"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "TTD",
+   "name": "The Trade Desk, Inc.",
+   "sub": "Social & Ad Platforms",
+   "gap": 0.1096,
+   "gap_adr": 1.69,
+   "rs": 16.0,
+   "off_hi": -0.6349,
+   "adr": 6.48,
+   "dv": 289,
+   "score": 1,
+   "why": [
+    "EP-size gap +11%"
+   ],
+   "warn": [
+    "-63% off its high"
+   ],
+   "earn": null,
+   "news": null
+  }
+ ],
+ "shorts": [
+  {
+   "t": "ORCL",
+   "name": "Oracle Corp",
+   "sub": "Hyperscalers",
+   "gap": -0.0586,
+   "gap_adr": -1.1,
+   "rs": 5.0,
+   "off_hi": -0.6103,
+   "adr": 5.34,
+   "dv": 3394,
+   "score": 8,
+   "why": [
+    "gap -5.9%",
+    "tied to OpenAI (multi-year ~$300B cloud compute contract)",
+    "RS 5",
+    "downtrend, -61% off high",
+    "Hyperscalers gapping -1.9%",
+    "$3.4B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "NVDA",
+   "name": "Nvidia Corp",
+   "sub": "AI Accelerators & GPUs",
+   "gap": -0.0696,
+   "gap_adr": -1.11,
+   "rs": 11.0,
+   "off_hi": -0.4296,
+   "adr": 6.25,
+   "dv": 30550,
+   "score": 7,
+   "why": [
+    "gap -7.0%",
+    "tied to OpenAI (supply and investment partnership)",
+    "RS 11",
+    "downtrend, -43% off high",
+    "$30.5B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "AVGO",
+   "name": "Broadcom Inc.",
+   "sub": "Custom Silicon & Networking Chips",
+   "gap": -0.0529,
+   "gap_adr": -0.99,
+   "rs": 29.0,
+   "off_hi": -0.3592,
+   "adr": 5.32,
+   "dv": 8290,
+   "score": 7,
+   "why": [
+    "gap -5.3%",
+    "tied to OpenAI (custom AI chip partnership)",
+    "RS 29",
+    "downtrend, -36% off high",
+    "Custom Silicon & Networking Chips gapping -6.9%",
+    "$8.3B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "PATH",
+   "name": "UiPath, Inc.",
+   "sub": "AI Applications & Platforms",
+   "gap": -0.0766,
+   "gap_adr": -1.52,
+   "rs": 18.0,
+   "off_hi": -0.4738,
+   "adr": 5.04,
+   "dv": 305,
+   "score": 5,
+   "why": [
+    "gap -7.7%",
+    "RS 18",
+    "downtrend, -47% off high",
+    "AI Applications & Platforms gapping -2.6%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "VEEV",
+   "name": "Veeva Systems Inc.",
+   "sub": "Enterprise SaaS",
+   "gap": -0.0831,
+   "gap_adr": -2.22,
+   "rs": 81.0,
+   "off_hi": -0.1572,
+   "adr": 3.75,
+   "dv": 415,
+   "score": 3,
+   "why": [
+    "big gap -8.3% (-2.2 ADR)",
+    "downtrend, under the 50 EMA"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  }
+ ],
+ "drivers": [
+  {
+   "name": "OpenAI",
+   "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
+   "gap": -0.0628,
+   "same": 1.0,
+   "n": 8,
+   "fires": true,
+   "dir": "down",
+   "names": [
+    {
+     "t": "NBIS",
+     "gap": -0.0839,
+     "how": "AI cloud capacity tied to frontier-lab demand"
+    },
+    {
+     "t": "CRWV",
+     "gap": -0.0817,
+     "how": "multibillion-dollar compute contracts"
+    },
+    {
+     "t": "ARM",
+     "gap": -0.0793,
+     "how": "SoftBank-linked; Stargate partner ecosystem"
+    },
+    {
+     "t": "NVDA",
+     "gap": -0.0696,
+     "how": "supply and investment partnership"
+    },
+    {
+     "t": "ORCL",
+     "gap": -0.0586,
+     "how": "multi-year ~$300B cloud compute contract"
+    },
+    {
+     "t": "AMD",
+     "gap": -0.0557,
+     "how": "multi-year GPU supply deal with share warrants"
+    },
+    {
+     "t": "AVGO",
+     "gap": -0.0529,
+     "how": "custom AI chip partnership"
+    },
+    {
+     "t": "MSFT",
+     "gap": -0.0209,
+     "how": "largest outside shareholder, Azure partner"
+    }
+   ]
+  },
+  {
+   "name": "Bitcoin",
+   "why": "bitcoin's price drives miners, exchanges and treasury companies",
+   "gap": -0.0275,
+   "same": 1.0,
+   "n": 8,
+   "fires": true,
+   "dir": "down",
+   "names": [
+    {
+     "t": "HUT",
+     "gap": -0.0565,
+     "how": "bitcoin miner"
+    },
+    {
+     "t": "CLSK",
+     "gap": -0.0446,
+     "how": "bitcoin miner"
+    },
+    {
+     "t": "RIOT",
+     "gap": -0.0407,
+     "how": "bitcoin miner"
+    },
+    {
+     "t": "MARA",
+     "gap": -0.0326,
+     "how": "bitcoin miner"
+    },
+    {
+     "t": "COIN",
+     "gap": -0.0196,
+     "how": "crypto exchange"
+    },
+    {
+     "t": "HOOD",
+     "gap": -0.0133,
+     "how": "crypto trading revenue"
+    },
+    {
+     "t": "GLXY",
+     "gap": -0.0076,
+     "how": "crypto financial services"
+    },
+    {
+     "t": "MSTR",
+     "gap": -0.0055,
+     "how": "bitcoin treasury company"
+    }
+   ]
+  }
+ ],
+ "seen": [
+  "AVGO",
+  "DOCU",
+  "NVDA",
+  "ORCL",
+  "PATH",
+  "PD",
+  "TTD",
+  "VEEV"
+ ],
+ "reported": null,
+ "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first."
+}

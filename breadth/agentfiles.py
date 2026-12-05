@@ -119,6 +119,17 @@ def worklist():
     # Oct 27 2026 (Adam): the headline picks are now Launch picks + Lined-up buys, so they get the full research first; then the
     # BUY / ready theme tickers; the old Decision-Card names (still logged quietly) only fill the rest.
     first = []
+    try:   # EP board (Dec 5 2026): today's best EP longs and shorts get catalyst research first
+        from . import epboard
+        B = json.loads(epboard.OUT.read_text())
+        from datetime import datetime as _dt
+        from . import nyse as _ny
+        if B.get("date") == _dt.now(_ny.ET).date().isoformat():
+            for r in [x for x in B.get("longs", []) if x["score"] >= 5][:3] + [x for x in B.get("shorts", []) if x["score"] >= 5][:3]:
+                first.append({"t": r["t"], "role": "ep", "name": r.get("name"),
+                              "setup": f"EP board {'long' if r['gap'] > 0 else 'short'} (gap {r['gap']:+.1%}, score {r['score']})", "price": None})
+    except Exception:
+        pass
     for c in (T.get("launch") or {}).get("picks") or []:
         first.append({"t": c["t"], "role": "launch", "name": c.get("name"), "setup": "Launch pick", "price": c.get("close")})
     for r in (T.get("lifecycle") or {}).get("live") or []:
@@ -336,7 +347,13 @@ def _allowed(kind):
         from . import reclass
         W = reclass.worklist()
         return {r["t"] for k in ("unclassified", "poor_fit", "stale") for r in W.get(k) or []} or None
-    return {x["t"] for x in worklist()["tickers"]} or None
+    allowed = {x["t"] for x in worklist()["tickers"]}
+    try:   # EP names seen on today's board stay allowed even if the board moved on while the agent worked
+        from . import epboard
+        allowed |= set(json.loads(epboard.OUT.read_text()).get("seen") or [])
+    except Exception:
+        pass
+    return allowed or None
 
 
 def save(kind, js):

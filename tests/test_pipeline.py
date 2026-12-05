@@ -2480,6 +2480,33 @@ def test_watchlist_alerts():
     assert new2 == []                                           # never twice
     return "ok"
 
+
+def test_ep_board():
+    """EP board: an earnings gap in a leading group ranks first among longs; a weak stock tied to a firing driver basket ranks first
+    among shorts even on a 1-ADR gap; story lines carry the rule; worklist role ep."""
+    from breadth import epboard as E
+    st = lambda t, rs, adr, sub, off, e50=0.05, px=50.0, v50=2e6: {"t": t, "is_stock": True, "rsr": rs, "adr": adr, "sub": sub,
+                                                                   "off_hi": off, "e50": e50, "price": px, "v50": v50, "name": t}
+    D = {"themes": {"date": "2026-12-02", "stocks": [
+        st("EPX", 98, 8.0, "Cyber", -0.02), st("GAP", 60, 8.0, "Other", -0.40), st("PEER", 95, 5.0, "Cyber", -0.05),
+        st("PEER2", 94, 5.0, "Cyber", -0.05), st("ORX", 5, 5.0, "Hyper", -0.60, e50=-0.2, v50=30e6),
+        st("NVX", 50, 3.0, "Chips", -0.1, v50=200e6), st("AMX", 50, 3.0, "Chips", -0.1, v50=50e6), st("FLAT", 50, 3.0, "Hyper", -0.1)],
+        "subthemes": [{"theme": "Cyber", "s_rank": 2, "members": ["EPX", "PEER", "PEER2"]}, {"theme": "Other", "s_rank": 50, "members": ["GAP"]},
+                      {"theme": "Hyper", "s_rank": 30, "members": ["ORX", "FLAT"]}, {"theme": "Chips", "s_rank": 40, "members": ["NVX", "AMX"]}]}}
+    q = lambda p, c: [p, c, 0, "08:00", 40]
+    PM = {"date": "2026-12-03", "asof": "2026-12-03T08:00", "rows": {"EPX": q(57.5, 50), "GAP": q(55, 50), "PEER": q(54, 50), "PEER2": q(54, 50),
+          "ORX": q(47.4, 50), "NVX": q(46.5, 50), "AMX": q(47, 50), "FLAT": q(50, 50)}}
+    X = {"baskets": [{"name": "LabCo", "names": {"ORX": "big contract", "NVX": "supplier", "AMX": "supplier"}}]}
+    B = E.build(PM, D, None, X, None, {"EPX"})
+    assert B["longs"][0]["t"] == "EPX" and B["longs"][0]["score"] >= 8, B["longs"]
+    assert B["shorts"][0]["t"] == "ORX", B["shorts"]
+    assert any("tied to LabCo" in w for w in B["shorts"][0]["why"])
+    assert [d["name"] for d in B["drivers"]] == ["LabCo"]
+    txt = "\n".join(E.lines(B, "2026-12-03"))
+    assert "EP BOARD" in txt and "DRIVER LabCo" in txt and "LONG EPX" in txt and "SHORT ORX" in txt
+    assert E.lines(B, "2026-12-04") == []
+    return "ok"
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

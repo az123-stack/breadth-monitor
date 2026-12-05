@@ -33,6 +33,12 @@ story he can absorb in two minutes, and it must CONTINUE the story from the prev
   today" means it only counts if the close holds. If RS 90+ leaders crossed, name the bull crosses in In play today. Never skip a
   fresh index cross; when nothing crossed, at most a short clause ("SPY's 8 is still under its 21").
 **In play today:** (am chapter only, right after "Where we are") where the extra edge is today, so Adam knows where to focus.
+  **EP board first (Adam, Dec 5 2026: NTSK's earnings + encryption double catalyst and ORCL as the OpenAI short were missed as
+  headline trades):** open In play with the fact sheet's EP BOARD: the top long EP and the top short when they score 5+, each with
+  its catalyst found by search, and a plan (long: opening-range high, stop the day's low; short: a failed bounce under the
+  opening-range low or VWAP, stop the day's high). When a DRIVER fires (a private company or theme like OpenAI moving a basket),
+  say so in one line and name the most exposed names. Then search the news for any OTHER big story about a private company or
+  macro theme and ask "which public stocks are most exposed?": name them even if they aren't on the board yet.
   See "In play (morning chapter)" below. 3–6 bullets, best edge first, then one "Skip:" line.
 **Why it's moving:** 3–6 bullets, one per key group: the driver in one line with the key number, its type (catalyst /
   rotation / sympathy / unexplained), and the source link. Lead with the groups that matter most to the story and the trades.

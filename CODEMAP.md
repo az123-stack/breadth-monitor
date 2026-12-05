@@ -960,3 +960,11 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   adds state "flag" for mine names (live price over fhi, at most 1 ADR above; stop = max(flo, fhi − 1.5 ADR); Python only, not in the
   page's lineupState). `lineup.run`: mine names alert on zone / over / flag every day (no BUY-group or hold-off gate; event carries
   mine, fk, gate). ntfy + the hourly "lined-up alerts" task prefix ⭐. Test `test_watchlist_alerts`.
+
+- **EP board** (Dec 5, 2026; Adam: "We missed some really episodic pivots this week ... NTSK ... ORCL ... I need to see this surfaced";
+  layer `ep_board`, info, card R-2026-12-05-ep-board) `breadth/epboard.py` → `docs/epboard.json`, written by the Pre-market workflow after
+  each premarket.py pass. Longs (gap 8%+, or 4%+ with 1.5 ADRs or an earnings report) and shorts (gap down 3%+/1 ADR, 0.75 ADR when tied to
+  a firing driver) scored by Kristjan's EP checklist (see the module docstring). Earnings since the last close: Nasdaq's public calendar
+  (`reporters`, cached per day) + catalyst agent dates. Driver baskets `data/exposure.json` (OpenAI, Anthropic, Bitcoin) fire at a 2%+
+  joint gap. Readers: Pre-market tab `epBoardCard` (v3 via REL_FILES), story facts "EP BOARD" block + story_guide In play rule, catalyst
+  worklist role "ep" (allowed set includes the board's `seen`), 9:12 AM ET phone alert task. Test `test_ep_board`.

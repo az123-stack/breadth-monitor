@@ -495,6 +495,12 @@ def facts(slot):
                 cat = json.loads((config.DOCS_DIR / "agent" / "catalysts.json").read_text())
             except Exception:
                 cat = None
+            try:   # EP board (Dec 5 2026): best EP longs AND shorts + driver baskets, written by the Pre-market workflow
+                from . import epboard
+                for line in epboard.lines(json.loads((config.DOCS_DIR / "epboard.json").read_text()), today):
+                    P(line)
+            except Exception:
+                pass
             IP = in_play(T, PM, cat)
             P("\n## IN PLAY candidates (for the **In play today:** section; code measured these, YOU find the why)")
             P("Stocks (score = number of independent reasons; warnings subtract):")

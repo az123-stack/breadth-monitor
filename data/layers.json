@@ -676,6 +676,20 @@
     "R-2026-10-25-money-10-20-cross"
    ],
    "notes": "Adam, Nov 29 2026; untested as a signal, wording only"
+  },
+  {
+   "id": "ep_board",
+   "name": "EP board (pre-market long and short EPs + driver baskets)",
+   "kind": "code",
+   "owner": "Pre-market workflow + story writer + catalyst agent",
+   "status": "info",
+   "where": "epboard.py → docs/epboard.json; Pre-market tab card; story facts EP BOARD block → In play; catalyst worklist role ep; 9:12 AM phone alert",
+   "what": "Ranks pre-market gappers by Kristjan's EP checklist as points, longs and shorts, with driver baskets (data/exposure.json) linking private-company news to exposed stocks",
+   "affects_picks": false,
+   "evidence": [
+    "R-2026-12-05-ep-board"
+   ],
+   "notes": "Adam, Dec 5 2026; untested scoring"
   }
  ]
 }

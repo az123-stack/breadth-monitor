@@ -301,7 +301,7 @@ SWAPS = [
 ]
 
 
-REL_FILES = ["anchors.json", "agent/macro_brief.json", "story.json", "stories.json", "futures.json", "premarket.json"]
+REL_FILES = ["anchors.json", "agent/macro_brief.json", "story.json", "stories.json", "futures.json", "premarket.json", "epboard.json"]
 
 
 def page(template_text):

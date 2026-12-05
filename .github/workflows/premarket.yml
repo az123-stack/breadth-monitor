@@ -42,7 +42,9 @@ jobs:
           if [ "$now" -lt "$start" ] && [ "$start" -lt "$end" ]; then sleep $(( start - now )); fi
           while [ "$(date +%s)" -lt "$end" ]; do
             python -m breadth.premarket || echo "fetch failed, retrying next round"
+            python -m breadth.epboard || echo "EP board failed"
             git add docs/premarket.json
+            git add docs/epboard.json 2>/dev/null || true
             if ! git diff --cached --quiet; then
               git commit -qm "Pre-market $(TZ=America/New_York date +%H:%M) ET"
               for i in 1 2 3; do
