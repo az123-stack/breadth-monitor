@@ -1,20 +1,22 @@
 {
- "for_date": "2026-11-27",
- "written": "2026-11-28T14:17Z",
- "summary": "No layer passed its test this week, so nothing should change in the ranking. The forward log has grown to 554 settled ideas over 25 dates, but each individual layer test covers fewer dates and none passed. The Top 2 swing picks improved from -0.2% to +0.35% a trade on average, though most picks still lose. The setup review flag is still on: breadth is Weak and three setups are slumping.",
+ "for_date": "2026-12-04",
+ "written": "2026-12-05T14:16Z",
+ "summary": "No layer passed its test this week, so nothing should change in the ranking. The forward log grew to 663 settled ideas over 30 dates (109 new), but each news, calendar and macro comparison has 16 usable dates or fewer, below the 20 needed. The Top 2 swing picks improved to +0.8% a trade on average (63 closed), though only 43% were winners. The setup review flag is still on.",
  "findings": [
-  "Macro fit (backtest, 6,821 signals): tailwind +0.57% (n 1,003) vs headwind +0.89% (n 848), t 0.47, halves -0.01% / +0.66% (signs differ). Not proven. 20-day version also fails (t -0.46).",
-  "Forward log: 554 settled over 25 dates (80 new). Vs SPY over 5 days: candidates -2.2 pts (n 407), watch +1.8 (n 97), pick1 +1.8 and pick2 +1.2 (n 25 each). Overlapping holds, one market stretch.",
-  "Catalyst positive -0.06% (n 47) vs negative/none -1.78% (n 54) vs SPY, t 0.01, 10 dates. Red flags: flagged -1.90% (n 72) vs clean +0.11% (n 50), t -0.27, halves flip, 13 dates. Not proven.",
-  "Earnings in hold: avoided +0.93% (n 34) vs inside -0.19% (n 25), t -0.35, halves flip, 6 dates. More support layers: only 13 well-supported ideas, t 0.16. Not proven.",
-  "Macro tailwind (forward): -1.77% (n 133) vs headwind -0.49% (n 98), t 1.2, 11 dates. Pooled averages and the date-by-date test point opposite ways. Last week's t 1.85 faded. Not proven.",
-  "Brief risk: no low-risk days yet, so it cannot be tested (high 439 ideas, avg -2.0 pts vs SPY). No warnings (86) vs 2+ (44): +3.0% vs 0.0%, but no usable dates for a test. Not proven.",
-  "Top 2 scoreboard: 55 closed, avg +0.35% (was -0.2%), 38% winners, +3.0 pts vs candidate average. Round Number +2.9% (n 22), ATH Magnet -2.1% (13), Pullback -2.0% (7), Rotation -1.1% (9). KNSA is 14 of 55 picks (avg -0.6%).",
-  "Setup review flag on (48 days since review): Weak breadth, ATH Magnet -0.27R (118 signals), Leader Pullback -0.21R (208), Round Number -0.16R (171), 4 of top 5 themes new. VCP is no longer flagged."
+  "Macro fit (backtest, 6,838 signals): tailwind +0.68% (n 1,047) vs headwind +0.86% (n 840), t 0.25, halves -0.43% / +0.76% (signs differ). 20-day version also fails (t -0.31). Not proven.",
+  "Forward log vs SPY, 5 days, 663 ideas / 30 dates: candidates -1.65 pts (n 485), watch +2.05 (n 118), pick1 +1.97 and pick2 +0.83 (n 30 each). Overlapping holds in one market stretch.",
+  "Catalyst positive +0.66% vs SPY (n 63) vs negative/none -1.44% (n 57), but date-by-date t -0.34 and halves flip, 12 dates. Not proven.",
+  "Red flags: clean ideas -1.04% (n 88) vs flagged +0.05% (n 57), t 0.44, halves flip, 16 dates. Not proven. (Last week's review had the clean/flagged labels swapped.)",
+  "Earnings in hold: outside the hold +0.93% (n 34) vs inside -0.19% (n 25), t -0.35, halves flip, 6 dates. Not proven.",
+  "Macro tailwind (forward): -1.43% (n 177) vs headwind -0.59% (n 103), t 1.26, 15 dates. Pooled averages and the date-by-date test point opposite ways. Not proven.",
+  "Support layers: 4+ supports +0.50% (n 27) vs 2 or fewer -0.39% (n 316), t 0.7, halves flip. No warnings +3.04% (n 86) vs 2+ +0.33% (n 51), no usable paired dates. Brief risk: no low-risk days, untestable.",
+  "Top 2 scoreboard: 63 closed, avg +0.78%, 43% winners, +2.6 pts vs candidate average. Round Number +2.8% (n 27), Pullback +0.4% (9), Rotation -1.0% (10), ATH Magnet -2.1% (13). KNSA is 15 of the 63 (avg -0.2%).",
+  "Setup review flag on (55 days since review): ATH Magnet -0.24R (119 signals), Leader Pullback -0.23R (173), 4 of top 5 themes new. Round Number is no longer flagged."
  ],
  "proposals": [
-  "No changes: no layer PASSED. All stay information-only and none should re-rank picks.",
-  "Worth a manual setup review (your call): ATH Magnet, Leader Pullback and Round Number are slumping. Round Number's live picks are positive but few and repetitive, while its larger backtest is slumping.",
-  "Keep collecting: re-check the layers around 60 dates. Any ranking change needs a PASSED test and Adam's approval."
+  "No ranking changes: no layer PASSED. All stay information-only.",
+  "Worth a manual setup review (your call): ATH Magnet and Leader Pullback are still slumping, and leadership has moved toward biotech and health care since the last review.",
+  "Separate from the evidence: the Biotech tab's value-chain data is missing from the live page; a replay of the build errored in breadth/valuechain.py line 162 (blank value in a ranking). Worth a small fix if you approve.",
+  "Keep collecting: most layer tests need more usable dates. Any ranking change needs a PASSED test and your approval."
  ]
 }
