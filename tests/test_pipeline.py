@@ -2518,6 +2518,22 @@ def test_ep_board():
     assert lag and "lagging the LabCo drop" in lag[0]["why"][0] and any("high beta" in w for w in lag[0]["why"]), B2["shorts"]
     return "ok"
 
+
+def test_market_health():
+    """Market Health Score: fixed-scale factors, weights re-balance when one is missing, labels by band."""
+    from breadth import mhealth as H
+    assert abs(H.lin(0.5, 0.2, 0.8) - 5) < 1e-9 and H.lin(-1, 0.2, 0.8) == 0.0 and H.lin(9, 0.2, 0.8) == 10.0
+    assert H.lin(40, 60, 40) == 10.0 and abs(H.lin(50, 60, 40) - 5) < 1e-9        # lower is better
+    assert H.label(9.1)[0] == "Very strong" and H.label(5.0)[0] == "Mixed" and H.label(1.0)[0] == "Terrible"
+    good = {"date": "2026-01-02", "ratio10": 2.0, "up25q": 800, "dn25q": 200, "t2108": 75, "nh10": 300, "nl10": 20, "dn_share10": 38}
+    bad = {"date": "2026-01-05", "ratio10": 0.5, "up25q": 100, "dn25q": 900, "t2108": 15, "nh10": 10, "nl10": 300, "dn_share10": 65}
+    rows = [dict(good), dict(bad)]
+    import pandas as _pd
+    X = H.compute(rows, px=_pd.DataFrame(), macro=(None, None))      # SPY/RSP/VIX missing: weights re-balance over the rest
+    assert rows[0]["hs"] >= 9 and rows[1]["hs"] <= 1, (rows[0]["hs"], rows[1]["hs"])
+    assert X["date"] == "2026-01-05" and X["label"] == "Terrible" and len(X["factors"]) == 8 and X["d1"] < -8
+    return "ok"
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

@@ -238,6 +238,12 @@ td.d1 { background: color-mix(in srgb, var(--down) var(--tint-light), transparen
 .ck { display: inline-block; width: 17px; height: 17px; line-height: 17px; text-align: center; border-radius: 4px; font-size: 10.5px; font-weight: 700; margin-right: 2px; background: var(--grid); color: var(--text-muted); }
 .ck.on { background: color-mix(in srgb, var(--pos) 35%, transparent); color: var(--text-primary); }
 .hright { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.hleft { display: flex; align-items: flex-end; gap: 18px; flex-wrap: wrap; }
+.mhgauge { display: flex; align-items: center; gap: 8px; padding: 4px 10px 4px 4px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface, var(--card)); cursor: pointer; }
+.mhgauge:hover { border-color: var(--text-muted); }
+.mhgauge .mhs { font-size: 26px; font-weight: 700; line-height: 1; }
+.mhgauge .mhl { font-size: 13px; font-weight: 600; }
+.mhgauge .mhm { font-size: 11px; color: var(--text-muted); }
 @media (max-width: 520px) { .hright { align-items: flex-start; } }
 .xopen, .xbtns button { background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 13px; font-weight: 600; color: var(--text-primary); cursor: pointer; }
 .xbtns button.primary { background: var(--s1); border-color: var(--s1); color: #fff; }
@@ -669,11 +675,17 @@ function render() {
   }
   const last = DATA.rows[DATA.rows.length - 1], gen = new Date(DATA.generated);
   app.append($(`<header>
-    <div><h1>Market Monitor</h1>
+    <div class="hleft"><div><h1>Market Monitor</h1>
     <div class="meta">Data through ${longDate(last.date)}</div></div>
+    ${DATA.mhealth ? mhGauge(DATA.mhealth) : ""}</div>
     <div class="hright"><div class="meta">Updated ${gen.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · ${fmt(DATA.history_days)} days of history</div>
     <div class="xopens"><div class="tsearch"><input id="tq" placeholder="Find a ticker or group" autocomplete="off" spellcheck="false" aria-label="Find a ticker or group"><div id="tqres" class="tqres" hidden></div></div>${DATA.themes && DATA.themes.setup_review && DATA.themes.setup_review.flag ? `<button class="xopen revflag" title="The market has shifted since the trade setups were chosen">${DATA.themes.setup_review.reasons.some(r => r.kind === "thrust") ? "⚡ Thrust · review setups" : "⚑ Review setups"} <span class="revn">${DATA.themes.setup_review.reasons.length}</span></button>` : ""}${DATA.themes && DATA.themes.trade_setups ? '<button class="xopen tsopen" title="All Trade Setups lists, one section per setup">⬇ Trade Setups</button>' : ""}${DATA.kq ? '<button class="xopen kqopen">⬇ KQ list</button>' : ""}${DATA.themes ? '<button class="xopen tvopen">⬇ TradingView list</button>' : ""}<button class="xopen themebtn" title="Light / dark / follow the device">Theme: <span class="themelbl"></span></button></div></div>
   </header>`));
+  const mhg = app.querySelector(".mhgauge"); if (mhg) mhg.addEventListener("click", () => {
+    const p = document.querySelector('button[data-p="market"]'); if (p) p.click();
+    const b = document.querySelector('button[data-tab="breadth"]'); if (b) b.click();
+    setTimeout(() => { const c = document.getElementById("mhchart") || [...document.querySelectorAll(".card.chart")].find(e => /Market Health Score/.test(e.textContent.slice(0, 80)));
+      if (c) c.scrollIntoView({ behavior: "smooth", block: "start" }); }, 120); });
   const xo = app.querySelector(".tvopen"); if (xo) xo.addEventListener("click", openExport);
   wireSearch(app);
   if (!document.getElementById("drawer")) document.body.insertAdjacentHTML("beforeend", '<div id="scrim"></div><aside id="drawer" aria-label="Ticker details"></aside>');
@@ -1957,6 +1969,7 @@ function renderBreadth(app) {
   pxDay = view < 600 ? 4 : 7;                          // ~3 months visible on a phone, ~6 on desktop
   W = Math.max(view, rows.length * pxDay + M.l + M.r);
   H = view < 560 ? 190 : 210;
+  if (rows.some(r => r.hs != null)) charts.append(chartHealth(rows));
   charts.append(chartBreakouts(rows));
   charts.append(chartTrend(rows));
   charts.append(chartRatios(rows));
@@ -2208,6 +2221,57 @@ function endLabel(svg, x, y, rows, key, text, color) {
   }
 }
 
+/* ---------- Market Health Score (breadth/mhealth.py, Dec 5 2026): header gauge + the first Breadth chart ---------- */
+const MH_BANDS = [[0, 2, "#c0392b"], [2, 4, "#e67e22"], [4, 6, "#d4ac0d"], [6, 8, "#7dbb42"], [8, 10, "#27ae60"]];
+const mhColor = (v) => (MH_BANDS.find(([a, b]) => v >= a && v < b) || MH_BANDS[4])[2];
+function needle(cx, cy, nx, ny) {   // a thin triangle from the hub to the tip (plain lines can be restyled by page CSS)
+  const dx = nx - cx, dy = ny - cy, L = Math.hypot(dx, dy) || 1, px = -dy / L * 3, py = dx / L * 3;
+  return `M${(cx + px).toFixed(1)} ${(cy + py).toFixed(1)} L${nx.toFixed(1)} ${ny.toFixed(1)} L${(cx - px).toFixed(1)} ${(cy - py).toFixed(1)} Z`;
+}
+function mhGauge(X, size = 92) {
+  const r = size / 2 - 8, cx = size / 2, cy = size / 2 + 2, ang = (v) => Math.PI * (1 - v / 10);
+  const pt = (v, rr = r) => [cx + rr * Math.cos(ang(v)), cy - rr * Math.sin(ang(v))];
+  const arc = (a, b) => { const [x1, y1] = pt(a), [x2, y2] = pt(b); return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${mhColor(a + 0.01)}" stroke-width="10" fill="none"/>`; };
+  const [nx, ny] = pt(Math.max(0, Math.min(10, X.score)), r - 14);
+  const ch = (v, lbl) => v == null ? "" : `${lbl} <b class="${v > 0 ? "up" : v < 0 ? "dn" : ""}">${v > 0 ? "+" : ""}${v.toFixed(1)}</b>`;
+  return `<div class="mhgauge" style="color:var(--text)" title="Market Health Score: 0 = terrible, 10 = very strong. Click for the chart and what drives it.">
+    <svg width="${size}" height="${size / 2 + 12}" viewBox="0 0 ${size} ${size / 2 + 12}" aria-label="Market health ${X.score} of 10">
+      ${MH_BANDS.map(([a, b]) => arc(a, b)).join("")}
+      <path d="${needle(cx, cy, nx, ny)}" style="fill:currentColor"/>
+      <circle cx="${cx}" cy="${cy}" r="5" style="fill:currentColor"/></svg>
+    <div><div class="mhm">Market health</div><div><span class="mhs" style="color:${mhColor(X.score)}">${X.score.toFixed(1)}</span><span class="mhm"> / 10 </span><span class="mhl" style="color:${mhColor(X.score)}">${esc(X.label)}</span></div><div class="mhm">${[ch(X.d1, "1d"), ch(X.d5, "5d"), ch(X.d20, "20d")].filter(Boolean).join(" · ")}</div></div></div>`;
+}
+function chartHealth(rows) {
+  const X = DATA.mhealth;
+  const c = frame("Market Health Score · 0 terrible → 10 very strong",
+    MH_BANDS.map(([a, b, col]) => `<span><i style="background:${col}"></i>${a}–${b} ${["Terrible", "Weak", "Mixed", "Healthy", "Very strong"][a / 2]}</span>`).join(""));
+  c.el.id = "mhchart";
+  const y = (v) => M.t + (1 - v / 10) * (c.h - M.t - M.b);
+  MH_BANDS.forEach(([a, b, col]) => S("rect", { x: M.l, y: y(b), width: W - M.l - M.r, height: y(a) - y(b), fill: col, opacity: 0.09 }, c.svg));
+  const x = axes(c, rows, y, [0, 2, 4, 6, 8, 10], v => v);
+  for (let i = 1; i < rows.length; i++) {
+    const a = rows[i - 1].hs, b = rows[i].hs;
+    if (a == null || b == null) continue;
+    S("line", { x1: x(i - 1), y1: y(a), x2: x(i), y2: y(b), stroke: mhColor((a + b) / 2), "stroke-width": 2.5, "stroke-linecap": "round" }, c.svg);
+  }
+  endLabel(c.svg, x, y, rows, "hs", "", X ? mhColor(X.score) : "var(--s1)");
+  warmup(c, rows, x, "hs", "the score needs 200 days of SPY/RSP history and the slower breadth measures");
+  eventLines(c, x, false);
+  const names = X ? X.names : [];
+  hover(c, rows, x, [["Score", r => r.hs != null ? r.hs.toFixed(1) + " / 10" : "–"], ...names.map((n, k) => [n, r => r.hsc && r.hsc[k] != null ? r.hsc[k] + "/10" : "–"])]);
+  if (X) {
+    const bar = (f) => `<div style="display:grid;grid-template-columns:150px 1fr 44px;gap:8px;align-items:center;margin:3px 0">
+      <span>${esc(f.label)} <small class="meta">${f.weight}%</small></span>
+      <span style="position:relative;height:10px;border-radius:5px;background:var(--grid)"><span style="position:absolute;left:0;top:0;bottom:0;width:${(f.score || 0) * 10}%;border-radius:5px;background:${f.score == null ? "transparent" : mhColor(f.score)}"></span></span>
+      <b style="text-align:right">${f.score == null ? "–" : f.score.toFixed(1)}</b><span></span><small class="meta" style="grid-column:2 / 4;margin-top:-2px">${esc(f.text)}</small></div>`;
+    c.el.append($(`<div style="padding:10px 4px 2px;font-size:13px">
+      <div style="margin-bottom:6px"><b style="font-size:16px;color:${mhColor(X.score)}">${X.score.toFixed(1)} · ${esc(X.label)}</b>
+        <span class="meta"> · ${X.pct != null ? `higher than ${X.pct}% of the last ${fmt(rows.filter(r => r.hs != null).length)} days` : ""}</span></div>
+      ${X.factors.map(bar).join("")}
+      <p class="meta" style="margin:8px 0 0">Eight factors on fixed scales, weighted: breadth momentum (10-day 4% ratio), quarter breadth (25% movers), participation (T2108), new highs vs lows, S&P 500 and equal-weight (RSP) trend vs their 21 EMA / 50-day / 200-day, money flow (dollar volume in falling stocks) and risk appetite (VIX, credit). It describes how healthy the market is today. It is not a timing signal for the index: in our 2-year history low scores came near washout lows that bounced, but the odds of an up month rose with the score (52% under 2 → 69% at 8+).</p></div>`));
+  }
+  return c.el;
+}
 function chartBreakouts(rows) {
   const c = frame("Stocks up / down 4%+ per day",
     '<span><i style="background:var(--up)"></i>Up 4%+</span><span><i style="background:var(--down)"></i>Down 4%+</span><span><i class="line" style="background:var(--text-secondary)"></i>40-day avg of up 4%+</span><span><i class="line" style="background:var(--text-muted);height:0;border-top:2px dashed var(--text-muted)"></i>Thrust level (2× avg)</span>');

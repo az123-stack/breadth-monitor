@@ -45,6 +45,13 @@ def payload(history, theme_data=None, kq_data=None, macro_data=None):
     for d, r in df.iterrows():
         rows.append({"date": d.strftime("%Y-%m-%d"),
                      **{c: _clean(r.get(c)) for c in metrics.METRIC_COLS + extra}})
+    mh = None
+    try:   # Market Health Score (Dec 5 2026): adds hs/hsc to each row; the latest reading feeds the header gauge
+        from . import mhealth
+        mh = mhealth.compute(rows)
+    except Exception as e:
+        import logging
+        logging.getLogger(__name__).exception("market health score failed: %s", e)
     # Percentile thresholds from full history for cell shading.
     comp = history[history["complete"]]
     scale = {}
@@ -71,6 +78,7 @@ def payload(history, theme_data=None, kq_data=None, macro_data=None):
         "pos_url": config.POSITIONS_CSV_URL, "pos_edit": config.POSITIONS_EDIT_URL,
         "intraday": _intraday(),
         "macro": macro_data,
+        "mhealth": mh,
     }
 
 

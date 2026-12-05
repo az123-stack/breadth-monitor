@@ -985,3 +985,10 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   story isn't counted twice · news) and `ncat`; tie strength scores critical +3 / major +2 / partial +1; rows sort by score then ncat;
   `top` = best 5 across longs and shorts. Page: `epParts` renders each name as a collapsible row (catalyst count in the summary; details
   list each catalyst with its peer table); Trade now opens on "Top EP trades".
+
+- **Market Health Score** (Dec 5, 2026; Adam: "an all in one score of the market ... 10 super strong and healthy ... 0 terrible ... top chart
+  in the breadth tab ... a gauge at the very top of the dashboard"; layer `mhealth`, info, card R-2026-12-05-market-health-score)
+  `breadth/mhealth.py` `compute(rows, px=None, macro=None)`, called in `site.payload`: adds `hs` (0–10) and `hsc` (8 factor scores) to
+  every row and returns `DATA.mhealth` {score, label, tone, d1/d5/d20, pct, factors [{k, label, weight, score, text}]}. Factors and fixed
+  scales in the docstring (SPY/RSP trend from data/bars; VIX and HYG/IEI from data/macro.json). Page: `mhGauge` in the header (.hleft,
+  every tab, click → Market → Breadth), `chartHealth` first in the Breadth charts with the factor bars. Test `test_market_health`.

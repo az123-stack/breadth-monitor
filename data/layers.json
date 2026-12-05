@@ -690,6 +690,20 @@
     "R-2026-12-05-ep-board"
    ],
    "notes": "Adam, Dec 5 2026; untested scoring"
+  },
+  {
+   "id": "mhealth",
+   "name": "Market Health Score (0-10 gauge)",
+   "kind": "code",
+   "owner": "daily update (site.payload)",
+   "status": "info",
+   "where": "mhealth.py → rows[].hs/hsc + DATA.mhealth; header gauge on every page; first chart on the Breadth tab",
+   "what": "One 0-10 health reading from 8 factors: 4% breadth momentum, quarter breadth, T2108, highs vs lows, SPY and RSP trend, money flow, VIX + credit",
+   "affects_picks": false,
+   "evidence": [
+    "R-2026-12-05-market-health-score"
+   ],
+   "notes": "Adam, Dec 5 2026; describes, doesn't time the index"
   }
  ]
 }
