@@ -2267,8 +2267,9 @@ function chartHealth(rows) {
     c.el.append($(`<div style="padding:10px 4px 2px;font-size:13px">
       <div style="margin-bottom:6px"><b style="font-size:16px;color:${mhColor(X.score)}">${X.score.toFixed(1)} · ${esc(X.label)}</b>
         <span class="meta"> · ${X.pct != null ? `higher than ${X.pct}% of the last ${fmt(rows.filter(r => r.hs != null).length)} days` : ""}</span></div>
+      <details class="mhhow"><summary style="cursor:pointer;font-weight:600;padding:4px 0">How the score is built · 8 factors and today's readings</summary>
       ${X.factors.map(bar).join("")}
-      <p class="meta" style="margin:8px 0 0">Eight factors on fixed scales, weighted: breadth momentum (10-day 4% ratio), quarter breadth (25% movers), participation (T2108), new highs vs lows, S&P 500 and equal-weight (RSP) trend vs their 21 EMA / 50-day / 200-day, money flow (dollar volume in falling stocks) and risk appetite (VIX, credit). It describes how healthy the market is today. It is not a timing signal for the index: in our 2-year history low scores came near washout lows that bounced, but the odds of an up month rose with the score (52% under 2 → 69% at 8+).</p></div>`));
+      <p class="meta" style="margin:8px 0 0">Eight factors on fixed scales, weighted: breadth momentum (10-day 4% ratio), quarter breadth (25% movers), participation (T2108), new highs vs lows, S&P 500 and equal-weight (RSP) trend vs their 21 EMA / 50-day / 200-day, money flow (dollar volume in falling stocks) and risk appetite (VIX, credit). It describes how healthy the market is today. It is not a timing signal for the index: in our 2-year history low scores came near washout lows that bounced, but the odds of an up month rose with the score (52% under 2 → 69% at 8+).</p></details></div>`));
   }
   return c.el;
 }
