@@ -2505,6 +2505,13 @@ def test_ep_board():
     txt = "\n".join(E.lines(B, "2026-12-03"))
     assert "EP BOARD" in txt and "DRIVER LabCo" in txt and "LONG EPX" in txt and "SHORT ORX" in txt
     assert E.lines(B, "2026-12-04") == []
+    # a 2x-beta name that has barely moved while its driver drops is flagged as a catch-down short
+    D["themes"]["stocks"].append(st("LAG", 5, 6.0, "Other", -0.6, e50=-0.1, v50=30e6))
+    PM["rows"]["LAG"] = q(49.8, 50)
+    X["baskets"][0]["names"]["LAG"] = "tied"
+    B2 = E.build(PM, D, None, X, None, None, {"LabCo": {"LAG": 2.0, "ORX": 1.0, "NVX": 1.0, "AMX": 1.0}})
+    lag = [r for r in B2["shorts"] if r["t"] == "LAG"]
+    assert lag and "lagging the LabCo drop" in lag[0]["why"][0] and any("high beta" in w for w in lag[0]["why"]), B2["shorts"]
     return "ok"
 
 if __name__ == "__main__":

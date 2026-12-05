@@ -1,16 +1,43 @@
 {
- "about": "Driver baskets for the EP board (breadth/epboard.py; Dec 5 2026, Adam: \"knowing ORCL was heavily tied to [OpenAI], it should have been identified as a top short\"). Each basket = public stocks whose fortunes are tied to one private company or theme, with how. A basket 'fires' when its members gap 2%+ together (70%+ the same way). Ties as publicly reported through 2025-26; add or remove names as deals change.",
+ "about": "Driver baskets for the EP board (breadth/epboard.py; Dec 5 2026, Adam: \"knowing ORCL was heavily tied to [OpenAI], it should have been identified as a top short\"). Each basket = public stocks whose fortunes are tied to one private company or theme, with how. A basket 'fires' when its members gap 2%+ together (70%+ the same way). Ties as publicly reported through 2025-26; add or remove names as deals change. Optional \"proxy\": an ETF that tracks the driver itself (IBIT for bitcoin); betas to it rank how sensitive each name is.",
  "baskets": [
-  {"name": "OpenAI", "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "names": {"ORCL": "multi-year ~$300B cloud compute contract", "CRWV": "multibillion-dollar compute contracts",
-             "AMD": "multi-year GPU supply deal with share warrants", "NVDA": "supply and investment partnership",
-             "AVGO": "custom AI chip partnership", "MSFT": "largest outside shareholder, Azure partner",
-             "ARM": "SoftBank-linked; Stargate partner ecosystem", "NBIS": "AI cloud capacity tied to frontier-lab demand"}},
-  {"name": "Anthropic", "why": "Anthropic's growth drives cloud and chip demand at its investors",
-   "names": {"AMZN": "major investor, primary cloud and Trainium partner", "GOOGL": "investor, TPU and cloud partner",
-             "ANT": "the company itself (listed Nov 2026)"}},
-  {"name": "Bitcoin", "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "names": {"MSTR": "bitcoin treasury company", "COIN": "crypto exchange", "MARA": "bitcoin miner", "RIOT": "bitcoin miner",
-             "CLSK": "bitcoin miner", "HUT": "bitcoin miner", "HOOD": "crypto trading revenue", "GLXY": "crypto financial services"}}
+  {
+   "name": "OpenAI",
+   "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
+   "names": {
+    "ORCL": "multi-year ~$300B cloud compute contract",
+    "CRWV": "multibillion-dollar compute contracts",
+    "AMD": "multi-year GPU supply deal with share warrants",
+    "NVDA": "supply and investment partnership",
+    "AVGO": "custom AI chip partnership",
+    "MSFT": "largest outside shareholder, Azure partner",
+    "ARM": "SoftBank-linked; Stargate partner ecosystem",
+    "NBIS": "AI cloud capacity tied to frontier-lab demand"
+   }
+  },
+  {
+   "name": "Anthropic",
+   "why": "Anthropic's growth drives cloud and chip demand at its investors",
+   "names": {
+    "AMZN": "major investor, primary cloud and Trainium partner",
+    "GOOGL": "investor, TPU and cloud partner",
+    "ANT": "the company itself (listed Nov 2026)"
+   }
+  },
+  {
+   "name": "Bitcoin",
+   "why": "bitcoin's price drives miners, exchanges and treasury companies",
+   "names": {
+    "MSTR": "bitcoin treasury company",
+    "COIN": "crypto exchange",
+    "MARA": "bitcoin miner",
+    "RIOT": "bitcoin miner",
+    "CLSK": "bitcoin miner",
+    "HUT": "bitcoin miner",
+    "HOOD": "crypto trading revenue",
+    "GLXY": "crypto financial services"
+   },
+   "proxy": "IBIT"
+  }
  ]
 }

@@ -974,3 +974,8 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   `<details name="tradenow">` sections (open one remembered in localStorage `v3-tradenow-open`): EP longs, EP shorts + drivers
   (`epParts` in template.html, docs/epboard.json via fetchPM), Your watchlist (lifecycle live `mine` rows through `lineupState` + flag high),
   How to read Base watch, Tier A, Tier B, Early-phase bases (`renderBaseWatch(app, sink)` collects its pieces).
+  Dec 5 follow-up (Adam: "on the bitcoin gap down ... MSTR ... should be called out"): `betas(exposure)` = 60-session beta of each basket
+  name to the basket's `proxy` (IBIT for Bitcoin) or its equal-weight average; drivers list names most-sensitive first; +1 "high beta"
+  (≥ 1.5x) for tied names; a firing driver's ≥ 1.3x-beta name that has priced < half its expected move (beta × driver gap, ≥ 2%) is
+  listed as a catch-down short / catch-up long ("lagging the ... move"). Replays: MSTR #1 short Dec 3; #4 Dec 4 as a laggard (-0.5% vs
+  ~-2.3% expected; closed -9%).

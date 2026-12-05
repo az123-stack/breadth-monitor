@@ -27,7 +27,8 @@ from . import config
 
 OUT = config.DOCS_DIR / "epboard.json"
 CFG = dict(min_px=5.0, bars=6, long_gap=0.04, long_adr=1.5, long_dv=20e6, short_gap=0.03, short_adr=1.0, basket_adr=0.75,
-           short_dv=50e6, ep_gap=0.08, big_adr=3.0, grp_gap=0.01, basket_gap=0.02, basket_same=0.7, n=8)
+           short_dv=50e6, ep_gap=0.08, big_adr=3.0, grp_gap=0.01, basket_gap=0.02, basket_same=0.7, n=8,
+           proxy_gap=0.02, hi_beta=1.5, lag_beta=1.3, lag_exp=0.02, lag_frac=0.5)
 
 
 def _load(path, default=None):
@@ -37,7 +38,36 @@ def _load(path, default=None):
         return default
 
 
-def baskets(R, exposure):
+def betas(exposure, n=60):
+    """Beta of each basket name's daily return to the basket's proxy (e.g. IBIT for bitcoin) or, without one, to the basket's
+    equal-weight average, over the last `n` sessions of stored bars. {basket name: {ticker: beta}}."""
+    import glob
+    import pandas as pd
+    want = set()
+    for b in (exposure or {}).get("baskets", []):
+        want |= set(b.get("names") or {}) | ({b["proxy"]} if b.get("proxy") else set())
+    files = sorted(glob.glob(str(config.ROOT / "data" / "bars" / "*.parquet")))[-(n + 1):]
+    if not want or len(files) < 20:
+        return {}
+    try:
+        bars = pd.concat(pd.read_parquet(f, columns=["date", "ticker", "c"]) for f in files)
+    except Exception:
+        return {}
+    r = bars[bars["ticker"].isin(want)].pivot_table(index="date", columns="ticker", values="c").sort_index().pct_change().iloc[1:]
+    out = {}
+    for b in (exposure or {}).get("baskets", []):
+        cols = [t for t in (b.get("names") or {}) if t in r]
+        if len(cols) < 3:
+            continue
+        x = r[b["proxy"]] if b.get("proxy") in r else r[cols].mean(axis=1)
+        v = x.var()
+        if not v or v != v:
+            continue
+        out[b["name"]] = {t: round(float(r[t].cov(x) / v), 2) for t in cols if r[t].notna().sum() >= 20}
+    return out
+
+
+def baskets(R, exposure, beta=None):
     """Driver baskets from data/exposure.json, with today's average gap. Returns [{name, gap, same, n, fires, dir, names}]."""
     out = []
     for b in (exposure or {}).get("baskets", []):
@@ -47,10 +77,16 @@ def baskets(R, exposure):
             continue
         avg = sum(g.values()) / len(g)
         same = sum((v > 0) == (avg > 0) for v in g.values()) / len(g)
-        fires = abs(avg) >= CFG["basket_gap"] and same >= CFG["basket_same"]
+        px = b.get("proxy")
+        pg = (R[px][0] / R[px][1] - 1) if px in R and R[px][0] and R[px][1] else None
+        fires = (abs(avg) >= CFG["basket_gap"] and same >= CFG["basket_same"]) or (pg is not None and abs(pg) >= CFG["proxy_gap"])
+        drive = avg if pg is None else (pg if abs(pg) >= abs(avg) / 2 else avg)   # the move each name "should" make, per 1.0 beta
+        bt = (beta or {}).get(b["name"], {})
         out.append({"name": b["name"], "why": b.get("why", ""), "gap": round(avg, 4), "same": round(same, 2), "n": len(g),
-                    "fires": fires, "dir": "up" if avg > 0 else "down",
-                    "names": sorted(({"t": t, "gap": round(v, 4), "how": names[t]} for t, v in g.items()), key=lambda r: r["gap"])})
+                    "fires": fires, "dir": "up" if (pg if pg is not None and abs(pg) >= CFG["proxy_gap"] else avg) > 0 else "down",
+                    "proxy": px, "proxy_gap": round(pg, 4) if pg is not None else None, "drive": round(drive, 4),
+                    "names": sorted(({"t": t, "gap": round(v, 4), "how": names[t], "beta": bt.get(t)} for t, v in g.items()),
+                                    key=lambda r: -(r["beta"] or 0))})
     out.sort(key=lambda r: (not r["fires"], -abs(r["gap"])))
     return out
 
@@ -78,7 +114,7 @@ def reporters(last, today, prev=None):
     return out
 
 
-def build(PM, D, cat=None, exposure=None, prev=None, reported=None):
+def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
     """PM = docs/premarket.json, D = docs/data.json, cat = docs/agent/catalysts.json, exposure = data/exposure.json,
     prev = the board already written today (keeps the `seen` list), reported = tickers with an earnings report since the last
     close (reporters()). Returns the board dict."""
@@ -96,12 +132,24 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None):
         cs = [gap(t) for t in row.get("members", []) if t in stocks and gap(t) is not None]
         if len(cs) >= 3:
             grp[g] = sum(cs) / len(cs)
-    B = baskets(R, exposure)
-    in_basket = {}
+    B = baskets(R, exposure, beta)
+    in_basket, beta_of = {}, {}
     for b in B:
         if b["fires"]:
             for r in b["names"]:
                 in_basket.setdefault(r["t"], []).append((b, r["how"]))
+                if r.get("beta") is not None:
+                    beta_of[(b["name"], r["t"])] = r["beta"]
+    def lag(t, g, direction):
+        """A high-beta driver name that hasn't priced the driver's move yet: (basket, beta, expected gap) or None."""
+        for b, _ in in_basket.get(t, []):
+            bt = beta_of.get((b["name"], t))
+            if b["dir"] != direction or not bt or bt < CFG["lag_beta"]:
+                continue
+            exp = bt * b["drive"]
+            if abs(exp) >= CFG["lag_exp"] and (g * exp <= 0 or abs(g) < CFG["lag_frac"] * abs(exp)):
+                return b, bt, exp
+        return None
     longs, shorts = [], []
     for t, s in stocks.items():
         g = gap(t)
@@ -119,8 +167,12 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None):
         row = subs.get(sub) or {}
         rk = row.get("s_rank")
         flags = [f for f in (c.get("red_flags") or []) if any(k in f.lower() for k in ("offering", "dilution", "takeover", "acquired", "merger", "deal"))]
-        if g > 0 and (g >= CFG["ep_gap"] or (g >= CFG["long_gap"] and (earn or ga is None or ga >= CFG["long_adr"]))) and dv >= CFG["long_dv"]:
-            if g >= CFG["ep_gap"]:
+        lag_up, lag_dn = lag(t, g, "up"), lag(t, g, "down")
+        if (lag_up or (g > 0 and (g >= CFG["ep_gap"] or (g >= CFG["long_gap"] and (earn or ga is None or ga >= CFG["long_adr"]))))) and dv >= CFG["long_dv"] and not lag_dn:
+            if lag_up:
+                b_, bt_, ex_ = lag_up
+                sc += 1; why.append(f"lagging the {b_['name']} move: {bt_:.1f}x beta → ~{ex_:+.1%} expected, only {g:+.1%} so far")
+            elif g >= CFG["ep_gap"]:
                 sc += 2; why.append(f"EP-size gap {g:+.0%}")
             else:
                 why.append(f"gap {g:+.1%}")
@@ -139,6 +191,9 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None):
             if off is not None and off >= -0.15:
                 sc += 1; why.append("near its high")
             same = [b["name"] for b, _ in in_basket.get(t, []) if b["dir"] == "up"]
+            hb = [b["name"] for b, _ in in_basket.get(t, []) if b["dir"] == "up" and (beta_of.get((b["name"], t)) or 0) >= CFG["hi_beta"]]
+            if hb:
+                sc += 1; why.append(f"high-beta {', '.join(hb)} name ({max(beta_of[(n_, t)] for n_ in hb):.1f}x)")
             if (sub in grp and grp[sub] >= CFG["grp_gap"]) or same:
                 sc += 1; why.append("second catalyst: " + (f"{', '.join(same)} basket gapping up" if same else f"{sub} gapping {grp[sub]:+.1%}"))
             if adr > 0.10:
@@ -152,8 +207,11 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None):
         tied = in_basket.get(t, [])
         tied_dn = [(b, how) for b, how in tied if b["dir"] == "down"]
         need = CFG["basket_adr"] if tied_dn else CFG["short_adr"]
-        if g < 0 and -g >= CFG["short_gap"] and (ga is None or -ga >= need) and dv >= CFG["short_dv"]:
-            if g <= -CFG["ep_gap"] or (ga is not None and ga <= -2):
+        if (lag_dn or (g < 0 and -g >= CFG["short_gap"] and (ga is None or -ga >= need))) and dv >= CFG["short_dv"]:
+            if lag_dn and not (g < 0 and -g >= CFG["short_gap"] and (ga is None or -ga >= need)):
+                b_, bt_, ex_ = lag_dn
+                why.append(f"lagging the {b_['name']} drop: {bt_:.1f}x beta → ~{ex_:+.1%} expected, only {g:+.1%} so far (catch-down risk)")
+            elif g <= -CFG["ep_gap"] or (ga is not None and ga <= -2):
                 sc += 2; why.append(f"big gap {g:+.1%}" + (f" ({ga:+.1f} ADR)" if ga else ""))
             elif g <= -0.04:
                 sc += 1; why.append(f"gap {g:+.1%}")
@@ -161,6 +219,9 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None):
                 why.append(f"gap {g:+.1%}")
             if tied_dn:
                 sc += 2; why.append("tied to " + "; ".join(f"{b['name']} ({how})" for b, how in tied_dn)[:160])
+                bmax = max((beta_of.get((b["name"], t)) or 0) for b, _ in tied_dn)
+                if bmax >= CFG["hi_beta"]:
+                    sc += 1; why.append(f"high beta: moves {bmax:.1f}x the driver")
             if earn or (c.get("direction") == "negative" and c.get("quality") == "strong"):
                 sc += 2; why.append(f"earnings {ed}" if earn else "catalyst agent: strong bad news")
             if rs is not None and rs <= 20:
@@ -198,8 +259,8 @@ def write():
         return None
     prev = _load(OUT)
     rep = reporters((D.get("themes") or {}).get("date"), PM.get("date"), prev)
-    board = build(PM, D, _load(config.DOCS_DIR / "agent" / "catalysts.json"), _load(config.ROOT / "data" / "exposure.json"),
-                  prev, rep)
+    X = _load(config.ROOT / "data" / "exposure.json")
+    board = build(PM, D, _load(config.DOCS_DIR / "agent" / "catalysts.json"), X, prev, rep, betas(X))
     OUT.write_text(json.dumps(board, indent=1))
     return board
 
@@ -213,8 +274,9 @@ def lines(board, today):
          "catalyst. For every firing DRIVER (a private company or theme moving a basket of stocks), name the driver and the most "
          "exposed names on the board. A short only counts with a real negative catalyst or a firing driver."]
     for b in board.get("drivers") or []:
-        L.append(f"- DRIVER {b['name']} gapping {b['gap']:+.1%} ({b['same']:.0%} of {b['n']} same way): "
-                 + ", ".join(f"{r['t']} {r['gap']:+.1%}" for r in (b["names"] if b["dir"] == "down" else b["names"][::-1])[:6]))
+        L.append(f"- DRIVER {b['name']} gapping {b['gap']:+.1%} ({b['same']:.0%} of {b['n']} same way"
+                 + (f"; {b['proxy']} {b['proxy_gap']:+.1%}" if b.get("proxy_gap") is not None else "") + "), most sensitive first: "
+                 + ", ".join(f"{r['t']} {r['gap']:+.1%}" + (f" ({r['beta']:.1f}x)" if r.get("beta") else "") for r in b["names"][:6]))
     for side, rows in (("LONG", board.get("longs") or []), ("SHORT", board.get("shorts") or [])):
         for r in rows[:6]:
             L.append(f"- {side} {r['t']} {r['gap']:+.1%} · score {r['score']} · " + "; ".join(r["why"])

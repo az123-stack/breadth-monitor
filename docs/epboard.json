@@ -135,6 +135,29 @@
    "news": null
   },
   {
+   "t": "MSTR",
+   "name": "Strategy Inc",
+   "sub": "Bitcoin Treasury Companies",
+   "gap": -0.0055,
+   "gap_adr": -0.08,
+   "rs": 2.0,
+   "off_hi": -0.6754,
+   "adr": 7.2,
+   "dv": 1470,
+   "score": 7,
+   "why": [
+    "lagging the Bitcoin drop: 1.7x beta \u2192 ~-2.3% expected, only -0.5% so far (catch-down risk)",
+    "tied to Bitcoin (bitcoin treasury company)",
+    "high beta: moves 1.7x the driver",
+    "RS 2",
+    "downtrend, -68% off high",
+    "$1.5B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
    "t": "PATH",
    "name": "UiPath, Inc.",
    "sub": "AI Applications & Platforms",
@@ -184,46 +207,57 @@
    "n": 8,
    "fires": true,
    "dir": "down",
+   "proxy": null,
+   "proxy_gap": null,
+   "drive": -0.0628,
    "names": [
     {
      "t": "NBIS",
      "gap": -0.0839,
-     "how": "AI cloud capacity tied to frontier-lab demand"
+     "how": "AI cloud capacity tied to frontier-lab demand",
+     "beta": 1.57
     },
     {
      "t": "CRWV",
      "gap": -0.0817,
-     "how": "multibillion-dollar compute contracts"
+     "how": "multibillion-dollar compute contracts",
+     "beta": 1.49
     },
     {
      "t": "ARM",
      "gap": -0.0793,
-     "how": "SoftBank-linked; Stargate partner ecosystem"
-    },
-    {
-     "t": "NVDA",
-     "gap": -0.0696,
-     "how": "supply and investment partnership"
-    },
-    {
-     "t": "ORCL",
-     "gap": -0.0586,
-     "how": "multi-year ~$300B cloud compute contract"
+     "how": "SoftBank-linked; Stargate partner ecosystem",
+     "beta": 1.26
     },
     {
      "t": "AMD",
      "gap": -0.0557,
-     "how": "multi-year GPU supply deal with share warrants"
+     "how": "multi-year GPU supply deal with share warrants",
+     "beta": 1.13
+    },
+    {
+     "t": "NVDA",
+     "gap": -0.0696,
+     "how": "supply and investment partnership",
+     "beta": 0.88
+    },
+    {
+     "t": "ORCL",
+     "gap": -0.0586,
+     "how": "multi-year ~$300B cloud compute contract",
+     "beta": 0.84
     },
     {
      "t": "AVGO",
      "gap": -0.0529,
-     "how": "custom AI chip partnership"
+     "how": "custom AI chip partnership",
+     "beta": 0.68
     },
     {
      "t": "MSFT",
      "gap": -0.0209,
-     "how": "largest outside shareholder, Azure partner"
+     "how": "largest outside shareholder, Azure partner",
+     "beta": 0.15
     }
    ]
   },
@@ -235,46 +269,57 @@
    "n": 8,
    "fires": true,
    "dir": "down",
+   "proxy": "IBIT",
+   "proxy_gap": -0.0138,
+   "drive": -0.0138,
    "names": [
     {
-     "t": "HUT",
-     "gap": -0.0565,
-     "how": "bitcoin miner"
-    },
-    {
-     "t": "CLSK",
-     "gap": -0.0446,
-     "how": "bitcoin miner"
-    },
-    {
-     "t": "RIOT",
-     "gap": -0.0407,
-     "how": "bitcoin miner"
-    },
-    {
-     "t": "MARA",
-     "gap": -0.0326,
-     "how": "bitcoin miner"
+     "t": "MSTR",
+     "gap": -0.0055,
+     "how": "bitcoin treasury company",
+     "beta": 1.66
     },
     {
      "t": "COIN",
      "gap": -0.0196,
-     "how": "crypto exchange"
-    },
-    {
-     "t": "HOOD",
-     "gap": -0.0133,
-     "how": "crypto trading revenue"
+     "how": "crypto exchange",
+     "beta": 1.27
     },
     {
      "t": "GLXY",
      "gap": -0.0076,
-     "how": "crypto financial services"
+     "how": "crypto financial services",
+     "beta": 1.25
     },
     {
-     "t": "MSTR",
-     "gap": -0.0055,
-     "how": "bitcoin treasury company"
+     "t": "MARA",
+     "gap": -0.0326,
+     "how": "bitcoin miner",
+     "beta": 1.24
+    },
+    {
+     "t": "HUT",
+     "gap": -0.0565,
+     "how": "bitcoin miner",
+     "beta": 1.12
+    },
+    {
+     "t": "CLSK",
+     "gap": -0.0446,
+     "how": "bitcoin miner",
+     "beta": 1.08
+    },
+    {
+     "t": "HOOD",
+     "gap": -0.0133,
+     "how": "crypto trading revenue",
+     "beta": 0.94
+    },
+    {
+     "t": "RIOT",
+     "gap": -0.0407,
+     "how": "bitcoin miner",
+     "beta": 0.86
     }
    ]
   }
@@ -282,6 +327,7 @@
  "seen": [
   "AVGO",
   "DOCU",
+  "MSTR",
   "NVDA",
   "ORCL",
   "PATH",
