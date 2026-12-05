@@ -121,7 +121,6 @@ AEON,"AEON Biopharma, Inc.",XASE
 AEP,"American Electric Power Company, Inc.",XNAS
 AER,Aercap Holdings N.V.,XNYS
 AERT,"Aeries Technology, Inc. Class A Ordinary Share",XNAS
-AES,AES Corporation,XNYS
 AESI,Atlas Energy Solutions Inc.,XNYS
 AESP,Aeon Acquisition I Corp. Class A Ordinary Shares,XNAS
 AETR,Aetherion Technologies Inc. Common Shares,XNAS
@@ -157,6 +156,7 @@ AGPU,Axe Compute Inc. Common Stock,XNAS
 AGRO,ADECOAGRO S.A.,XNYS
 AGRZ,Agroz Inc. Class A Ordinary Shares,XNAS
 AGX,"Argan, Inc",XNYS
+AGXI,"Ace Green Holdings, Inc. Common Stock",XNAS
 AGYS,"Agilysys, Inc. Common Stock (DE)",XNAS
 AHCO,AdaptHealth Corp. Common Stock,XNAS
 AHMA,Ambitions Enterprise Management Co. L.L.C Class A Ordinary Shares,XNAS
@@ -436,7 +436,6 @@ ATGL,Alpha Technology Group Limited Class A Ordinary Shares,XNAS
 ATHR,"Aether Holdings, Inc. Common Stock",XNAS
 ATI,ATI Inc.,XNYS
 ATLC,Atlanticus Holdings Corporation,XNAS
-ATLCL,Atlanticus Holdings Corporation 6.125% Senior Notes due 2026,XNAS
 ATLCZ,Atlanticus Holdings Corporation 9.25% Senior Notes due 2029,XNAS
 ATLO,AMES National Corp,XNAS
 ATLQ,JAB Acquisition Corp I Class A Ordinary Shares,XNAS
@@ -711,7 +710,7 @@ BMRA,BIOMERICA INC,XNAS
 BMRC,Bank of Marin Bancorp,XNAS
 BMRN,BioMarin Pharmaceuticals Inc,XNAS
 BMY,Bristol-Myers Squibb Co.,XNYS
-BN,Brookfield Corporation,XNYS
+BN,Brookfield Corporation Ltd.,XNYS
 BNAI,Brand Engagement Network Inc. Common Stock,XNAS
 BNC,BNB Standard Corporation Common Stock,XNAS
 BNED,"Barnes & Noble Education, Inc",XNYS
@@ -719,7 +718,6 @@ BNGO,"Bionano Genomics, Inc. Common Stock",XNAS
 BNKK,"Bonk, Inc. Common Stock",XNAS
 BNL,"Broadstone Net Lease, Inc.",XNYS
 BNS,Bank of Nova Scotia,XNYS
-BNT,Brookfield Wealth Solutions Ltd.,XNYS
 BNTC,Benitec Biopharma Inc. Common Stock,XNAS
 BNY,Bank of New York Mellon Corporation,XNYS
 BOBS,"Bobs Discount Furniture, Inc.",XNYS
@@ -737,7 +735,6 @@ BORR,Borr Drilling Limited,XNYS
 BOSC,B.O.S. Better On-Line Solutions Ltd.,XNAS
 BOT,"RoboStrategy, Inc. Common Stock",XNAS
 BOTJ,"Bank of the James Financial Group, Inc",XNAS
-BOW,Bowhead Specialty Holdings Inc.,XNYS
 BOX,"BOX, INC.",XNYS
 BOXL,Boxlight Corporation Class A Common Stock,XNAS
 BPAC,Blueport Acquisition Ltd Class A Ordinary Shares,XNAS
@@ -1218,7 +1215,6 @@ CRM,"Salesforce, Inc.",XNYS
 CRMD,CorMedix Inc.,XNAS
 CRML,Critical Metals Corp. Ordinary Shares,XNAS
 CRMN,Skyline Builders Group Holding Limited Class A Ordinary Shares,XNAS
-CRMT,America's Car Mart Inc,XNAS
 CRNC,Cerence Inc. Common Stock,XNAS
 CRNT,Ceragon Networks Ltd,XNAS
 CRON,Cronos Group Inc. Common Share,XNAS
@@ -1318,7 +1314,7 @@ CWEN,"Clearway Energy, Inc. Class C Common Stock",XNYS
 CWH,"Camping World Holdings, Inc.",XNYS
 CWK,Cushman & Wakefield Ltd.,XNYS
 CWST,Casella Waste Systems Inc,XNAS
-CWT,California Water Service,XNYS
+CWT,Watermark Utilities,XNYS
 CXAI,CXApp Inc. Class A Common Stock,XNAS
 CXDO,CREXENDO INC,XNAS
 CXII,Churchill Capital Corp XII Class A Ordinary Shares,XNAS
@@ -1471,7 +1467,6 @@ DRUG,Bright Minds Biosciences Inc. Common Stock,XNAS
 DRVN,Driven Brands Holdings Inc. Common Stock,XNAS
 DSAC,Daedalus Special Acquisition Corp. Class A Ordinary Shares,XNAS
 DSGN,"Design Therapeutics, Inc. Common Stock",XNAS
-DSGR,"Distribution Solutions Group, Inc. Common Stock",XNAS
 DSGX,Descartes Systems Group Inc,XNAS
 DSP,Viant Technology Inc. Class A Common Stock,XNAS
 DSS,"DSS, Inc.",XASE
@@ -1492,7 +1487,6 @@ DUKR,DUKE Robotics Corp. Common Stock,XNAS
 DUO,Fangdd Network Group Ltd. Class A Ordinary Shares,XNAS
 DUOL,"Duolingo, Inc. Class A Common Stock",XNAS
 DUOT,"Duos Technologies Group, Inc. Common Stock",XNAS
-DV,"DoubleVerify Holdings, Inc.",XNYS
 DVA,DaVita Inc.,XNYS
 DVN,Devon Energy Corporation,XNYS
 DWSN,Dawson Geophysical Company New Common Stock,XNAS
@@ -1576,6 +1570,7 @@ ELMT,The Elmet Group Co. Common Stock,XNAS
 ELOG,Eastern International Ltd. Ordinary Shares,XNAS
 ELOX,"Eloxx Pharmaceuticals, Inc. Common Stock",XNAS
 ELPW,Elong Power Holding Limited Class A Ordinary Shares,XNAS
+ELRY,"Elroy Air, Inc. Common Stock",XNAS
 ELS,"Equity Lifestyle Properties, Inc.",XNYS
 ELTK,Eltek Ltd,XNAS
 ELTX,"Elicio Therapeutics, Inc. Common Stock",XNAS
@@ -1688,7 +1683,7 @@ EVMN,"Evommune, Inc.",XNYS
 EVOX,Evolution Global Acquisition Corp Class A Ordinary Shares,XNAS
 EVR,Evercore Inc.,XNYS
 EVRG,"Evergy, Inc.",XNAS
-EVRL,Everli Global Holdings Inc. Class A Ordinary Shares,XNAS
+EVRL,Everli Global Holdings Inc. Class A Common Stock,XNAS
 EVTC,"EVERTEC, INC.",XNYS
 EVTL,Vertical Aerospace Ltd.,XNYS
 EW,Edwards Lifesciences Corp,XNYS
@@ -2113,7 +2108,7 @@ GRBK,"Green Brick Partners, Inc",XNYS
 GRC,The Gorman-Rupp Company Common Shares,XNYS
 GRCE,"Grace Therapeutics, Inc. Common Stock",XNAS
 GRDN,"Guardian Pharmacy Services, Inc.",XNYS
-GRDX,GridAI Technologies Corp. Common Stock,XNAS
+GRDX,GridAI Power Corp. Common Stock,XNAS
 GRI,"GRI Bio, Inc. Common Stock",XNAS
 GRML,Greenland Mines Ltd. Common Stock,XNAS
 GRMN,Garmin Ltd,XNYS
@@ -2207,7 +2202,6 @@ HCIC,Hennessy Capital Investment Corp. VIII Class A Ordinary Shares,XNAS
 HCKT,Hackett Group Inc (The).,XNAS
 HCMA,HCM III Acquisition Corp. Class A Ordinary Share,XNAS
 HCSG,Healthcare Services Group,XNAS
-HCTI,"Healthcare Triangle, Inc. Common Stock",XNAS
 HCWB,HCW Biologics Inc. Common Stock,XNAS
 HD,"Home Depot, Inc.",XNYS
 HDRN,"Hadron Energy, Inc. Common Stock",XNAS
@@ -2345,7 +2339,6 @@ HYNE,"Hoyne Bancorp, Inc. Common Stock",XNAS
 HYPD,"Hyperion DeFi, Inc. Common Stock",XNAS
 HYPR,"Hyperfine, Inc. Class A Common Stock",XNAS
 HZN,Bright Horizon Energy Corporation,XNYS
-HZO,"MarineMax, Inc.",XNYS
 IA,Innovative Solutions & Support,XNAS
 IACO,Idea Acquisition Corp. Class A Ordinary Shares,XNAS
 IACQ,Irenic Acquisition Corp. Class A Ordinary Shares,XNAS
@@ -2498,7 +2491,6 @@ IPST,"IP Strategy Holdings, Inc. Common Stock",XNAS
 IPVV,"InterPrivate Investment Partners V, Inc. Class A Ordinary Shares",XNAS
 IPW,"iPower, Inc. Common Stock",XNAS
 IPWR,Ideal Power Inc.,XNAS
-IPXG,Inflection Point Acquisition Corp. VII Class A Ordinary Shares,XNAS
 IQST,IQSTEL INC. Common Stock,XNAS
 IQV,IQVIA Holdings Inc.,XNYS
 IR,Ingersoll Rand Inc. Common Stock,XNYS
@@ -3278,7 +3270,7 @@ NFE,New Fortress Energy Inc. Class A Common Stock,XNAS
 NFG,National Fuel Gas Co.,XNYS
 NFGC,New Found Gold Corp,XASE
 NFLX,NetFlix Inc,XNAS
-NG,NovaGold Resources Inc.,XASE
+NG,NovaGold Corporation,XNYS
 NGEN,NervGen Pharma Corp. Common stock,XNAS
 NGL,NGL ENERGY PARTNERS LP,XNYS
 NGNE,"Neurogene, Inc. Common Stock",XNAS
@@ -3305,6 +3297,7 @@ NKTR,Nektar Therapeutics,XNAS
 NKTX,"Nkarta, Inc. Common Stock",XNAS
 NL,"NLI Holdings, Inc.",XNYS
 NLOP,Net Lease Office Properties,XNYS
+NLST,"Netlist, Inc. Common Stock",XNAS
 NLY,Annaly Capital Management. Inc.,XNYS
 NMAD,"Nomad Power Solutions, Inc. Common Stock",XNAS
 NMAX,"Newsmax, Inc.",XNYS
@@ -3403,7 +3396,7 @@ NVCR,NovoCure Limited Ordinary Shares,XNAS
 NVCT,"Nuvectis Pharma, Inc. Common Stock",XNAS
 NVDA,Nvidia Corp,XNAS
 NVEC,NVE Corp,XNAS
-NVGS,NAVIGATOR HOLDINGS LTD.,XNYS
+NVGS,Navigator Gas plc,XNYS
 NVMI,Nova Ltd. Ordinary Shares,XNAS
 NVNO,enVVeno Medical Corporation Common Stock,XNAS
 NVR,"NVR, Inc.",XNYS
@@ -3544,7 +3537,7 @@ OPCH,"Option Care Health, Inc. Common Stock",XNAS
 OPEN,Opendoor Technologies Inc Common Stock,XNAS
 OPFI,OppFi Inc.,XNYS
 OPHC,"OptimumBank Holdings, Inc.",XASE
-OPHI,CollPlant Biotechnologies Ltd Ordinary Shares,XNAS
+OPHI,OptiPhi Computing Ltd. Ordinary Shares,XNAS
 OPI,Office Properties Income Trust Common shares of beneficial interest,XNAS
 OPK,Opko Health Inc.,XNAS
 OPLN,"OPENLANE, Inc",XNYS
@@ -3659,10 +3652,9 @@ PBFS,"Pioneer Bancorp, Inc. Common Stock",XNAS
 PBH,Prestige Consumer Healthcare Inc.,XNYS
 PBHC,Pathfinder Bancorp Inc,XNAS
 PBI,Pitney Bowes Inc.,XNYS
-PBK,PowerBank Corporation Common Stock,XNAS
 PBLS,"Parabilis Medicines, Inc. Common Stock",XNAS
 PBM,Psyence Biomedical Ltd. Common Shares,XNAS
-PBT,Permian Basin Royalty Trust,XNYS
+PBT,"PBT Land and Minerals, Inc.",XNYS
 PBYI,PUMA BIOTECHNOLOGY INC,XNAS
 PC,Premium Catering (Holdings) Limited Ordinary Shares,XNAS
 PCAP,ProCap Acquisition Corp Class A Ordinary Shares,XNAS
@@ -3808,6 +3800,7 @@ POOL,Pool Corporation,XNAS
 POR,Portland General Electric Company,XNYS
 PORT,Southport Acquisition Corp. II,XNYS
 POST,"POST HOLDINGS, INC.",XNYS
+POWB,PowerBank Corporation Common Stock,XNAS
 POWI,Power Integrations Inc,XNAS
 POWL,Powell Industries Inc,XNAS
 POWW,Outdoor Holding Company Common Stock,XNAS
@@ -3867,7 +3860,6 @@ PSIG,PS International Group Ltd. Ordinary Shares,XNAS
 PSIX,"Power Solutions International, Inc. Common Stock",XNAS
 PSMT,Pricesmart Inc,XNAS
 PSN,Parsons Corporation,XNYS
-PSNL,"Personalis, Inc. Common Stock",XNAS
 PSQL,Pasqal Holding SA Ordinary Share,XNAS
 PSTL,"Postal Realty Trust, Inc",XNYS
 PSX,PHILLIPS 66,XNYS
@@ -3950,6 +3942,7 @@ RAC,Rithm Acquisition Corp.,XNYS
 RACC,Research Alliance Corporation III Class A Ordinary Shares,XNAS
 RACD,Research Alliance Corporation IV Class A Ordinary Shares,XNAS
 RACE,Ferrari N.V.,XNYS
+RACV,Research Alliance Corporation V Ordinary Shares,XNAS
 RAIL,"FreightCar America, Inc.",XNAS
 RAIN,"Rain Enhancement Technologies Holdco, Inc. Class A Common Stock",XNAS
 RAL,Ralliant Corporation,XNYS
@@ -4270,7 +4263,7 @@ SGC,"Superior Group of Companies, Inc. Common Stock",XNAS
 SGHC,Super Group (SGHC) Limited,XNYS
 SGHT,"Sight Sciences, Inc. Common Stock",XNAS
 SGI,Somnigroup International Inc.,XNYS
-SGLY,Singularity Future Technology Ltd. Common Stock,XNAS
+SGLY,Compower Ltd. Common Stock,XNAS
 SGML,Sigma Lithium Corporation Common Shares,XNAS
 SGMT,Sagimet Biosciences Inc. Series A Common Stock,XNAS
 SGP,"SpyGlass Pharma, Inc. Common Stock",XNAS
@@ -4334,7 +4327,6 @@ SLBT,SL Science Holding Limited Ordinary Shares,XNAS
 SLDB,Solid Biosciences Inc. Common Stock,XNAS
 SLDE,"Slide Insurance Holdings, Inc. Common Stock",XNAS
 SLDP,"Solid Power, Inc. Class A Common Stock",XNAS
-SLE,"Super League Enterprise, Inc. Common Stock",XNAS
 SLF,Sun Life Financial Inc.,XNYS
 SLG,SL Green Realty Corp.,XNYS
 SLGB,Smart Logistics Global Limited Class A Ordinary Shares,XNAS
@@ -4474,7 +4466,6 @@ SSMR,Sunshine Silver Mining & Refining Company,XNYS
 SSNC,SS&C Technologies Inc,XNAS
 SSP,The E.W. Scripps Company,XNAS
 SSRM,SSR Mining Inc.,XNAS
-SST,"System1, Inc.",XNYS
 SSTK,"SHUTTERSTOCK, INC.",XNYS
 SSYS,Stratasys Inc (ISRAEL),XNAS
 ST,Sensata Technologies Holding plc,XNYS
@@ -4529,6 +4520,7 @@ SUNB,"Sunbelt Rentals Holdings, Inc.",XNYS
 SUNC,SunocoCorp LLC Common Units,
 SUNE,"SUNation Energy, Inc. Common Stock",XNAS
 SUNS,"Sunrise Realty Trust, Inc. Common Stock",XNAS
+SUPA,"Superplanet, Inc. Common Stock",XNAS
 SUPN,"Supernus, Inc. Common Stock",XNAS
 SUPX,SuperX AI Technology Limited Ordinary Shares,XNAS
 SURG,"SurgePays, Inc. Common Stock",XNAS
@@ -4620,7 +4612,6 @@ TDY,Teledyne Technologies Incorporated,XNYS
 TE,T1 Energy Inc.,XNYS
 TEAD,Teads Holding Co. Common Stock,XNAS
 TEAM,Atlassian Corporation Class A Common Stock,XNAS
-TECH,Bio-Techne Corp.,XNAS
 TECK,Teck Resources Limited,XNYS
 TECX,"Tectonic Therapeutic, Inc. Common Stock",XNAS
 TEL,TE Connectivity plc,XNYS
@@ -4925,7 +4916,6 @@ V,VISA Inc.,XNYS
 VABK,Virginia National Bankshares Corporation Common Stock,XNAS
 VAC,MARRIOTT VACATIONS WORLDWIDE CORPORATION,XNYS
 VAI,Valor Energy Incorporated Common Stock,XNAS
-VAL,Valaris Limited,XNYS
 VALU,Value Line Inc,XNAS
 VANI,"Vivani Medical, Inc. Common Stock (DE)",XNAS
 VATE,INNOVATE Corp.,XNYS
@@ -5041,7 +5031,6 @@ VTS,"Vitesse Energy, Inc..",XNYS
 VTSI,"VirTra, Inc. Common Stock",XNAS
 VTVT,vTv Therapeutics Inc. Class A Common Stock,XNAS
 VUZI,Vuzix Corporation,XNAS
-VVOS,"Vivos Therapeutics, Inc. Common Stock",XNAS
 VVV,Valvoline Inc.,XNYS
 VVVV,vVARDIS Holding AG,XNYS
 VVX,"V2X, Inc.",XNYS
