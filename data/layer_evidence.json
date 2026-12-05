@@ -1,75 +1,75 @@
 {
  "macro_fit": {
-  "asof": "2026-11-28",
-  "signals": 6821,
-  "from": "2025-05-12",
-  "to": "2026-11-18",
+  "asof": "2026-12-05",
+  "signals": 6838,
+  "from": "2025-05-19",
+  "to": "2026-11-25",
   "rule": "tailwind = macro moves of the last 5 sessions imply > +0.25% for the stock (real sensitivities only); headwind < -0.25%; result = actionable 5-session return of each Trade Setups signal",
   "tail5": {
-   "n_good": 1003,
-   "n_bad": 848,
-   "avg_good": 0.00569,
-   "avg_bad": 0.00885,
-   "dates": 228,
-   "diff": -0.00316,
-   "t": 0.47,
+   "n_good": 1047,
+   "n_bad": 840,
+   "avg_good": 0.0068,
+   "avg_bad": 0.00863,
+   "dates": 230,
+   "diff": -0.00183,
+   "t": 0.25,
    "halves": [
-    -0.00014,
-    0.00655
+    -0.00425,
+    0.0076
    ],
    "passed": false
   },
   "tail20": {
-   "n_good": 1044,
-   "n_bad": 904,
-   "avg_good": 0.00884,
-   "avg_bad": 0.00815,
-   "dates": 226,
-   "diff": 0.00069,
-   "t": -0.46,
+   "n_good": 1075,
+   "n_bad": 903,
+   "avg_good": 0.00952,
+   "avg_bad": 0.0086,
+   "dates": 227,
+   "diff": 0.00092,
+   "t": -0.31,
    "halves": [
-    -0.00098,
-    -0.0049
+    -0.00065,
+    -0.00342
    ],
    "passed": false
   },
   "passed": false,
   "by_setup": {
    "ath": {
-    "n_good": 226,
-    "n_bad": 147,
-    "diff": 0.00197,
-    "t": 0.32
+    "n_good": 236,
+    "n_bad": 146,
+    "diff": 0.00297,
+    "t": 0.04
    },
    "kq": {
     "n_good": 12,
     "n_bad": 10,
-    "diff": 0.00392,
+    "diff": -0.0174,
     "t": null
    },
    "pullback": {
-    "n_good": 145,
-    "n_bad": 239,
-    "diff": 0.0084,
-    "t": 0.4
+    "n_good": 148,
+    "n_bad": 236,
+    "diff": 0.00948,
+    "t": 0.56
    },
    "rotation": {
-    "n_good": 231,
-    "n_bad": 201,
-    "diff": -0.01812,
-    "t": -0.91
+    "n_good": 257,
+    "n_bad": 199,
+    "diff": -0.01631,
+    "t": -0.62
    },
    "round": {
-    "n_good": 312,
-    "n_bad": 210,
-    "diff": -0.00358,
-    "t": 0.32
+    "n_good": 315,
+    "n_bad": 208,
+    "diff": -0.00154,
+    "t": 0.39
    },
    "vcp": {
-    "n_good": 77,
+    "n_good": 79,
     "n_bad": 41,
-    "diff": -0.00233,
-    "t": -1.18
+    "diff": -0.00107,
+    "t": -1.29
    }
   }
  },
