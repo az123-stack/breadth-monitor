@@ -979,3 +979,9 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   (≥ 1.5x) for tied names; a firing driver's ≥ 1.3x-beta name that has priced < half its expected move (beta × driver gap, ≥ 2%) is
   listed as a catch-down short / catch-up long ("lagging the ... move"). Replays: MSTR #1 short Dec 3; #4 Dec 4 as a laggard (-0.5% vs
   ~-2.3% expected; closed -9%).
+  Dec 5 restructure (Adam: "# of catalysts ... then details like MSTR: bitcoin, 1.7x tied, and how that ranks against other tickers tied
+  to it ... collapsible ... top ties surfaced at the top"): each board row has `cats` (earnings · driver {tie critical/major/partial from
+  data/exposure.json, beta, rank of N most dependent, peers} · group = sector move measured WITHOUT names that share the driver, so one
+  story isn't counted twice · news) and `ncat`; tie strength scores critical +3 / major +2 / partial +1; rows sort by score then ncat;
+  `top` = best 5 across longs and shorts. Page: `epParts` renders each name as a collapsible row (catalyst count in the summary; details
+  list each catalyst with its peer table); Trade now opens on "Top EP trades".

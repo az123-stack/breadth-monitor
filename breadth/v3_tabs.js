@@ -254,6 +254,8 @@ function renderTradeNow(app) {
   const secs = [];
   if (B) {
     const X = epParts(B), nl = (B.longs || []).filter(r => r.score >= 5).length, ns = (B.shorts || []).filter(r => r.score >= 5).length;
+    const tops = (B.top || []).map(t => [...(B.longs || []), ...(B.shorts || [])].find(r => r.t === t)).filter(Boolean);
+    secs.push(["ep-top", "Top EP trades · longs and shorts ranked together", `${tops.map(r => `${r.t} ${r.side === "long" ? "▲" : "▼"} ${r.ncat} cat`).join(" · ") || "none score 5+"} · ${when}`, $(`<div>${X.drivers}${X.top}${X.note}</div>`)]);
     secs.push(["ep-long", "EP longs · gap-ups on a catalyst", `${(B.longs || []).length} names · ${nl} score 5+ · ${when}`, $(`<div>${X.longs}${X.note}</div>`)]);
     secs.push(["ep-short", "EP shorts · gap-downs on bad news or a driver", `${(B.shorts || []).length} names · ${ns} score 5+${(B.drivers || []).length ? " · driver: " + B.drivers.map(d => d.name).join(", ") : ""} · ${when}`,
       $(`<div>${X.drivers}${X.shorts}${X.note}</div>`)]);
@@ -274,7 +276,7 @@ function renderTradeNow(app) {
     }</tbody></table></div><p class="meta" style="margin:6px 0 0">Alerts reach your phone (⭐) when one dips into its 9/21 EMAs, clears yesterday's high, or breaks out of a tight flag. Edit the list in data/watchlist.json.</p>`)]);
   }
   renderBaseWatch(app, secs);
-  const KEY = "v3-tradenow-open", openKey = lsGet(KEY, "ep-long");
+  const KEY = "v3-tradenow-open", openKey = lsGet(KEY, "ep-top");
   const wrap = $(`<div class="tradenow"></div>`);
   secs.forEach(([k, title, sub, el]) => {
     const d = $(`<details class="card tnsec" name="tradenow" data-k="${k}" style="margin-top:10px;padding:0"><summary style="cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline">

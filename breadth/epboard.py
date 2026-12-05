@@ -28,7 +28,7 @@ from . import config
 OUT = config.DOCS_DIR / "epboard.json"
 CFG = dict(min_px=5.0, bars=6, long_gap=0.04, long_adr=1.5, long_dv=20e6, short_gap=0.03, short_adr=1.0, basket_adr=0.75,
            short_dv=50e6, ep_gap=0.08, big_adr=3.0, grp_gap=0.01, basket_gap=0.02, basket_same=0.7, n=8,
-           proxy_gap=0.02, hi_beta=1.5, lag_beta=1.3, lag_exp=0.02, lag_frac=0.5)
+           proxy_gap=0.02, tie_pts={"critical": 3, "major": 2, "partial": 1}, hi_beta=1.5, lag_beta=1.3, lag_exp=0.02, lag_frac=0.5)
 
 
 def _load(path, default=None):
@@ -71,7 +71,7 @@ def baskets(R, exposure, beta=None):
     """Driver baskets from data/exposure.json, with today's average gap. Returns [{name, gap, same, n, fires, dir, names}]."""
     out = []
     for b in (exposure or {}).get("baskets", []):
-        names = b.get("names") or {}
+        names = {t: (v if isinstance(v, dict) else {"how": v, "tie": "major"}) for t, v in (b.get("names") or {}).items()}
         g = {t: R[t][0] / R[t][1] - 1 for t in names if t in R and R[t][0] and R[t][1]}
         if len(g) < 3:
             continue
@@ -85,8 +85,8 @@ def baskets(R, exposure, beta=None):
         out.append({"name": b["name"], "why": b.get("why", ""), "gap": round(avg, 4), "same": round(same, 2), "n": len(g),
                     "fires": fires, "dir": "up" if (pg if pg is not None and abs(pg) >= CFG["proxy_gap"] else avg) > 0 else "down",
                     "proxy": px, "proxy_gap": round(pg, 4) if pg is not None else None, "drive": round(drive, 4),
-                    "names": sorted(({"t": t, "gap": round(v, 4), "how": names[t], "beta": bt.get(t)} for t, v in g.items()),
-                                    key=lambda r: -(r["beta"] or 0))})
+                    "names": sorted(({"t": t, "gap": round(v, 4), "how": names[t]["how"], "tie": names[t].get("tie", "major"), "beta": bt.get(t)}
+                                     for t, v in g.items()), key=lambda r: (-CFG["tie_pts"].get(r["tie"], 2), -(r["beta"] or 0)))})
     out.sort(key=lambda r: (not r["fires"], -abs(r["gap"])))
     return out
 
@@ -137,7 +137,7 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
     for b in B:
         if b["fires"]:
             for r in b["names"]:
-                in_basket.setdefault(r["t"], []).append((b, r["how"]))
+                in_basket.setdefault(r["t"], []).append((b, f"{r['tie']} tie: {r['how']}"))
                 if r.get("beta") is not None:
                     beta_of[(b["name"], r["t"])] = r["beta"]
     def lag(t, g, direction):
@@ -150,6 +150,41 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
             if abs(exp) >= CFG["lag_exp"] and (g * exp <= 0 or abs(g) < CFG["lag_frac"] * abs(exp)):
                 return b, bt, exp
         return None
+
+    def grp_ex(sub, t):
+        """The sub-theme's average gap without the names that share a firing driver with `t` (so a bitcoin day isn't counted twice
+        for a bitcoin stock: once as the driver and again as 'its group is moving'). None with fewer than 3 names left."""
+        row = subs.get(sub) or {}
+        drop = {r["t"] for b, _ in in_basket.get(t, []) for r in b["names"]}
+        cs = [gap(x) for x in row.get("members", []) if x in stocks and gap(x) is not None and x not in drop]
+        return sum(cs) / len(cs) if len(cs) >= 3 else None
+
+    def catalysts(t, g, sub, earn, ed, c):
+        """The independent reasons this stock is moving, each with its details (Adam, Dec 5: "# of catalysts ... then the details,
+        like MSTR: bitcoin, 1.7x tied, and how that ranks against the other tickers tied to it")."""
+        out = []
+        if earn:
+            out.append({"kind": "earnings", "label": "Earnings", "detail": f"reported {ed}" if ed and ed != "since the last close" else "reported since the last close"})
+        for b, how in in_basket.get(t, []):
+            if (b["dir"] == "up") != (g > 0) and not lag(t, g, b["dir"]):
+                continue
+            ranked = b["names"]                       # most dependent first: tie strength, then beta
+            me = next((r for r in ranked if r["t"] == t), None)
+            rk = ranked.index(me) + 1 if me else None
+            out.append({"kind": "driver", "label": b["name"], "detail": me["how"] if me else how, "tie": me["tie"] if me else None,
+                        "beta": me.get("beta") if me else None, "rank": rk, "of": len(ranked), "driver_gap": b["gap"],
+                        "proxy": b.get("proxy"), "proxy_gap": b.get("proxy_gap"),
+                        "peers": [{"t": r["t"], "tie": r["tie"], "beta": r["beta"], "gap": r["gap"]} for r in ranked[:8]]})
+        gs = grp_ex(sub, t)
+        if gs is not None and abs(gs) >= CFG["grp_gap"] and gs * g > 0:
+            row = subs.get(sub) or {}
+            mem = [(x, gap(x)) for x in row.get("members", []) if x in stocks and gap(x) is not None]
+            mem.sort(key=lambda z: -z[1] if g > 0 else z[1])
+            out.append({"kind": "group", "label": f"{sub} moving together", "detail": f"group gapping {gs:+.1%}" + (f", #{row.get('s_rank')} on Strength" if row.get("s_rank") else ""),
+                        "peers": [{"t": x, "gap": round(v, 4)} for x, v in mem[:8]]})
+        if not earn and c.get("quality") in ("strong", "real") and c.get("direction") == ("positive" if g > 0 else "negative"):
+            out.append({"kind": "news", "label": "News", "detail": (c.get("why") or "")[:200]})
+        return out
     longs, shorts = [], []
     for t, s in stocks.items():
         g = gap(t)
@@ -194,15 +229,16 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
             hb = [b["name"] for b, _ in in_basket.get(t, []) if b["dir"] == "up" and (beta_of.get((b["name"], t)) or 0) >= CFG["hi_beta"]]
             if hb:
                 sc += 1; why.append(f"high-beta {', '.join(hb)} name ({max(beta_of[(n_, t)] for n_ in hb):.1f}x)")
-            if (sub in grp and grp[sub] >= CFG["grp_gap"]) or same:
-                sc += 1; why.append("second catalyst: " + (f"{', '.join(same)} basket gapping up" if same else f"{sub} gapping {grp[sub]:+.1%}"))
+            ge = grp_ex(sub, t)
+            if (ge is not None and ge >= CFG["grp_gap"]) or same:
+                sc += 1; why.append("second catalyst: " + (f"{', '.join(same)} basket gapping up" if same else f"{sub} gapping {ge:+.1%}"))
             if adr > 0.10:
                 sc -= 2; warn.append(f"ADR {adr:.0%}: spiky")
             if off is not None and off <= -0.30:
                 sc -= 1; warn.append(f"{off:.0%} off its high")
             if flags:
                 sc -= 2; warn.append("; ".join(flags)[:120])
-            longs.append(_row(t, s, g, ga, dv, sc, why, warn, c, ed if earn else None))
+            longs.append(_row(t, s, g, ga, dv, sc, why, warn, c, ed if earn else None, catalysts(t, g, sub, earn, ed, c)))
             continue
         tied = in_basket.get(t, [])
         tied_dn = [(b, how) for b, how in tied if b["dir"] == "down"]
@@ -218,7 +254,8 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
             else:
                 why.append(f"gap {g:+.1%}")
             if tied_dn:
-                sc += 2; why.append("tied to " + "; ".join(f"{b['name']} ({how})" for b, how in tied_dn)[:160])
+                tp = max(CFG["tie_pts"].get(next((r["tie"] for r in b["names"] if r["t"] == t), "major"), 2) for b, _ in tied_dn)
+                sc += tp; why.append("tied to " + "; ".join(f"{b['name']} ({how})" for b, how in tied_dn)[:160])
                 bmax = max((beta_of.get((b["name"], t)) or 0) for b, _ in tied_dn)
                 if bmax >= CFG["hi_beta"]:
                     sc += 1; why.append(f"high beta: moves {bmax:.1f}x the driver")
@@ -230,24 +267,26 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
                 sc += 1; why.append(f"RS {rs:.0f}")
             if (s.get("e50") or 0) < 0 or (off is not None and off <= -0.25):
                 sc += 1; why.append("downtrend" + (f", {off:.0%} off high" if off is not None and off <= -0.25 else ", under the 50 EMA"))
-            if (sub in grp and grp[sub] <= -CFG["grp_gap"]) or (rk and rk > nsub - 20):
-                sc += 1; why.append(f"{sub} " + (f"gapping {grp[sub]:+.1%}" if sub in grp and grp[sub] <= -CFG["grp_gap"] else f"weak (#{rk})"))
+            ge = grp_ex(sub, t)
+            if (ge is not None and ge <= -CFG["grp_gap"]) or (rk and rk > nsub - 20):
+                sc += 1; why.append(f"{sub} " + (f"gapping {ge:+.1%}" if ge is not None and ge <= -CFG["grp_gap"] else f"weak (#{rk})"))
             if dv >= 500e6:
                 sc += 1; why.append(f"${dv / 1e9:.1f}B/day")
-            shorts.append(_row(t, s, g, ga, dv, sc, why, warn, c, ed if earn else None))
-    longs.sort(key=lambda r: (-r["score"], -r["gap"]))
-    shorts.sort(key=lambda r: (-r["score"], r["gap"]))
+            shorts.append(_row(t, s, g, ga, dv, sc, why, warn, c, ed if earn else None, catalysts(t, g, sub, earn, ed, c)))
+    longs.sort(key=lambda r: (-r["score"], -r["ncat"], -r["gap"]))      # score (catalysts weigh in it), then # of catalysts
+    shorts.sort(key=lambda r: (-r["score"], -r["ncat"], r["gap"]))
     longs, shorts = longs[:CFG["n"]], shorts[:CFG["n"]]
     seen = sorted(set((prev or {}).get("seen", []) if (prev or {}).get("date") == date else []) | {r["t"] for r in longs + shorts})
-    return {"date": date, "asof": (PM or {}).get("asof"), "data_date": last, "longs": longs, "shorts": shorts,
+    top = sorted([r for r in longs + shorts if r["ncat"] >= 1 and r["score"] >= 5], key=lambda r: (-r["score"], -r["ncat"], -abs(r["gap"])))[:5]
+    return {"date": date, "asof": (PM or {}).get("asof"), "data_date": last, "longs": longs, "shorts": shorts, "top": [r["t"] for r in top],
             "drivers": [b for b in B if b["fires"]][:6], "seen": seen, "reported": sorted(reported) if reported is not None else None,
             "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the "
                     "day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the "
                     "day's high. Always check the news first."}
 
 
-def _row(t, s, g, ga, dv, sc, why, warn, c, earn):
-    return {"t": t, "name": s.get("name"), "sub": s.get("sub"), "gap": round(g, 4), "gap_adr": round(ga, 2) if ga is not None else None,
+def _row(t, s, g, ga, dv, sc, why, warn, c, earn, cats=None):
+    return {"t": t, "side": "long" if g > 0 else "short", "cats": cats or [], "ncat": len(cats or []), "name": s.get("name"), "sub": s.get("sub"), "gap": round(g, 4), "gap_adr": round(ga, 2) if ga is not None else None,
             "rs": s.get("rsr"), "off_hi": s.get("off_hi"), "adr": s.get("adr"), "dv": round(dv / 1e6), "score": sc, "why": why,
             "warn": warn, "earn": earn, "news": (c.get("why") or "")[:200] or None}
 
@@ -279,7 +318,8 @@ def lines(board, today):
                  + ", ".join(f"{r['t']} {r['gap']:+.1%}" + (f" ({r['beta']:.1f}x)" if r.get("beta") else "") for r in b["names"][:6]))
     for side, rows in (("LONG", board.get("longs") or []), ("SHORT", board.get("shorts") or [])):
         for r in rows[:6]:
-            L.append(f"- {side} {r['t']} {r['gap']:+.1%} · score {r['score']} · " + "; ".join(r["why"])
+            cat_txt = "; ".join(c["label"] + (f" ({c['tie']} tie, #{c['rank']} of {c['of']} most dependent" + (f", {c['beta']:.1f}x beta" if c.get("beta") else "") + ")" if c.get("rank") else "") for c in r.get("cats") or [])
+            L.append(f"- {side} {r['t']} {r['gap']:+.1%} · {r.get('ncat', 0)} catalyst(s){': ' + cat_txt if cat_txt else ''} · score {r['score']} · " + "; ".join(r["why"])
                      + (f" · WARN {'; '.join(r['warn'])}" if r["warn"] else "") + (f" · agent: {r['news']}" if r.get("news") else ""))
         if not rows:
             L.append(f"- {side}: none qualify")

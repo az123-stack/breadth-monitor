@@ -2502,6 +2502,10 @@ def test_ep_board():
     assert B["shorts"][0]["t"] == "ORX", B["shorts"]
     assert any("tied to LabCo" in w for w in B["shorts"][0]["why"])
     assert [d["name"] for d in B["drivers"]] == ["LabCo"]
+    L0 = B["longs"][0]
+    assert L0["ncat"] == 2 and [c["kind"] for c in L0["cats"]] == ["earnings", "group"], L0["cats"]   # earnings + its sector moving
+    dc = [c for c in B["shorts"][0]["cats"] if c["kind"] == "driver"][0]
+    assert dc["label"] == "LabCo" and dc["rank"] and dc["of"] == 3 and B["top"][0] in ("EPX", "ORX")
     txt = "\n".join(E.lines(B, "2026-12-03"))
     assert "EP BOARD" in txt and "DRIVER LabCo" in txt and "LONG EPX" in txt and "SHORT ORX" in txt
     assert E.lines(B, "2026-12-04") == []

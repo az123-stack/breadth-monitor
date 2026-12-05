@@ -1,41 +1,98 @@
 {
- "about": "Driver baskets for the EP board (breadth/epboard.py; Dec 5 2026, Adam: \"knowing ORCL was heavily tied to [OpenAI], it should have been identified as a top short\"). Each basket = public stocks whose fortunes are tied to one private company or theme, with how. A basket 'fires' when its members gap 2%+ together (70%+ the same way). Ties as publicly reported through 2025-26; add or remove names as deals change. Optional \"proxy\": an ETF that tracks the driver itself (IBIT for bitcoin); betas to it rank how sensitive each name is.",
+ "about": "Driver baskets for the EP board (breadth/epboard.py; Dec 5 2026, Adam: \"knowing ORCL was heavily tied to [OpenAI], it should have been identified as a top short\"). Each basket = public stocks whose fortunes are tied to one private company or theme, with how. A basket 'fires' when its members gap 2%+ together (70%+ the same way). Ties as publicly reported through 2025-26; add or remove names as deals change. Each name: how it is tied and how much (\"tie\": critical = the driver is most of its business or backlog, major = a large customer/partner, partial = one of many). Optional \"proxy\": an ETF that tracks the driver itself (IBIT for bitcoin); betas to it rank how sensitive each name is.",
  "baskets": [
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
    "names": {
-    "ORCL": "multi-year ~$300B cloud compute contract",
-    "CRWV": "multibillion-dollar compute contracts",
-    "AMD": "multi-year GPU supply deal with share warrants",
-    "NVDA": "supply and investment partnership",
-    "AVGO": "custom AI chip partnership",
-    "MSFT": "largest outside shareholder, Azure partner",
-    "ARM": "SoftBank-linked; Stargate partner ecosystem",
-    "NBIS": "AI cloud capacity tied to frontier-lab demand"
+    "ORCL": {
+     "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
+     "tie": "critical"
+    },
+    "CRWV": {
+     "how": "multibillion-dollar compute contracts, a top customer",
+     "tie": "critical"
+    },
+    "AMD": {
+     "how": "multi-year GPU supply deal with share warrants",
+     "tie": "major"
+    },
+    "NVDA": {
+     "how": "supply and investment partnership; many other buyers",
+     "tie": "partial"
+    },
+    "AVGO": {
+     "how": "custom AI chip partnership",
+     "tie": "major"
+    },
+    "MSFT": {
+     "how": "largest outside shareholder, Azure partner; diversified",
+     "tie": "partial"
+    },
+    "ARM": {
+     "how": "SoftBank-linked; Stargate partner ecosystem",
+     "tie": "partial"
+    },
+    "NBIS": {
+     "how": "AI cloud capacity tied to frontier-lab demand",
+     "tie": "partial"
+    }
    }
   },
   {
    "name": "Anthropic",
    "why": "Anthropic's growth drives cloud and chip demand at its investors",
    "names": {
-    "AMZN": "major investor, primary cloud and Trainium partner",
-    "GOOGL": "investor, TPU and cloud partner",
-    "ANT": "the company itself (listed Nov 2026)"
+    "AMZN": {
+     "how": "major investor, primary cloud and Trainium partner",
+     "tie": "partial"
+    },
+    "GOOGL": {
+     "how": "investor, TPU and cloud partner",
+     "tie": "partial"
+    },
+    "ANT": {
+     "how": "the company itself (listed Nov 2026)",
+     "tie": "critical"
+    }
    }
   },
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
    "names": {
-    "MSTR": "bitcoin treasury company",
-    "COIN": "crypto exchange",
-    "MARA": "bitcoin miner",
-    "RIOT": "bitcoin miner",
-    "CLSK": "bitcoin miner",
-    "HUT": "bitcoin miner",
-    "HOOD": "crypto trading revenue",
-    "GLXY": "crypto financial services"
+    "MSTR": {
+     "how": "bitcoin treasury company: its value is mostly bitcoin",
+     "tie": "critical"
+    },
+    "COIN": {
+     "how": "crypto exchange",
+     "tie": "major"
+    },
+    "MARA": {
+     "how": "bitcoin miner",
+     "tie": "critical"
+    },
+    "RIOT": {
+     "how": "bitcoin miner",
+     "tie": "critical"
+    },
+    "CLSK": {
+     "how": "bitcoin miner",
+     "tie": "critical"
+    },
+    "HUT": {
+     "how": "bitcoin miner",
+     "tie": "critical"
+    },
+    "HOOD": {
+     "how": "crypto trading revenue; also stocks and options",
+     "tie": "partial"
+    },
+    "GLXY": {
+     "how": "crypto financial services",
+     "tie": "major"
+    }
    },
    "proxy": "IBIT"
   }

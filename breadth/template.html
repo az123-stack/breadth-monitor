@@ -4572,23 +4572,40 @@ function renderPremarket(app) {
   const R = pmRows(); ROWS_OVERRIDE = R;
   try { renderPremarketCards(app, I, T, R); } finally { ROWS_OVERRIDE = null; }
 }
-function epParts(B) {   // pieces of the EP board, shared by the Pre-market card and Brief → Trade now
+function epParts(B) {   // pieces of the EP board, shared by the Pre-market card and Brief → Trade now (Dec 5: catalysts count + collapsible details)
   const pc = pcI, cls = clsI;
-  const row = (r) => `<tr><td><b>${esc(r.t)}</b><br><small class="meta">${esc(r.sub || "")}</small></td><td class="${cls(r.gap)}" style="font-weight:600">${pc(r.gap, 1)}${r.gap_adr != null ? `<br><small class="meta">${r.gap_adr > 0 ? "+" : ""}${r.gap_adr.toFixed(1)} ADR</small>` : ""}</td>
-    <td style="text-align:center"><b>${r.score}</b></td><td>${r.rs != null ? Math.round(r.rs) : "–"}</td>
-    <td style="font-size:12px;line-height:1.4;white-space:normal;text-align:left;min-width:260px">${r.why.map(esc).join(" · ")}${r.warn && r.warn.length ? `<br><span class="dn">⚠ ${r.warn.map(esc).join(" · ")}</span>` : ""}${r.news ? `<br><small class="meta">${esc(r.news)}</small>` : ""}</td></tr>`;
-  const tbl = (rows, label) => rows.length ? `<div class="scroll"><table class="grid" style="width:100%;margin-top:6px"><thead><tr><th>${label}</th><th>Gap</th><th>Score</th><th>RS</th><th style="text-align:left">Why it scored</th></tr></thead><tbody>${rows.slice(0, 8).map(row).join("")}</tbody></table></div>`
-    : `<div class="note" style="padding:6px 0">No ${label.toLowerCase()} EPs qualify.</div>`;
-  const drivers = (B.drivers || []).map(d => `<li><b>${esc(d.name)}</b> basket gapping <b class="${cls(d.gap)}">${pc(d.gap, 1)}</b> (${Math.round(d.same * 100)}% of ${d.n} the same way): ${
-    d.names.slice(0, 6).map(r => `${esc(r.t)} ${pc(r.gap, 1)}${r.beta ? ` <small class="meta">(${r.beta.toFixed(1)}x)</small>` : ""}`).join(", ")}${d.proxy_gap != null ? ` · ${esc(d.proxy)} ${pc(d.proxy_gap, 1)}` : ""} <small class="meta">most sensitive first (beta to the driver)</small></li>`).join("");
+  const TIE = { critical: "sow-breakout", major: "sow-nuzzle", partial: "sow-riding" };
+  const peerTbl = (peers, me, withTie) => `<table class="grid" style="margin:4px 0 0"><thead><tr><th class="l">#</th><th class="l">Ticker</th>${withTie ? "<th class=\"l\">Tie</th><th>Beta</th>" : ""}<th>Gap</th></tr></thead><tbody>${
+    peers.map((p, k) => `<tr${p.t === me ? ' style="background:var(--hl,rgba(255,200,0,.18));font-weight:600"' : ""}><td class="l">${k + 1}</td><td class="l">${esc(p.t)}</td>${withTie ? `<td class="l">${p.tie ? `<span class="tg ${TIE[p.tie] || ""}">${esc(p.tie)}</span>` : "–"}</td><td class="num">${p.beta != null ? p.beta.toFixed(1) + "x" : "–"}</td>` : ""}<td class="num ${cls(p.gap)}">${pc(p.gap, 1)}</td></tr>`).join("")}</tbody></table>`;
+  const catHtml = (r, c) => {
+    if (c.kind === "driver") return `<li><b>Driver: ${esc(c.label)}</b> ${c.tie ? `<span class="tg ${TIE[c.tie] || ""}">${esc(c.tie)} tie</span>` : ""} — ${esc(c.detail || "")}<br>
+      <span class="meta">${c.rank ? `<b>#${c.rank} of ${c.of}</b> most dependent` : ""}${c.beta != null ? ` · moves <b>${c.beta.toFixed(1)}x</b> the driver (60-day beta${c.proxy ? " to " + esc(c.proxy) : ""})` : ""} · basket ${pc(c.driver_gap, 1)}${c.proxy_gap != null ? ` · ${esc(c.proxy)} ${pc(c.proxy_gap, 1)}` : ""}</span>
+      ${c.peers && c.peers.length ? peerTbl(c.peers, r.t, true) : ""}</li>`;
+    if (c.kind === "group") return `<li><b>Sector move: ${esc(c.label.replace(/ moving together$/, ""))}</b> — ${esc(c.detail)}${c.peers && c.peers.length ? peerTbl(c.peers, r.t, false) : ""}</li>`;
+    return `<li><b>${esc(c.label)}</b> — ${esc(c.detail || "")}</li>`; };
+  const row = (r) => `<details class="eprow" style="border-top:1px solid var(--border);padding:6px 0"><summary style="cursor:pointer;display:grid;grid-template-columns:minmax(120px,1.4fr) 90px 110px 80px 60px 50px;gap:8px;align-items:center">
+      <span><b>${esc(r.t)}</b> <span class="tg ${r.side === "long" ? "sow-breakout" : "sow-extended"}">${r.side === "long" ? "LONG" : "SHORT"}</span><br><small class="meta">${esc(r.sub || "")}</small></span>
+      <span class="${cls(r.gap)}" style="font-weight:600">${pc(r.gap, 1)}${r.gap_adr != null ? `<br><small class="meta">${r.gap_adr > 0 ? "+" : ""}${r.gap_adr.toFixed(1)} ADR</small>` : ""}</span>
+      <span><b style="font-size:15px">${r.ncat || 0}</b> <small class="meta">catalyst${r.ncat === 1 ? "" : "s"}</small><br><small class="meta">${(r.cats || []).map(c => esc(c.kind === "driver" ? c.label : c.kind === "group" ? "sector" : c.label)).join(" + ")}</small></span>
+      <span>score <b>${r.score}</b></span><span>RS ${r.rs != null ? Math.round(r.rs) : "–"}</span><span class="meta">▸</span></summary>
+    <div style="padding:6px 0 4px 4px;font-size:13px;line-height:1.5">
+      ${(r.cats || []).length ? `<ol style="margin:0 0 6px;padding-left:18px">${r.cats.map(c => catHtml(r, c)).join("")}</ol>` : `<div class="meta">No catalyst found by code: check the news.</div>`}
+      ${r.news && !(r.cats || []).some(c => c.kind === "news") ? `<div class="meta">Catalyst agent: ${esc(r.news)}</div>` : ""}
+      <div class="meta">Score: ${r.why.map(esc).join(" · ")}${r.warn && r.warn.length ? ` <span class="dn">· ⚠ ${r.warn.map(esc).join(" · ")}</span>` : ""}</div></div></details>`;
+  const list = (rows, label) => rows.length ? `<div style="margin-top:6px">${rows.slice(0, 8).map(row).join("")}</div>` : `<div class="note" style="padding:6px 0">No ${label} EPs qualify.</div>`;
+  const all = [...(B.longs || []), ...(B.shorts || [])], byT = Object.fromEntries(all.map(r => [r.t, r]));
+  const drivers = (B.drivers || []).map(d => `<li><b>${esc(d.name)}</b> basket gapping <b class="${cls(d.gap)}">${pc(d.gap, 1)}</b>${d.proxy_gap != null ? ` (${esc(d.proxy)} ${pc(d.proxy_gap, 1)})` : ""}: most dependent first — ${
+    d.names.slice(0, 6).map(r => `${esc(r.t)} ${pc(r.gap, 1)}${r.beta ? ` <small class="meta">(${esc(r.tie || "")}, ${r.beta.toFixed(1)}x)</small>` : ""}`).join(", ")}</li>`).join("");
   return { drivers: drivers ? `<div style="margin-top:6px"><b>Drivers moving baskets of stocks:</b><ul style="margin:4px 0 0;padding-left:18px">${drivers}</ul></div>` : "",
-    longs: tbl(B.longs || [], "Long"), shorts: tbl(B.shorts || [], "Short"),
-    note: `<div class="note" style="padding:8px 0 0">Score = Kristjan's EP checklist as points (gap size, earnings or news, RS, group, near the high, a second catalyst; shorts: driver ties, weak RS, downtrend, liquidity). Not a tested edge yet. Long: buy the opening-range high after 5–30 min, stop the day's low, skip if half the gap fills. Short: a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first.</div>` };
+    top: list((B.top || []).map(t => byT[t]).filter(Boolean), "top"),
+    longs: list(B.longs || [], "long"), shorts: list(B.shorts || [], "short"),
+    note: `<div class="note" style="padding:8px 0 0">Click a name for its catalysts: earnings, a driver (how tied, its rank among the stocks tied to it, its beta) and a sector move, then the score. Score = Kristjan's EP checklist as points; not a tested edge yet. Long: buy the opening-range high after 5–30 min, stop the day's low, skip if half the gap fills. Short: a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first.</div>` };
 }
 function epBoardCard(B) {
   const X = epParts(B);
   return $(`<section class="icard card regcard"><div class="kicker">EP board · best episodic pivots, long and short · ${B.asof ? B.asof.slice(11, 16) + " ET" : ""}</div>
     ${X.drivers}
+    <div style="margin-top:8px"><b>Top EP trades</b> <small class="meta">longs and shorts ranked together</small>${X.top}</div>
     <div style="margin-top:8px"><b class="up">Long EPs</b> <small class="meta">gap up 8%+ (or 4%+ and 1.5+ ADRs, or an earnings report)</small>${X.longs}</div>
     <div style="margin-top:10px"><b class="dn">Short EPs</b> <small class="meta">gap down on bad news or a firing driver, weak stocks</small>${X.shorts}</div>${X.note}</section>`);
 }
