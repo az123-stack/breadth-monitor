@@ -161,6 +161,12 @@ def run():
     now = datetime.now(ET)
     today = now.date().isoformat()
     keys = priority(tickers())
+    try:   # EP board: also price the liquid stocks outside the themed universe (data.json themes.ep_extra, Dec 5 2026)
+        X = json.loads((config.ROOT / "docs" / "data.json").read_text()).get("themes", {}).get("ep_extra") or []
+        seen = set(keys)
+        keys += [x["t"] for x in X if x["t"] not in seen]
+    except Exception:
+        pass
     ysym = {t: yahoo_symbol(t) for t in keys}
     syms = list(FUTURES) + [s for s in dict.fromkeys(ysym.values()) if s not in FUTURES]
     session = requests.Session()

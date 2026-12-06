@@ -4649,7 +4649,7 @@ function epParts(B) {   // pieces of the EP board, shared by the Pre-market card
     if (c.kind === "group") return `<li><b>Sector move: ${esc(c.label.replace(/ moving together$/, ""))}</b> — ${esc(c.detail)}${c.peers && c.peers.length ? peerTbl(c.peers, r.t, false) : ""}</li>`;
     return `<li><b>${esc(c.label)}</b> — ${esc(c.detail || "")}</li>`; };
   const row = (r) => `<details class="eprow" style="border-top:1px solid var(--border);padding:6px 0"><summary style="cursor:pointer;display:grid;grid-template-columns:minmax(120px,1.4fr) 90px 110px 80px 60px 50px;gap:8px;align-items:center">
-      <span><b>${esc(r.t)}</b> <span class="tg ${r.side === "long" ? "sow-breakout" : "sow-extended"}">${r.side === "long" ? "LONG" : "SHORT"}</span><br><small class="meta">${esc(r.sub || "")}</small></span>
+      <span><b>${esc(r.t)}</b> <span class="tg ${r.side === "long" ? "sow-breakout" : "sow-extended"}">${r.side === "long" ? "LONG" : "SHORT"}</span><br><small class="meta">${esc(r.sub || (r.extra ? "outside our themes" : ""))}</small></span>
       <span class="${cls(r.gap)}" style="font-weight:600">${pc(r.gap, 1)}${r.gap_adr != null ? `<br><small class="meta">${r.gap_adr > 0 ? "+" : ""}${r.gap_adr.toFixed(1)} ADR</small>` : ""}</span>
       <span><b style="font-size:15px">${r.ncat || 0}</b> <small class="meta">catalyst${r.ncat === 1 ? "" : "s"}</small><br><small class="meta">${(r.cats || []).map(c => esc(c.kind === "driver" ? c.label : c.kind === "group" ? "sector" : c.label)).join(" + ")}</small></span>
       <span>score <b>${r.score}</b></span><span>RS ${r.rs != null ? Math.round(r.rs) : "–"}</span><span class="meta">▸</span></summary>

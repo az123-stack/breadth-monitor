@@ -396,6 +396,11 @@ def recompute_and_publish(bars, splits, universe, state):
             theme_data["selector"] = selector.build(theme_data, history)
         except Exception as e:  # optional panels; never block the page
             log.exception("rs fire / selector failed: %s", e)
+        try:   # EP board: liquid stocks outside the themed universe, scored for the pre-market board (Dec 5 2026)
+            from . import epboard
+            theme_data["ep_extra"] = epboard.extra(adjusted, theme_data)
+        except Exception as e:  # optional; never block the page
+            log.exception("ep extra failed: %s", e)
         try:   # 8 / 21 EMA cross on the daily: indexes + RS 90+ leaders, fed to the story writer (Adam, Nov 29 2026; info only)
             from . import emacross
             theme_data["emacross"] = emacross.build(adjusted, theme_data)

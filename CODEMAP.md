@@ -992,3 +992,9 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   every row and returns `DATA.mhealth` {score, label, tone, d1/d5/d20, pct, factors [{k, label, weight, score, text}]}. Factors and fixed
   scales in the docstring (SPY/RSP trend from data/bars; VIX and HYG/IEI from data/macro.json). Page: `mhGauge` in the header (.hleft,
   every tab, click → Market → Breadth), `chartHealth` first in the Breadth charts with the factor bars. Test `test_market_health`.
+  Dec 5 coverage audit (Adam: "do we think this captures everything?"): of the last 60 sessions' real EPs (gap 8%+, 3x volume,
+  $20M+/day) only ~47% were in the themed universe. Fix: `epboard.extra(adjusted, theme_data)` (nightly, update.py) scores every liquid
+  common stock / ADR outside it ($5+, $20M+/day: ~900 names; RS on the dashboard's own `rs_bp`) → `themes.ep_extra`; premarket.py adds
+  them to its quote list; build() merges them (`extra: true`, "outside our themes"). Catalyst worklist now researches every EP-size gap
+  (8%+), up to 6 longs + 4 shorts, so news catalysts (FDA, deals, contracts) get found. Driver baskets added: Oil (USO), Gold (GLD),
+  Uranium (URA), Rates/homebuilders (TLT), each with its own `proxy_gap`.

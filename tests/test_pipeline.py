@@ -2497,7 +2497,10 @@ def test_ep_board():
     PM = {"date": "2026-12-03", "asof": "2026-12-03T08:00", "rows": {"EPX": q(57.5, 50), "GAP": q(55, 50), "PEER": q(54, 50), "PEER2": q(54, 50),
           "ORX": q(47.4, 50), "NVX": q(46.5, 50), "AMX": q(47, 50), "FLAT": q(50, 50)}}
     X = {"baskets": [{"name": "LabCo", "names": {"ORX": "big contract", "NVX": "supplier", "AMX": "supplier"}}]}
+    D["themes"]["ep_extra"] = [dict(st("OUTX", 91, 6.0, None, -0.05), extra=True)]      # liquid stock outside the themed universe
+    PM["rows"]["OUTX"] = q(56, 50)
     B = E.build(PM, D, None, X, None, {"EPX"})
+    assert any(r["t"] == "OUTX" and r["extra"] for r in B["longs"]), B["longs"]
     assert B["longs"][0]["t"] == "EPX" and B["longs"][0]["score"] >= 8, B["longs"]
     assert B["shorts"][0]["t"] == "ORX", B["shorts"]
     assert any("tied to LabCo" in w for w in B["shorts"][0]["why"])

@@ -1,5 +1,5 @@
 {
- "about": "Driver baskets for the EP board (breadth/epboard.py; Dec 5 2026, Adam: \"knowing ORCL was heavily tied to [OpenAI], it should have been identified as a top short\"). Each basket = public stocks whose fortunes are tied to one private company or theme, with how. A basket 'fires' when its members gap 2%+ together (70%+ the same way). Ties as publicly reported through 2025-26; add or remove names as deals change. Each name: how it is tied and how much (\"tie\": critical = the driver is most of its business or backlog, major = a large customer/partner, partial = one of many). Optional \"proxy\": an ETF that tracks the driver itself (IBIT for bitcoin); betas to it rank how sensitive each name is.",
+ "about": "Driver baskets for the EP board (breadth/epboard.py; Dec 5 2026, Adam: \"knowing ORCL was heavily tied to [OpenAI], it should have been identified as a top short\"). Each basket = public stocks whose fortunes are tied to one private company or theme, with how. A basket 'fires' when its members gap 2%+ together (70%+ the same way). Ties as publicly reported through 2025-26; add or remove names as deals change. Each name: how it is tied and how much (\"tie\": critical = the driver is most of its business or backlog, major = a large customer/partner, partial = one of many). Optional \"proxy\" (and \"proxy_gap\", the proxy move that fires the basket on its own, default 2%): an ETF that tracks the driver itself (IBIT for bitcoin); betas to it rank how sensitive each name is.",
  "baskets": [
   {
    "name": "OpenAI",
@@ -95,6 +95,166 @@
     }
    },
    "proxy": "IBIT"
+  },
+  {
+   "name": "Oil",
+   "why": "crude oil prices drive producers' cash flow",
+   "proxy": "USO",
+   "proxy_gap": 0.02,
+   "names": {
+    "COP": {
+     "how": "oil and gas producer",
+     "tie": "critical"
+    },
+    "OXY": {
+     "how": "oil producer",
+     "tie": "critical"
+    },
+    "DVN": {
+     "how": "oil and gas producer",
+     "tie": "critical"
+    },
+    "FANG": {
+     "how": "Permian oil producer",
+     "tie": "critical"
+    },
+    "EOG": {
+     "how": "oil and gas producer",
+     "tie": "critical"
+    },
+    "APA": {
+     "how": "oil and gas producer",
+     "tie": "critical"
+    },
+    "XOM": {
+     "how": "integrated major; refining offsets",
+     "tie": "major"
+    },
+    "CVX": {
+     "how": "integrated major; refining offsets",
+     "tie": "major"
+    },
+    "HAL": {
+     "how": "oilfield services: drilling activity follows oil",
+     "tie": "major"
+    },
+    "SLB": {
+     "how": "oilfield services",
+     "tie": "major"
+    }
+   }
+  },
+  {
+   "name": "Gold",
+   "why": "the gold price drives miners' margins",
+   "proxy": "GLD",
+   "proxy_gap": 0.015,
+   "names": {
+    "NEM": {
+     "how": "gold miner",
+     "tie": "critical"
+    },
+    "AEM": {
+     "how": "gold miner",
+     "tie": "critical"
+    },
+    "KGC": {
+     "how": "gold miner",
+     "tie": "critical"
+    },
+    "AU": {
+     "how": "gold miner",
+     "tie": "critical"
+    },
+    "GFI": {
+     "how": "gold miner",
+     "tie": "critical"
+    },
+    "WPM": {
+     "how": "precious-metals streamer",
+     "tie": "major"
+    },
+    "FNV": {
+     "how": "royalty and streaming",
+     "tie": "major"
+    },
+    "RGLD": {
+     "how": "royalty and streaming",
+     "tie": "major"
+    }
+   }
+  },
+  {
+   "name": "Uranium",
+   "why": "uranium prices and nuclear policy drive miners and fuel names",
+   "proxy": "URA",
+   "proxy_gap": 0.03,
+   "names": {
+    "CCJ": {
+     "how": "uranium miner and fuel",
+     "tie": "critical"
+    },
+    "UEC": {
+     "how": "uranium miner",
+     "tie": "critical"
+    },
+    "NXE": {
+     "how": "uranium developer",
+     "tie": "critical"
+    },
+    "DNN": {
+     "how": "uranium developer",
+     "tie": "critical"
+    },
+    "UUUU": {
+     "how": "uranium and rare earths",
+     "tie": "major"
+    },
+    "LEU": {
+     "how": "enriched uranium supplier",
+     "tie": "major"
+    },
+    "OKLO": {
+     "how": "advanced reactor developer",
+     "tie": "partial"
+    },
+    "SMR": {
+     "how": "small modular reactors",
+     "tie": "partial"
+    }
+   }
+  },
+  {
+   "name": "Rates (falling yields)",
+   "why": "lower long-term rates lift housing demand; higher rates hurt it",
+   "proxy": "TLT",
+   "proxy_gap": 0.01,
+   "names": {
+    "DHI": {
+     "how": "homebuilder",
+     "tie": "major"
+    },
+    "LEN": {
+     "how": "homebuilder",
+     "tie": "major"
+    },
+    "PHM": {
+     "how": "homebuilder",
+     "tie": "major"
+    },
+    "TOL": {
+     "how": "luxury homebuilder",
+     "tie": "major"
+    },
+    "KBH": {
+     "how": "homebuilder",
+     "tie": "major"
+    },
+    "NVR": {
+     "how": "homebuilder",
+     "tie": "major"
+    }
+   }
   }
  ]
 }

@@ -38,6 +38,49 @@ def _load(path, default=None):
         return default
 
 
+def extra(adjusted, theme_data, min_px=5.0, min_dv=20e6):
+    """Liquid common stocks and ADRs OUTSIDE the themed universe, scored nightly so the EP board can rank them pre-market
+    (Dec 5 2026 audit: about half of the last 60 sessions' real EPs — gap 8%+, 3x volume, $20M+/day — were outside the themed
+    universe, e.g. LSCC +14% Dec 3). Same RS breakpoints as the dashboard (theme_data["rs_bp"])."""
+    import csv
+    import numpy as np
+    from . import strength
+    have = {s["t"] for s in theme_data.get("stocks", [])}
+    ok = set()
+    try:
+        ok |= {r["ticker"] for r in csv.DictReader(open(config.ROOT / "data" / "universe.csv"))}
+        names = {r["ticker"]: r.get("name", "") for r in csv.DictReader(open(config.ROOT / "data" / "universe.csv"))}
+        for r in csv.DictReader(open(config.ROOT / "data" / "ref_names.csv")):
+            if r.get("type") == "ADRC":
+                ok.add(r["ticker"]); names[r["ticker"]] = r.get("name", "")
+    except Exception:
+        return []
+    sub = adjusted[adjusted["ticker"].isin(ok - have)]
+    if sub.empty:
+        return []
+    w = strength.wide_all(sub)
+    c, h, l, v = w["c"], w["h"], w["l"], w["v"]
+    v50 = v.rolling(50, min_periods=30).mean().iloc[-1]
+    px = c.iloc[-1]
+    keep = [t for t in c.columns if px.get(t, 0) >= min_px and (v50.get(t, 0) or 0) * px.get(t, 0) >= min_dv]
+    if not keep:
+        return []
+    c, h, l = c[keep], h[keep], l[keep]
+    bp = np.array(theme_data.get("rs_bp") or [])
+    raw = strength.rs_raw(c).iloc[-1]
+    rs = strength.rate(raw.to_numpy(), bp) if len(bp) else np.full(len(keep), np.nan)
+    adr = ((h / l - 1) * 100).rolling(20, min_periods=15).mean().iloc[-1]
+    hi = c.rolling(252, min_periods=120).max().iloc[-1]
+    e50 = c.ewm(span=50, adjust=False).mean().iloc[-1]
+    out = []
+    for k, t in enumerate(keep):
+        f = lambda x, nd=4: None if x is None or x != x else round(float(x), nd)
+        out.append({"t": t, "name": names.get(t, ""), "is_stock": True, "extra": True, "sub": None, "price": f(px[t], 2),
+                    "rsr": f(rs[k], 0), "adr": f(adr[t], 2), "v50": f(v50[t], 0), "off_hi": f(px[t] / hi[t] - 1),
+                    "e50": f(px[t] / e50[t] - 1)})
+    return out
+
+
 def betas(exposure, n=60):
     """Beta of each basket name's daily return to the basket's proxy (e.g. IBIT for bitcoin) or, without one, to the basket's
     equal-weight average, over the last `n` sessions of stored bars. {basket name: {ticker: beta}}."""
@@ -79,11 +122,12 @@ def baskets(R, exposure, beta=None):
         same = sum((v > 0) == (avg > 0) for v in g.values()) / len(g)
         px = b.get("proxy")
         pg = (R[px][0] / R[px][1] - 1) if px in R and R[px][0] and R[px][1] else None
-        fires = (abs(avg) >= CFG["basket_gap"] and same >= CFG["basket_same"]) or (pg is not None and abs(pg) >= CFG["proxy_gap"])
+        pmin = b.get("proxy_gap") or CFG["proxy_gap"]
+        fires = (abs(avg) >= CFG["basket_gap"] and same >= CFG["basket_same"]) or (pg is not None and abs(pg) >= pmin)
         drive = avg if pg is None else (pg if abs(pg) >= abs(avg) / 2 else avg)   # the move each name "should" make, per 1.0 beta
         bt = (beta or {}).get(b["name"], {})
         out.append({"name": b["name"], "why": b.get("why", ""), "gap": round(avg, 4), "same": round(same, 2), "n": len(g),
-                    "fires": fires, "dir": "up" if (pg if pg is not None and abs(pg) >= CFG["proxy_gap"] else avg) > 0 else "down",
+                    "fires": fires, "dir": "up" if (pg if pg is not None and abs(pg) >= pmin else avg) > 0 else "down",
                     "proxy": px, "proxy_gap": round(pg, 4) if pg is not None else None, "drive": round(drive, 4),
                     "names": sorted(({"t": t, "gap": round(v, 4), "how": names[t]["how"], "tie": names[t].get("tie", "major"), "beta": bt.get(t)}
                                      for t, v in g.items()), key=lambda r: (-CFG["tie_pts"].get(r["tie"], 2), -(r["beta"] or 0)))})
@@ -122,6 +166,8 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
     R = (PM or {}).get("rows") or {}
     date = (PM or {}).get("date")
     stocks = {s["t"]: s for s in T.get("stocks", []) if s.get("is_stock")}
+    for s in T.get("ep_extra") or []:        # liquid stocks outside the themed universe (extra(), nightly)
+        stocks.setdefault(s["t"], s)
     subs = {g["theme"]: g for g in T.get("subthemes", [])}
     nsub = len(subs) or 1
     last = T.get("date")                                     # last official session (the report "yesterday after the close")
@@ -286,7 +332,7 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
 
 
 def _row(t, s, g, ga, dv, sc, why, warn, c, earn, cats=None):
-    return {"t": t, "side": "long" if g > 0 else "short", "cats": cats or [], "ncat": len(cats or []), "name": s.get("name"), "sub": s.get("sub"), "gap": round(g, 4), "gap_adr": round(ga, 2) if ga is not None else None,
+    return {"t": t, "side": "long" if g > 0 else "short", "cats": cats or [], "ncat": len(cats or []), "extra": bool(s.get("extra")), "name": s.get("name"), "sub": s.get("sub"), "gap": round(g, 4), "gap_adr": round(ga, 2) if ga is not None else None,
             "rs": s.get("rsr"), "off_hi": s.get("off_hi"), "adr": s.get("adr"), "dv": round(dv / 1e6), "score": sc, "why": why,
             "warn": warn, "earn": earn, "news": (c.get("why") or "")[:200] or None}
 
