@@ -1,41 +1,29 @@
 {
- "for_date": "2026-12-03",
- "written": "2026-12-04T12:04Z",
- "headline": "The 8:30 AM November jobs report is the last major labor test before a Dec 9 Fed meeting where a hike is already heavily priced, with the 10-year above 5% and Strait of Hormuz attacks still live.",
+ "for_date": "2026-12-04",
+ "written": "2026-12-07T12:04Z",
+ "headline": "The Fed is widely expected to hike 25bp on Wednesday Dec 9, with hot-inflation worries and a Thursday CPI print the week's big tests.",
  "risk": "high",
- "rates": "The 10-year Treasury yield was about 5.06% early Friday, slightly lower ahead of payrolls (consensus estimates run roughly 80,000 to 92,000 jobs, unemployment 4.1%).",
- "fed": "Polymarket priced about a 94% chance of a quarter-point hike at the Dec 8-9 meeting, with January far less certain on that market (about 59%).",
- "oil": "Brent traded around $91-92 and WTI around $83-84 early Friday, pressured by rising US crude stocks and supply-glut talk despite continuing Gulf shipping attacks.",
- "geo": "Iran says the Strait of Hormuz stays closed until its conditions are met and its Revolutionary Guard claims tankers hit mines, while AI-driven encryption warnings and China AI-chip scrutiny of Nvidia weighed on tech Thursday.",
+ "rates": "The 2-year yield is near 4.75% and the 10-year near 4.9%, with markets pricing further hikes into early 2027.",
+ "fed": "FOMC decides Dec 9 with new projections and a Warsh press conference, and Waller has floated a larger 50bp move.",
+ "oil": "Brent is near $92 and WTI near $84, falling on a fourth straight US crude inventory build and recovering Middle East flows, while Hormuz shipping attacks and delayed OPEC+ 2027 targets are the risks.",
+ "geo": "Iran has widened attacks on Hormuz shipping amid a US naval blockade on its crude, and a US government funding deadline looms Dec 11.",
  "events": [
   {
-   "date": "2026-12-04",
-   "time": "8:30 AM ET",
-   "name": "November nonfarm payrolls and unemployment",
-   "impact": "high"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "10:00 AM ET",
-   "name": "University of Michigan sentiment (December preliminary)",
-   "impact": "medium"
-  },
-  {
    "date": "2026-12-08",
-   "time": "",
-   "name": "10-year Treasury note reopening auction",
+   "time": "8:30 AM ET",
+   "name": "October trade balance",
    "impact": "medium"
   },
   {
    "date": "2026-12-09",
    "time": "2:00 PM ET",
-   "name": "FOMC rate decision and projections (Chair press conference 2:30 PM)",
+   "name": "FOMC decision and projections",
    "impact": "high"
   },
   {
    "date": "2026-12-09",
-   "time": "After close",
-   "name": "Broadcom earnings (call 5:00 PM ET)",
+   "time": "2:30 PM ET",
+   "name": "Fed Chair Warsh press conference",
    "impact": "high"
   },
   {
@@ -45,18 +33,16 @@
    "impact": "high"
   },
   {
-   "date": "2026-12-10",
-   "time": "",
-   "name": "30-year Treasury bond reopening auction",
+   "date": "2026-12-11",
+   "time": "12:00 AM ET",
+   "name": "US government funding deadline",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---4th-december-2026",
-  "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03",
-  "https://thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption",
-  "https://www.schwab.com/learn/story/stock-market-update-open",
-  "https://jorgai.com/blog/stock-market-week-december-7-2026",
-  "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026"
+  "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp",
+  "https://www.morningstar.com/news/marketwatch/2026113055/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december",
+  "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease",
+  "https://tradingeconomics.com/articles/12042026175734.htm"
  ]
 }
