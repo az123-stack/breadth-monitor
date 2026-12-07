@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "asof": "2026-12-07T06:32",
+ "asof": "2026-12-07T06:43",
  "data_date": "2026-12-04",
  "longs": [
   {
@@ -10,11 +10,11 @@
     {
      "kind": "group",
      "label": "Data Center Power & Cooling moving together",
-     "detail": "group gapping +9.4%, #124 on Strength",
+     "detail": "group gapping +9.9%, #124 on Strength",
      "peers": [
       {
        "t": "MOD",
-       "gap": 0.5211
+       "gap": 0.5428
       },
       {
        "t": "NVT",
@@ -30,7 +30,7 @@
       },
       {
        "t": "VRT",
-       "gap": -0.0269
+       "gap": -0.0259
       }
      ]
     }
@@ -39,17 +39,17 @@
    "extra": false,
    "name": "Modexus Solutions, Inc.",
    "sub": "Data Center Power & Cooling",
-   "gap": 0.5211,
-   "gap_adr": 7.51,
+   "gap": 0.5428,
+   "gap_adr": 7.82,
    "rs": 15.0,
    "off_hi": -0.5589,
    "adr": 6.94,
    "dv": 302,
    "score": 3,
    "why": [
-    "EP-size gap +52%",
-    "7.5 ADRs",
-    "second catalyst: Data Center Power & Cooling gapping +9.4%"
+    "EP-size gap +54%",
+    "7.8 ADRs",
+    "second catalyst: Data Center Power & Cooling gapping +9.9%"
    ],
    "warn": [
     "-56% off its high"
@@ -104,78 +104,7 @@
   }
  ],
  "top": [],
- "drivers": [
-  {
-   "name": "OpenAI",
-   "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": -0.0201,
-   "same": 0.88,
-   "n": 8,
-   "fires": true,
-   "dir": "down",
-   "proxy": null,
-   "proxy_gap": null,
-   "drive": -0.0201,
-   "names": [
-    {
-     "t": "CRWV",
-     "gap": -0.0336,
-     "how": "multibillion-dollar compute contracts, a top customer",
-     "tie": "critical",
-     "beta": 1.49
-    },
-    {
-     "t": "ORCL",
-     "gap": -0.0097,
-     "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
-     "tie": "critical",
-     "beta": 0.84
-    },
-    {
-     "t": "AMD",
-     "gap": -0.0214,
-     "how": "multi-year GPU supply deal with share warrants",
-     "tie": "major",
-     "beta": 1.13
-    },
-    {
-     "t": "AVGO",
-     "gap": -0.013,
-     "how": "custom AI chip partnership",
-     "tie": "major",
-     "beta": 0.68
-    },
-    {
-     "t": "NBIS",
-     "gap": -0.0263,
-     "how": "AI cloud capacity tied to frontier-lab demand",
-     "tie": "partial",
-     "beta": 1.57
-    },
-    {
-     "t": "ARM",
-     "gap": -0.0196,
-     "how": "SoftBank-linked; Stargate partner ecosystem",
-     "tie": "partial",
-     "beta": 1.26
-    },
-    {
-     "t": "NVDA",
-     "gap": -0.0402,
-     "how": "supply and investment partnership; many other buyers",
-     "tie": "partial",
-     "beta": 0.88
-    },
-    {
-     "t": "MSFT",
-     "gap": 0.003,
-     "how": "largest outside shareholder, Azure partner; diversified",
-     "tie": "partial",
-     "beta": 0.15
-    }
-   ]
-  }
- ],
+ "drivers": [],
  "seen": [
   "CHD",
   "MOD",
