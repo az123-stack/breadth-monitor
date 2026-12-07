@@ -79,6 +79,10 @@ COMMON_RULES = """RULES FOR EVERY FORMAT
 - Cover, in whatever order the format wants: the market read and the regime call, why groups moved, the open trade stories
   (at least the two most important, by name), the next 1-3 catalysts with day and time, and Adam's trades / the list from the
   chapter if it has them.
+- Stock-specific news gets its own segment (Adam, Dec 7 2026: the Tesla-SpaceX talks ending was missed): the top long and short
+  EP from the EP board and EVERY big-name stock moving on news in the chapter's In play (mergers on or off, deals, filings,
+  guidance, earnings), with the reason the chapter gives. A big mover on the board with no reason in the bundle: name it and say
+  no reason was found yet.
 - Say "this is information, not advice" once, near the end, in a natural way. If you discuss the Anthropic IPO story,
   mention once that Claude (the writer) is made by Anthropic.
 - End with a one-line sign-off that names the date. Length: the format's word range."""
@@ -266,7 +270,7 @@ def facts(date: str | None = None, fmt: str | None = None) -> str:
             "", f["guide"], "", COMMON_RULES, "",
             "When done: python3 -m breadth.podcast check --file /tmp/pod.txt  (fix everything it lists), then",
             f"python3 -m breadth.podcast publish --file /tmp/pod.txt --date {ch['date']} --push   (ONCE).", "",
-            "=" * 100, "SOURCE BUNDLE (the only facts you may use)", "=" * 100, "",
+            "=" * 100, "SOURCE BUNDLE (the only facts you may use: chapter, macro brief, EP board, trade stories)", "=" * 100, "",
             f"## Front page · morning chapter {ch['date']}: {ch.get('title', '')}", "", ch.get("md", "")]
     mb = _load(DOCS / "agent" / "macro_brief.json") or {}
     if mb:
@@ -274,6 +278,18 @@ def facts(date: str | None = None, fmt: str | None = None) -> str:
                  *(f"- {k}: {mb[k]}" for k in ("headline", "rates", "fed", "oil", "geo") if mb.get(k)),
                  "- events: " + "; ".join(f"{e.get('date')} {e.get('time', '')} {e.get('name')} ({e.get('impact', '')})"
                                           for e in (mb.get("events") or []) if str(e.get("date", "")) >= ch["date"])]
+    eb = _load(DOCS / "epboard.json") or {}
+    if eb.get("date") == ch["date"]:
+        rows = {r["t"]: r for r in (eb.get("longs") or []) + (eb.get("shorts") or [])}
+        pick = list(dict.fromkeys((eb.get("top") or []) + (eb.get("need_why") or [])))
+        head += ["", f"## EP board ({str(eb.get('asof', ''))[11:16]} ET): biggest pre-market movers, ranked"]
+        for d in eb.get("drivers") or []:
+            head.append(f"- driver {d['name']} moving {d['gap']:+.1%}: " + ", ".join(f"{r['t']} {r['gap']:+.1%}" for r in d["names"][:5]))
+        for t in pick:
+            r = rows.get(t)
+            if r:
+                head.append(f"- {r['side']} {t} ({r.get('name') or ''}) {r['gap']:+.1%} · score {r['score']} · catalysts: "
+                            + (", ".join(c["label"] for c in r.get("cats") or []) or "none known") + " · " + "; ".join(r["why"][:3]))
     for s in _open_stories():
         th = s.get("thesis") or {}
         head += ["", f"## Trade story: {s.get('title')} [{s.get('status')}] (id {s.get('id')})",

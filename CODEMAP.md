@@ -1003,3 +1003,5 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   for gaps ≥ 5 ADRs; board `need_why` = names with no earnings/news catalyst that gap 8%+, are headline movers or score 5+ → fact-sheet
   "FIND THE NEWS" line, catalyst worklist (role ep), 9:12 alert. story_guide: mandatory headline sweep searches every morning. Driver
   baskets may have 2 names.
+  Dec 7: podcast.py facts bundle now includes the EP board (drivers, top + need_why with catalysts) and COMMON_RULES require a
+  stock-news segment (top EP long/short + every big-name news mover in the chapter's In play).
