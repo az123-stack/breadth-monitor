@@ -998,3 +998,8 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   them to its quote list; build() merges them (`extra: true`, "outside our themes"). Catalyst worklist now researches every EP-size gap
   (8%+), up to 6 longs + 4 shorts, so news catalysts (FDA, deals, contracts) get found. Driver baskets added: Oil (USO), Gold (GLD),
   Uranium (URA), Rates/homebuilders (TLT), each with its own `proxy_gap`.
+  Dec 7 (Adam: "you missed tesla spacex talks are rumored to be off ... we gotta catch these things"; TSLA -9% was on the board, score 4,
+  no catalyst): headline-mover rule (a $1B+/day name ≥ 1.5 ADRs out of range: +2 and a "Headline (find the news)" catalyst); +1 more
+  for gaps ≥ 5 ADRs; board `need_why` = names with no earnings/news catalyst that gap 8%+, are headline movers or score 5+ → fact-sheet
+  "FIND THE NEWS" line, catalyst worklist (role ep), 9:12 alert. story_guide: mandatory headline sweep searches every morning. Driver
+  baskets may have 2 names.

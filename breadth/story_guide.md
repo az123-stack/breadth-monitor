@@ -39,6 +39,11 @@ story he can absorb in two minutes, and it must CONTINUE the story from the prev
   opening-range low or VWAP, stop the day's high). When a DRIVER fires (a private company or theme like OpenAI moving a basket),
   say so in one line and name the most exposed names. Then search the news for any OTHER big story about a private company or
   macro theme and ask "which public stocks are most exposed?": name them even if they aren't on the board yet.
+  **Headline sweep, every morning (Adam, Dec 7 2026: "Tesla SpaceX talks are off ... we gotta catch these things"; TSLA -9% was on
+  the board but missing from the chapter):** before writing, run these searches: "premarket movers today", "stock market news today
+  <date>", "<date> SEC filing shares premarket", and one per name on the fact sheet's FIND THE NEWS line. Every $1B+/day stock gapping
+  1.5+ ADRs, and every 8%+ gap on the board, MUST appear in In play with its reason and source (or "no reason found"). Corporate events
+  (mergers on or off, spin-offs, CEO changes, filings, guidance, lawsuits) count as catalysts just like earnings.
   See "In play (morning chapter)" below. 3–6 bullets, best edge first, then one "Skip:" line.
 **Why it's moving:** 3–6 bullets, one per key group: the driver in one line with the key number, its type (catalyst /
   rotation / sympathy / unexplained), and the source link. Lead with the groups that matter most to the story and the trades.

@@ -28,7 +28,7 @@ from . import config
 OUT = config.DOCS_DIR / "epboard.json"
 CFG = dict(min_px=5.0, bars=6, long_gap=0.04, long_adr=1.5, long_dv=20e6, short_gap=0.03, short_adr=1.0, basket_adr=0.75,
            short_dv=50e6, ep_gap=0.08, big_adr=3.0, grp_gap=0.01, basket_gap=0.02, basket_same=0.7, n=8,
-           proxy_gap=0.02, tie_pts={"critical": 3, "major": 2, "partial": 1}, hi_beta=1.5, lag_beta=1.3, lag_exp=0.02, lag_frac=0.5)
+           proxy_gap=0.02, head_dv=1e9, head_adr=1.5, huge_adr=5.0, tie_pts={"critical": 3, "major": 2, "partial": 1}, hi_beta=1.5, lag_beta=1.3, lag_exp=0.02, lag_frac=0.5)
 
 
 def _load(path, default=None):
@@ -116,7 +116,7 @@ def baskets(R, exposure, beta=None):
     for b in (exposure or {}).get("baskets", []):
         names = {t: (v if isinstance(v, dict) else {"how": v, "tie": "major"}) for t, v in (b.get("names") or {}).items()}
         g = {t: R[t][0] / R[t][1] - 1 for t in names if t in R and R[t][0] and R[t][1]}
-        if len(g) < 3:
+        if len(g) < 2:
             continue
         avg = sum(g.values()) / len(g)
         same = sum((v > 0) == (avg > 0) for v in g.values()) / len(g)
@@ -230,6 +230,12 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
                         "peers": [{"t": x, "gap": round(v, 4)} for x, v in mem[:8]]})
         if not earn and c.get("quality") in ("strong", "real") and c.get("direction") == ("positive" if g > 0 else "negative"):
             out.append({"kind": "news", "label": "News", "detail": (c.get("why") or "")[:200]})
+        s_ = stocks.get(t) or {}
+        dv_ = (s_.get("v50") or 0) * (s_.get("price") or 0)
+        a_ = (s_.get("adr") or 0) / 100
+        if not any(x["kind"] in ("earnings", "news") for x in out) and dv_ >= CFG["head_dv"] and a_ and abs(g) / a_ >= CFG["head_adr"]:
+            out.append({"kind": "headline", "label": "Headline (find the news)",
+                        "detail": f"a ${dv_ / 1e9:.0f}B/day stock {abs(g) / a_:.1f} ADRs out of its normal range before the open: there is news"})
         return out
     longs, shorts = [], []
     for t, s in stocks.items():
@@ -258,7 +264,9 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
             else:
                 why.append(f"gap {g:+.1%}")
             if ga and ga >= CFG["big_adr"]:
-                sc += 1; why.append(f"{ga:.1f} ADRs")
+                sc += 1 + (ga >= CFG["huge_adr"]); why.append(f"{ga:.1f} ADRs" + (" (an extreme move: news or a deal)" if ga >= CFG["huge_adr"] else ""))
+            if dv >= CFG["head_dv"] and ga and ga >= CFG["head_adr"]:
+                sc += 2; why.append(f"headline mover: a ${dv / 1e9:.0f}B/day name {ga:.1f} ADRs out of range always has news")
             if earn:
                 sc += 2; why.append(f"earnings {ed}")
             if c.get("direction") == "positive" and c.get("quality") == "strong":
@@ -299,6 +307,8 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
                 sc += 1; why.append(f"gap {g:+.1%}")
             else:
                 why.append(f"gap {g:+.1%}")
+            if dv >= CFG["head_dv"] and ga is not None and -ga >= CFG["head_adr"]:
+                sc += 2; why.append(f"headline mover: a ${dv / 1e9:.0f}B/day name {-ga:.1f} ADRs out of range always has news")
             if tied_dn:
                 tp = max(CFG["tie_pts"].get(next((r["tie"] for r in b["names"] if r["t"] == t), "major"), 2) for b, _ in tied_dn)
                 sc += tp; why.append("tied to " + "; ".join(f"{b['name']} ({how})" for b, how in tied_dn)[:160])
@@ -324,7 +334,10 @@ def build(PM, D, cat=None, exposure=None, prev=None, reported=None, beta=None):
     longs, shorts = longs[:CFG["n"]], shorts[:CFG["n"]]
     seen = sorted(set((prev or {}).get("seen", []) if (prev or {}).get("date") == date else []) | {r["t"] for r in longs + shorts})
     top = sorted([r for r in longs + shorts if r["ncat"] >= 1 and r["score"] >= 5], key=lambda r: (-r["score"], -r["ncat"], -abs(r["gap"])))[:5]
-    return {"date": date, "asof": (PM or {}).get("asof"), "data_date": last, "longs": longs, "shorts": shorts, "top": [r["t"] for r in top],
+    # names whose WHY must be found this morning (Dec 7 2026: TSLA -9% on the SpaceX talks ending was on the board with no news)
+    need = [r["t"] for r in longs + shorts if not any(c["kind"] in ("earnings", "news") for c in r["cats"])
+            and (abs(r["gap"]) >= CFG["ep_gap"] or any(c["kind"] == "headline" for c in r["cats"]) or r["score"] >= 5)]
+    return {"date": date, "asof": (PM or {}).get("asof"), "data_date": last, "longs": longs, "shorts": shorts, "top": [r["t"] for r in top], "need_why": need[:10],
             "drivers": [b for b in B if b["fires"]][:6], "seen": seen, "reported": sorted(reported) if reported is not None else None,
             "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the "
                     "day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the "
@@ -358,6 +371,8 @@ def lines(board, today):
          "RULE: In play today must lead with the top-scoring long EP and the top-scoring short (if any score 5+). Find each one's "
          "catalyst. For every firing DRIVER (a private company or theme moving a basket of stocks), name the driver and the most "
          "exposed names on the board. A short only counts with a real negative catalyst or a firing driver."]
+    if board.get("need_why"):
+        L.append("- FIND THE NEWS for each (no earnings or news catalyst on file yet; a big gap always has a reason): " + ", ".join(board["need_why"]))
     for b in board.get("drivers") or []:
         L.append(f"- DRIVER {b['name']} gapping {b['gap']:+.1%} ({b['same']:.0%} of {b['n']} same way"
                  + (f"; {b['proxy']} {b['proxy_gap']:+.1%}" if b.get("proxy_gap") is not None else "") + "), most sensitive first: "

@@ -126,8 +126,8 @@ def worklist():
         from . import nyse as _ny
         if B.get("date") == _dt.now(_ny.ET).date().isoformat():
             # top names, plus every EP-size gap (8%+) so a news catalyst (FDA, deal, contract) gets found even when the score is low
-            pick = [x for x in B.get("longs", []) if x["score"] >= 5 or abs(x["gap"]) >= 0.08][:6] + \
-                   [x for x in B.get("shorts", []) if x["score"] >= 5 or abs(x["gap"]) >= 0.08][:4]
+            hot = lambda x: x["score"] >= 5 or abs(x["gap"]) >= 0.08 or x["t"] in (B.get("need_why") or [])
+            pick = [x for x in B.get("longs", []) if hot(x)][:6] + [x for x in B.get("shorts", []) if hot(x)][:5]
             for r in pick:
                 first.append({"t": r["t"], "role": "ep", "name": r.get("name"),
                               "setup": f"EP board {'long' if r['gap'] > 0 else 'short'} (gap {r['gap']:+.1%}, score {r['score']})", "price": None})
