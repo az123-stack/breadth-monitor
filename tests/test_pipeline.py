@@ -2490,7 +2490,7 @@ def test_ep_board():
     D = {"themes": {"date": "2026-12-02", "stocks": [
         st("EPX", 98, 8.0, "Cyber", -0.02), st("GAP", 60, 8.0, "Other", -0.40), st("PEER", 95, 5.0, "Cyber", -0.05),
         st("PEER2", 94, 5.0, "Cyber", -0.05), st("ORX", 5, 5.0, "Hyper", -0.60, e50=-0.2, v50=30e6),
-        st("NVX", 50, 3.0, "Chips", -0.1, v50=200e6), st("AMX", 50, 3.0, "Chips", -0.1, v50=50e6), st("FLAT", 50, 3.0, "Hyper", -0.1)],
+        st("NVX", 50, 3.0, "Chips", -0.1, v50=3e6), st("AMX", 50, 3.0, "Chips", -0.1, v50=1.2e6), st("FLAT", 50, 3.0, "Hyper", -0.1)],
         "subthemes": [{"theme": "Cyber", "s_rank": 2, "members": ["EPX", "PEER", "PEER2"]}, {"theme": "Other", "s_rank": 50, "members": ["GAP"]},
                       {"theme": "Hyper", "s_rank": 30, "members": ["ORX", "FLAT"]}, {"theme": "Chips", "s_rank": 40, "members": ["NVX", "AMX"]}]}}
     q = lambda p, c: [p, c, 0, "08:00", 40]
@@ -2512,6 +2512,13 @@ def test_ep_board():
     txt = "\n".join(E.lines(B, "2026-12-03"))
     assert "EP BOARD" in txt and "DRIVER LabCo" in txt and "LONG EPX" in txt and "SHORT ORX" in txt
     assert E.lines(B, "2026-12-04") == []
+    # a $1B+/day name far out of range with no known news: headline catalyst + on the need_why list
+    D["themes"]["stocks"].append(st("MEGA", 60, 4.0, "Other", -0.1, v50=40e6, px=400.0))
+    PM["rows"]["MEGA"] = q(364, 400)
+    B3 = E.build(PM, D, None, X, None, None)
+    mg = [r for r in B3["shorts"] if r["t"] == "MEGA"][0]
+    assert any(c["kind"] == "headline" for c in mg["cats"]) and "MEGA" in B3["need_why"], mg
+    D["themes"]["stocks"].pop(); PM["rows"].pop("MEGA")
     # a 2x-beta name that has barely moved while its driver drops is flagged as a catch-down short
     D["themes"]["stocks"].append(st("LAG", 5, 6.0, "Other", -0.6, e50=-0.1, v50=30e6))
     PM["rows"]["LAG"] = q(49.8, 50)
