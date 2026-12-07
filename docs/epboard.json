@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "asof": "2026-12-07T07:37",
+ "asof": "2026-12-07T07:48",
  "data_date": "2026-12-04",
  "longs": [
   {
@@ -10,27 +10,27 @@
     {
      "kind": "group",
      "label": "Data Center Power & Cooling moving together",
-     "detail": "group gapping +9.0%, #124 on Strength",
+     "detail": "group gapping +7.8%, #124 on Strength",
      "peers": [
       {
        "t": "MOD",
-       "gap": 0.5008
+       "gap": 0.4719
       },
       {
        "t": "NVT",
        "gap": 0.0148
       },
       {
-       "t": "VICR",
-       "gap": -0.0125
-      },
-      {
        "t": "SEI",
        "gap": -0.0194
       },
       {
+       "t": "VICR",
+       "gap": -0.0332
+      },
+      {
        "t": "VRT",
-       "gap": -0.0362
+       "gap": -0.044
       }
      ]
     }
@@ -39,17 +39,17 @@
    "extra": false,
    "name": "Modexus Solutions, Inc.",
    "sub": "Data Center Power & Cooling",
-   "gap": 0.5008,
-   "gap_adr": 7.22,
+   "gap": 0.4719,
+   "gap_adr": 6.8,
    "rs": 15.0,
    "off_hi": -0.5589,
    "adr": 6.94,
    "dv": 302,
    "score": 3,
    "why": [
-    "EP-size gap +50%",
-    "7.2 ADRs",
-    "second catalyst: Data Center Power & Cooling gapping +9.0%"
+    "EP-size gap +47%",
+    "6.8 ADRs",
+    "second catalyst: Data Center Power & Cooling gapping +7.8%"
    ],
    "warn": [
     "-56% off its high"
@@ -60,47 +60,22 @@
   {
    "t": "LNG",
    "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "LNG & Midstream moving together",
-     "detail": "group gapping +1.0%, #50 on Strength",
-     "peers": [
-      {
-       "t": "LNG",
-       "gap": 0.0449
-      },
-      {
-       "t": "OKE",
-       "gap": 0.0048
-      },
-      {
-       "t": "KMI",
-       "gap": 0.0006
-      },
-      {
-       "t": "NFE",
-       "gap": -0.0083
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
+   "cats": [],
+   "ncat": 0,
    "extra": false,
    "name": "Cheniere Energy Inc",
    "sub": "LNG & Midstream",
-   "gap": 0.0449,
-   "gap_adr": 1.68,
+   "gap": 0.0423,
+   "gap_adr": 1.59,
    "rs": 85.0,
    "off_hi": -0.0185,
    "adr": 2.67,
    "dv": 654,
-   "score": 3,
+   "score": 2,
    "why": [
-    "gap +4.5%",
+    "gap +4.2%",
     "RS 85",
-    "near its high",
-    "second catalyst: LNG & Midstream gapping +1.0%"
+    "near its high"
    ],
    "warn": [],
    "earn": null,
@@ -110,7 +85,7 @@
  "shorts": [
   {
    "t": "MSTR",
-   "side": "long",
+   "side": "short",
    "cats": [
     {
      "kind": "driver",
@@ -120,74 +95,79 @@
      "beta": 1.66,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.0125,
+     "driver_gap": -0.0189,
      "proxy": "IBIT",
-     "proxy_gap": -0.0316,
+     "proxy_gap": -0.0381,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.66,
-       "gap": 0.0068
+       "gap": -0.0027
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.24,
-       "gap": 0.003
+       "gap": -0.003
       },
       {
        "t": "HUT",
        "tie": "critical",
        "beta": 1.12,
-       "gap": -0.0282
+       "gap": -0.0369
       },
       {
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.08,
-       "gap": -0.02
+       "gap": -0.0221
       },
       {
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.86,
-       "gap": -0.0204
+       "gap": -0.0284
       },
       {
        "t": "COIN",
        "tie": "major",
        "beta": 1.27,
-       "gap": -0.0026
+       "gap": -0.009
       },
       {
        "t": "GLXY",
        "tie": "major",
        "beta": 1.25,
-       "gap": -0.027
+       "gap": -0.0319
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.94,
-       "gap": -0.0113
+       "gap": -0.0168
       }
      ]
+    },
+    {
+     "kind": "news",
+     "label": "News",
+     "detail": "Bitcoin rout: BTC below $49K, MSTR closed $64.40 (down ~20% on the week, lowest since 2024) with ~$23B unrealized BTC losses; crypto peers also sold off."
     }
    ],
-   "ncat": 1,
+   "ncat": 2,
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": 0.0068,
-   "gap_adr": 0.09,
+   "gap": -0.0027,
+   "gap_adr": -0.04,
    "rs": 2.0,
    "off_hi": -0.6754,
    "adr": 7.2,
    "dv": 1470,
    "score": 8,
    "why": [
-    "lagging the Bitcoin drop: 1.7x beta \u2192 ~-5.2% expected, only +0.7% so far (catch-down risk)",
+    "lagging the Bitcoin drop: 1.7x beta \u2192 ~-6.3% expected, only -0.3% so far (catch-down risk)",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.7x the driver",
     "RS 2",
@@ -210,7 +190,7 @@
      "beta": 0.88,
      "rank": 7,
      "of": 8,
-     "driver_gap": -0.0303,
+     "driver_gap": -0.0387,
      "proxy": null,
      "proxy_gap": null,
      "peers": [
@@ -218,49 +198,49 @@
        "t": "CRWV",
        "tie": "critical",
        "beta": 1.49,
-       "gap": -0.0447
+       "gap": -0.0661
       },
       {
        "t": "ORCL",
        "tie": "critical",
        "beta": 0.84,
-       "gap": -0.0176
+       "gap": -0.0239
       },
       {
        "t": "AMD",
        "tie": "major",
        "beta": 1.13,
-       "gap": -0.0373
+       "gap": -0.0499
       },
       {
        "t": "AVGO",
        "tie": "major",
        "beta": 0.68,
-       "gap": -0.0205
+       "gap": -0.0228
       },
       {
        "t": "NBIS",
        "tie": "partial",
        "beta": 1.57,
-       "gap": -0.046
+       "gap": -0.0577
       },
       {
        "t": "ARM",
        "tie": "partial",
        "beta": 1.26,
-       "gap": -0.0293
+       "gap": -0.0342
       },
       {
        "t": "NVDA",
        "tie": "partial",
        "beta": 0.88,
-       "gap": -0.0514
+       "gap": -0.0581
       },
       {
        "t": "MSFT",
        "tie": "partial",
        "beta": 0.15,
-       "gap": 0.0045
+       "gap": 0.0031
       }
      ]
     }
@@ -269,15 +249,15 @@
    "extra": false,
    "name": "Nvidia Corp",
    "sub": "AI Accelerators & GPUs",
-   "gap": -0.0514,
-   "gap_adr": -0.82,
+   "gap": -0.0581,
+   "gap_adr": -0.93,
    "rs": 11.0,
    "off_hi": -0.4296,
    "adr": 6.25,
    "dv": 30550,
    "score": 6,
    "why": [
-    "gap -5.1%",
+    "gap -5.8%",
     "tied to OpenAI (partial tie: supply and investment partnership; many other buyers)",
     "RS 11",
     "downtrend, -43% off high",
@@ -286,6 +266,50 @@
    "warn": [],
    "earn": null,
    "news": null
+  },
+  {
+   "t": "TSLA",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Robotaxi & Self-Driving moving together",
+     "detail": "group gapping -2.9%, #151 on Strength",
+     "peers": [
+      {
+       "t": "TSLA",
+       "gap": -0.0814
+      },
+      {
+       "t": "MBLY",
+       "gap": -0.0044
+      },
+      {
+       "t": "AUR",
+       "gap": -0.002
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Tesla, Inc.",
+   "sub": "Robotaxi & Self-Driving",
+   "gap": -0.0814,
+   "gap_adr": -1.89,
+   "rs": 62.0,
+   "off_hi": -0.1768,
+   "adr": 4.3,
+   "dv": 14847,
+   "score": 4,
+   "why": [
+    "big gap -8.1% (-1.9 ADR)",
+    "Robotaxi & Self-Driving gapping -2.9%",
+    "$14.8B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": "Down on rising yields hitting high-multiple growth, price competition worries, and SpaceX-merger uncertainty; coverage showed a smaller decline (~3.4%) than the gap on the board."
   },
   {
    "t": "CHD",
@@ -331,54 +355,34 @@
    "news": "No clear catalyst found for the gap down."
   },
   {
-   "t": "TSLA",
+   "t": "JCI",
    "side": "short",
    "cats": [
     {
      "kind": "group",
-     "label": "Robotaxi & Self-Driving moving together",
-     "detail": "group gapping -2.7%, #151 on Strength",
+     "label": "HVAC & Building Systems moving together",
+     "detail": "group gapping -1.0%, #33 on Strength",
      "peers": [
       {
-       "t": "TSLA",
-       "gap": -0.0732
+       "t": "JCI",
+       "gap": -0.0336
       },
       {
-       "t": "MBLY",
-       "gap": -0.0062
+       "t": "TT",
+       "gap": -0.0101
       },
       {
-       "t": "AUR",
-       "gap": -0.002
+       "t": "OTIS",
+       "gap": 0.0004
+      },
+      {
+       "t": "AOS",
+       "gap": 0.0019
       }
      ]
     }
    ],
    "ncat": 1,
-   "extra": false,
-   "name": "Tesla, Inc.",
-   "sub": "Robotaxi & Self-Driving",
-   "gap": -0.0732,
-   "gap_adr": -1.7,
-   "rs": 62.0,
-   "off_hi": -0.1768,
-   "adr": 4.3,
-   "dv": 14847,
-   "score": 3,
-   "why": [
-    "gap -7.3%",
-    "Robotaxi & Self-Driving gapping -2.7%",
-    "$14.8B/day"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": "Down on rising yields hitting high-multiple growth, price competition worries, and SpaceX-merger uncertainty; coverage showed a smaller decline (~3.4%) than the gap on the board."
-  },
-  {
-   "t": "JCI",
-   "side": "short",
-   "cats": [],
-   "ncat": 0,
    "extra": false,
    "name": "Johnson Controls International plc",
    "sub": "HVAC & Building Systems",
@@ -388,9 +392,10 @@
    "off_hi": -0.1005,
    "adr": 3.13,
    "dv": 628,
-   "score": 1,
+   "score": 2,
    "why": [
     "gap -3.4%",
+    "HVAC & Building Systems gapping -1.0%",
     "$0.6B/day"
    ],
    "warn": [],
@@ -406,67 +411,67 @@
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": -0.0303,
+   "gap": -0.0387,
    "same": 0.88,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": null,
    "proxy_gap": null,
-   "drive": -0.0303,
+   "drive": -0.0387,
    "names": [
     {
      "t": "CRWV",
-     "gap": -0.0447,
+     "gap": -0.0661,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.49
     },
     {
      "t": "ORCL",
-     "gap": -0.0176,
+     "gap": -0.0239,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.84
     },
     {
      "t": "AMD",
-     "gap": -0.0373,
+     "gap": -0.0499,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": -0.0205,
+     "gap": -0.0228,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.68
     },
     {
      "t": "NBIS",
-     "gap": -0.046,
+     "gap": -0.0577,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.57
     },
     {
      "t": "ARM",
-     "gap": -0.0293,
+     "gap": -0.0342,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.26
     },
     {
      "t": "NVDA",
-     "gap": -0.0514,
+     "gap": -0.0581,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "MSFT",
-     "gap": 0.0045,
+     "gap": 0.0031,
      "how": "largest outside shareholder, Azure partner; diversified",
      "tie": "partial",
      "beta": 0.15
@@ -476,67 +481,67 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0125,
-   "same": 0.75,
+   "gap": -0.0189,
+   "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0316,
-   "drive": -0.0316,
+   "proxy_gap": -0.0381,
+   "drive": -0.0381,
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.0068,
+     "gap": -0.0027,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.66
     },
     {
      "t": "MARA",
-     "gap": 0.003,
+     "gap": -0.003,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.24
     },
     {
      "t": "HUT",
-     "gap": -0.0282,
+     "gap": -0.0369,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.12
     },
     {
      "t": "CLSK",
-     "gap": -0.02,
+     "gap": -0.0221,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.08
     },
     {
      "t": "RIOT",
-     "gap": -0.0204,
+     "gap": -0.0284,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.86
     },
     {
      "t": "COIN",
-     "gap": -0.0026,
+     "gap": -0.009,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.27
     },
     {
      "t": "GLXY",
-     "gap": -0.027,
+     "gap": -0.0319,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.25
     },
     {
      "t": "HOOD",
-     "gap": -0.0113,
+     "gap": -0.0168,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.94
