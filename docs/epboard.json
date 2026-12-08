@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "asof": "2026-12-08T09:13",
+ "asof": "2026-12-08T09:24",
  "data_date": "2026-12-07",
  "longs": [
   {
@@ -15,11 +15,11 @@
     {
      "kind": "group",
      "label": "Identity & Security Tools moving together",
-     "detail": "group gapping +1.6%, #1 on Strength",
+     "detail": "group gapping +1.5%, #1 on Strength",
      "peers": [
       {
        "t": "SAIL",
-       "gap": 0.0628
+       "gap": 0.0645
       },
       {
        "t": "QLYS",
@@ -34,12 +34,12 @@
        "gap": 0.0146
       },
       {
-       "t": "OKTA",
-       "gap": 0.0136
-      },
-      {
        "t": "OSPN",
        "gap": 0.0103
+      },
+      {
+       "t": "OKTA",
+       "gap": 0.0099
       },
       {
        "t": "RSKD",
@@ -56,19 +56,19 @@
    "extra": false,
    "name": "SailPoint, Inc.",
    "sub": "Identity & Security Tools",
-   "gap": 0.0628,
-   "gap_adr": 0.88,
+   "gap": 0.0645,
+   "gap_adr": 0.91,
    "rs": 89.0,
    "off_hi": -0.154,
    "adr": 7.1,
    "dv": 117,
    "score": 5,
    "why": [
-    "gap +6.3%",
+    "gap +6.4%",
     "earnings 2026-12-08",
     "RS 89",
     "#1 group (Identity & Security Tools)",
-    "second catalyst: Identity & Security Tools gapping +1.6%"
+    "second catalyst: Identity & Security Tools gapping +1.5%"
    ],
    "warn": [],
    "earn": "2026-12-08",
@@ -112,15 +112,15 @@
    "extra": true,
    "name": "BKV Corporation",
    "sub": null,
-   "gap": 0.1562,
-   "gap_adr": 2.96,
+   "gap": 0.1311,
+   "gap_adr": 2.48,
    "rs": 1.0,
    "off_hi": -0.6443,
    "adr": 5.28,
    "dv": 22,
    "score": -1,
    "why": [
-    "EP-size gap +16%"
+    "EP-size gap +13%"
    ],
    "warn": [
     "-64% off its high",
@@ -132,81 +132,6 @@
  ],
  "shorts": [
   {
-   "t": "TOL",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "earnings",
-     "label": "Earnings",
-     "detail": "reported since the last close"
-    },
-    {
-     "kind": "driver",
-     "label": "Rates (falling yields)",
-     "detail": "luxury homebuilder",
-     "tie": "major",
-     "beta": 0.83,
-     "rank": 5,
-     "of": 5,
-     "driver_gap": -0.0226,
-     "proxy": "TLT",
-     "proxy_gap": 0.0027,
-     "peers": [
-      {
-       "t": "LEN",
-       "tie": "major",
-       "beta": 1.23,
-       "gap": -0.0136
-      },
-      {
-       "t": "KBH",
-       "tie": "major",
-       "beta": 1.05,
-       "gap": -0.0065
-      },
-      {
-       "t": "DHI",
-       "tie": "major",
-       "beta": 1.03,
-       "gap": -0.0131
-      },
-      {
-       "t": "PHM",
-       "tie": "major",
-       "beta": 0.97,
-       "gap": -0.013
-      },
-      {
-       "t": "TOL",
-       "tie": "major",
-       "beta": 0.83,
-       "gap": -0.0666
-      }
-     ]
-    }
-   ],
-   "ncat": 2,
-   "extra": false,
-   "name": "Toll Brothers, Inc.",
-   "sub": "Homebuilders",
-   "gap": -0.0666,
-   "gap_adr": -2.32,
-   "rs": 58.0,
-   "off_hi": -0.1409,
-   "adr": 2.87,
-   "dv": 149,
-   "score": 7,
-   "why": [
-    "big gap -6.7% (-2.3 ADR)",
-    "tied to Rates (falling yields) (major tie: luxury homebuilder)",
-    "earnings since the last close",
-    "downtrend, under the 50 EMA"
-   ],
-   "warn": [],
-   "earn": "since the last close",
-   "news": "Fiscal Q4 EPS of $4.11 missed the $4.85 estimate and fiscal 2027 delivery guidance (8,500-9,500 homes) is well under the ~10,650 consensus, with lower margin guidance."
-  },
-  {
    "t": "T",
    "side": "short",
    "cats": [
@@ -217,38 +142,38 @@
      "peers": [
       {
        "t": "T",
-       "gap": -0.054
+       "gap": -0.051
       },
       {
        "t": "VZ",
-       "gap": -0.0185
+       "gap": -0.0184
       },
       {
        "t": "TMUS",
-       "gap": -0.009
+       "gap": -0.0113
       }
      ]
     },
     {
      "kind": "headline",
      "label": "Headline (find the news)",
-     "detail": "a $1B/day stock 2.5 ADRs out of its normal range before the open: there is news"
+     "detail": "a $1B/day stock 2.4 ADRs out of its normal range before the open: there is news"
     }
    ],
    "ncat": 2,
    "extra": false,
    "name": "AT&T Inc.",
    "sub": "Wireless Carriers",
-   "gap": -0.054,
-   "gap_adr": -2.53,
+   "gap": -0.051,
+   "gap_adr": -2.39,
    "rs": 35.0,
    "off_hi": -0.2193,
    "adr": 2.13,
    "dv": 1094,
    "score": 7,
    "why": [
-    "big gap -5.4% (-2.5 ADR)",
-    "headline mover: a $1B/day name 2.5 ADRs out of range always has news",
+    "big gap -5.1% (-2.4 ADR)",
+    "headline mover: a $1B/day name 2.4 ADRs out of range always has news",
     "RS 35",
     "Wireless Carriers gapping -2.7%",
     "$1.1B/day"
@@ -289,6 +214,64 @@
    "news": null
   },
   {
+   "t": "TOL",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "earnings",
+     "label": "Earnings",
+     "detail": "reported since the last close"
+    },
+    {
+     "kind": "group",
+     "label": "Homebuilders moving together",
+     "detail": "group gapping -2.0%, #91 on Strength",
+     "peers": [
+      {
+       "t": "TOL",
+       "gap": -0.0528
+      },
+      {
+       "t": "LEN",
+       "gap": -0.0174
+      },
+      {
+       "t": "PHM",
+       "gap": -0.013
+      },
+      {
+       "t": "DHI",
+       "gap": -0.0101
+      },
+      {
+       "t": "KBH",
+       "gap": -0.0065
+      }
+     ]
+    }
+   ],
+   "ncat": 2,
+   "extra": false,
+   "name": "Toll Brothers, Inc.",
+   "sub": "Homebuilders",
+   "gap": -0.0528,
+   "gap_adr": -1.84,
+   "rs": 58.0,
+   "off_hi": -0.1409,
+   "adr": 2.87,
+   "dv": 149,
+   "score": 5,
+   "why": [
+    "gap -5.3%",
+    "earnings since the last close",
+    "downtrend, under the 50 EMA",
+    "Homebuilders gapping -2.0%"
+   ],
+   "warn": [],
+   "earn": "since the last close",
+   "news": "Fiscal Q4 EPS of $4.11 missed the $4.85 estimate and fiscal 2027 delivery guidance (8,500-9,500 homes) is well under the ~10,650 consensus, with lower margin guidance."
+  },
+  {
    "t": "ASO",
    "side": "short",
    "cats": [
@@ -302,15 +285,15 @@
    "extra": true,
    "name": "Academy Sports and Outdoors, Inc.",
    "sub": null,
-   "gap": -0.1009,
-   "gap_adr": -2.67,
+   "gap": -0.0948,
+   "gap_adr": -2.51,
    "rs": 83.0,
    "off_hi": -0.1604,
    "adr": 3.78,
    "dv": 91,
    "score": 5,
    "why": [
-    "big gap -10.1% (-2.7 ADR)",
+    "big gap -9.5% (-2.5 ADR)",
     "earnings since the last close",
     "downtrend, under the 50 EMA"
    ],
@@ -332,45 +315,20 @@
    "extra": true,
    "name": "Cogent Biosciences, Inc. Common Stock",
    "sub": null,
-   "gap": -0.293,
-   "gap_adr": -4.61,
+   "gap": -0.3029,
+   "gap_adr": -4.77,
    "rs": 66.0,
    "off_hi": -0.102,
    "adr": 6.35,
    "dv": 97,
    "score": 4,
    "why": [
-    "big gap -29.3% (-4.6 ADR)",
+    "big gap -30.3% (-4.8 ADR)",
     "catalyst agent: strong bad news"
    ],
    "warn": [],
    "earn": null,
    "news": "About 30% drop after the FDA signalled a likely delay to the bezuclastinib decision; reports also say a REMS safety program is required."
-  },
-  {
-   "t": "MELI",
-   "side": "short",
-   "cats": [],
-   "ncat": 0,
-   "extra": false,
-   "name": "Mercado Libre, Inc",
-   "sub": "E-Commerce Marketplaces",
-   "gap": -0.0321,
-   "gap_adr": -1.06,
-   "rs": 20.0,
-   "off_hi": -0.3736,
-   "adr": 3.03,
-   "dv": 917,
-   "score": 4,
-   "why": [
-    "gap -3.2%",
-    "RS 20",
-    "downtrend, -37% off high",
-    "$0.9B/day"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
   },
   {
    "t": "OLLI",
@@ -386,15 +344,15 @@
    "extra": true,
    "name": "Ollie's Bargain Outlet Holdings, Inc. Common Stock",
    "sub": null,
-   "gap": -0.049,
-   "gap_adr": -1.14,
+   "gap": -0.0544,
+   "gap_adr": -1.27,
    "rs": 60.0,
    "off_hi": -0.2374,
    "adr": 4.28,
    "dv": 145,
    "score": 3,
    "why": [
-    "gap -4.9%",
+    "gap -5.4%",
     "earnings since the last close"
    ],
    "warn": [],
@@ -409,15 +367,15 @@
    "extra": true,
    "name": "Life Time Group Holdings, Inc.",
    "sub": null,
-   "gap": -0.0552,
-   "gap_adr": -1.59,
+   "gap": -0.0542,
+   "gap_adr": -1.56,
    "rs": 94.0,
    "off_hi": -0.0036,
    "adr": 3.47,
    "dv": 151,
    "score": 1,
    "why": [
-    "gap -5.5%"
+    "gap -5.4%"
    ],
    "warn": [],
    "earn": null,
@@ -425,67 +383,17 @@
   }
  ],
  "top": [
-  "TOL",
   "T",
   "THO",
   "SAIL",
+  "TOL",
   "ASO"
  ],
  "need_why": [
   "BKV",
   "T"
  ],
- "drivers": [
-  {
-   "name": "Rates (falling yields)",
-   "why": "lower long-term rates lift housing demand; higher rates hurt it",
-   "gap": -0.0226,
-   "same": 1.0,
-   "n": 5,
-   "fires": true,
-   "dir": "down",
-   "proxy": "TLT",
-   "proxy_gap": 0.0027,
-   "drive": -0.0226,
-   "names": [
-    {
-     "t": "LEN",
-     "gap": -0.0136,
-     "how": "homebuilder",
-     "tie": "major",
-     "beta": 1.23
-    },
-    {
-     "t": "KBH",
-     "gap": -0.0065,
-     "how": "homebuilder",
-     "tie": "major",
-     "beta": 1.05
-    },
-    {
-     "t": "DHI",
-     "gap": -0.0131,
-     "how": "homebuilder",
-     "tie": "major",
-     "beta": 1.03
-    },
-    {
-     "t": "PHM",
-     "gap": -0.013,
-     "how": "homebuilder",
-     "tie": "major",
-     "beta": 0.97
-    },
-    {
-     "t": "TOL",
-     "gap": -0.0666,
-     "how": "luxury homebuilder",
-     "tie": "major",
-     "beta": 0.83
-    }
-   ]
-  }
- ],
+ "drivers": [],
  "seen": [
   "ASO",
   "BKV",
