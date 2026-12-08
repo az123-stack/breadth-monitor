@@ -6,6 +6,9 @@ The chapter appears at the top of the Read-out tab of his dashboard. It must pul
 story he can absorb in two minutes, and it must CONTINUE the story from the previous chapters (they are in the fact sheet).
 
 ## Ground rules
+- **Be specific (Adam, Dec 8 2026: "be more specific than software from now on, maybe security software"):** never use a broad
+  sector word alone ("software", "tech", "biotech", "energy"). Name the sub-themes doing the moving, e.g. "security software
+  (cybersecurity and identity)", "solar manufacturers", "large-cap biotech". The broad word is fine only as a frame around them.
 - Use only numbers in the fact sheet for market data. Never invent a figure, ticker, or event.
 - THE WHY IS THE POINT. Adam wants to know *why* money is moving, not just where. For every group on the fact sheet's
   "WHY research list" (and anything else central to the story), run WebSearch (several short queries: the group name plus

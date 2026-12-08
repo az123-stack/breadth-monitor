@@ -1263,7 +1263,9 @@ def test_the_trade():
     E = TT.evidence(D)
     assert E and E["rows"]["all"]["w"]["n"] > 0 and set(E["rows"]) >= {"holds", "gives"}
     nm, sec = TT._side_name(["G0", "G1"], {"G0": "Software", "G1": "Consumer"}, pd.Series({"G0": 0.2, "G1": 0.05}))
-    assert nm == "Software" and sec[0]["s"] == "Software"
+    assert nm == "G0" and sec[0]["s"] == "Software"          # named by its sub-theme, not the broad sector (Adam, Dec 8)
+    nm2, _ = TT._side_name(["Cybersecurity Platforms", "Identity & Security Tools"], {}, pd.Series({"Cybersecurity Platforms": 0.3, "Identity & Security Tools": 0.25}))
+    assert nm2 == "Cybersecurity + identity security", nm2
 
 
 def test_trade_stories():

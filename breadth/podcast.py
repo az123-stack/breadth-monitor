@@ -83,6 +83,8 @@ COMMON_RULES = """RULES FOR EVERY FORMAT
   EP from the EP board and EVERY big-name stock moving on news in the chapter's In play (mergers on or off, deals, filings,
   guidance, earnings), with the reason the chapter gives. A big mover on the board with no reason in the bundle: name it and say
   no reason was found yet.
+- Be specific: never a broad sector word alone ("software", "tech", "biotech"); name the sub-themes, e.g. "security software,
+  meaning cybersecurity and identity", "solar manufacturers".
 - Say "this is information, not advice" once, near the end, in a natural way. If you discuss the Anthropic IPO story,
   mention once that Claude (the writer) is made by Anthropic.
 - End with a one-line sign-off that names the date. Length: the format's word range."""

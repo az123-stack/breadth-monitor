@@ -130,8 +130,26 @@ def _state(r, ma):
     return "on", above, below
 
 
+# Short spoken names for sub-themes that often lead a side (Dec 8 2026, Adam: "be more specific than software from now on, maybe
+# security software"). Anything not listed uses its own sub-theme name.
+SHORT = {"Cybersecurity Platforms": "cybersecurity", "Identity & Security Tools": "identity security",
+         "Solar Manufacturers": "solar", "Solar Inverters & Trackers": "solar", "Residential Solar & Yieldcos": "solar",
+         "Enterprise SaaS": "enterprise SaaS", "Data & Observability": "data software", "AI Applications & Platforms": "AI apps",
+         "Developer & DevOps Tools": "developer tools", "IT Services & Consulting": "IT services", "Bitcoin Miners": "bitcoin miners",
+         "Crypto Exchanges & Brokers": "crypto exchanges", "Quantum Computing": "quantum", "Data Center Power & Cooling": "data-center power"}
+
+
 def _side_name(groups, sector, r20, sign=1):
-    """Name a side by the sectors carrying the most of its 20-day move (a close second joins with '&')."""
+    """Name a side by the SUB-THEMES carrying the most of its 20-day move, e.g. "Cybersecurity + identity security", never just
+    the broad sector ("Software"). Sector totals are still returned for the page."""
+    contrib = {}
+    for g in groups:
+        k = SHORT.get(g, g)
+        contrib[k] = contrib.get(k, 0.0) + sign * float(r20[g])
+    sub_top = sorted(contrib.items(), key=lambda kv: -kv[1])
+    if sub_top:
+        sname = sub_top[0][0] + (f" + {sub_top[1][0]}" if len(sub_top) > 1 and sub_top[1][1] >= 0.6 * sub_top[0][1] else "")
+        sname = sname[0].upper() + sname[1:]
     w, n = {}, {}
     for g in groups:
         k = sector.get(g, "Other")
@@ -140,8 +158,7 @@ def _side_name(groups, sector, r20, sign=1):
     top = sorted(w.items(), key=lambda kv: -kv[1])
     if not top:
         return "–", []
-    name = top[0][0] + (f" + {top[1][0]}" if len(top) > 1 and top[1][1] >= 0.7 * top[0][1] else "")
-    return name, [{"s": k, "n": n[k], "move": round(v, 4)} for k, v in top[:4]]
+    return sname, [{"s": k, "n": n[k], "move": round(v, 4)} for k, v in top[:4]]
 
 
 def _spread(rows, per_sub, cap):

@@ -55,5 +55,8 @@ Let the price check lead: if the story says one thing and price says another for
 - `related`: ids of stories it feeds or depends on (e.g. oil → rates → AI spending).
 
 ## Style
+- **Be specific (Adam, Dec 8 2026: "be more specific than software from now on, maybe security software"):** never use a broad
+  sector word alone ("software", "tech", "biotech", "energy"). Name the sub-themes doing the moving, e.g. "security software
+  (cybersecurity and identity)", "solar manufacturers", "large-cap biotech". The broad word is fine only as a frame around them.
 Plain English, specific numbers, dates and sources. Say "no clear driver found" rather than guess. Don't repeat the daily
 chapter; write the arc. A good story reads like a briefing note from a sharp macro trader to a swing trader.

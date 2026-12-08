@@ -1005,3 +1005,8 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   baskets may have 2 names.
   Dec 7: podcast.py facts bundle now includes the EP board (drivers, top + need_why with catalysts) and COMMON_RULES require a
   stock-news segment (top EP long/short + every big-name news mover in the chapter's In play).
+
+- **Specific names, not sectors** (Dec 8, 2026; Adam: "be more specific than software from now on, maybe security software"):
+  `thetrade._side_name` names each side by the sub-themes carrying its 20-day move (`SHORT` map for spoken names, e.g.
+  "Cybersecurity + identity security over Solar"); sector totals still in `win_sectors`. story_guide / stories_guide / podcast rules:
+  never a broad sector word alone.
