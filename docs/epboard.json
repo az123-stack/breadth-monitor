@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "asof": "2026-12-08T07:15",
+ "asof": "2026-12-08T07:26",
  "data_date": "2026-12-07",
  "longs": [
   {
@@ -10,28 +10,28 @@
     {
      "kind": "earnings",
      "label": "Earnings",
-     "detail": "reported since the last close"
+     "detail": "reported 2026-12-08"
     },
     {
      "kind": "group",
      "label": "Identity & Security Tools moving together",
-     "detail": "group gapping +2.3%, #1 on Strength",
+     "detail": "group gapping +1.9%, #1 on Strength",
      "peers": [
       {
        "t": "SAIL",
-       "gap": 0.1044
+       "gap": 0.0793
       },
       {
        "t": "OKTA",
-       "gap": 0.0156
+       "gap": 0.0161
+      },
+      {
+       "t": "S",
+       "gap": 0.0098
       },
       {
        "t": "QLYS",
        "gap": 0.0075
-      },
-      {
-       "t": "S",
-       "gap": 0.0074
       },
       {
        "t": "RPD",
@@ -48,23 +48,23 @@
    "extra": false,
    "name": "SailPoint, Inc.",
    "sub": "Identity & Security Tools",
-   "gap": 0.1044,
-   "gap_adr": 1.47,
+   "gap": 0.0793,
+   "gap_adr": 1.12,
    "rs": 89.0,
    "off_hi": -0.154,
    "adr": 7.1,
    "dv": 117,
-   "score": 7,
+   "score": 5,
    "why": [
-    "EP-size gap +10%",
-    "earnings since the last close",
+    "gap +7.9%",
+    "earnings 2026-12-08",
     "RS 89",
     "#1 group (Identity & Security Tools)",
-    "second catalyst: Identity & Security Tools gapping +2.3%"
+    "second catalyst: Identity & Security Tools gapping +1.9%"
    ],
    "warn": [],
-   "earn": "since the last close",
-   "news": null
+   "earn": "2026-12-08",
+   "news": "earnings date check only"
   },
   {
    "t": "MSTR",
@@ -78,57 +78,57 @@
      "beta": 1.65,
      "rank": 1,
      "of": 8,
-     "driver_gap": 0.0228,
+     "driver_gap": 0.0265,
      "proxy": "IBIT",
-     "proxy_gap": 0.0074,
+     "proxy_gap": 0.004,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.65,
-       "gap": 0.01
+       "gap": 0.0057
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.24,
-       "gap": 0.0189
+       "gap": 0.0207
       },
       {
        "t": "HUT",
        "tie": "critical",
        "beta": 1.11,
-       "gap": 0.0246
+       "gap": 0.03
       },
       {
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.07,
-       "gap": 0.0254
+       "gap": 0.0305
       },
       {
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.87,
-       "gap": 0.0205
+       "gap": 0.0241
       },
       {
        "t": "GLXY",
        "tie": "major",
        "beta": 1.26,
-       "gap": 0.0444
+       "gap": 0.0675
       },
       {
        "t": "COIN",
        "tie": "major",
        "beta": 1.24,
-       "gap": 0.01
+       "gap": 0.0112
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.93,
-       "gap": 0.029
+       "gap": 0.0221
       }
      ]
     }
@@ -137,15 +137,15 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": 0.01,
-   "gap_adr": 0.14,
+   "gap": 0.0057,
+   "gap_adr": 0.08,
    "rs": 2.0,
    "off_hi": -0.672,
    "adr": 7.3,
    "dv": 1519,
    "score": 2,
    "why": [
-    "lagging the Bitcoin move: 1.6x beta \u2192 ~+3.8% expected, only +1.0% so far",
+    "lagging the Bitcoin move: 1.6x beta \u2192 ~+4.4% expected, only +0.6% so far",
     "high-beta Bitcoin name (1.6x)",
     "second catalyst: Bitcoin basket gapping up"
    ],
@@ -163,22 +163,23 @@
    "extra": true,
    "name": "BKV Corporation",
    "sub": null,
-   "gap": 0.1705,
-   "gap_adr": 3.23,
+   "gap": 0.1669,
+   "gap_adr": 3.16,
    "rs": 1.0,
    "off_hi": -0.6443,
    "adr": 5.28,
    "dv": 22,
-   "score": 2,
+   "score": 0,
    "why": [
     "EP-size gap +17%",
     "3.2 ADRs"
    ],
    "warn": [
-    "-64% off its high"
+    "-64% off its high",
+    "share offering launched then withdrawn"
    ],
    "earn": null,
-   "news": null
+   "news": "Shares plunged on the ~$2B Eagle Ford purchase from SM Energy plus a $475M stock offering; the company then scrapped the offering and the stock bounced about 15% overnight. How the deal gets funded is"
   }
  ],
  "shorts": [
@@ -199,27 +200,27 @@
      "beta": 0.83,
      "rank": 3,
      "of": 3,
-     "driver_gap": -0.0383,
+     "driver_gap": -0.0476,
      "proxy": "TLT",
-     "proxy_gap": 0.0001,
+     "proxy_gap": -0.0001,
      "peers": [
       {
        "t": "LEN",
        "tie": "major",
        "beta": 1.23,
-       "gap": -0.0092
+       "gap": -0.0213
       },
       {
        "t": "DHI",
        "tie": "major",
        "beta": 1.03,
-       "gap": -0.0103
+       "gap": -0.0203
       },
       {
        "t": "TOL",
        "tie": "major",
        "beta": 0.83,
-       "gap": -0.0956
+       "gap": -0.1012
       }
      ]
     }
@@ -228,22 +229,133 @@
    "extra": false,
    "name": "Toll Brothers, Inc.",
    "sub": "Homebuilders",
-   "gap": -0.0956,
-   "gap_adr": -3.33,
+   "gap": -0.1012,
+   "gap_adr": -3.53,
    "rs": 58.0,
    "off_hi": -0.1409,
    "adr": 2.87,
    "dv": 149,
    "score": 7,
    "why": [
-    "big gap -9.6% (-3.3 ADR)",
+    "big gap -10.1% (-3.5 ADR)",
     "tied to Rates (falling yields) (major tie: luxury homebuilder)",
     "earnings since the last close",
     "downtrend, under the 50 EMA"
    ],
    "warn": [],
    "earn": "since the last close",
+   "news": "Fiscal Q4 EPS of $4.11 missed the $4.85 estimate and fiscal 2027 delivery guidance (8,500-9,500 homes) is well under the ~10,650 consensus, with lower margin guidance."
+  },
+  {
+   "t": "THO",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "earnings",
+     "label": "Earnings",
+     "detail": "reported since the last close"
+    }
+   ],
+   "ncat": 1,
+   "extra": true,
+   "name": "Thor Industries, Inc.",
+   "sub": null,
+   "gap": -0.0976,
+   "gap_adr": -2.84,
+   "rs": 33.0,
+   "off_hi": -0.3906,
+   "adr": 3.44,
+   "dv": 64,
+   "score": 6,
+   "why": [
+    "big gap -9.8% (-2.8 ADR)",
+    "earnings since the last close",
+    "RS 33",
+    "downtrend, -39% off high"
+   ],
+   "warn": [],
+   "earn": "since the last close",
    "news": null
+  },
+  {
+   "t": "T",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Wireless Carriers moving together",
+     "detail": "group gapping -2.0%, #45 on Strength",
+     "peers": [
+      {
+       "t": "T",
+       "gap": -0.0388
+      },
+      {
+       "t": "TMUS",
+       "gap": -0.0118
+      },
+      {
+       "t": "VZ",
+       "gap": -0.0105
+      }
+     ]
+    },
+    {
+     "kind": "headline",
+     "label": "Headline (find the news)",
+     "detail": "a $1B/day stock 1.8 ADRs out of its normal range before the open: there is news"
+    }
+   ],
+   "ncat": 2,
+   "extra": false,
+   "name": "AT&T Inc.",
+   "sub": "Wireless Carriers",
+   "gap": -0.0388,
+   "gap_adr": -1.82,
+   "rs": 35.0,
+   "off_hi": -0.2193,
+   "adr": 2.13,
+   "dv": 1094,
+   "score": 5,
+   "why": [
+    "gap -3.9%",
+    "headline mover: a $1B/day name 1.8 ADRs out of range always has news",
+    "RS 35",
+    "Wireless Carriers gapping -2.0%",
+    "$1.1B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "COGT",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "news",
+     "label": "News",
+     "detail": "About 30% drop after the FDA signalled a likely delay to the bezuclastinib decision; reports also say a REMS safety program is required."
+    }
+   ],
+   "ncat": 1,
+   "extra": true,
+   "name": "Cogent Biosciences, Inc. Common Stock",
+   "sub": null,
+   "gap": -0.2953,
+   "gap_adr": -4.65,
+   "rs": 66.0,
+   "off_hi": -0.102,
+   "adr": 6.35,
+   "dv": 97,
+   "score": 4,
+   "why": [
+    "big gap -29.5% (-4.7 ADR)",
+    "catalyst agent: strong bad news"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": "About 30% drop after the FDA signalled a likely delay to the bezuclastinib decision; reports also say a REMS safety program is required."
   },
   {
    "t": "OLLI",
@@ -259,159 +371,62 @@
    "extra": true,
    "name": "Ollie's Bargain Outlet Holdings, Inc. Common Stock",
    "sub": null,
-   "gap": -0.1047,
-   "gap_adr": -2.45,
+   "gap": -0.0922,
+   "gap_adr": -2.15,
    "rs": 60.0,
    "off_hi": -0.2374,
    "adr": 4.28,
    "dv": 145,
    "score": 4,
    "why": [
-    "big gap -10.5% (-2.4 ADR)",
+    "big gap -9.2% (-2.2 ADR)",
     "earnings since the last close"
    ],
    "warn": [],
    "earn": "since the last close",
    "news": null
-  },
-  {
-   "t": "JNJ",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "headline",
-     "label": "Headline (find the news)",
-     "detail": "a $2B/day stock 1.6 ADRs out of its normal range before the open: there is news"
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Johnson & Johnson",
-   "sub": "Large-cap Pharma",
-   "gap": -0.0313,
-   "gap_adr": -1.55,
-   "rs": 70.0,
-   "off_hi": -0.077,
-   "adr": 2.02,
-   "dv": 2122,
-   "score": 4,
-   "why": [
-    "gap -3.1%",
-    "headline mover: a $2B/day name 1.6 ADRs out of range always has news",
-    "downtrend, under the 50 EMA",
-    "$2.1B/day"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
-  },
-  {
-   "t": "T",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Wireless Carriers moving together",
-     "detail": "group gapping -1.7%, #45 on Strength",
-     "peers": [
-      {
-       "t": "T",
-       "gap": -0.0302
-      },
-      {
-       "t": "TMUS",
-       "gap": -0.0118
-      },
-      {
-       "t": "VZ",
-       "gap": -0.0105
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "AT&T Inc.",
-   "sub": "Wireless Carriers",
-   "gap": -0.0302,
-   "gap_adr": -1.42,
-   "rs": 35.0,
-   "off_hi": -0.2193,
-   "adr": 2.13,
-   "dv": 1094,
-   "score": 3,
-   "why": [
-    "gap -3.0%",
-    "RS 35",
-    "Wireless Carriers gapping -1.7%",
-    "$1.1B/day"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
-  },
-  {
-   "t": "COGT",
-   "side": "short",
-   "cats": [],
-   "ncat": 0,
-   "extra": true,
-   "name": "Cogent Biosciences, Inc. Common Stock",
-   "sub": null,
-   "gap": -0.2854,
-   "gap_adr": -4.49,
-   "rs": 66.0,
-   "off_hi": -0.102,
-   "adr": 6.35,
-   "dv": 97,
-   "score": 2,
-   "why": [
-    "big gap -28.5% (-4.5 ADR)"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
   }
  ],
  "top": [
+  "TOL",
+  "THO",
   "SAIL",
-  "TOL"
+  "T"
  ],
  "need_why": [
   "BKV",
-  "JNJ",
-  "COGT"
+  "T"
  ],
  "drivers": [
   {
    "name": "Rates (falling yields)",
    "why": "lower long-term rates lift housing demand; higher rates hurt it",
-   "gap": -0.0383,
+   "gap": -0.0476,
    "same": 1.0,
    "n": 3,
    "fires": true,
    "dir": "down",
    "proxy": "TLT",
-   "proxy_gap": 0.0001,
-   "drive": -0.0383,
+   "proxy_gap": -0.0001,
+   "drive": -0.0476,
    "names": [
     {
      "t": "LEN",
-     "gap": -0.0092,
+     "gap": -0.0213,
      "how": "homebuilder",
      "tie": "major",
      "beta": 1.23
     },
     {
      "t": "DHI",
-     "gap": -0.0103,
+     "gap": -0.0203,
      "how": "homebuilder",
      "tie": "major",
      "beta": 1.03
     },
     {
      "t": "TOL",
-     "gap": -0.0956,
+     "gap": -0.1012,
      "how": "luxury homebuilder",
      "tie": "major",
      "beta": 0.83
@@ -421,67 +436,67 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.0228,
+   "gap": 0.0265,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "IBIT",
-   "proxy_gap": 0.0074,
-   "drive": 0.0228,
+   "proxy_gap": 0.004,
+   "drive": 0.0265,
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.01,
+     "gap": 0.0057,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.65
     },
     {
      "t": "MARA",
-     "gap": 0.0189,
+     "gap": 0.0207,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.24
     },
     {
      "t": "HUT",
-     "gap": 0.0246,
+     "gap": 0.03,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.11
     },
     {
      "t": "CLSK",
-     "gap": 0.0254,
+     "gap": 0.0305,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.07
     },
     {
      "t": "RIOT",
-     "gap": 0.0205,
+     "gap": 0.0241,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.87
     },
     {
      "t": "GLXY",
-     "gap": 0.0444,
+     "gap": 0.0675,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.26
     },
     {
      "t": "COIN",
-     "gap": 0.01,
+     "gap": 0.0112,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.24
     },
     {
      "t": "HOOD",
-     "gap": 0.029,
+     "gap": 0.0221,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.93
@@ -491,18 +506,18 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0215,
+   "gap": 0.0224,
    "same": 0.86,
    "n": 7,
    "fires": true,
    "dir": "up",
    "proxy": "URA",
    "proxy_gap": 0.0095,
-   "drive": 0.0215,
+   "drive": 0.0224,
    "names": [
     {
      "t": "UEC",
-     "gap": 0.0305,
+     "gap": 0.0355,
      "how": "uranium miner",
      "tie": "critical",
      "beta": 1.4
@@ -544,7 +559,7 @@
     },
     {
      "t": "SMR",
-     "gap": 0.0232,
+     "gap": 0.0247,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.58
@@ -560,6 +575,7 @@
   "OLLI",
   "SAIL",
   "T",
+  "THO",
   "TOL"
  ],
  "reported": [
