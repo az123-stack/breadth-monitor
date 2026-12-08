@@ -1,90 +1,74 @@
 {
  "date": "2026-12-08",
- "asof": "2026-12-08T07:58",
+ "asof": "2026-12-08T08:09",
  "data_date": "2026-12-07",
  "longs": [
   {
-   "t": "LEU",
+   "t": "SAIL",
    "side": "long",
    "cats": [
     {
-     "kind": "driver",
-     "label": "Uranium",
-     "detail": "enriched uranium supplier",
-     "tie": "major",
-     "beta": 1.6,
-     "rank": 4,
-     "of": 7,
-     "driver_gap": 0.0267,
-     "proxy": "URA",
-     "proxy_gap": 0.0081,
+     "kind": "earnings",
+     "label": "Earnings",
+     "detail": "reported 2026-12-08"
+    },
+    {
+     "kind": "group",
+     "label": "Identity & Security Tools moving together",
+     "detail": "group gapping +1.3%, #1 on Strength",
      "peers": [
       {
-       "t": "UEC",
-       "tie": "critical",
-       "beta": 1.4,
-       "gap": 0.0451
+       "t": "SAIL",
+       "gap": 0.0537
       },
       {
-       "t": "DNN",
-       "tie": "critical",
-       "beta": 1.22,
-       "gap": 0.0155
+       "t": "OKTA",
+       "gap": 0.0137
       },
       {
-       "t": "CCJ",
-       "tie": "critical",
-       "beta": 0.99,
-       "gap": 0.0441
+       "t": "RSKD",
+       "gap": 0.0086
       },
       {
-       "t": "LEU",
-       "tie": "major",
-       "beta": 1.6,
-       "gap": 0.0212
+       "t": "QLYS",
+       "gap": 0.0075
       },
       {
-       "t": "UUUU",
-       "tie": "major",
-       "beta": 1.37,
-       "gap": 0.0229
+       "t": "RPD",
+       "gap": 0.0029
       },
       {
-       "t": "OKLO",
-       "tie": "partial",
-       "beta": 1.64,
-       "gap": 0.0196
+       "t": "S",
+       "gap": 0.0025
       },
       {
-       "t": "SMR",
-       "tie": "partial",
-       "beta": 1.58,
-       "gap": 0.0187
+       "t": "GEN",
+       "gap": 0.0
       }
      ]
     }
    ],
-   "ncat": 1,
+   "ncat": 2,
    "extra": false,
-   "name": "Centrus Energy Corp.",
-   "sub": "Nuclear Fuel & Enrichment",
-   "gap": 0.0212,
-   "gap_adr": 0.26,
-   "rs": 1.0,
-   "off_hi": -0.7842,
-   "adr": 8.2,
-   "dv": 62,
-   "score": 2,
+   "name": "SailPoint, Inc.",
+   "sub": "Identity & Security Tools",
+   "gap": 0.0537,
+   "gap_adr": 0.76,
+   "rs": 89.0,
+   "off_hi": -0.154,
+   "adr": 7.1,
+   "dv": 117,
+   "score": 5,
    "why": [
-    "lagging the Uranium move: 1.6x beta \u2192 ~+4.3% expected, only +2.1% so far",
-    "high-beta Uranium name (1.6x)",
-    "second catalyst: Uranium basket gapping up"
+    "gap +5.4%",
+    "earnings 2026-12-08",
+    "RS 89",
+    "#1 group (Identity & Security Tools)",
+    "second catalyst: Identity & Security Tools gapping +1.3%"
    ],
-   "warn": [
-    "-78% off its high"
-   ],
-   "earn": null,
-   "news": null
+   "warn": [],
+   "earn": "2026-12-08",
+   "news": "earnings date check only"
   },
   {
    "t": "OKLO",
@@ -98,7 +82,7 @@
      "beta": 1.64,
      "rank": 6,
      "of": 7,
-     "driver_gap": 0.0267,
+     "driver_gap": 0.0248,
      "proxy": "URA",
      "proxy_gap": 0.0081,
      "peers": [
@@ -106,13 +90,13 @@
        "t": "UEC",
        "tie": "critical",
        "beta": 1.4,
-       "gap": 0.0451
+       "gap": 0.0406
       },
       {
        "t": "DNN",
        "tie": "critical",
        "beta": 1.22,
-       "gap": 0.0155
+       "gap": 0.0149
       },
       {
        "t": "CCJ",
@@ -130,19 +114,19 @@
        "t": "UUUU",
        "tie": "major",
        "beta": 1.37,
-       "gap": 0.0229
+       "gap": 0.0214
       },
       {
        "t": "OKLO",
        "tie": "partial",
        "beta": 1.64,
-       "gap": 0.0196
+       "gap": 0.0151
       },
       {
        "t": "SMR",
        "tie": "partial",
        "beta": 1.58,
-       "gap": 0.0187
+       "gap": 0.0159
       }
      ]
     }
@@ -151,15 +135,15 @@
    "extra": false,
    "name": "Oklo Inc.",
    "sub": "Nuclear Reactors (SMR)",
-   "gap": 0.0196,
-   "gap_adr": 0.22,
+   "gap": 0.0151,
+   "gap_adr": 0.17,
    "rs": 1.0,
    "off_hi": -0.84,
    "adr": 8.81,
    "dv": 179,
    "score": 2,
    "why": [
-    "lagging the Uranium move: 1.6x beta \u2192 ~+4.4% expected, only +2.0% so far",
+    "lagging the Uranium move: 1.6x beta \u2192 ~+4.1% expected, only +1.5% so far",
     "high-beta Uranium name (1.6x)",
     "second catalyst: Uranium basket gapping up"
    ],
@@ -177,15 +161,15 @@
    "extra": true,
    "name": "BKV Corporation",
    "sub": null,
-   "gap": 0.1504,
-   "gap_adr": 2.85,
+   "gap": 0.1556,
+   "gap_adr": 2.95,
    "rs": 1.0,
    "off_hi": -0.6443,
    "adr": 5.28,
    "dv": 22,
    "score": -1,
    "why": [
-    "EP-size gap +15%"
+    "EP-size gap +16%"
    ],
    "warn": [
     "-64% off its high",
@@ -213,27 +197,27 @@
      "beta": 0.83,
      "rank": 3,
      "of": 3,
-     "driver_gap": -0.0332,
+     "driver_gap": -0.0278,
      "proxy": "TLT",
-     "proxy_gap": -0.0001,
+     "proxy_gap": -0.0002,
      "peers": [
       {
        "t": "LEN",
        "tie": "major",
        "beta": 1.23,
-       "gap": -0.0185
+       "gap": -0.0073
       },
       {
        "t": "DHI",
        "tie": "major",
        "beta": 1.03,
-       "gap": -0.0207
+       "gap": -0.0108
       },
       {
        "t": "TOL",
        "tie": "major",
        "beta": 0.83,
-       "gap": -0.0604
+       "gap": -0.0653
       }
      ]
     }
@@ -242,15 +226,15 @@
    "extra": false,
    "name": "Toll Brothers, Inc.",
    "sub": "Homebuilders",
-   "gap": -0.0604,
-   "gap_adr": -2.1,
+   "gap": -0.0653,
+   "gap_adr": -2.27,
    "rs": 58.0,
    "off_hi": -0.1409,
    "adr": 2.87,
    "dv": 149,
    "score": 7,
    "why": [
-    "big gap -6.0% (-2.1 ADR)",
+    "big gap -6.5% (-2.3 ADR)",
     "tied to Rates (falling yields) (major tie: luxury homebuilder)",
     "earnings since the last close",
     "downtrend, under the 50 EMA"
@@ -273,15 +257,15 @@
    "extra": true,
    "name": "Thor Industries, Inc.",
    "sub": null,
-   "gap": -0.0946,
-   "gap_adr": -2.75,
+   "gap": -0.0934,
+   "gap_adr": -2.72,
    "rs": 33.0,
    "off_hi": -0.3906,
    "adr": 3.44,
    "dv": 64,
    "score": 6,
    "why": [
-    "big gap -9.5% (-2.8 ADR)",
+    "big gap -9.3% (-2.7 ADR)",
     "earnings since the last close",
     "RS 33",
     "downtrend, -39% off high"
@@ -297,15 +281,15 @@
     {
      "kind": "group",
      "label": "Wireless Carriers moving together",
-     "detail": "group gapping -2.2%, #45 on Strength",
+     "detail": "group gapping -2.0%, #45 on Strength",
      "peers": [
       {
        "t": "T",
-       "gap": -0.0396
+       "gap": -0.0339
       },
       {
        "t": "VZ",
-       "gap": -0.0146
+       "gap": -0.0142
       },
       {
        "t": "TMUS",
@@ -316,29 +300,59 @@
     {
      "kind": "headline",
      "label": "Headline (find the news)",
-     "detail": "a $1B/day stock 1.9 ADRs out of its normal range before the open: there is news"
+     "detail": "a $1B/day stock 1.6 ADRs out of its normal range before the open: there is news"
     }
    ],
    "ncat": 2,
    "extra": false,
    "name": "AT&T Inc.",
    "sub": "Wireless Carriers",
-   "gap": -0.0396,
-   "gap_adr": -1.86,
+   "gap": -0.0339,
+   "gap_adr": -1.59,
    "rs": 35.0,
    "off_hi": -0.2193,
    "adr": 2.13,
    "dv": 1094,
    "score": 5,
    "why": [
-    "gap -4.0%",
-    "headline mover: a $1B/day name 1.9 ADRs out of range always has news",
+    "gap -3.4%",
+    "headline mover: a $1B/day name 1.6 ADRs out of range always has news",
     "RS 35",
-    "Wireless Carriers gapping -2.2%",
+    "Wireless Carriers gapping -2.0%",
     "$1.1B/day"
    ],
    "warn": [],
    "earn": null,
+   "news": null
+  },
+  {
+   "t": "ASO",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "earnings",
+     "label": "Earnings",
+     "detail": "reported since the last close"
+    }
+   ],
+   "ncat": 1,
+   "extra": true,
+   "name": "Academy Sports and Outdoors, Inc.",
+   "sub": null,
+   "gap": -0.1456,
+   "gap_adr": -3.85,
+   "rs": 83.0,
+   "off_hi": -0.1604,
+   "adr": 3.78,
+   "dv": 91,
+   "score": 5,
+   "why": [
+    "big gap -14.6% (-3.9 ADR)",
+    "earnings since the last close",
+    "downtrend, under the 50 EMA"
+   ],
+   "warn": [],
+   "earn": "since the last close",
    "news": null
   },
   {
@@ -355,15 +369,15 @@
    "extra": true,
    "name": "Cogent Biosciences, Inc. Common Stock",
    "sub": null,
-   "gap": -0.3034,
-   "gap_adr": -4.78,
+   "gap": -0.3021,
+   "gap_adr": -4.76,
    "rs": 66.0,
    "off_hi": -0.102,
    "adr": 6.35,
    "dv": 97,
    "score": 4,
    "why": [
-    "big gap -30.3% (-4.8 ADR)",
+    "big gap -30.2% (-4.8 ADR)",
     "catalyst agent: strong bad news"
    ],
    "warn": [],
@@ -384,15 +398,15 @@
    "extra": true,
    "name": "Ollie's Bargain Outlet Holdings, Inc. Common Stock",
    "sub": null,
-   "gap": -0.0749,
-   "gap_adr": -1.75,
+   "gap": -0.0771,
+   "gap_adr": -1.8,
    "rs": 60.0,
    "off_hi": -0.2374,
    "adr": 4.28,
    "dv": 145,
    "score": 3,
    "why": [
-    "gap -7.5%",
+    "gap -7.7%",
     "earnings since the last close"
    ],
    "warn": [],
@@ -407,15 +421,15 @@
    "extra": true,
    "name": "Life Time Group Holdings, Inc.",
    "sub": null,
-   "gap": -0.0473,
-   "gap_adr": -1.36,
+   "gap": -0.0445,
+   "gap_adr": -1.28,
    "rs": 94.0,
    "off_hi": -0.0036,
    "adr": 3.47,
    "dv": 151,
    "score": 1,
    "why": [
-    "gap -4.7%"
+    "gap -4.4%"
    ],
    "warn": [],
    "earn": null,
@@ -425,7 +439,9 @@
  "top": [
   "TOL",
   "THO",
-  "T"
+  "SAIL",
+  "T",
+  "ASO"
  ],
  "need_why": [
   "BKV",
@@ -435,32 +451,32 @@
   {
    "name": "Rates (falling yields)",
    "why": "lower long-term rates lift housing demand; higher rates hurt it",
-   "gap": -0.0332,
+   "gap": -0.0278,
    "same": 1.0,
    "n": 3,
    "fires": true,
    "dir": "down",
    "proxy": "TLT",
-   "proxy_gap": -0.0001,
-   "drive": -0.0332,
+   "proxy_gap": -0.0002,
+   "drive": -0.0278,
    "names": [
     {
      "t": "LEN",
-     "gap": -0.0185,
+     "gap": -0.0073,
      "how": "homebuilder",
      "tie": "major",
      "beta": 1.23
     },
     {
      "t": "DHI",
-     "gap": -0.0207,
+     "gap": -0.0108,
      "how": "homebuilder",
      "tie": "major",
      "beta": 1.03
     },
     {
      "t": "TOL",
-     "gap": -0.0604,
+     "gap": -0.0653,
      "how": "luxury homebuilder",
      "tie": "major",
      "beta": 0.83
@@ -470,25 +486,25 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0267,
+   "gap": 0.0248,
    "same": 1.0,
    "n": 7,
    "fires": true,
    "dir": "up",
    "proxy": "URA",
    "proxy_gap": 0.0081,
-   "drive": 0.0267,
+   "drive": 0.0248,
    "names": [
     {
      "t": "UEC",
-     "gap": 0.0451,
+     "gap": 0.0406,
      "how": "uranium miner",
      "tie": "critical",
      "beta": 1.4
     },
     {
      "t": "DNN",
-     "gap": 0.0155,
+     "gap": 0.0149,
      "how": "uranium developer",
      "tie": "critical",
      "beta": 1.22
@@ -509,21 +525,21 @@
     },
     {
      "t": "UUUU",
-     "gap": 0.0229,
+     "gap": 0.0214,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.37
     },
     {
      "t": "OKLO",
-     "gap": 0.0196,
+     "gap": 0.0151,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.64
     },
     {
      "t": "SMR",
-     "gap": 0.0187,
+     "gap": 0.0159,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.58
@@ -532,6 +548,7 @@
   }
  ],
  "seen": [
+  "ASO",
   "BKV",
   "COGT",
   "JNJ",
