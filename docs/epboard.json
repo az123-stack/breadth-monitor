@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "asof": "2026-12-08T08:41",
+ "asof": "2026-12-08T08:52",
  "data_date": "2026-12-07",
  "longs": [
   {
@@ -15,19 +15,27 @@
     {
      "kind": "group",
      "label": "Identity & Security Tools moving together",
-     "detail": "group gapping +1.4%, #1 on Strength",
+     "detail": "group gapping +1.7%, #1 on Strength",
      "peers": [
       {
        "t": "SAIL",
-       "gap": 0.0698
+       "gap": 0.0672
+      },
+      {
+       "t": "QLYS",
+       "gap": 0.02
+      },
+      {
+       "t": "RPD",
+       "gap": 0.0172
+      },
+      {
+       "t": "TENB",
+       "gap": 0.0146
       },
       {
        "t": "OKTA",
        "gap": 0.0136
-      },
-      {
-       "t": "RPD",
-       "gap": 0.0103
       },
       {
        "t": "OSPN",
@@ -36,14 +44,6 @@
       {
        "t": "RSKD",
        "gap": 0.0086
-      },
-      {
-       "t": "QLYS",
-       "gap": 0.0075
-      },
-      {
-       "t": "TENB",
-       "gap": 0.0074
       },
       {
        "t": "GEN",
@@ -56,19 +56,19 @@
    "extra": false,
    "name": "SailPoint, Inc.",
    "sub": "Identity & Security Tools",
-   "gap": 0.0698,
-   "gap_adr": 0.98,
+   "gap": 0.0672,
+   "gap_adr": 0.95,
    "rs": 89.0,
    "off_hi": -0.154,
    "adr": 7.1,
    "dv": 117,
    "score": 5,
    "why": [
-    "gap +7.0%",
+    "gap +6.7%",
     "earnings 2026-12-08",
     "RS 89",
     "#1 group (Identity & Security Tools)",
-    "second catalyst: Identity & Security Tools gapping +1.4%"
+    "second catalyst: Identity & Security Tools gapping +1.7%"
    ],
    "warn": [],
    "earn": "2026-12-08",
@@ -82,15 +82,15 @@
    "extra": true,
    "name": "BKV Corporation",
    "sub": null,
-   "gap": 0.1475,
-   "gap_adr": 2.79,
+   "gap": 0.1416,
+   "gap_adr": 2.68,
    "rs": 1.0,
    "off_hi": -0.6443,
    "adr": 5.28,
    "dv": 22,
    "score": -1,
    "why": [
-    "EP-size gap +15%"
+    "EP-size gap +14%"
    ],
    "warn": [
     "-64% off its high",
@@ -118,7 +118,7 @@
      "beta": 0.83,
      "rank": 5,
      "of": 5,
-     "driver_gap": -0.0236,
+     "driver_gap": -0.0227,
      "proxy": "TLT",
      "proxy_gap": 0.0022,
      "peers": [
@@ -150,7 +150,7 @@
        "t": "TOL",
        "tie": "major",
        "beta": 0.83,
-       "gap": -0.0711
+       "gap": -0.0666
       }
      ]
     }
@@ -159,15 +159,15 @@
    "extra": false,
    "name": "Toll Brothers, Inc.",
    "sub": "Homebuilders",
-   "gap": -0.0711,
-   "gap_adr": -2.48,
+   "gap": -0.0666,
+   "gap_adr": -2.32,
    "rs": 58.0,
    "off_hi": -0.1409,
    "adr": 2.87,
    "dv": 149,
    "score": 7,
    "why": [
-    "big gap -7.1% (-2.5 ADR)",
+    "big gap -6.7% (-2.3 ADR)",
     "tied to Rates (falling yields) (major tie: luxury homebuilder)",
     "earnings since the last close",
     "downtrend, under the 50 EMA"
@@ -187,38 +187,38 @@
      "peers": [
       {
        "t": "T",
-       "gap": -0.0418
+       "gap": -0.047
       },
       {
        "t": "VZ",
-       "gap": -0.0117
+       "gap": -0.0088
       },
       {
        "t": "TMUS",
-       "gap": -0.0086
+       "gap": -0.0084
       }
      ]
     },
     {
      "kind": "headline",
      "label": "Headline (find the news)",
-     "detail": "a $1B/day stock 2.0 ADRs out of its normal range before the open: there is news"
+     "detail": "a $1B/day stock 2.2 ADRs out of its normal range before the open: there is news"
     }
    ],
    "ncat": 2,
    "extra": false,
    "name": "AT&T Inc.",
    "sub": "Wireless Carriers",
-   "gap": -0.0418,
-   "gap_adr": -1.96,
+   "gap": -0.047,
+   "gap_adr": -2.21,
    "rs": 35.0,
    "off_hi": -0.2193,
    "adr": 2.13,
    "dv": 1094,
-   "score": 6,
+   "score": 7,
    "why": [
-    "gap -4.2%",
-    "headline mover: a $1B/day name 2.0 ADRs out of range always has news",
+    "big gap -4.7% (-2.2 ADR)",
+    "headline mover: a $1B/day name 2.2 ADRs out of range always has news",
     "RS 35",
     "Wireless Carriers gapping -2.1%",
     "$1.1B/day"
@@ -272,15 +272,15 @@
    "extra": true,
    "name": "Academy Sports and Outdoors, Inc.",
    "sub": null,
-   "gap": -0.1133,
-   "gap_adr": -3.0,
+   "gap": -0.126,
+   "gap_adr": -3.33,
    "rs": 83.0,
    "off_hi": -0.1604,
    "adr": 3.78,
    "dv": 91,
    "score": 5,
    "why": [
-    "big gap -11.3% (-3.0 ADR)",
+    "big gap -12.6% (-3.3 ADR)",
     "earnings since the last close",
     "downtrend, under the 50 EMA"
    ],
@@ -302,15 +302,15 @@
    "extra": true,
    "name": "Cogent Biosciences, Inc. Common Stock",
    "sub": null,
-   "gap": -0.3048,
-   "gap_adr": -4.8,
+   "gap": -0.2953,
+   "gap_adr": -4.65,
    "rs": 66.0,
    "off_hi": -0.102,
    "adr": 6.35,
    "dv": 97,
    "score": 4,
    "why": [
-    "big gap -30.5% (-4.8 ADR)",
+    "big gap -29.5% (-4.7 ADR)",
     "catalyst agent: strong bad news"
    ],
    "warn": [],
@@ -325,50 +325,21 @@
    "extra": false,
    "name": "Mercado Libre, Inc",
    "sub": "E-Commerce Marketplaces",
-   "gap": -0.0362,
-   "gap_adr": -1.19,
+   "gap": -0.0335,
+   "gap_adr": -1.1,
    "rs": 20.0,
    "off_hi": -0.3736,
    "adr": 3.03,
    "dv": 917,
    "score": 4,
    "why": [
-    "gap -3.6%",
+    "gap -3.3%",
     "RS 20",
     "downtrend, -37% off high",
     "$0.9B/day"
    ],
    "warn": [],
    "earn": null,
-   "news": null
-  },
-  {
-   "t": "OLLI",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "earnings",
-     "label": "Earnings",
-     "detail": "reported since the last close"
-    }
-   ],
-   "ncat": 1,
-   "extra": true,
-   "name": "Ollie's Bargain Outlet Holdings, Inc. Common Stock",
-   "sub": null,
-   "gap": -0.0648,
-   "gap_adr": -1.52,
-   "rs": 60.0,
-   "off_hi": -0.2374,
-   "adr": 4.28,
-   "dv": 145,
-   "score": 3,
-   "why": [
-    "gap -6.5%",
-    "earnings since the last close"
-   ],
-   "warn": [],
-   "earn": "since the last close",
    "news": null
   },
   {
@@ -379,15 +350,15 @@
    "extra": true,
    "name": "Life Time Group Holdings, Inc.",
    "sub": null,
-   "gap": -0.0542,
-   "gap_adr": -1.56,
+   "gap": -0.05,
+   "gap_adr": -1.44,
    "rs": 94.0,
    "off_hi": -0.0036,
    "adr": 3.47,
    "dv": 151,
    "score": 1,
    "why": [
-    "gap -5.4%"
+    "gap -5.0%"
    ],
    "warn": [],
    "earn": null,
@@ -409,14 +380,14 @@
   {
    "name": "Rates (falling yields)",
    "why": "lower long-term rates lift housing demand; higher rates hurt it",
-   "gap": -0.0236,
+   "gap": -0.0227,
    "same": 1.0,
    "n": 5,
    "fires": true,
    "dir": "down",
    "proxy": "TLT",
    "proxy_gap": 0.0022,
-   "drive": -0.0236,
+   "drive": -0.0227,
    "names": [
     {
      "t": "LEN",
@@ -448,7 +419,7 @@
     },
     {
      "t": "TOL",
-     "gap": -0.0711,
+     "gap": -0.0666,
      "how": "luxury homebuilder",
      "tie": "major",
      "beta": 0.83
