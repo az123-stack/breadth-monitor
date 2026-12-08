@@ -1,8 +1,160 @@
 {
  "date": "2026-12-08",
- "asof": "2026-12-08T07:04",
+ "asof": "2026-12-08T07:15",
  "data_date": "2026-12-07",
  "longs": [
+  {
+   "t": "SAIL",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "earnings",
+     "label": "Earnings",
+     "detail": "reported since the last close"
+    },
+    {
+     "kind": "group",
+     "label": "Identity & Security Tools moving together",
+     "detail": "group gapping +2.3%, #1 on Strength",
+     "peers": [
+      {
+       "t": "SAIL",
+       "gap": 0.1044
+      },
+      {
+       "t": "OKTA",
+       "gap": 0.0156
+      },
+      {
+       "t": "QLYS",
+       "gap": 0.0075
+      },
+      {
+       "t": "S",
+       "gap": 0.0074
+      },
+      {
+       "t": "RPD",
+       "gap": 0.0029
+      },
+      {
+       "t": "GEN",
+       "gap": 0.0
+      }
+     ]
+    }
+   ],
+   "ncat": 2,
+   "extra": false,
+   "name": "SailPoint, Inc.",
+   "sub": "Identity & Security Tools",
+   "gap": 0.1044,
+   "gap_adr": 1.47,
+   "rs": 89.0,
+   "off_hi": -0.154,
+   "adr": 7.1,
+   "dv": 117,
+   "score": 7,
+   "why": [
+    "EP-size gap +10%",
+    "earnings since the last close",
+    "RS 89",
+    "#1 group (Identity & Security Tools)",
+    "second catalyst: Identity & Security Tools gapping +2.3%"
+   ],
+   "warn": [],
+   "earn": "since the last close",
+   "news": null
+  },
+  {
+   "t": "MSTR",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "driver",
+     "label": "Bitcoin",
+     "detail": "bitcoin treasury company: its value is mostly bitcoin",
+     "tie": "critical",
+     "beta": 1.65,
+     "rank": 1,
+     "of": 8,
+     "driver_gap": 0.0228,
+     "proxy": "IBIT",
+     "proxy_gap": 0.0074,
+     "peers": [
+      {
+       "t": "MSTR",
+       "tie": "critical",
+       "beta": 1.65,
+       "gap": 0.01
+      },
+      {
+       "t": "MARA",
+       "tie": "critical",
+       "beta": 1.24,
+       "gap": 0.0189
+      },
+      {
+       "t": "HUT",
+       "tie": "critical",
+       "beta": 1.11,
+       "gap": 0.0246
+      },
+      {
+       "t": "CLSK",
+       "tie": "critical",
+       "beta": 1.07,
+       "gap": 0.0254
+      },
+      {
+       "t": "RIOT",
+       "tie": "critical",
+       "beta": 0.87,
+       "gap": 0.0205
+      },
+      {
+       "t": "GLXY",
+       "tie": "major",
+       "beta": 1.26,
+       "gap": 0.0444
+      },
+      {
+       "t": "COIN",
+       "tie": "major",
+       "beta": 1.24,
+       "gap": 0.01
+      },
+      {
+       "t": "HOOD",
+       "tie": "partial",
+       "beta": 0.93,
+       "gap": 0.029
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Strategy Inc",
+   "sub": "Bitcoin Treasury Companies",
+   "gap": 0.01,
+   "gap_adr": 0.14,
+   "rs": 2.0,
+   "off_hi": -0.672,
+   "adr": 7.3,
+   "dv": 1519,
+   "score": 2,
+   "why": [
+    "lagging the Bitcoin move: 1.6x beta \u2192 ~+3.8% expected, only +1.0% so far",
+    "high-beta Bitcoin name (1.6x)",
+    "second catalyst: Bitcoin basket gapping up"
+   ],
+   "warn": [
+    "-67% off its high"
+   ],
+   "earn": null,
+   "news": null
+  },
   {
    "t": "BKV",
    "side": "long",
@@ -47,15 +199,15 @@
      "beta": 0.83,
      "rank": 3,
      "of": 3,
-     "driver_gap": -0.039,
+     "driver_gap": -0.0383,
      "proxy": "TLT",
-     "proxy_gap": 0.0005,
+     "proxy_gap": 0.0001,
      "peers": [
       {
        "t": "LEN",
        "tie": "major",
        "beta": 1.23,
-       "gap": -0.0104
+       "gap": -0.0092
       },
       {
        "t": "DHI",
@@ -67,7 +219,7 @@
        "t": "TOL",
        "tie": "major",
        "beta": 0.83,
-       "gap": -0.0964
+       "gap": -0.0956
       }
      ]
     }
@@ -76,21 +228,126 @@
    "extra": false,
    "name": "Toll Brothers, Inc.",
    "sub": "Homebuilders",
-   "gap": -0.0964,
-   "gap_adr": -3.36,
+   "gap": -0.0956,
+   "gap_adr": -3.33,
    "rs": 58.0,
    "off_hi": -0.1409,
    "adr": 2.87,
    "dv": 149,
    "score": 7,
    "why": [
-    "big gap -9.6% (-3.4 ADR)",
+    "big gap -9.6% (-3.3 ADR)",
     "tied to Rates (falling yields) (major tie: luxury homebuilder)",
     "earnings since the last close",
     "downtrend, under the 50 EMA"
    ],
    "warn": [],
    "earn": "since the last close",
+   "news": null
+  },
+  {
+   "t": "OLLI",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "earnings",
+     "label": "Earnings",
+     "detail": "reported since the last close"
+    }
+   ],
+   "ncat": 1,
+   "extra": true,
+   "name": "Ollie's Bargain Outlet Holdings, Inc. Common Stock",
+   "sub": null,
+   "gap": -0.1047,
+   "gap_adr": -2.45,
+   "rs": 60.0,
+   "off_hi": -0.2374,
+   "adr": 4.28,
+   "dv": 145,
+   "score": 4,
+   "why": [
+    "big gap -10.5% (-2.4 ADR)",
+    "earnings since the last close"
+   ],
+   "warn": [],
+   "earn": "since the last close",
+   "news": null
+  },
+  {
+   "t": "JNJ",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "headline",
+     "label": "Headline (find the news)",
+     "detail": "a $2B/day stock 1.6 ADRs out of its normal range before the open: there is news"
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Johnson & Johnson",
+   "sub": "Large-cap Pharma",
+   "gap": -0.0313,
+   "gap_adr": -1.55,
+   "rs": 70.0,
+   "off_hi": -0.077,
+   "adr": 2.02,
+   "dv": 2122,
+   "score": 4,
+   "why": [
+    "gap -3.1%",
+    "headline mover: a $2B/day name 1.6 ADRs out of range always has news",
+    "downtrend, under the 50 EMA",
+    "$2.1B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "T",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Wireless Carriers moving together",
+     "detail": "group gapping -1.7%, #45 on Strength",
+     "peers": [
+      {
+       "t": "T",
+       "gap": -0.0302
+      },
+      {
+       "t": "TMUS",
+       "gap": -0.0118
+      },
+      {
+       "t": "VZ",
+       "gap": -0.0105
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "AT&T Inc.",
+   "sub": "Wireless Carriers",
+   "gap": -0.0302,
+   "gap_adr": -1.42,
+   "rs": 35.0,
+   "off_hi": -0.2193,
+   "adr": 2.13,
+   "dv": 1094,
+   "score": 3,
+   "why": [
+    "gap -3.0%",
+    "RS 35",
+    "Wireless Carriers gapping -1.7%",
+    "$1.1B/day"
+   ],
+   "warn": [],
+   "earn": null,
    "news": null
   },
   {
@@ -101,15 +358,15 @@
    "extra": true,
    "name": "Cogent Biosciences, Inc. Common Stock",
    "sub": null,
-   "gap": -0.2914,
-   "gap_adr": -4.59,
+   "gap": -0.2854,
+   "gap_adr": -4.49,
    "rs": 66.0,
    "off_hi": -0.102,
    "adr": 6.35,
    "dv": 97,
    "score": 2,
    "why": [
-    "big gap -29.1% (-4.6 ADR)"
+    "big gap -28.5% (-4.5 ADR)"
    ],
    "warn": [],
    "earn": null,
@@ -117,28 +374,30 @@
   }
  ],
  "top": [
+  "SAIL",
   "TOL"
  ],
  "need_why": [
   "BKV",
+  "JNJ",
   "COGT"
  ],
  "drivers": [
   {
    "name": "Rates (falling yields)",
    "why": "lower long-term rates lift housing demand; higher rates hurt it",
-   "gap": -0.039,
+   "gap": -0.0383,
    "same": 1.0,
    "n": 3,
    "fires": true,
    "dir": "down",
    "proxy": "TLT",
-   "proxy_gap": 0.0005,
-   "drive": -0.039,
+   "proxy_gap": 0.0001,
+   "drive": -0.0383,
    "names": [
     {
      "t": "LEN",
-     "gap": -0.0104,
+     "gap": -0.0092,
      "how": "homebuilder",
      "tie": "major",
      "beta": 1.23
@@ -152,10 +411,143 @@
     },
     {
      "t": "TOL",
-     "gap": -0.0964,
+     "gap": -0.0956,
      "how": "luxury homebuilder",
      "tie": "major",
      "beta": 0.83
+    }
+   ]
+  },
+  {
+   "name": "Bitcoin",
+   "why": "bitcoin's price drives miners, exchanges and treasury companies",
+   "gap": 0.0228,
+   "same": 1.0,
+   "n": 8,
+   "fires": true,
+   "dir": "up",
+   "proxy": "IBIT",
+   "proxy_gap": 0.0074,
+   "drive": 0.0228,
+   "names": [
+    {
+     "t": "MSTR",
+     "gap": 0.01,
+     "how": "bitcoin treasury company: its value is mostly bitcoin",
+     "tie": "critical",
+     "beta": 1.65
+    },
+    {
+     "t": "MARA",
+     "gap": 0.0189,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 1.24
+    },
+    {
+     "t": "HUT",
+     "gap": 0.0246,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 1.11
+    },
+    {
+     "t": "CLSK",
+     "gap": 0.0254,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 1.07
+    },
+    {
+     "t": "RIOT",
+     "gap": 0.0205,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 0.87
+    },
+    {
+     "t": "GLXY",
+     "gap": 0.0444,
+     "how": "crypto financial services",
+     "tie": "major",
+     "beta": 1.26
+    },
+    {
+     "t": "COIN",
+     "gap": 0.01,
+     "how": "crypto exchange",
+     "tie": "major",
+     "beta": 1.24
+    },
+    {
+     "t": "HOOD",
+     "gap": 0.029,
+     "how": "crypto trading revenue; also stocks and options",
+     "tie": "partial",
+     "beta": 0.93
+    }
+   ]
+  },
+  {
+   "name": "Uranium",
+   "why": "uranium prices and nuclear policy drive miners and fuel names",
+   "gap": 0.0215,
+   "same": 0.86,
+   "n": 7,
+   "fires": true,
+   "dir": "up",
+   "proxy": "URA",
+   "proxy_gap": 0.0095,
+   "drive": 0.0215,
+   "names": [
+    {
+     "t": "UEC",
+     "gap": 0.0305,
+     "how": "uranium miner",
+     "tie": "critical",
+     "beta": 1.4
+    },
+    {
+     "t": "DNN",
+     "gap": 0.0,
+     "how": "uranium developer",
+     "tie": "critical",
+     "beta": 1.22
+    },
+    {
+     "t": "CCJ",
+     "gap": 0.0441,
+     "how": "uranium miner and fuel",
+     "tie": "critical",
+     "beta": 0.99
+    },
+    {
+     "t": "LEU",
+     "gap": 0.0145,
+     "how": "enriched uranium supplier",
+     "tie": "major",
+     "beta": 1.6
+    },
+    {
+     "t": "UUUU",
+     "gap": 0.0178,
+     "how": "uranium and rare earths",
+     "tie": "major",
+     "beta": 1.37
+    },
+    {
+     "t": "OKLO",
+     "gap": 0.0205,
+     "how": "advanced reactor developer",
+     "tie": "partial",
+     "beta": 1.64
+    },
+    {
+     "t": "SMR",
+     "gap": 0.0232,
+     "how": "small modular reactors",
+     "tie": "partial",
+     "beta": 1.58
     }
    ]
   }
@@ -163,7 +555,11 @@
  "seen": [
   "BKV",
   "COGT",
+  "JNJ",
   "MSTR",
+  "OLLI",
+  "SAIL",
+  "T",
   "TOL"
  ],
  "reported": [
