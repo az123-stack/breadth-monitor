@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "asof": "2026-12-08T06:10",
+ "asof": "2026-12-08T06:21",
  "data_date": "2026-12-07",
  "longs": [
   {
@@ -11,16 +11,16 @@
    "extra": true,
    "name": "BKV Corporation",
    "sub": null,
-   "gap": 0.2238,
-   "gap_adr": 4.24,
+   "gap": 0.1976,
+   "gap_adr": 3.74,
    "rs": 1.0,
    "off_hi": -0.6443,
    "adr": 5.28,
    "dv": 22,
    "score": 2,
    "why": [
-    "EP-size gap +22%",
-    "4.2 ADRs"
+    "EP-size gap +20%",
+    "3.7 ADRs"
    ],
    "warn": [
     "-64% off its high"
@@ -38,15 +38,15 @@
    "extra": true,
    "name": "Cogent Biosciences, Inc. Common Stock",
    "sub": null,
-   "gap": -0.306,
-   "gap_adr": -4.82,
+   "gap": -0.3008,
+   "gap_adr": -4.74,
    "rs": 66.0,
    "off_hi": -0.102,
    "adr": 6.35,
    "dv": 97,
    "score": 2,
    "why": [
-    "big gap -30.6% (-4.8 ADR)"
+    "big gap -30.1% (-4.7 ADR)"
    ],
    "warn": [],
    "earn": null,
@@ -108,35 +108,35 @@
    "names": [
     {
      "t": "CRWV",
-     "gap": 0.0349,
+     "gap": 0.0347,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.49
     },
     {
      "t": "ORCL",
-     "gap": 0.0153,
+     "gap": 0.0173,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.84
     },
     {
      "t": "AMD",
-     "gap": 0.0263,
+     "gap": 0.0265,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": 0.0129,
+     "gap": 0.0126,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.68
     },
     {
      "t": "NBIS",
-     "gap": 0.0321,
+     "gap": 0.0298,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.57
@@ -150,14 +150,14 @@
     },
     {
      "t": "NVDA",
-     "gap": 0.0171,
+     "gap": 0.0184,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.89
     },
     {
      "t": "MSFT",
-     "gap": 0.0039,
+     "gap": 0.0032,
      "how": "largest outside shareholder, Azure partner; diversified",
      "tie": "partial",
      "beta": 0.14
