@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "asof": "2026-12-08T05:49",
+ "asof": "2026-12-08T05:59",
  "data_date": "2026-12-07",
  "longs": [
   {
@@ -11,16 +11,16 @@
    "extra": true,
    "name": "BKV Corporation",
    "sub": null,
-   "gap": 0.1941,
-   "gap_adr": 3.68,
+   "gap": 0.2019,
+   "gap_adr": 3.82,
    "rs": 1.0,
    "off_hi": -0.6443,
    "adr": 5.28,
    "dv": 22,
    "score": 2,
    "why": [
-    "EP-size gap +19%",
-    "3.7 ADRs"
+    "EP-size gap +20%",
+    "3.8 ADRs"
    ],
    "warn": [
     "-64% off its high"
@@ -38,15 +38,15 @@
    "extra": true,
    "name": "Cogent Biosciences, Inc. Common Stock",
    "sub": null,
-   "gap": -0.301,
-   "gap_adr": -4.74,
+   "gap": -0.306,
+   "gap_adr": -4.82,
    "rs": 66.0,
    "off_hi": -0.102,
    "adr": 6.35,
    "dv": 97,
    "score": 2,
    "why": [
-    "big gap -30.1% (-4.7 ADR)"
+    "big gap -30.6% (-4.8 ADR)"
    ],
    "warn": [],
    "earn": null,
@@ -68,7 +68,7 @@
    "fires": true,
    "dir": "down",
    "proxy": "TLT",
-   "proxy_gap": -0.001,
+   "proxy_gap": -0.0011,
    "drive": -0.0363,
    "names": [
     {
