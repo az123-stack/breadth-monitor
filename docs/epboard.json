@@ -1,8 +1,75 @@
 {
  "date": "2026-12-09",
- "asof": "2026-12-09T06:11",
+ "asof": "2026-12-09T06:21",
  "data_date": "2026-12-08",
  "longs": [
+  {
+   "t": "NAVN",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "earnings",
+     "label": "Earnings",
+     "detail": "reported since the last close"
+    },
+    {
+     "kind": "group",
+     "label": "Enterprise SaaS moving together",
+     "detail": "group gapping +1.5%, #30 on Strength",
+     "peers": [
+      {
+       "t": "NAVN",
+       "gap": 0.121
+      },
+      {
+       "t": "INTU",
+       "gap": 0.0071
+      },
+      {
+       "t": "INTA",
+       "gap": 0.0002
+      },
+      {
+       "t": "APPN",
+       "gap": -0.0019
+      },
+      {
+       "t": "ADBE",
+       "gap": -0.0044
+      },
+      {
+       "t": "NOW",
+       "gap": -0.0085
+      },
+      {
+       "t": "CRM",
+       "gap": -0.0097
+      }
+     ]
+    }
+   ],
+   "ncat": 2,
+   "extra": false,
+   "name": "Navan, Inc.",
+   "sub": "Enterprise SaaS",
+   "gap": 0.121,
+   "gap_adr": 2.2,
+   "rs": 96.0,
+   "off_hi": -0.069,
+   "adr": 5.49,
+   "dv": 74,
+   "score": 8,
+   "why": [
+    "EP-size gap +12%",
+    "earnings since the last close",
+    "RS 96",
+    "near its high",
+    "second catalyst: Enterprise SaaS gapping +1.5%"
+   ],
+   "warn": [],
+   "earn": "since the last close",
+   "news": null
+  },
   {
    "t": "AVAV",
    "side": "long",
@@ -19,19 +86,19 @@
      "peers": [
       {
        "t": "AVAV",
-       "gap": 0.1585
+       "gap": 0.1579
       },
       {
        "t": "ONDS",
-       "gap": -0.0025
-      },
-      {
-       "t": "UMAC",
-       "gap": -0.0132
+       "gap": -0.0051
       },
       {
        "t": "RCAT",
-       "gap": -0.0144
+       "gap": -0.0131
+      },
+      {
+       "t": "UMAC",
+       "gap": -0.0161
       },
       {
        "t": "PDYN",
@@ -44,8 +111,8 @@
    "extra": false,
    "name": "AeroVironment, Inc.",
    "sub": "Military Drones & Counter-UAS",
-   "gap": 0.1585,
-   "gap_adr": 2.52,
+   "gap": 0.1579,
+   "gap_adr": 2.51,
    "rs": 7.0,
    "off_hi": -0.7437,
    "adr": 6.3,
@@ -73,7 +140,7 @@
      "peers": [
       {
        "t": "MOD",
-       "gap": 0.2387
+       "gap": 0.2383
       },
       {
        "t": "NVT",
@@ -81,7 +148,7 @@
       },
       {
        "t": "VRT",
-       "gap": -0.0219
+       "gap": -0.021
       }
      ]
     }
@@ -90,8 +157,8 @@
    "extra": false,
    "name": "Modexus Solutions, Inc.",
    "sub": "Data Center Power & Cooling",
-   "gap": 0.2387,
-   "gap_adr": 3.26,
+   "gap": 0.2383,
+   "gap_adr": 3.25,
    "rs": 59.0,
    "off_hi": -0.3671,
    "adr": 7.32,
@@ -122,15 +189,15 @@
    "extra": false,
    "name": "Synopsys Inc",
    "sub": "Design & Engineering Software",
-   "gap": 0.07,
-   "gap_adr": 1.86,
+   "gap": 0.0671,
+   "gap_adr": 1.78,
    "rs": 47.0,
    "off_hi": -0.2218,
    "adr": 3.77,
    "dv": 911,
    "score": 2,
    "why": [
-    "gap +7.0%",
+    "gap +6.7%",
     "earnings since the last close"
    ],
    "warn": [],
@@ -153,15 +220,15 @@
    "extra": false,
    "name": "lululemon athletica inc.",
    "sub": "Apparel & Footwear Brands",
-   "gap": -0.0876,
-   "gap_adr": -2.11,
+   "gap": -0.0896,
+   "gap_adr": -2.15,
    "rs": 18.0,
    "off_hi": -0.5747,
    "adr": 4.16,
    "dv": 343,
    "score": 7,
    "why": [
-    "big gap -8.8% (-2.1 ADR)",
+    "big gap -9.0% (-2.2 ADR)",
     "earnings since the last close",
     "RS 18",
     "downtrend, -57% off high"
@@ -202,15 +269,15 @@
    "extra": true,
    "name": "GameStop Corp. Class A",
    "sub": null,
-   "gap": -0.0641,
-   "gap_adr": -1.86,
+   "gap": -0.0598,
+   "gap_adr": -1.74,
    "rs": 76.0,
    "off_hi": -0.0931,
    "adr": 3.44,
    "dv": 210,
    "score": 1,
    "why": [
-    "gap -6.4%"
+    "gap -6.0%"
    ],
    "warn": [],
    "earn": null,
@@ -240,6 +307,7 @@
   }
  ],
  "top": [
+  "NAVN",
   "LULU"
  ],
  "need_why": [
@@ -249,25 +317,25 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.0052,
-   "same": 0.62,
+   "gap": 0.0041,
+   "same": 0.5,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "IBIT",
-   "proxy_gap": 0.022,
-   "drive": 0.022,
+   "proxy_gap": 0.0209,
+   "drive": 0.0209,
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.0233,
+     "gap": 0.0208,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.64
     },
     {
      "t": "MARA",
-     "gap": 0.0032,
+     "gap": -0.0011,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.27
@@ -295,14 +363,14 @@
     },
     {
      "t": "GLXY",
-     "gap": 0.0263,
+     "gap": 0.0253,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.28
     },
     {
      "t": "COIN",
-     "gap": 0.0155,
+     "gap": 0.0149,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.2
@@ -323,6 +391,7 @@
   "GME",
   "LULU",
   "MOD",
+  "NAVN",
   "ORA",
   "SNPS"
  ],
