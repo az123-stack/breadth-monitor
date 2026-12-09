@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-08T13:13:37Z",
+ "updated": "2026-12-09T13:14:34Z",
  "episodes": [
+  {
+   "id": "2026-12-09-am",
+   "date": "2026-12-09",
+   "slot": "am",
+   "format": "two_host",
+   "format_name": "Two-host show",
+   "title": "Fed hike at 2 PM; cyber cools, Navan gaps up",
+   "name": "2026-12-09-am-two_host-130923.mp3",
+   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-09-am-two_host-130923.mp3",
+   "bytes": 2851200,
+   "seconds": 475,
+   "words": 1240,
+   "summary": "Data today. 2:00 PM Fed decision, 2:30 PM Warsh press conference. A 25-basis points hike to 4.00 to 4.25 percent is about 95 percent priced. Written before the decision. A priced-in hike makes the dot plot and Warsh's tone the real news, and expensive growth stocks feel that most. Where we are. Scenario W: selling paused holds. Tuesday's official close: 49.0 percent of dollar volume in falling stocks (net plus 11 billion dollars), 102 stocks up 4 percent+ versus 124 down, 46 new highs versus 13",
+   "published": "2026-12-09T13:14:34Z"
+  },
   {
    "id": "2026-12-08-am",
    "date": "2026-12-08",
@@ -195,21 +210,6 @@
    "words": 877,
    "summary": "Where we are. Scenario W (selling paused) holds on official numbers for Nov 18: 53.6 percent of dollar volume in falling stocks, net minus 46 billion dollars, 168 stocks up 4 percent+ against 181 down, 186 new lows, T2108 42.2. Pre-market (7:50 AM ET): S and P futures plus 1.17 percent, Nasdaq-100 plus 2.03 percent, Russell 2000 plus 0.67 percent, Dow plus 0.57 percent. That is a big gap up after five straight S and P losses. The trade: Consumer over AI Infrastructure, 31 sessions on, still a se",
    "published": "2026-11-19T13:11:27Z"
-  },
-  {
-   "id": "2026-11-18-am",
-   "date": "2026-11-18",
-   "slot": "am",
-   "format": "narrative",
-   "format_name": "Story-first",
-   "title": "Nvidia beat lifts AI; retail earnings test consumer",
-   "name": "2026-11-18-am-narrative-130917.mp3",
-   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-11-18-am-narrative-130917.mp3",
-   "bytes": 2406672,
-   "seconds": 401,
-   "words": 1123,
-   "summary": "Data today. 2:00 PM FOMC minutes from the October meeting; Target, Lowe's and T J X report before the open; Anthropic prices its IPO late in the day (trading expected Thursday) and Palo Alto reports after the close. The minutes matter because a December hike is already the base case; a hawkish tone would hit growth and metals. Where we are. Scenario A (money is still leaving) holds on official numbers for Nov 17: 78.4 percent of dollar volume in falling stocks, net minus 379 billion dollars, 63",
-   "published": "2026-11-18T13:13:10Z"
   }
  ]
 }
