@@ -18,7 +18,7 @@ import pandas as pd
 
 from . import config, earnings, store
 
-THEMES = ("AI & ROBOTICS - Enterprise AI SaaS", "AI & ROBOTICS - AI Monetizers")
+THEMES = ("AI & ROBOTICS - Enterprise AI SaaS", "AI & ROBOTICS - AI Monetizers", "AI & ROBOTICS - AI Revenue Wave")   # Dec 8: Adam added the "Who turns AI into revenue" map (@Venu_7_, 200-day figures checked vs our closes)
 SOFT = ("Software", "SaaS", "IT Services", "Cyber", "Identity", "Data & Observability", "AI Applications", "Cloud", "Analytics",
         "Defense IT", "Design & Engineering Software", "Business Services & Data", "Vertical", "Fintech Software", "HR", "Ad Tech")
 # Indirect AI revenue (Nov 5, Adam: "widen the scope … ACN is benefitting from AI revenue"): firms paid to BUILD and RUN AI for clients
