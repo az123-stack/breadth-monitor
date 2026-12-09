@@ -1,62 +1,42 @@
 {
- "for_date": "2026-12-07",
- "written": "2026-12-08T12:04Z",
- "headline": "Markets head into Wednesday's widely expected Fed hike and Thursday's CPI after a Nvidia- and Tesla-led tech selloff on Monday.",
+ "for_date": "2026-12-08",
+ "written": "2026-12-09T12:04Z",
+ "headline": "Fed is almost fully priced to hike 25 bp at 2 PM ET today with Warsh's press conference and Broadcom earnings after the close, and November CPI follows tomorrow.",
  "risk": "high",
- "rates": "Yields held high on Monday (2-year 4.81%, 10-year 5.04%, 30-year 5.39%) with futures pricing about a 94% chance of a quarter-point hike and $119B of 3-, 10- and 30-year supply due this week.",
- "fed": "The FOMC meets Dec 8-9, with the decision and new dot plot Wednesday at 2:00 PM ET and Chair Warsh at 2:30 PM, where the focus is on how many more hikes follow.",
- "oil": "Brent slipped below $90 (WTI about $81) for a fourth straight drop as ample supply outweighed fresh tanker attacks in the Strait of Hormuz.",
- "geo": "The Iran war and Hormuz attacks continue with Trump rejecting Tehran's terms, and government funding expires Friday Dec 11.",
+ "rates": "The 10-year Treasury yield is around 5.0% (5.026% on Dec 7) and the 2-year is about 4.81%, with markets pricing the hike and possibly more in early 2027.",
+ "fed": "The FOMC decision is today at 2:00 PM ET (target range 3.75-4.00% expected to rise to 4.00-4.25%), with new projections and Chair Warsh's press conference at 2:30 PM ET.",
+ "oil": "Brent settled near $93 and WTI near $84 on Dec 3, pressured by record US output of 14.09M bpd, rising US inventories and an IEA-projected surplus, despite Hormuz tanker incidents and Houthi attacks.",
+ "geo": "Strait of Hormuz tanker incidents and Houthi attacks on Saudi Arabia are a background oil risk, and President Trump is publicly demanding a 'giant' rate cut.",
  "events": [
   {
    "date": "2026-12-09",
    "time": "2:00 PM ET",
-   "name": "FOMC rate decision + dot plot (Warsh presser 2:30 PM)",
+   "name": "FOMC rate decision and projections",
+   "impact": "high"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2:30 PM ET",
+   "name": "Fed Chair Warsh press conference",
    "impact": "high"
   },
   {
    "date": "2026-12-09",
    "time": "After close",
-   "name": "Broadcom earnings (call 5:00 PM ET)",
+   "name": "Broadcom (AVGO) earnings",
    "impact": "high"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "After close",
-   "name": "Adobe earnings",
-   "impact": "medium"
   },
   {
    "date": "2026-12-10",
    "time": "8:30 AM ET",
-   "name": "CPI (November)",
+   "name": "November CPI",
    "impact": "high"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "After close",
-   "name": "Costco earnings",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "End of day",
-   "name": "Government funding deadline",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "After close",
-   "name": "Oracle earnings",
-   "impact": "medium"
   }
  ],
  "sources": [
-  "https://tippinsights.com/u-s-bond-market-braces-for-fed-decision-and-major-treasury-auctions/",
-  "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026",
-  "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
-  "https://fedratecalc.com/us-economic-calendar/december-2026/",
-  "https://finscans.com/news/2026/12/08/brent-crude-slips-below-90-as-traders-shrug-off-tanker",
-  "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+  "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+  "https://journalarta.com/en/2026/12/07/treasury-yields-steady-ahead-of-fed-rate-decision/",
+  "https://www.nationthailand.com/news/world/40074244",
+  "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-6-2026/cN5fQw7R9tE"
  ]
 }
