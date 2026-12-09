@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "asof": "2026-12-09T06:00",
+ "asof": "2026-12-09T06:11",
  "data_date": "2026-12-08",
  "longs": [
   {
@@ -15,23 +15,23 @@
     {
      "kind": "group",
      "label": "Military Drones & Counter-UAS moving together",
-     "detail": "group gapping +1.8%, #155 on Strength",
+     "detail": "group gapping +1.6%, #155 on Strength",
      "peers": [
       {
        "t": "AVAV",
-       "gap": 0.1595
-      },
-      {
-       "t": "RCAT",
-       "gap": -0.0049
+       "gap": 0.1585
       },
       {
        "t": "ONDS",
-       "gap": -0.0076
+       "gap": -0.0025
       },
       {
        "t": "UMAC",
        "gap": -0.0132
+      },
+      {
+       "t": "RCAT",
+       "gap": -0.0144
       },
       {
        "t": "PDYN",
@@ -44,8 +44,8 @@
    "extra": false,
    "name": "AeroVironment, Inc.",
    "sub": "Military Drones & Counter-UAS",
-   "gap": 0.1595,
-   "gap_adr": 2.53,
+   "gap": 0.1585,
+   "gap_adr": 2.52,
    "rs": 7.0,
    "off_hi": -0.7437,
    "adr": 6.3,
@@ -54,7 +54,7 @@
    "why": [
     "EP-size gap +16%",
     "earnings since the last close",
-    "second catalyst: Military Drones & Counter-UAS gapping +1.8%"
+    "second catalyst: Military Drones & Counter-UAS gapping +1.6%"
    ],
    "warn": [
     "-74% off its high"
@@ -73,7 +73,7 @@
      "peers": [
       {
        "t": "MOD",
-       "gap": 0.238
+       "gap": 0.2387
       },
       {
        "t": "NVT",
@@ -90,8 +90,8 @@
    "extra": false,
    "name": "Modexus Solutions, Inc.",
    "sub": "Data Center Power & Cooling",
-   "gap": 0.238,
-   "gap_adr": 3.25,
+   "gap": 0.2387,
+   "gap_adr": 3.26,
    "rs": 59.0,
    "off_hi": -0.3671,
    "adr": 7.32,
@@ -122,15 +122,15 @@
    "extra": false,
    "name": "Synopsys Inc",
    "sub": "Design & Engineering Software",
-   "gap": 0.066,
-   "gap_adr": 1.75,
+   "gap": 0.07,
+   "gap_adr": 1.86,
    "rs": 47.0,
    "off_hi": -0.2218,
    "adr": 3.77,
    "dv": 911,
    "score": 2,
    "why": [
-    "gap +6.6%",
+    "gap +7.0%",
     "earnings since the last close"
    ],
    "warn": [],
@@ -202,15 +202,15 @@
    "extra": true,
    "name": "GameStop Corp. Class A",
    "sub": null,
-   "gap": -0.0693,
-   "gap_adr": -2.01,
+   "gap": -0.0641,
+   "gap_adr": -1.86,
    "rs": 76.0,
    "off_hi": -0.0931,
    "adr": 3.44,
    "dv": 210,
-   "score": 2,
+   "score": 1,
    "why": [
-    "big gap -6.9% (-2.0 ADR)"
+    "gap -6.4%"
    ],
    "warn": [],
    "earn": null,
@@ -249,25 +249,25 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.004,
-   "same": 0.5,
+   "gap": 0.0052,
+   "same": 0.62,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "IBIT",
-   "proxy_gap": 0.0227,
-   "drive": 0.0227,
+   "proxy_gap": 0.022,
+   "drive": 0.022,
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.0239,
+     "gap": 0.0233,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.64
     },
     {
      "t": "MARA",
-     "gap": -0.0011,
+     "gap": 0.0032,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.27
@@ -281,7 +281,7 @@
     },
     {
      "t": "CLSK",
-     "gap": -0.0095,
+     "gap": -0.0074,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.09
@@ -302,14 +302,14 @@
     },
     {
      "t": "COIN",
-     "gap": 0.0138,
+     "gap": 0.0155,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.2
     },
     {
      "t": "HOOD",
-     "gap": 0.0027,
+     "gap": 0.0046,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.94
