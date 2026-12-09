@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "asof": "2026-12-09T06:54",
+ "asof": "2026-12-09T07:04",
  "data_date": "2026-12-08",
  "longs": [
   {
@@ -17,15 +17,15 @@
    "extra": false,
    "name": "Navan, Inc.",
    "sub": "Enterprise SaaS",
-   "gap": 0.1214,
-   "gap_adr": 2.21,
+   "gap": 0.0957,
+   "gap_adr": 1.74,
    "rs": 96.0,
    "off_hi": -0.069,
    "adr": 5.49,
    "dv": 74,
    "score": 7,
    "why": [
-    "EP-size gap +12%",
+    "EP-size gap +10%",
     "earnings since the last close",
     "RS 96",
     "near its high"
@@ -46,19 +46,19 @@
     {
      "kind": "group",
      "label": "Military Drones & Counter-UAS moving together",
-     "detail": "group gapping +1.4%, #155 on Strength",
+     "detail": "group gapping +1.0%, #155 on Strength",
      "peers": [
       {
        "t": "AVAV",
-       "gap": 0.1555
-      },
-      {
-       "t": "ONDS",
-       "gap": -0.0101
+       "gap": 0.1373
       },
       {
        "t": "RCAT",
-       "gap": -0.0146
+       "gap": -0.0097
+      },
+      {
+       "t": "ONDS",
+       "gap": -0.0151
       },
       {
        "t": "UMAC",
@@ -75,22 +75,48 @@
    "extra": false,
    "name": "AeroVironment, Inc.",
    "sub": "Military Drones & Counter-UAS",
-   "gap": 0.1555,
-   "gap_adr": 2.47,
+   "gap": 0.1373,
+   "gap_adr": 2.18,
    "rs": 7.0,
    "off_hi": -0.7437,
    "adr": 6.3,
    "dv": 145,
    "score": 4,
    "why": [
-    "EP-size gap +16%",
+    "EP-size gap +14%",
     "earnings since the last close",
-    "second catalyst: Military Drones & Counter-UAS gapping +1.4%"
+    "second catalyst: Military Drones & Counter-UAS gapping +1.0%"
    ],
    "warn": [
     "-74% off its high"
    ],
    "earn": "since the last close",
+   "news": null
+  },
+  {
+   "t": "MBX",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "MBX Biosciences, Inc. Common Stock",
+   "sub": null,
+   "gap": 0.412,
+   "gap_adr": 5.15,
+   "rs": 85.0,
+   "off_hi": -0.3071,
+   "adr": 8.0,
+   "dv": 27,
+   "score": 4,
+   "why": [
+    "EP-size gap +41%",
+    "5.2 ADRs (an extreme move: news or a deal)",
+    "RS 85"
+   ],
+   "warn": [
+    "-31% off its high"
+   ],
+   "earn": null,
    "news": null
   },
   {
@@ -100,11 +126,11 @@
     {
      "kind": "group",
      "label": "Data Center Power & Cooling moving together",
-     "detail": "group gapping +6.9%, #125 on Strength",
+     "detail": "group gapping +6.8%, #125 on Strength",
      "peers": [
       {
        "t": "MOD",
-       "gap": 0.2387
+       "gap": 0.2397
       },
       {
        "t": "NVT",
@@ -112,7 +138,7 @@
       },
       {
        "t": "VRT",
-       "gap": -0.0167
+       "gap": -0.0215
       }
      ]
     }
@@ -121,8 +147,8 @@
    "extra": false,
    "name": "Modexus Solutions, Inc.",
    "sub": "Data Center Power & Cooling",
-   "gap": 0.2387,
-   "gap_adr": 3.26,
+   "gap": 0.2397,
+   "gap_adr": 3.27,
    "rs": 59.0,
    "off_hi": -0.3671,
    "adr": 7.32,
@@ -131,7 +157,7 @@
    "why": [
     "EP-size gap +24%",
     "3.3 ADRs",
-    "second catalyst: Data Center Power & Cooling gapping +6.9%"
+    "second catalyst: Data Center Power & Cooling gapping +6.8%"
    ],
    "warn": [
     "-37% off its high"
@@ -140,32 +166,92 @@
    "news": null
   },
   {
-   "t": "SNPS",
+   "t": "MSTR",
    "side": "long",
    "cats": [
     {
-     "kind": "earnings",
-     "label": "Earnings",
-     "detail": "reported since the last close"
+     "kind": "driver",
+     "label": "Bitcoin",
+     "detail": "bitcoin treasury company: its value is mostly bitcoin",
+     "tie": "critical",
+     "beta": 1.64,
+     "rank": 1,
+     "of": 8,
+     "driver_gap": 0.0004,
+     "proxy": "IBIT",
+     "proxy_gap": 0.0242,
+     "peers": [
+      {
+       "t": "MSTR",
+       "tie": "critical",
+       "beta": 1.64,
+       "gap": 0.0175
+      },
+      {
+       "t": "MARA",
+       "tie": "critical",
+       "beta": 1.27,
+       "gap": -0.0012
+      },
+      {
+       "t": "HUT",
+       "tie": "critical",
+       "beta": 1.17,
+       "gap": -0.0141
+      },
+      {
+       "t": "CLSK",
+       "tie": "critical",
+       "beta": 1.09,
+       "gap": -0.0154
+      },
+      {
+       "t": "RIOT",
+       "tie": "critical",
+       "beta": 0.9,
+       "gap": -0.0099
+      },
+      {
+       "t": "GLXY",
+       "tie": "major",
+       "beta": 1.28,
+       "gap": 0.0162
+      },
+      {
+       "t": "COIN",
+       "tie": "major",
+       "beta": 1.2,
+       "gap": 0.0119
+      },
+      {
+       "t": "HOOD",
+       "tie": "partial",
+       "beta": 0.94,
+       "gap": -0.0019
+      }
+     ]
     }
    ],
    "ncat": 1,
    "extra": false,
-   "name": "Synopsys Inc",
-   "sub": "Design & Engineering Software",
-   "gap": 0.0449,
-   "gap_adr": 1.19,
-   "rs": 47.0,
-   "off_hi": -0.2218,
-   "adr": 3.77,
-   "dv": 911,
+   "name": "Strategy Inc",
+   "sub": "Bitcoin Treasury Companies",
+   "gap": 0.0175,
+   "gap_adr": 0.24,
+   "rs": 3.0,
+   "off_hi": -0.6754,
+   "adr": 7.44,
+   "dv": 1527,
    "score": 2,
    "why": [
-    "gap +4.5%",
-    "earnings since the last close"
+    "lagging the Bitcoin move: 1.6x beta \u2192 ~+4.0% expected, only +1.8% so far",
+    "high-beta Bitcoin name (1.6x)",
+    "second catalyst: Bitcoin basket gapping up"
    ],
-   "warn": [],
-   "earn": "since the last close",
+   "warn": [
+    "-68% off its high"
+   ],
+   "earn": null,
    "news": null
   }
  ],
@@ -178,24 +264,44 @@
      "kind": "earnings",
      "label": "Earnings",
      "detail": "reported since the last close"
+    },
+    {
+     "kind": "group",
+     "label": "Apparel & Footwear Brands moving together",
+     "detail": "group gapping -2.9%, #114 on Strength",
+     "peers": [
+      {
+       "t": "LULU",
+       "gap": -0.0782
+      },
+      {
+       "t": "NKE",
+       "gap": -0.0108
+      },
+      {
+       "t": "DECK",
+       "gap": 0.0007
+      }
+     ]
     }
    ],
-   "ncat": 1,
+   "ncat": 2,
    "extra": false,
    "name": "lululemon athletica inc.",
    "sub": "Apparel & Footwear Brands",
-   "gap": -0.0873,
-   "gap_adr": -2.1,
+   "gap": -0.0782,
+   "gap_adr": -1.88,
    "rs": 18.0,
    "off_hi": -0.5747,
    "adr": 4.16,
    "dv": 343,
    "score": 7,
    "why": [
-    "big gap -8.7% (-2.1 ADR)",
+    "gap -7.8%",
     "earnings since the last close",
     "RS 18",
-    "downtrend, -57% off high"
+    "downtrend, -57% off high",
+    "Apparel & Footwear Brands gapping -2.9%"
    ],
    "warn": [],
    "earn": "since the last close",
@@ -226,6 +332,65 @@
    "news": null
   },
   {
+   "t": "SAIL",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Identity & Security Tools moving together",
+     "detail": "group gapping -2.2%, #1 on Strength",
+     "peers": [
+      {
+       "t": "SAIL",
+       "gap": -0.0756
+      },
+      {
+       "t": "TENB",
+       "gap": -0.0266
+      },
+      {
+       "t": "S",
+       "gap": -0.019
+      },
+      {
+       "t": "RPD",
+       "gap": -0.0171
+      },
+      {
+       "t": "OKTA",
+       "gap": -0.0133
+      },
+      {
+       "t": "OSPN",
+       "gap": 0.0
+      },
+      {
+       "t": "RSKD",
+       "gap": 0.0
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "SailPoint, Inc.",
+   "sub": "Identity & Security Tools",
+   "gap": -0.0756,
+   "gap_adr": -1.05,
+   "rs": 94.0,
+   "off_hi": -0.0599,
+   "adr": 7.19,
+   "dv": 142,
+   "score": 2,
+   "why": [
+    "gap -7.6%",
+    "Identity & Security Tools gapping -2.2%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
    "t": "GME",
    "side": "short",
    "cats": [],
@@ -233,15 +398,15 @@
    "extra": true,
    "name": "GameStop Corp. Class A",
    "sub": null,
-   "gap": -0.0579,
-   "gap_adr": -1.68,
+   "gap": -0.0634,
+   "gap_adr": -1.84,
    "rs": 76.0,
    "off_hi": -0.0931,
    "adr": 3.44,
    "dv": 210,
    "score": 1,
    "why": [
-    "gap -5.8%"
+    "gap -6.3%"
    ],
    "warn": [],
    "earn": null,
@@ -255,15 +420,15 @@
    "extra": false,
    "name": "Frontline Plc",
    "sub": "Tankers & Shipping",
-   "gap": -0.0477,
-   "gap_adr": -1.44,
+   "gap": -0.0461,
+   "gap_adr": -1.39,
    "rs": 92.0,
    "off_hi": -0.1367,
    "adr": 3.32,
    "dv": 199,
    "score": 1,
    "why": [
-    "gap -4.8%"
+    "gap -4.6%"
    ],
    "warn": [],
    "earn": null,
@@ -271,56 +436,57 @@
   }
  ],
  "top": [
-  "NAVN",
-  "LULU"
+  "LULU",
+  "NAVN"
  ],
  "need_why": [
+  "MBX",
   "MOD"
  ],
  "drivers": [
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": -0.0204,
+   "gap": -0.0212,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": null,
    "proxy_gap": null,
-   "drive": -0.0204,
+   "drive": -0.0212,
    "names": [
     {
      "t": "CRWV",
-     "gap": -0.0278,
+     "gap": -0.0285,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.49
     },
     {
      "t": "ORCL",
-     "gap": -0.0159,
+     "gap": -0.0199,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.84
     },
     {
      "t": "AMD",
-     "gap": -0.019,
+     "gap": -0.0202,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": -0.0178,
+     "gap": -0.0184,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.68
     },
     {
      "t": "NBIS",
-     "gap": -0.0284,
+     "gap": -0.03,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.58
@@ -334,14 +500,14 @@
     },
     {
      "t": "NVDA",
-     "gap": -0.0099,
+     "gap": -0.0091,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.89
     },
     {
      "t": "MSFT",
-     "gap": -0.0212,
+     "gap": -0.0205,
      "how": "largest outside shareholder, Azure partner; diversified",
      "tie": "partial",
      "beta": 0.15
@@ -351,25 +517,25 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.0029,
-   "same": 0.5,
+   "gap": 0.0004,
+   "same": 0.38,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "IBIT",
-   "proxy_gap": 0.0231,
-   "drive": 0.0231,
+   "proxy_gap": 0.0242,
+   "drive": 0.0242,
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.0196,
+     "gap": 0.0175,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.64
     },
     {
      "t": "MARA",
-     "gap": 0.0011,
+     "gap": -0.0012,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.27
@@ -383,7 +549,7 @@
     },
     {
      "t": "CLSK",
-     "gap": -0.0074,
+     "gap": -0.0154,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.09
@@ -397,21 +563,21 @@
     },
     {
      "t": "GLXY",
-     "gap": 0.0232,
+     "gap": 0.0162,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.28
     },
     {
      "t": "COIN",
-     "gap": 0.0118,
+     "gap": 0.0119,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.2
     },
     {
      "t": "HOOD",
-     "gap": -0.0006,
+     "gap": -0.0019,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.94
@@ -426,8 +592,10 @@
   "LULU",
   "MBX",
   "MOD",
+  "MSTR",
   "NAVN",
   "ORA",
+  "SAIL",
   "SNPS"
  ],
  "reported": [
