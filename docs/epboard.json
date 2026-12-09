@@ -1,221 +1,11 @@
 {
- "date": "2026-12-08",
- "asof": "2026-12-08T09:24",
- "data_date": "2026-12-07",
+ "date": "2026-12-09",
+ "asof": "2026-12-09T05:49",
+ "data_date": "2026-12-08",
  "longs": [
   {
-   "t": "SAIL",
+   "t": "AVAV",
    "side": "long",
-   "cats": [
-    {
-     "kind": "earnings",
-     "label": "Earnings",
-     "detail": "reported 2026-12-08"
-    },
-    {
-     "kind": "group",
-     "label": "Identity & Security Tools moving together",
-     "detail": "group gapping +1.5%, #1 on Strength",
-     "peers": [
-      {
-       "t": "SAIL",
-       "gap": 0.0645
-      },
-      {
-       "t": "QLYS",
-       "gap": 0.02
-      },
-      {
-       "t": "RPD",
-       "gap": 0.0172
-      },
-      {
-       "t": "TENB",
-       "gap": 0.0146
-      },
-      {
-       "t": "OSPN",
-       "gap": 0.0103
-      },
-      {
-       "t": "OKTA",
-       "gap": 0.0099
-      },
-      {
-       "t": "RSKD",
-       "gap": 0.0086
-      },
-      {
-       "t": "GEN",
-       "gap": 0.0022
-      }
-     ]
-    }
-   ],
-   "ncat": 2,
-   "extra": false,
-   "name": "SailPoint, Inc.",
-   "sub": "Identity & Security Tools",
-   "gap": 0.0645,
-   "gap_adr": 0.91,
-   "rs": 89.0,
-   "off_hi": -0.154,
-   "adr": 7.1,
-   "dv": 117,
-   "score": 5,
-   "why": [
-    "gap +6.4%",
-    "earnings 2026-12-08",
-    "RS 89",
-    "#1 group (Identity & Security Tools)",
-    "second catalyst: Identity & Security Tools gapping +1.5%"
-   ],
-   "warn": [],
-   "earn": "2026-12-08",
-   "news": "earnings date check only"
-  },
-  {
-   "t": "SUNB",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "earnings",
-     "label": "Earnings",
-     "detail": "reported since the last close"
-    }
-   ],
-   "ncat": 1,
-   "extra": true,
-   "name": "Sunbelt Rentals Holdings, Inc.",
-   "sub": null,
-   "gap": 0.041,
-   "gap_adr": 1.18,
-   "rs": 67.0,
-   "off_hi": -0.063,
-   "adr": 3.47,
-   "dv": 280,
-   "score": 3,
-   "why": [
-    "gap +4.1%",
-    "earnings since the last close",
-    "near its high"
-   ],
-   "warn": [],
-   "earn": "since the last close",
-   "news": null
-  },
-  {
-   "t": "BKV",
-   "side": "long",
-   "cats": [],
-   "ncat": 0,
-   "extra": true,
-   "name": "BKV Corporation",
-   "sub": null,
-   "gap": 0.1311,
-   "gap_adr": 2.48,
-   "rs": 1.0,
-   "off_hi": -0.6443,
-   "adr": 5.28,
-   "dv": 22,
-   "score": -1,
-   "why": [
-    "EP-size gap +13%"
-   ],
-   "warn": [
-    "-64% off its high",
-    "share offering launched then withdrawn"
-   ],
-   "earn": null,
-   "news": "Shares plunged on the ~$2B Eagle Ford purchase from SM Energy plus a $475M stock offering; the company then scrapped the offering and the stock bounced about 15% overnight. How the deal gets funded is"
-  }
- ],
- "shorts": [
-  {
-   "t": "T",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Wireless Carriers moving together",
-     "detail": "group gapping -2.7%, #45 on Strength",
-     "peers": [
-      {
-       "t": "T",
-       "gap": -0.051
-      },
-      {
-       "t": "VZ",
-       "gap": -0.0184
-      },
-      {
-       "t": "TMUS",
-       "gap": -0.0113
-      }
-     ]
-    },
-    {
-     "kind": "headline",
-     "label": "Headline (find the news)",
-     "detail": "a $1B/day stock 2.4 ADRs out of its normal range before the open: there is news"
-    }
-   ],
-   "ncat": 2,
-   "extra": false,
-   "name": "AT&T Inc.",
-   "sub": "Wireless Carriers",
-   "gap": -0.051,
-   "gap_adr": -2.39,
-   "rs": 35.0,
-   "off_hi": -0.2193,
-   "adr": 2.13,
-   "dv": 1094,
-   "score": 7,
-   "why": [
-    "big gap -5.1% (-2.4 ADR)",
-    "headline mover: a $1B/day name 2.4 ADRs out of range always has news",
-    "RS 35",
-    "Wireless Carriers gapping -2.7%",
-    "$1.1B/day"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
-  },
-  {
-   "t": "THO",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "earnings",
-     "label": "Earnings",
-     "detail": "reported since the last close"
-    }
-   ],
-   "ncat": 1,
-   "extra": true,
-   "name": "Thor Industries, Inc.",
-   "sub": null,
-   "gap": -0.1136,
-   "gap_adr": -3.3,
-   "rs": 33.0,
-   "off_hi": -0.3906,
-   "adr": 3.44,
-   "dv": 64,
-   "score": 6,
-   "why": [
-    "big gap -11.4% (-3.3 ADR)",
-    "earnings since the last close",
-    "RS 33",
-    "downtrend, -39% off high"
-   ],
-   "warn": [],
-   "earn": "since the last close",
-   "news": null
-  },
-  {
-   "t": "TOL",
-   "side": "short",
    "cats": [
     {
      "kind": "earnings",
@@ -224,115 +14,103 @@
     },
     {
      "kind": "group",
-     "label": "Homebuilders moving together",
-     "detail": "group gapping -2.0%, #91 on Strength",
+     "label": "Military Drones & Counter-UAS moving together",
+     "detail": "group gapping +1.2%, #155 on Strength",
      "peers": [
       {
-       "t": "TOL",
-       "gap": -0.0528
+       "t": "AVAV",
+       "gap": 0.143
       },
       {
-       "t": "LEN",
-       "gap": -0.0174
-      },
-      {
-       "t": "PHM",
-       "gap": -0.013
-      },
-      {
-       "t": "DHI",
+       "t": "ONDS",
        "gap": -0.0101
       },
       {
-       "t": "KBH",
-       "gap": -0.0065
+       "t": "UMAC",
+       "gap": -0.0132
+      },
+      {
+       "t": "RCAT",
+       "gap": -0.0143
+      },
+      {
+       "t": "PDYN",
+       "gap": -0.0459
       }
      ]
     }
    ],
    "ncat": 2,
    "extra": false,
-   "name": "Toll Brothers, Inc.",
-   "sub": "Homebuilders",
-   "gap": -0.0528,
-   "gap_adr": -1.84,
-   "rs": 58.0,
-   "off_hi": -0.1409,
-   "adr": 2.87,
-   "dv": 149,
-   "score": 5,
+   "name": "AeroVironment, Inc.",
+   "sub": "Military Drones & Counter-UAS",
+   "gap": 0.143,
+   "gap_adr": 2.27,
+   "rs": 7.0,
+   "off_hi": -0.7437,
+   "adr": 6.3,
+   "dv": 145,
+   "score": 4,
    "why": [
-    "gap -5.3%",
+    "EP-size gap +14%",
     "earnings since the last close",
-    "downtrend, under the 50 EMA",
-    "Homebuilders gapping -2.0%"
+    "second catalyst: Military Drones & Counter-UAS gapping +1.2%"
    ],
-   "warn": [],
-   "earn": "since the last close",
-   "news": "Fiscal Q4 EPS of $4.11 missed the $4.85 estimate and fiscal 2027 delivery guidance (8,500-9,500 homes) is well under the ~10,650 consensus, with lower margin guidance."
-  },
-  {
-   "t": "ASO",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "earnings",
-     "label": "Earnings",
-     "detail": "reported since the last close"
-    }
+   "warn": [
+    "-74% off its high"
    ],
-   "ncat": 1,
-   "extra": true,
-   "name": "Academy Sports and Outdoors, Inc.",
-   "sub": null,
-   "gap": -0.0948,
-   "gap_adr": -2.51,
-   "rs": 83.0,
-   "off_hi": -0.1604,
-   "adr": 3.78,
-   "dv": 91,
-   "score": 5,
-   "why": [
-    "big gap -9.5% (-2.5 ADR)",
-    "earnings since the last close",
-    "downtrend, under the 50 EMA"
-   ],
-   "warn": [],
    "earn": "since the last close",
    "news": null
   },
   {
-   "t": "COGT",
-   "side": "short",
+   "t": "MOD",
+   "side": "long",
    "cats": [
     {
-     "kind": "news",
-     "label": "News",
-     "detail": "About 30% drop after the FDA signalled a likely delay to the bezuclastinib decision; reports also say a REMS safety program is required."
+     "kind": "group",
+     "label": "Data Center Power & Cooling moving together",
+     "detail": "group gapping +6.6%, #125 on Strength",
+     "peers": [
+      {
+       "t": "MOD",
+       "gap": 0.2377
+      },
+      {
+       "t": "NVT",
+       "gap": -0.0151
+      },
+      {
+       "t": "VRT",
+       "gap": -0.0247
+      }
+     ]
     }
    ],
    "ncat": 1,
-   "extra": true,
-   "name": "Cogent Biosciences, Inc. Common Stock",
-   "sub": null,
-   "gap": -0.3029,
-   "gap_adr": -4.77,
-   "rs": 66.0,
-   "off_hi": -0.102,
-   "adr": 6.35,
-   "dv": 97,
-   "score": 4,
+   "extra": false,
+   "name": "Modexus Solutions, Inc.",
+   "sub": "Data Center Power & Cooling",
+   "gap": 0.2377,
+   "gap_adr": 3.25,
+   "rs": 59.0,
+   "off_hi": -0.3671,
+   "adr": 7.32,
+   "dv": 481,
+   "score": 3,
    "why": [
-    "big gap -30.3% (-4.8 ADR)",
-    "catalyst agent: strong bad news"
+    "EP-size gap +24%",
+    "3.2 ADRs",
+    "second catalyst: Data Center Power & Cooling gapping +6.6%"
    ],
-   "warn": [],
+   "warn": [
+    "-37% off its high"
+   ],
    "earn": null,
-   "news": "About 30% drop after the FDA signalled a likely delay to the bezuclastinib decision; reports also say a REMS safety program is required."
+   "news": null
   },
   {
-   "t": "OLLI",
-   "side": "short",
+   "t": "SNPS",
+   "side": "long",
    "cats": [
     {
      "kind": "earnings",
@@ -341,41 +119,120 @@
     }
    ],
    "ncat": 1,
-   "extra": true,
-   "name": "Ollie's Bargain Outlet Holdings, Inc. Common Stock",
-   "sub": null,
-   "gap": -0.0544,
-   "gap_adr": -1.27,
-   "rs": 60.0,
-   "off_hi": -0.2374,
-   "adr": 4.28,
-   "dv": 145,
-   "score": 3,
+   "extra": false,
+   "name": "Synopsys Inc",
+   "sub": "Design & Engineering Software",
+   "gap": 0.066,
+   "gap_adr": 1.75,
+   "rs": 47.0,
+   "off_hi": -0.2218,
+   "adr": 3.77,
+   "dv": 911,
+   "score": 2,
    "why": [
-    "gap -5.4%",
+    "gap +6.6%",
     "earnings since the last close"
    ],
    "warn": [],
    "earn": "since the last close",
    "news": null
+  }
+ ],
+ "shorts": [
+  {
+   "t": "LULU",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "earnings",
+     "label": "Earnings",
+     "detail": "reported since the last close"
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "lululemon athletica inc.",
+   "sub": "Apparel & Footwear Brands",
+   "gap": -0.0859,
+   "gap_adr": -2.07,
+   "rs": 18.0,
+   "off_hi": -0.5747,
+   "adr": 4.16,
+   "dv": 343,
+   "score": 7,
+   "why": [
+    "big gap -8.6% (-2.1 ADR)",
+    "earnings since the last close",
+    "RS 18",
+    "downtrend, -57% off high"
+   ],
+   "warn": [],
+   "earn": "since the last close",
+   "news": null
   },
   {
-   "t": "LTH",
+   "t": "ORA",
+   "side": "short",
+   "cats": [],
+   "ncat": 0,
+   "extra": false,
+   "name": "Ormat Technologies, Inc.",
+   "sub": "Residential Solar & Yieldcos",
+   "gap": -0.0652,
+   "gap_adr": -2.08,
+   "rs": 24.0,
+   "off_hi": -0.381,
+   "adr": 3.13,
+   "dv": 70,
+   "score": 4,
+   "why": [
+    "big gap -6.5% (-2.1 ADR)",
+    "RS 24",
+    "downtrend, -38% off high"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "GME",
    "side": "short",
    "cats": [],
    "ncat": 0,
    "extra": true,
-   "name": "Life Time Group Holdings, Inc.",
+   "name": "GameStop Corp. Class A",
    "sub": null,
-   "gap": -0.0542,
-   "gap_adr": -1.56,
-   "rs": 94.0,
-   "off_hi": -0.0036,
-   "adr": 3.47,
-   "dv": 151,
+   "gap": -0.063,
+   "gap_adr": -1.83,
+   "rs": 76.0,
+   "off_hi": -0.0931,
+   "adr": 3.44,
+   "dv": 210,
    "score": 1,
    "why": [
-    "gap -5.4%"
+    "gap -6.3%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "FRO",
+   "side": "short",
+   "cats": [],
+   "ncat": 0,
+   "extra": false,
+   "name": "Frontline Plc",
+   "sub": "Tankers & Shipping",
+   "gap": -0.0384,
+   "gap_adr": -1.16,
+   "rs": 92.0,
+   "off_hi": -0.1367,
+   "adr": 3.32,
+   "dv": 199,
+   "score": 0,
+   "why": [
+    "gap -3.8%"
    ],
    "warn": [],
    "earn": null,
@@ -383,77 +240,141 @@
   }
  ],
  "top": [
-  "T",
-  "THO",
-  "SAIL",
-  "TOL",
-  "ASO"
+  "LULU"
  ],
  "need_why": [
-  "BKV",
-  "T"
+  "MOD"
  ],
- "drivers": [],
+ "drivers": [
+  {
+   "name": "Bitcoin",
+   "why": "bitcoin's price drives miners, exchanges and treasury companies",
+   "gap": 0.0036,
+   "same": 0.62,
+   "n": 8,
+   "fires": true,
+   "dir": "up",
+   "proxy": "IBIT",
+   "proxy_gap": 0.0238,
+   "drive": 0.0238,
+   "names": [
+    {
+     "t": "MSTR",
+     "gap": 0.0278,
+     "how": "bitcoin treasury company: its value is mostly bitcoin",
+     "tie": "critical",
+     "beta": 1.64
+    },
+    {
+     "t": "MARA",
+     "gap": 0.0011,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 1.27
+    },
+    {
+     "t": "HUT",
+     "gap": -0.0208,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 1.17
+    },
+    {
+     "t": "CLSK",
+     "gap": -0.0095,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 1.09
+    },
+    {
+     "t": "RIOT",
+     "gap": -0.0099,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 0.9
+    },
+    {
+     "t": "GLXY",
+     "gap": 0.0215,
+     "how": "crypto financial services",
+     "tie": "major",
+     "beta": 1.28
+    },
+    {
+     "t": "COIN",
+     "gap": 0.0138,
+     "how": "crypto exchange",
+     "tie": "major",
+     "beta": 1.2
+    },
+    {
+     "t": "HOOD",
+     "gap": 0.0048,
+     "how": "crypto trading revenue; also stocks and options",
+     "tie": "partial",
+     "beta": 0.94
+    }
+   ]
+  }
+ ],
  "seen": [
-  "ASO",
-  "BKV",
-  "COGT",
-  "JNJ",
-  "LEU",
-  "LTH",
-  "MELI",
-  "MSTR",
-  "OKLO",
-  "OLLI",
-  "SAIL",
-  "SUNB",
-  "T",
-  "THO",
-  "TOL"
+  "AVAV",
+  "FRO",
+  "GME",
+  "LULU",
+  "MOD",
+  "ORA",
+  "SNPS"
  ],
  "reported": [
-  "AFJK",
-  "AIV",
+  "AACG",
+  "AEXA",
+  "ALAR",
   "ALZN",
-  "ANTA",
-  "ARQQ",
-  "ASO",
+  "AVAV",
   "AVXL",
-  "AZO",
   "BHP",
-  "BRC",
-  "CBAT",
-  "CNM",
-  "CURR",
+  "BNED",
+  "BRLS",
+  "BRTX",
+  "BRZE",
+  "CAAS",
+  "CASY",
+  "CGNT",
+  "CHWY",
+  "CPB",
   "DAVA",
-  "DBI",
   "DRVN",
+  "EDVA",
+  "EH",
+  "ELVA",
+  "EOCN",
   "ESOA",
   "EVTL",
   "FRGT",
-  "GDC",
-  "GDEV",
   "GENC",
-  "GIII",
-  "GME",
+  "GLOO",
   "HERE",
-  "HTT",
-  "IPST",
-  "KFY",
-  "LOT",
-  "ODC",
-  "OLLI",
-  "SAIL",
-  "SGU",
-  "SUNB",
-  "THO",
-  "TOL",
-  "UNFI",
-  "VERU",
-  "VNCE",
-  "WLY",
-  "WLYB",
-  "YEXT",
+  "HNNA",
+  "JILL",
+  "KEN",
+  "LULU",
+  "MAMA",
+  "MIND",
+  "NAVN",
+  "NTRB",
+  "NWCL",
+  "OPHI",
+  "PLAB",
+  "PPIH",
+  "REBN",
+  "SJ",
+  "SNPS",
+  "UCFI",
+  "USAU",
+  "VRSA",
+  "WOOF",
+  "YB",
   "YQ",
   "YRD",
   "ZENA"
