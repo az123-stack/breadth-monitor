@@ -808,6 +808,7 @@ Read the entry for the module you're working on (grep for its file name). Add ne
   (`top_groups` in the payload), +1 within 15% of the 52-wk high, −1 spike in the window (gap 10%+, day +20%+, 20x vol), −1 ADR > 10%,
   −1 30%+ off the high (only traits with the same sign in both halves). Rows sorted rank → newest → activity → RS; `pool[t]` gains hi52 so
   the page scores live-only "Today" names too. Page: Score column + Sort chip Best first / Newest first (localStorage ipSort). Test `test_in_play_rank`.
+- Dec 9, 2026 (Adam: "that subtheme we'll want to watch"): sub-theme Quantum → "Post-Quantum Security" (LSCC, LAES, ARQQ moved from Quantum Computing, BTQ) + QNT into Quantum Computing; theme "TECH - Post-Quantum Security" (CSCO LSCC MCHP STM LAES ARQQ BTQ QNT). Catalyst: Anthropic lattice paper Nov 30 + NSA/CISA/ONCD Dec 2 'accelerate PQC'.
 - Dec 8, 2026: theme "AI & ROBOTICS - AI Revenue Wave" (34 names from Adam's @Venu_7_ "Who turns AI into revenue" map; 200-day figures matched our closes) added to `airev.THEMES`; DBX TTAN NAVN → Enterprise SaaS, LFTO → Social & Ad Platforms.
 - **AI Revenue setups** (Nov 5, 2026; Adam: "a separate tab for AI Revenue Setups where we look for all these stocks coming back into EMAs")
   → `breadth/airev.py` `build(adjusted, theme_data)` (~60 s, after lifecycle / aimon / popwatch) → `DATA.themes.airev`, v3 Stocks → **AI Revenue**

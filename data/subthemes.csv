@@ -953,9 +953,7 @@ Power & Grid,Regulated Utilities,SO
 Power & Grid,Regulated Utilities,SRE
 Power & Grid,Regulated Utilities,WEC
 Power & Grid,Regulated Utilities,XEL
-Quantum,Quantum Computing,ARQQ
 Quantum,Quantum Computing,IONQ
-Quantum,Quantum Computing,LAES
 Quantum,Quantum Computing,QBTS
 Quantum,Quantum Computing,QMCO
 Quantum,Quantum Computing,QUBT
@@ -1167,3 +1165,8 @@ Software,Enterprise SaaS,DBX
 Software,Enterprise SaaS,TTAN
 Software,Enterprise SaaS,NAVN
 Internet & Consumer Tech,Social & Ad Platforms,LFTO
+Quantum,Post-Quantum Security,LSCC
+Quantum,Post-Quantum Security,LAES
+Quantum,Post-Quantum Security,ARQQ
+Quantum,Post-Quantum Security,BTQ
+Quantum,Quantum Computing,QNT
