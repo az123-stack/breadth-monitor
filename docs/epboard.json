@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "asof": "2026-12-09T08:09",
+ "asof": "2026-12-09T08:20",
  "data_date": "2026-12-08",
  "longs": [
   {
@@ -47,11 +47,11 @@
     {
      "kind": "group",
      "label": "E-Commerce Marketplaces moving together",
-     "detail": "group gapping +1.7%, #81 on Strength",
+     "detail": "group gapping +2.1%, #81 on Strength",
      "peers": [
       {
        "t": "CHWY",
-       "gap": 0.1293
+       "gap": 0.1513
       },
       {
        "t": "SHOP",
@@ -59,11 +59,11 @@
       },
       {
        "t": "MELI",
-       "gap": -0.0031
+       "gap": -0.0022
       },
       {
        "t": "CART",
-       "gap": -0.0042
+       "gap": -0.0035
       },
       {
        "t": "REAL",
@@ -80,18 +80,18 @@
    "extra": false,
    "name": "Chewy, Inc.",
    "sub": "E-Commerce Marketplaces",
-   "gap": 0.1293,
-   "gap_adr": 3.32,
+   "gap": 0.1513,
+   "gap_adr": 3.89,
    "rs": 31.0,
    "off_hi": -0.4491,
    "adr": 3.89,
    "dv": 152,
    "score": 5,
    "why": [
-    "EP-size gap +13%",
-    "3.3 ADRs",
+    "EP-size gap +15%",
+    "3.9 ADRs",
     "earnings since the last close",
-    "second catalyst: E-Commerce Marketplaces gapping +1.7%"
+    "second catalyst: E-Commerce Marketplaces gapping +2.1%"
    ],
    "warn": [
     "-45% off its high"
@@ -111,31 +111,31 @@
     {
      "kind": "group",
      "label": "Military Drones & Counter-UAS moving together",
-     "detail": "group gapping +1.1%, #155 on Strength",
+     "detail": "group gapping +1.4%, #155 on Strength",
      "peers": [
       {
        "t": "AVAV",
-       "gap": 0.1462
+       "gap": 0.1372
       },
       {
        "t": "DPRO",
        "gap": 0.0042
       },
       {
+       "t": "ONDS",
+       "gap": 0.0025
+      },
+      {
+       "t": "UMAC",
+       "gap": 0.0014
+      },
+      {
        "t": "AIRO",
        "gap": 0.0
       },
       {
-       "t": "ONDS",
-       "gap": 0.0
-      },
-      {
        "t": "RCAT",
-       "gap": -0.0146
-      },
-      {
-       "t": "UMAC",
-       "gap": -0.0161
+       "gap": -0.0049
       },
       {
        "t": "PDYN",
@@ -148,17 +148,17 @@
    "extra": false,
    "name": "AeroVironment, Inc.",
    "sub": "Military Drones & Counter-UAS",
-   "gap": 0.1462,
-   "gap_adr": 2.32,
+   "gap": 0.1372,
+   "gap_adr": 2.18,
    "rs": 7.0,
    "off_hi": -0.7437,
    "adr": 6.3,
    "dv": 145,
    "score": 4,
    "why": [
-    "EP-size gap +15%",
+    "EP-size gap +14%",
     "earnings since the last close",
-    "second catalyst: Military Drones & Counter-UAS gapping +1.1%"
+    "second catalyst: Military Drones & Counter-UAS gapping +1.4%"
    ],
    "warn": [
     "-74% off its high"
@@ -178,15 +178,15 @@
     {
      "kind": "group",
      "label": "Design & Engineering Software moving together",
-     "detail": "group gapping +1.6%, #82 on Strength",
+     "detail": "group gapping +1.5%, #82 on Strength",
      "peers": [
       {
        "t": "SNPS",
-       "gap": 0.0433
+       "gap": 0.0436
       },
       {
        "t": "CDNS",
-       "gap": 0.0097
+       "gap": 0.0063
       },
       {
        "t": "TRMB",
@@ -199,17 +199,17 @@
    "extra": false,
    "name": "Synopsys Inc",
    "sub": "Design & Engineering Software",
-   "gap": 0.0433,
-   "gap_adr": 1.15,
+   "gap": 0.0436,
+   "gap_adr": 1.16,
    "rs": 47.0,
    "off_hi": -0.2218,
    "adr": 3.77,
    "dv": 911,
    "score": 3,
    "why": [
-    "gap +4.3%",
+    "gap +4.4%",
     "earnings since the last close",
-    "second catalyst: Design & Engineering Software gapping +1.6%"
+    "second catalyst: Design & Engineering Software gapping +1.5%"
    ],
    "warn": [],
    "earn": "since the last close",
@@ -222,11 +222,11 @@
     {
      "kind": "group",
      "label": "Immunology & Inflammation moving together",
-     "detail": "group gapping +7.9%, #13 on Strength",
+     "detail": "group gapping +7.6%, #13 on Strength",
      "peers": [
       {
        "t": "DNTH",
-       "gap": 0.2332
+       "gap": 0.2238
       },
       {
        "t": "CLYM",
@@ -243,17 +243,17 @@
    "extra": false,
    "name": "Dianthus Therapeutics, Inc.",
    "sub": "Immunology & Inflammation",
-   "gap": 0.2332,
-   "gap_adr": 3.71,
+   "gap": 0.2238,
+   "gap_adr": 3.56,
    "rs": 60.0,
    "off_hi": -0.3121,
    "adr": 6.28,
    "dv": 81,
    "score": 3,
    "why": [
-    "EP-size gap +23%",
-    "3.7 ADRs",
-    "second catalyst: Immunology & Inflammation gapping +7.9%"
+    "EP-size gap +22%",
+    "3.6 ADRs",
+    "second catalyst: Immunology & Inflammation gapping +7.6%"
    ],
    "warn": [
     "-31% off its high"
@@ -269,16 +269,16 @@
    "extra": true,
    "name": "MBX Biosciences, Inc. Common Stock",
    "sub": null,
-   "gap": 0.3125,
-   "gap_adr": 3.91,
+   "gap": 0.3352,
+   "gap_adr": 4.19,
    "rs": 85.0,
    "off_hi": -0.3071,
    "adr": 8.0,
    "dv": 27,
    "score": 3,
    "why": [
-    "EP-size gap +31%",
-    "3.9 ADRs",
+    "EP-size gap +34%",
+    "4.2 ADRs",
     "RS 85"
    ],
    "warn": [
@@ -294,11 +294,11 @@
     {
      "kind": "group",
      "label": "Oncology Biotech moving together",
-     "detail": "group gapping +1.2%, #46 on Strength",
+     "detail": "group gapping +1.1%, #46 on Strength",
      "peers": [
       {
        "t": "NRIX",
-       "gap": 0.1017
+       "gap": 0.1073
       },
       {
        "t": "TNGX",
@@ -310,7 +310,11 @@
       },
       {
        "t": "SLS",
-       "gap": 0.0011
+       "gap": 0.0012
+      },
+      {
+       "t": "XNCR",
+       "gap": 0.0
       },
       {
        "t": "IOVA",
@@ -323,10 +327,6 @@
       {
        "t": "REPL",
        "gap": -0.0064
-      },
-      {
-       "t": "IBRX",
-       "gap": -0.01
       }
      ]
     }
@@ -335,16 +335,16 @@
    "extra": false,
    "name": "Nurix Therapeutics, Inc.",
    "sub": "Oncology Biotech",
-   "gap": 0.1017,
-   "gap_adr": 1.92,
+   "gap": 0.1073,
+   "gap_adr": 2.02,
    "rs": 16.0,
    "off_hi": -0.4949,
    "adr": 5.3,
    "dv": 44,
    "score": 2,
    "why": [
-    "EP-size gap +10%",
-    "second catalyst: Oncology Biotech gapping +1.2%"
+    "EP-size gap +11%",
+    "second catalyst: Oncology Biotech gapping +1.1%"
    ],
    "warn": [
     "-49% off its high"
@@ -359,15 +359,15 @@
     {
      "kind": "group",
      "label": "Data Center Power & Cooling moving together",
-     "detail": "group gapping +4.6%, #125 on Strength",
+     "detail": "group gapping +4.7%, #125 on Strength",
      "peers": [
       {
        "t": "MOD",
-       "gap": 0.2392
+       "gap": 0.2388
       },
       {
        "t": "VRT",
-       "gap": -0.0054
+       "gap": -0.0001
       },
       {
        "t": "VICR",
@@ -384,8 +384,8 @@
    "extra": false,
    "name": "Modexus Solutions, Inc.",
    "sub": "Data Center Power & Cooling",
-   "gap": 0.2392,
-   "gap_adr": 3.27,
+   "gap": 0.2388,
+   "gap_adr": 3.26,
    "rs": 59.0,
    "off_hi": -0.3671,
    "adr": 7.32,
@@ -394,7 +394,7 @@
    "why": [
     "EP-size gap +24%",
     "3.3 ADRs",
-    "second catalyst: Data Center Power & Cooling gapping +4.6%"
+    "second catalyst: Data Center Power & Cooling gapping +4.7%"
    ],
    "warn": [
     "-37% off its high",
@@ -417,19 +417,19 @@
     {
      "kind": "group",
      "label": "Apparel & Footwear Brands moving together",
-     "detail": "group gapping -1.7%, #114 on Strength",
+     "detail": "group gapping -1.4%, #114 on Strength",
      "peers": [
       {
        "t": "LULU",
-       "gap": -0.047
+       "gap": -0.046
       },
       {
        "t": "NKE",
-       "gap": -0.0058
+       "gap": -0.0079
       },
       {
        "t": "DECK",
-       "gap": 0.0033
+       "gap": 0.0104
       }
      ]
     }
@@ -438,19 +438,19 @@
    "extra": false,
    "name": "lululemon athletica inc.",
    "sub": "Apparel & Footwear Brands",
-   "gap": -0.047,
-   "gap_adr": -1.13,
+   "gap": -0.046,
+   "gap_adr": -1.11,
    "rs": 18.0,
    "off_hi": -0.5747,
    "adr": 4.16,
    "dv": 343,
    "score": 7,
    "why": [
-    "gap -4.7%",
+    "gap -4.6%",
     "earnings since the last close",
     "RS 18",
     "downtrend, -57% off high",
-    "Apparel & Footwear Brands gapping -1.7%"
+    "Apparel & Footwear Brands gapping -1.4%"
    ],
    "warn": [],
    "earn": "since the last close",
@@ -463,19 +463,19 @@
     {
      "kind": "group",
      "label": "Residential Solar & Yieldcos moving together",
-     "detail": "group gapping -1.6%, #67 on Strength",
+     "detail": "group gapping -1.8%, #67 on Strength",
      "peers": [
       {
        "t": "ORA",
        "gap": -0.0647
       },
       {
-       "t": "BEPC",
-       "gap": -0.0009
+       "t": "RUN",
+       "gap": -0.0102
       },
       {
-       "t": "RUN",
-       "gap": 0.0003
+       "t": "BEPC",
+       "gap": -0.0009
       },
       {
        "t": "CWEN",
@@ -499,14 +499,14 @@
     "big gap -6.5% (-2.1 ADR)",
     "RS 24",
     "downtrend, -38% off high",
-    "Residential Solar & Yieldcos gapping -1.6%"
+    "Residential Solar & Yieldcos gapping -1.8%"
    ],
    "warn": [],
    "earn": null,
    "news": null
   },
   {
-   "t": "FRO",
+   "t": "INSW",
    "side": "short",
    "cats": [
     {
@@ -516,7 +516,7 @@
      "peers": [
       {
        "t": "INSW",
-       "gap": -0.0487
+       "gap": -0.055
       },
       {
        "t": "FRO",
@@ -536,7 +536,70 @@
       },
       {
        "t": "ZIM",
-       "gap": -0.0009
+       "gap": -0.0006
+      },
+      {
+       "t": "MATX",
+       "gap": 0.0024
+      },
+      {
+       "t": "LPG",
+       "gap": 0.006
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "International Seaways, Inc.",
+   "sub": "Tankers & Shipping",
+   "gap": -0.055,
+   "gap_adr": -1.52,
+   "rs": 92.0,
+   "off_hi": -0.1293,
+   "adr": 3.61,
+   "dv": 80,
+   "score": 2,
+   "why": [
+    "gap -5.5%",
+    "Tankers & Shipping gapping -1.1%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "FRO",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Tankers & Shipping moving together",
+     "detail": "group gapping -1.1%, #12 on Strength",
+     "peers": [
+      {
+       "t": "INSW",
+       "gap": -0.055
+      },
+      {
+       "t": "FRO",
+       "gap": -0.0444
+      },
+      {
+       "t": "CMBT",
+       "gap": -0.0368
+      },
+      {
+       "t": "DHT",
+       "gap": -0.003
+      },
+      {
+       "t": "ECO",
+       "gap": -0.0021
+      },
+      {
+       "t": "ZIM",
+       "gap": -0.0006
       },
       {
        "t": "MATX",
@@ -576,15 +639,15 @@
    "extra": true,
    "name": "A10 NETWORKS INC",
    "sub": null,
-   "gap": -0.0835,
-   "gap_adr": -1.43,
+   "gap": -0.091,
+   "gap_adr": -1.56,
    "rs": 96.0,
    "off_hi": 0.0,
    "adr": 5.85,
    "dv": 53,
    "score": 2,
    "why": [
-    "big gap -8.4% (-1.4 ADR)"
+    "big gap -9.1% (-1.6 ADR)"
    ],
    "warn": [],
    "earn": null,
@@ -598,15 +661,15 @@
    "extra": true,
    "name": "GameStop Corp. Class A",
    "sub": null,
-   "gap": -0.0575,
-   "gap_adr": -1.67,
+   "gap": -0.0504,
+   "gap_adr": -1.46,
    "rs": 76.0,
    "off_hi": -0.0931,
    "adr": 3.44,
    "dv": 210,
    "score": 1,
    "why": [
-    "gap -5.7%"
+    "gap -5.0%"
    ],
    "warn": [],
    "earn": null,
@@ -631,32 +694,32 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.0303,
+   "gap": 0.0281,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "IBIT",
-   "proxy_gap": 0.0488,
-   "drive": 0.0488,
+   "proxy_gap": 0.0439,
+   "drive": 0.0439,
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.0579,
+     "gap": 0.0483,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.64
     },
     {
      "t": "MARA",
-     "gap": 0.0306,
+     "gap": 0.0264,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.27
     },
     {
      "t": "HUT",
-     "gap": 0.0033,
+     "gap": 0.0066,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.17
@@ -670,28 +733,28 @@
     },
     {
      "t": "RIOT",
-     "gap": 0.0087,
+     "gap": 0.0093,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.9
     },
     {
      "t": "GLXY",
-     "gap": 0.0434,
+     "gap": 0.0404,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.28
     },
     {
      "t": "COIN",
-     "gap": 0.0477,
+     "gap": 0.0449,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.2
     },
     {
      "t": "HOOD",
-     "gap": 0.0264,
+     "gap": 0.0244,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.94
