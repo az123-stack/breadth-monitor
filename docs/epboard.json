@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "asof": "2026-12-10T08:42",
+ "asof": "2026-12-10T08:53",
  "data_date": "2026-12-09",
  "longs": [],
  "shorts": [
@@ -20,11 +20,11 @@
      "peers": [
       {
        "t": "ADBE",
-       "gap": -0.0622
+       "gap": -0.0628
       },
       {
        "t": "NAVN",
-       "gap": -0.0233
+       "gap": -0.0248
       },
       {
        "t": "TEAM",
@@ -32,23 +32,23 @@
       },
       {
        "t": "CRM",
-       "gap": -0.016
-      },
-      {
-       "t": "INTU",
-       "gap": -0.0153
+       "gap": -0.0162
       },
       {
        "t": "MNDY",
        "gap": -0.0151
       },
       {
-       "t": "IOT",
-       "gap": -0.0125
+       "t": "INTU",
+       "gap": -0.015
       },
       {
-       "t": "NOW",
-       "gap": -0.0082
+       "t": "DOCU",
+       "gap": -0.0149
+      },
+      {
+       "t": "IOT",
+       "gap": -0.0125
       }
      ]
     }
@@ -57,15 +57,15 @@
    "extra": false,
    "name": "Adobe Inc.",
    "sub": "Enterprise SaaS",
-   "gap": -0.0622,
-   "gap_adr": -1.7,
+   "gap": -0.0628,
+   "gap_adr": -1.72,
    "rs": 19.0,
    "off_hi": -0.4263,
    "adr": 3.66,
    "dv": 884,
    "score": 8,
    "why": [
-    "gap -6.2%",
+    "gap -6.3%",
     "earnings since the last close",
     "RS 19",
     "downtrend, -43% off high",
@@ -90,15 +90,15 @@
    "extra": true,
    "name": "Birkenstock Holding plc",
    "sub": null,
-   "gap": -0.1354,
-   "gap_adr": -3.22,
+   "gap": -0.1415,
+   "gap_adr": -3.37,
    "rs": 31.0,
    "off_hi": -0.3363,
    "adr": 4.2,
    "dv": 58,
    "score": 6,
    "why": [
-    "big gap -13.5% (-3.2 ADR)",
+    "big gap -14.2% (-3.4 ADR)",
     "earnings since the last close",
     "RS 31",
     "downtrend, -34% off high"
@@ -108,17 +108,106 @@
    "news": "Gapping down about 18.5% on its fiscal Q4 report due Dec 10 before the open; the stock was already down ~21% since the guidance raise on a higher tax rate, tariff/currency margin pressure and rising i"
   },
   {
+   "t": "AU",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "driver",
+     "label": "Gold",
+     "detail": "gold miner",
+     "tie": "critical",
+     "beta": 1.86,
+     "rank": 2,
+     "of": 8,
+     "driver_gap": -0.0211,
+     "proxy": "GLD",
+     "proxy_gap": -0.0187,
+     "peers": [
+      {
+       "t": "GFI",
+       "tie": "critical",
+       "beta": 1.95,
+       "gap": -0.0204
+      },
+      {
+       "t": "AU",
+       "tie": "critical",
+       "beta": 1.86,
+       "gap": -0.0335
+      },
+      {
+       "t": "AEM",
+       "tie": "critical",
+       "beta": 1.85,
+       "gap": -0.0229
+      },
+      {
+       "t": "KGC",
+       "tie": "critical",
+       "beta": 1.7,
+       "gap": -0.0212
+      },
+      {
+       "t": "NEM",
+       "tie": "critical",
+       "beta": 1.63,
+       "gap": -0.0225
+      },
+      {
+       "t": "WPM",
+       "tie": "major",
+       "beta": 1.86,
+       "gap": -0.0226
+      },
+      {
+       "t": "RGLD",
+       "tie": "major",
+       "beta": 1.47,
+       "gap": -0.0138
+      },
+      {
+       "t": "FNV",
+       "tie": "major",
+       "beta": 1.31,
+       "gap": -0.0119
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "AngloGold Ashanti plc",
+   "sub": "Gold Majors & Royalties",
+   "gap": -0.0335,
+   "gap_adr": -0.9,
+   "rs": 32.0,
+   "off_hi": -0.3503,
+   "adr": 3.71,
+   "dv": 218,
+   "score": 6,
+   "why": [
+    "gap -3.3%",
+    "tied to Gold (critical tie: gold miner)",
+    "high beta: moves 1.9x the driver",
+    "RS 32",
+    "downtrend, -35% off high"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
    "t": "SYM",
    "side": "short",
    "cats": [
     {
      "kind": "group",
      "label": "Industrial & Surgical Robots moving together",
-     "detail": "group gapping -2.7%, #144 on Strength",
+     "detail": "group gapping -3.1%, #144 on Strength",
      "peers": [
       {
        "t": "SYM",
-       "gap": -0.0661
+       "gap": -0.0723
       },
       {
        "t": "KSCP",
@@ -126,7 +215,7 @@
       },
       {
        "t": "SERV",
-       "gap": -0.007
+       "gap": -0.0162
       },
       {
        "t": "RR",
@@ -139,18 +228,126 @@
    "extra": false,
    "name": "Symbotic Inc.",
    "sub": "Industrial & Surgical Robots",
-   "gap": -0.0661,
-   "gap_adr": -1.04,
+   "gap": -0.0723,
+   "gap_adr": -1.13,
    "rs": 18.0,
    "off_hi": -0.5189,
    "adr": 6.38,
    "dv": 66,
    "score": 5,
    "why": [
-    "gap -6.6%",
+    "gap -7.2%",
     "RS 18",
     "downtrend, -52% off high",
-    "Industrial & Surgical Robots gapping -2.7%"
+    "Industrial & Surgical Robots gapping -3.1%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "FNV",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "driver",
+     "label": "Gold",
+     "detail": "royalty and streaming",
+     "tie": "major",
+     "beta": 1.31,
+     "rank": 8,
+     "of": 8,
+     "driver_gap": -0.0211,
+     "proxy": "GLD",
+     "proxy_gap": -0.0187,
+     "peers": [
+      {
+       "t": "GFI",
+       "tie": "critical",
+       "beta": 1.95,
+       "gap": -0.0204
+      },
+      {
+       "t": "AU",
+       "tie": "critical",
+       "beta": 1.86,
+       "gap": -0.0335
+      },
+      {
+       "t": "AEM",
+       "tie": "critical",
+       "beta": 1.85,
+       "gap": -0.0229
+      },
+      {
+       "t": "KGC",
+       "tie": "critical",
+       "beta": 1.7,
+       "gap": -0.0212
+      },
+      {
+       "t": "NEM",
+       "tie": "critical",
+       "beta": 1.63,
+       "gap": -0.0225
+      },
+      {
+       "t": "WPM",
+       "tie": "major",
+       "beta": 1.86,
+       "gap": -0.0226
+      },
+      {
+       "t": "RGLD",
+       "tie": "major",
+       "beta": 1.47,
+       "gap": -0.0138
+      },
+      {
+       "t": "FNV",
+       "tie": "major",
+       "beta": 1.31,
+       "gap": -0.0119
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Franco-Nevada Corporation",
+   "sub": "Gold Majors & Royalties",
+   "gap": -0.0119,
+   "gap_adr": -0.35,
+   "rs": 73.0,
+   "off_hi": -0.049,
+   "adr": 3.35,
+   "dv": 193,
+   "score": 2,
+   "why": [
+    "lagging the Gold drop: 1.3x beta \u2192 ~-2.4% expected, only -1.2% so far (catch-down risk)",
+    "tied to Gold (major tie: royalty and streaming)"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "SARO",
+   "side": "short",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "StandardAero, Inc.",
+   "sub": null,
+   "gap": -0.0547,
+   "gap_adr": -2.0,
+   "rs": 75.0,
+   "off_hi": -0.1057,
+   "adr": 2.73,
+   "dv": 116,
+   "score": 2,
+   "why": [
+    "big gap -5.5% (-2.0 ADR)"
    ],
    "warn": [],
    "earn": null,
@@ -183,76 +380,78 @@
  "top": [
   "ADBE",
   "BIRK",
+  "AU",
   "SYM"
  ],
  "need_why": [
+  "AU",
   "SYM"
  ],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0269,
+   "gap": -0.0312,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.043,
-   "drive": -0.043,
+   "proxy_gap": -0.0416,
+   "drive": -0.0416,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0426,
+     "gap": -0.0445,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.64
     },
     {
      "t": "MARA",
-     "gap": -0.0344,
+     "gap": -0.038,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.39
     },
     {
      "t": "HUT",
-     "gap": -0.0208,
+     "gap": -0.0318,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.19
     },
     {
      "t": "CLSK",
-     "gap": -0.0356,
+     "gap": -0.0269,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.17
     },
     {
      "t": "RIOT",
-     "gap": -0.0254,
+     "gap": -0.0302,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.93
     },
     {
      "t": "GLXY",
-     "gap": -0.0046,
+     "gap": -0.0204,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.28
     },
     {
      "t": "COIN",
-     "gap": -0.0273,
+     "gap": -0.0297,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": -0.0246,
+     "gap": -0.0284,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.96
@@ -262,25 +461,25 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": -0.0194,
+   "gap": -0.0211,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "GLD",
-   "proxy_gap": -0.0173,
-   "drive": -0.0173,
+   "proxy_gap": -0.0187,
+   "drive": -0.0187,
    "names": [
     {
      "t": "GFI",
-     "gap": -0.0135,
+     "gap": -0.0204,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.95
     },
     {
      "t": "AU",
-     "gap": -0.0268,
+     "gap": -0.0335,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.86
@@ -294,14 +493,14 @@
     },
     {
      "t": "KGC",
-     "gap": -0.0242,
+     "gap": -0.0212,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.7
     },
     {
      "t": "NEM",
-     "gap": -0.0199,
+     "gap": -0.0225,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.63
@@ -335,7 +534,9 @@
   "AU",
   "BIRK",
   "CIEN",
+  "FNV",
   "KGC",
+  "SARO",
   "SYM",
   "TGT"
  ],
