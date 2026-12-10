@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "asof": "2026-12-10T07:48",
+ "asof": "2026-12-10T07:59",
  "data_date": "2026-12-09",
  "longs": [],
  "shorts": [
@@ -18,15 +18,15 @@
    "extra": false,
    "name": "Adobe Inc.",
    "sub": "Enterprise SaaS",
-   "gap": -0.0557,
-   "gap_adr": -1.52,
+   "gap": -0.0567,
+   "gap_adr": -1.55,
    "rs": 19.0,
    "off_hi": -0.4263,
    "adr": 3.66,
    "dv": 884,
    "score": 7,
    "why": [
-    "gap -5.6%",
+    "gap -5.7%",
     "earnings since the last close",
     "RS 19",
     "downtrend, -43% off high",
@@ -35,89 +35,6 @@
    "warn": [],
    "earn": "since the last close",
    "news": "Gapping down about 6.5% after its fiscal Q4 report on Dec 9; the stock was already down 9.5% in November (worst November since 2008) on AI-competition fears and slowing growth. I could not open the De"
-  },
-  {
-   "t": "KGC",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "driver",
-     "label": "Gold",
-     "detail": "gold miner",
-     "tie": "critical",
-     "beta": 1.7,
-     "rank": 3,
-     "of": 7,
-     "driver_gap": -0.0187,
-     "proxy": "GLD",
-     "proxy_gap": -0.0185,
-     "peers": [
-      {
-       "t": "GFI",
-       "tie": "critical",
-       "beta": 1.95,
-       "gap": -0.0135
-      },
-      {
-       "t": "AU",
-       "tie": "critical",
-       "beta": 1.86,
-       "gap": -0.0213
-      },
-      {
-       "t": "KGC",
-       "tie": "critical",
-       "beta": 1.7,
-       "gap": -0.0153
-      },
-      {
-       "t": "NEM",
-       "tie": "critical",
-       "beta": 1.63,
-       "gap": -0.019
-      },
-      {
-       "t": "WPM",
-       "tie": "major",
-       "beta": 1.86,
-       "gap": -0.0204
-      },
-      {
-       "t": "RGLD",
-       "tie": "major",
-       "beta": 1.47,
-       "gap": -0.023
-      },
-      {
-       "t": "FNV",
-       "tie": "major",
-       "beta": 1.31,
-       "gap": -0.0187
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Kinross Gold Corporation",
-   "sub": "Gold Majors & Royalties",
-   "gap": -0.0153,
-   "gap_adr": -0.4,
-   "rs": 14.0,
-   "off_hi": -0.4825,
-   "adr": 3.84,
-   "dv": 173,
-   "score": 7,
-   "why": [
-    "lagging the Gold drop: 1.7x beta \u2192 ~-3.1% expected, only -1.5% so far (catch-down risk)",
-    "tied to Gold (critical tie: gold miner)",
-    "high beta: moves 1.7x the driver",
-    "RS 14",
-    "downtrend, -48% off high"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
   },
   {
    "t": "BIRK",
@@ -133,8 +50,8 @@
    "extra": true,
    "name": "Birkenstock Holding plc",
    "sub": null,
-   "gap": -0.1387,
-   "gap_adr": -3.3,
+   "gap": -0.1392,
+   "gap_adr": -3.31,
    "rs": 31.0,
    "off_hi": -0.3363,
    "adr": 4.2,
@@ -158,15 +75,15 @@
    "extra": false,
    "name": "Target Corporation",
    "sub": "Mass Merchants & Grocers",
-   "gap": -0.0386,
-   "gap_adr": -1.29,
+   "gap": -0.0404,
+   "gap_adr": -1.35,
    "rs": 89.0,
    "off_hi": -0.0503,
    "adr": 2.99,
    "dv": 734,
-   "score": 1,
+   "score": 2,
    "why": [
-    "gap -3.9%",
+    "gap -4.0%",
     "$0.7B/day"
    ],
    "warn": [],
@@ -176,35 +93,32 @@
  ],
  "top": [
   "ADBE",
-  "KGC",
   "BIRK"
  ],
- "need_why": [
-  "KGC"
- ],
+ "need_why": [],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.025,
+   "gap": -0.0249,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0377,
-   "drive": -0.0377,
+   "proxy_gap": -0.0381,
+   "drive": -0.0381,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0371,
+     "gap": -0.0348,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.64
     },
     {
      "t": "MARA",
-     "gap": -0.0326,
+     "gap": -0.0344,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.39
@@ -218,14 +132,14 @@
     },
     {
      "t": "CLSK",
-     "gap": -0.0319,
+     "gap": -0.031,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.17
     },
     {
      "t": "RIOT",
-     "gap": -0.029,
+     "gap": -0.0254,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.93
@@ -239,14 +153,14 @@
     },
     {
      "t": "COIN",
-     "gap": -0.0255,
+     "gap": -0.0258,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": -0.0184,
+     "gap": -0.0225,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.96
@@ -256,9 +170,9 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": -0.0187,
+   "gap": -0.0197,
    "same": 1.0,
-   "n": 7,
+   "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "GLD",
@@ -267,7 +181,7 @@
    "names": [
     {
      "t": "GFI",
-     "gap": -0.0135,
+     "gap": -0.012,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.95
@@ -280,15 +194,22 @@
      "beta": 1.86
     },
     {
+     "t": "AEM",
+     "gap": -0.0182,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.85
+    },
+    {
      "t": "KGC",
-     "gap": -0.0153,
+     "gap": -0.0242,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.7
     },
     {
      "t": "NEM",
-     "gap": -0.019,
+     "gap": -0.02,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.63
