@@ -850,28 +850,28 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-12-08,GPN,watch,vcp,thrust,Choppy / mixed,Focus,0.243,80.0,Payments & Networks,67.7,neutral,,0.92,-2.58,+10bp 10-yr yield → -1.8%,,,FOMC rate decision and projections 2026-12-09,,,,,,high,1,1,,,,,pending
 2026-12-08,KOD,watch,vcp,thrust,Choppy / mixed,Focus,0.243,99.0,Mid-cap Biotech,74.0,neutral,,0.0,0.0,,,,FOMC rate decision and projections 2026-12-09,,,,,,high,2,1,,,,,pending
 2026-12-08,VIA,watch,kq,thrust,Choppy / mixed,Focus,0.167,98.0,Enterprise SaaS,74.8,fading,,0.0,0.0,,,,FOMC rate decision and projections 2026-12-09,,,,,,high,2,1,,,,,pending
-2026-12-09,ABNB,cand,rotation,thrust,Choppy / mixed,Focus,0.317,88.0,Travel & Gig Platforms,41.6,new,,1.62,0.54,+10bp 10-yr yield → -1.2%,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
-2026-12-09,ADP,cand,vcp,thrust,Choppy / mixed,Focus,0.226,86.0,Business Services & Data,70.8,fading,,1.32,0.44,+10bp 10-yr yield → -1.0%,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
-2026-12-09,AMGN,cand,vcp,thrust,Choppy / mixed,Focus,0.226,88.0,Large-cap Pharma,83.0,fading,,1.02,0.34,+10bp 10-yr yield → -0.7%,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
-2026-12-09,AMRX,cand,pullback,thrust,Choppy / mixed,Focus,0.194,94.0,Large-cap Pharma,83.0,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,ANF,cand,pullback,thrust,Choppy / mixed,Focus,0.194,96.0,Consumer Brands,93.9,confirmed,warming,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
-2026-12-09,BOX,cand,round,thrust,Choppy / mixed,Focus,0.236,95.0,Enterprise SaaS,67.4,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,BTSG,cand,rotation,thrust,Choppy / mixed,Focus,0.317,91.0,Healthcare Providers,78.2,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,CBOE,cand,round,thrust,Choppy / mixed,Focus,0.236,89.0,Exchanges & Financial Data,91.0,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
-2026-12-09,CMBT,cand,rotation,thrust,Choppy / mixed,Focus,0.317,86.0,Tankers & Shipping,81.8,new,warming,-1.5,-0.5,+10bp 10-yr yield → +1.1%,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,EWTX,cand,round,thrust,Choppy / mixed,Focus,0.236,91.0,Mid-cap Biotech,80.0,neutral,,2.63,0.87,+10bp 10-yr yield → -1.9%,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
-2026-12-09,FIGS,cand,pullback,thrust,Choppy / mixed,Focus,0.194,96.0,Consumer Brands,93.9,confirmed,warming,2.83,0.94,+10bp 10-yr yield → -2.0%,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
-2026-12-09,LFST,cand,rotation,thrust,Choppy / mixed,Focus,0.317,96.0,Healthcare Providers,78.2,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,PACS,cand,rotation,thrust,Choppy / mixed,Focus,0.317,86.0,Healthcare Providers,78.2,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
-2026-12-09,PRCH,cand,round,thrust,Choppy / mixed,Focus,0.236,99.0,P&C Insurers,70.2,fading,,1.49,1.1,+1% oil → -0.3%,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,SYRE,cand,pullback,thrust,Choppy / mixed,Focus,0.194,97.0,Immunology & Inflammation,94.4,confirmed,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
-2026-12-09,TFX,cand,vcp,thrust,Choppy / mixed,Focus,0.226,88.0,Medical Devices,74.7,fading,,1.69,0.56,+10bp 10-yr yield → -1.2%,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
-2026-12-09,VTRS,cand,pullback,thrust,Choppy / mixed,Focus,0.194,91.0,Large-cap Pharma,83.0,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,WTW,cand,vcp,thrust,Choppy / mixed,Focus,0.226,77.0,Insurance Brokers,82.1,steady,,1.05,0.35,+10bp 10-yr yield → -0.8%,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,ZS,pick1,round,thrust,Choppy / mixed,Focus,0.236,96.0,Cybersecurity Platforms,95.2,confirmed,ignition,-0.53,6.84,+1% dollar → +2.9%,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
-2026-12-09,U,pick2,kq,thrust,Choppy / mixed,Focus,0.158,96.0,Gaming Publishers & Platforms,79.0,confirmed,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
-2026-12-09,AZTA,watch,round,thrust,Choppy / mixed,Focus,0.236,96.0,Life Science Tools,82.1,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,ETON,watch,kq,thrust,Choppy / mixed,Focus,0.158,99.0,Mid-cap Biotech,80.0,neutral,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
-2026-12-09,KOD,watch,vcp,thrust,Choppy / mixed,Focus,0.226,99.0,Mid-cap Biotech,80.0,neutral,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
-2026-12-09,MRSH,watch,vcp,thrust,Choppy / mixed,Focus,0.226,80.0,Insurance Brokers,82.1,steady,,1.32,-2.4,+10bp 10-yr yield → -0.8%; +1% dollar → -1.2%,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
-2026-12-09,RSKD,watch,kq,thrust,Choppy / mixed,Focus,0.158,98.0,Identity & Security Tools,98.6,confirmed,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,ABNB,cand,rotation,thrust,Choppy / mixed,Focus,0.324,88.0,Travel & Gig Platforms,41.6,new,,1.62,0.54,+10bp 10-yr yield → -1.2%,,,CPI (headline and core) 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,ADP,cand,vcp,thrust,Choppy / mixed,Focus,0.236,86.0,Business Services & Data,70.8,fading,,1.32,0.44,+10bp 10-yr yield → -1.0%,,,CPI (headline and core) 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,AMGN,cand,vcp,thrust,Choppy / mixed,Focus,0.236,88.0,Large-cap Pharma,83.0,fading,,1.02,0.34,+10bp 10-yr yield → -0.7%,,,CPI (headline and core) 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,AMRX,cand,pullback,thrust,Choppy / mixed,Focus,0.192,94.0,Large-cap Pharma,83.0,fading,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,ANF,cand,pullback,thrust,Choppy / mixed,Focus,0.192,96.0,Consumer Brands,93.9,confirmed,warming,0.0,0.0,,,,CPI (headline and core) 2026-12-10,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
+2026-12-09,BOX,cand,round,thrust,Choppy / mixed,Focus,0.239,95.0,Enterprise SaaS,67.4,fading,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,BTSG,cand,rotation,thrust,Choppy / mixed,Focus,0.324,91.0,Healthcare Providers,78.2,fading,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,CBOE,cand,round,thrust,Choppy / mixed,Focus,0.239,89.0,Exchanges & Financial Data,91.0,fading,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,CMBT,cand,rotation,thrust,Choppy / mixed,Focus,0.324,86.0,Tankers & Shipping,81.8,new,warming,-1.5,-0.5,+10bp 10-yr yield → +1.1%,,,CPI (headline and core) 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,EWTX,cand,round,thrust,Choppy / mixed,Focus,0.239,91.0,Mid-cap Biotech,80.0,neutral,,2.63,0.87,+10bp 10-yr yield → -1.9%,,,CPI (headline and core) 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,FIGS,cand,pullback,thrust,Choppy / mixed,Focus,0.192,96.0,Consumer Brands,93.9,confirmed,warming,2.83,0.94,+10bp 10-yr yield → -2.0%,,,CPI (headline and core) 2026-12-10,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
+2026-12-09,LFST,cand,rotation,thrust,Choppy / mixed,Focus,0.324,96.0,Healthcare Providers,78.2,fading,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,PACS,cand,rotation,thrust,Choppy / mixed,Focus,0.324,86.0,Healthcare Providers,78.2,fading,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,PRCH,cand,round,thrust,Choppy / mixed,Focus,0.239,99.0,P&C Insurers,70.2,fading,,1.49,1.1,+1% oil → -0.3%,,,CPI (headline and core) 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,SYRE,cand,pullback,thrust,Choppy / mixed,Focus,0.192,97.0,Immunology & Inflammation,94.4,confirmed,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,Spyre filed only routine inducement-grant news on Dec 4; earlier mixed SKYWAY rheumatoid arthritis data hit the stock. No fresh hard catalyst.,full,mixed,weak,mixed trial data earlier; insider sales,high,3,1,,,,,pending
+2026-12-09,TFX,cand,vcp,thrust,Choppy / mixed,Focus,0.236,88.0,Medical Devices,74.7,fading,,1.69,0.56,+10bp 10-yr yield → -1.2%,,,CPI (headline and core) 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,VTRS,cand,pullback,thrust,Choppy / mixed,Focus,0.192,91.0,Large-cap Pharma,83.0,fading,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,WTW,cand,vcp,thrust,Choppy / mixed,Focus,0.236,77.0,Insurance Brokers,82.1,steady,,1.05,0.35,+10bp 10-yr yield → -0.8%,,,CPI (headline and core) 2026-12-10,earnings date check only,earnings_only,none,unknown,,high,2,1,,,,,pending
+2026-12-09,ZS,pick1,round,thrust,Choppy / mixed,Focus,0.239,96.0,Cybersecurity Platforms,95.2,confirmed,ignition,-0.53,6.84,+1% dollar → +2.9%,,,CPI (headline and core) 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,U,pick2,kq,thrust,Choppy / mixed,Focus,0.158,96.0,Gaming Publishers & Platforms,79.0,confirmed,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
+2026-12-09,AZTA,watch,round,thrust,Choppy / mixed,Focus,0.239,96.0,Life Science Tools,82.1,fading,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,ETON,watch,kq,thrust,Choppy / mixed,Focus,0.158,99.0,Mid-cap Biotech,80.0,neutral,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,KOD,watch,vcp,thrust,Choppy / mixed,Focus,0.236,99.0,Mid-cap Biotech,80.0,neutral,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,MRSH,watch,vcp,thrust,Choppy / mixed,Focus,0.236,80.0,Insurance Brokers,82.1,steady,,1.32,-2.4,+10bp 10-yr yield → -0.8%; +1% dollar → -1.2%,,,CPI (headline and core) 2026-12-10,earnings date check only,earnings_only,none,unknown,,high,2,1,,,,,pending
+2026-12-09,RSKD,watch,kq,thrust,Choppy / mixed,Focus,0.158,98.0,Identity & Security Tools,98.6,confirmed,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,No clear catalyst found; search returned only the older Rackspace Q4 2025 results and a price drop story.,full,none,none,,high,3,1,,,,,pending
