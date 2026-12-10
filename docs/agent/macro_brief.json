@@ -1,42 +1,48 @@
 {
- "for_date": "2026-12-08",
- "written": "2026-12-09T12:04Z",
- "headline": "Fed is almost fully priced to hike 25 bp at 2 PM ET today with Warsh's press conference and Broadcom earnings after the close, and November CPI follows tomorrow.",
+ "for_date": "2026-12-09",
+ "written": "2026-12-10T12:04Z",
+ "headline": "CPI hits at 8:30 AM ET today, a day after the Fed hiked 25 bp and signaled at least two more hikes in 2027.",
  "risk": "high",
- "rates": "The 10-year Treasury yield is around 5.0% (5.026% on Dec 7) and the 2-year is about 4.81%, with markets pricing the hike and possibly more in early 2027.",
- "fed": "The FOMC decision is today at 2:00 PM ET (target range 3.75-4.00% expected to rise to 4.00-4.25%), with new projections and Chair Warsh's press conference at 2:30 PM ET.",
- "oil": "Brent settled near $93 and WTI near $84 on Dec 3, pressured by record US output of 14.09M bpd, rising US inventories and an IEA-projected surplus, despite Hormuz tanker incidents and Houthi attacks.",
- "geo": "Strait of Hormuz tanker incidents and Houthi attacks on Saudi Arabia are a background oil risk, and President Trump is publicly demanding a 'giant' rate cut.",
+ "rates": "The 10-year yield eased about 4 bp to roughly 4.96% on Dec 9 after the hike, with the 30-year bond auction at 1:00 PM ET today a further test.",
+ "fed": "The Fed raised rates 25 bp on Dec 9 on a 12-0 vote, the dot plot shows at least two more hikes in 2027, and Barkin, Goolsbee, Waller and Cook speak Friday.",
+ "oil": "Brent sits near $91 and WTI near $83 (Dec 4 levels), held in a $90-95 range as a 2027 supply-surplus outlook and US stock builds offset Hormuz and Houthi attack risks.",
+ "geo": "Middle East shipping attacks (Strait of Hormuz, Houthi strikes on Saudi targets) and Trump tariff threats remain background risks.",
  "events": [
   {
-   "date": "2026-12-09",
-   "time": "2:00 PM ET",
-   "name": "FOMC rate decision and projections",
-   "impact": "high"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "2:30 PM ET",
-   "name": "Fed Chair Warsh press conference",
-   "impact": "high"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "After close",
-   "name": "Broadcom (AVGO) earnings",
+   "date": "2026-12-10",
+   "time": "8:30 AM ET",
+   "name": "CPI (headline and core)",
    "impact": "high"
   },
   {
    "date": "2026-12-10",
    "time": "8:30 AM ET",
-   "name": "November CPI",
-   "impact": "high"
+   "name": "Initial jobless claims",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "1:00 PM ET",
+   "name": "30-year Treasury bond auction",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "9:40 AM ET",
+   "name": "Fed speakers Barkin and Goolsbee",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "2:00 PM ET",
+   "name": "Fed speakers Waller and Cook",
+   "impact": "medium"
   }
  ],
  "sources": [
-  "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-  "https://journalarta.com/en/2026/12/07/treasury-yields-steady-ahead-of-fed-rate-decision/",
-  "https://www.nationthailand.com/news/world/40074244",
-  "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-6-2026/cN5fQw7R9tE"
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+  "https://finance.yahoo.com/economy/policy/articles/fed-decision-cpi-key-economic-212327801.html",
+  "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks",
+  "https://journalarta.com/en/2026/12/07/treasury-yields-steady-ahead-of-fed-rate-decision/"
  ]
 }
