@@ -708,31 +708,31 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-11-30,ALL,watch,vcp,thrust,Washed out,Focus,0.227,79.0,P&C Insurers,79.6,steady,,-0.65,-2.83,+1% dollar → -1.2%,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,266.81,266.73,-0.0003,-0.01517,closed
 2026-11-30,LFST,watch,kq,thrust,Washed out,Focus,0.184,96.0,Healthcare Providers,79.8,fading,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,2,0,14.005,14.71,0.05034,-0.01517,closed
 2026-11-30,LH,watch,vcp,thrust,Washed out,Focus,0.227,87.0,Genomics & Diagnostics,67.8,outflow,,0.0,0.0,,,,Nonfarm payrolls (November) 2026-12-04,,,,,,medium,1,1,371.94,383.96,0.03232,-0.01517,closed
-2026-12-01,ANF,cand,round,thrust,Choppy / mixed,Focus,0.237,97.0,Consumer Brands,85.9,confirmed,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,,,,,pending
-2026-12-01,CAKE,cand,pullback,thrust,Choppy / mixed,Focus,0.215,95.0,Restaurants,82.4,confirmed,,-0.67,-5.0,+1% dollar → -1.7%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,,,,,pending
-2026-12-01,CRL,cand,pullback,thrust,Choppy / mixed,Focus,0.215,96.0,CROs,79.9,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-12-01,EWTX,cand,round,thrust,Choppy / mixed,Focus,0.237,92.0,Mid-cap Biotech,71.1,confirmed,,-2.42,-2.85,+10bp 10-yr yield → -1.8%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,,,,,pending
-2026-12-01,EXEL,cand,vcp,thrust,Choppy / mixed,Focus,0.224,91.0,Mid-cap Biotech,71.1,confirmed,,-1.44,-1.69,+10bp 10-yr yield → -1.1%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,,,,,pending
-2026-12-01,GWW,cand,rotation,thrust,Choppy / mixed,Focus,0.316,82.0,Industrial Distribution & Rental,80.0,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,0,,,,,pending
-2026-12-01,HAE,cand,vcp,thrust,Choppy / mixed,Focus,0.224,94.0,Medical Devices,78.5,steady,,-0.7,-5.26,+1% dollar → -1.8%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,,,,,pending
-2026-12-01,IBTA,cand,vcp,thrust,Choppy / mixed,Focus,0.224,98.0,Social & Ad Platforms,58.7,confirmed,warming,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,,,,,pending
-2026-12-01,LIVN,cand,round,thrust,Choppy / mixed,Focus,0.237,89.0,Medical Devices,78.5,steady,,-1.43,-1.68,+10bp 10-yr yield → -1.0%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-12-01,NUE,cand,rotation,thrust,Choppy / mixed,Focus,0.316,87.0,Steel,54.2,bouncing,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,0,,,,,pending
-2026-12-01,PRAX,cand,round,thrust,Choppy / mixed,Focus,0.237,91.0,Mid-cap Biotech,71.1,confirmed,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,,,,,pending
-2026-12-01,PRCT,cand,kq,thrust,Choppy / mixed,Focus,0.193,52.0,Medical Devices,78.5,steady,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,1,,,,,pending
-2026-12-01,PRU,cand,vcp,thrust,Choppy / mixed,Focus,0.224,70.0,Life Insurers,57.7,steady,,-0.36,-2.72,+1% dollar → -0.9%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-12-01,REGN,cand,round,thrust,Choppy / mixed,Focus,0.237,88.0,Large-cap Biotech,76.6,confirmed,,-1.11,-1.31,+10bp 10-yr yield → -0.8%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-12-01,RRC,cand,rotation,thrust,Choppy / mixed,Focus,0.316,85.0,Natural Gas Producers,62.0,neutral,warming,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,0,,,,,pending
-2026-12-01,RVTY,cand,pullback,thrust,Choppy / mixed,Focus,0.215,91.0,Life Science Tools,80.3,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-12-01,TXN,cand,rotation,thrust,Choppy / mixed,Focus,0.316,88.0,Analog & Power Semis,71.4,outflow,,1.21,1.42,+10bp 10-yr yield → +0.9%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,1,,,,,pending
-2026-12-01,URI,cand,rotation,thrust,Choppy / mixed,Focus,0.316,82.0,Industrial Distribution & Rental,80.0,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,0,,,,,pending
-2026-12-01,WING,cand,kq,thrust,Choppy / mixed,Focus,0.193,58.0,Restaurants,82.4,confirmed,,-1.14,-8.57,+1% dollar → -3.0%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,1,,,,,pending
-2026-12-01,VIA,pick1,kq,thrust,Choppy / mixed,Focus,0.193,99.0,Enterprise SaaS,71.8,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-12-01,ETON,pick2,kq,thrust,Choppy / mixed,Focus,0.193,99.0,Mid-cap Biotech,71.1,confirmed,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,,,,,pending
-2026-12-01,ALL,watch,vcp,thrust,Choppy / mixed,Focus,0.224,74.0,P&C Insurers,73.5,steady,,-0.44,-3.3,+1% dollar → -1.1%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-12-01,BDX,watch,vcp,thrust,Choppy / mixed,Focus,0.224,82.0,Medical Devices,78.5,steady,,-1.45,-1.71,+10bp 10-yr yield → -1.1%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-12-01,CCEP,watch,vcp,thrust,Choppy / mixed,Focus,0.224,76.0,Beverages,58.1,steady,,-1.09,-1.28,+10bp 10-yr yield → -0.8%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
-2026-12-01,EW,watch,vcp,thrust,Choppy / mixed,Focus,0.224,79.0,Medical Devices,78.5,steady,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,,,,,pending
+2026-12-01,ANF,cand,round,thrust,Choppy / mixed,Focus,0.237,97.0,Consumer Brands,85.9,confirmed,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,190.89,174.53,-0.0857,-0.01789,closed
+2026-12-01,CAKE,cand,pullback,thrust,Choppy / mixed,Focus,0.215,95.0,Restaurants,82.4,confirmed,,-0.67,-5.0,+1% dollar → -1.7%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,109.71,101.93,-0.07091,-0.01789,closed
+2026-12-01,CRL,cand,pullback,thrust,Choppy / mixed,Focus,0.215,96.0,CROs,79.9,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,346.09,341.34,-0.01372,-0.01789,closed
+2026-12-01,EWTX,cand,round,thrust,Choppy / mixed,Focus,0.237,92.0,Mid-cap Biotech,71.1,confirmed,,-2.42,-2.85,+10bp 10-yr yield → -1.8%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,48.12,46.23,-0.03928,-0.01789,closed
+2026-12-01,EXEL,cand,vcp,thrust,Choppy / mixed,Focus,0.224,91.0,Mid-cap Biotech,71.1,confirmed,,-1.44,-1.69,+10bp 10-yr yield → -1.1%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,67.71,69.1,0.02053,-0.01789,closed
+2026-12-01,GWW,cand,rotation,thrust,Choppy / mixed,Focus,0.316,82.0,Industrial Distribution & Rental,80.0,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,0,1441.04,1462.24,0.01471,-0.01789,closed
+2026-12-01,HAE,cand,vcp,thrust,Choppy / mixed,Focus,0.224,94.0,Medical Devices,78.5,steady,,-0.7,-5.26,+1% dollar → -1.8%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,120.66,125.73,0.04202,-0.01789,closed
+2026-12-01,IBTA,cand,vcp,thrust,Choppy / mixed,Focus,0.224,98.0,Social & Ad Platforms,58.7,confirmed,warming,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,58.38,57.33,-0.01799,-0.01789,closed
+2026-12-01,LIVN,cand,round,thrust,Choppy / mixed,Focus,0.237,89.0,Medical Devices,78.5,steady,,-1.43,-1.68,+10bp 10-yr yield → -1.0%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,96.09,99.95,0.04017,-0.01789,closed
+2026-12-01,NUE,cand,rotation,thrust,Choppy / mixed,Focus,0.316,87.0,Steel,54.2,bouncing,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,0,268.08,266.22,-0.00694,-0.01789,closed
+2026-12-01,PRAX,cand,round,thrust,Choppy / mixed,Focus,0.237,91.0,Mid-cap Biotech,71.1,confirmed,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,394.27,373.58,-0.05248,-0.01789,closed
+2026-12-01,PRCT,cand,kq,thrust,Choppy / mixed,Focus,0.193,52.0,Medical Devices,78.5,steady,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,1,25.03,25.86,0.03316,-0.01789,closed
+2026-12-01,PRU,cand,vcp,thrust,Choppy / mixed,Focus,0.224,70.0,Life Insurers,57.7,steady,,-0.36,-2.72,+1% dollar → -0.9%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,121.45,117.65,-0.03129,-0.01789,closed
+2026-12-01,REGN,cand,round,thrust,Choppy / mixed,Focus,0.237,88.0,Large-cap Biotech,76.6,confirmed,,-1.11,-1.31,+10bp 10-yr yield → -0.8%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,989.68,1052.01,0.06298,-0.01789,closed
+2026-12-01,RRC,cand,rotation,thrust,Choppy / mixed,Focus,0.316,85.0,Natural Gas Producers,62.0,neutral,warming,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,0,51.89,50.28,-0.03103,-0.01789,closed
+2026-12-01,RVTY,cand,pullback,thrust,Choppy / mixed,Focus,0.215,91.0,Life Science Tools,80.3,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,152.05,151.54,-0.00335,-0.01789,closed
+2026-12-01,TXN,cand,rotation,thrust,Choppy / mixed,Focus,0.316,88.0,Analog & Power Semis,71.4,outflow,,1.21,1.42,+10bp 10-yr yield → +0.9%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,1,292.66,284.52,-0.02781,-0.01789,closed
+2026-12-01,URI,cand,rotation,thrust,Choppy / mixed,Focus,0.316,82.0,Industrial Distribution & Rental,80.0,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,1,0,1118.01,1168.47,0.04513,-0.01789,closed
+2026-12-01,WING,cand,kq,thrust,Choppy / mixed,Focus,0.193,58.0,Restaurants,82.4,confirmed,,-1.14,-8.57,+1% dollar → -3.0%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,1,158.01,156.9,-0.00702,-0.01789,closed
+2026-12-01,VIA,pick1,kq,thrust,Choppy / mixed,Focus,0.193,99.0,Enterprise SaaS,71.8,fading,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,46.99,43.05,-0.08385,-0.01789,closed
+2026-12-01,ETON,pick2,kq,thrust,Choppy / mixed,Focus,0.193,99.0,Mid-cap Biotech,71.1,confirmed,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,3,0,64.92,62.86,-0.03173,-0.01789,closed
+2026-12-01,ALL,watch,vcp,thrust,Choppy / mixed,Focus,0.224,74.0,P&C Insurers,73.5,steady,,-0.44,-3.3,+1% dollar → -1.1%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,262.86,265.14,0.00867,-0.01789,closed
+2026-12-01,BDX,watch,vcp,thrust,Choppy / mixed,Focus,0.224,82.0,Medical Devices,78.5,steady,,-1.45,-1.71,+10bp 10-yr yield → -1.1%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,214.44,211.51,-0.01366,-0.01789,closed
+2026-12-01,CCEP,watch,vcp,thrust,Choppy / mixed,Focus,0.224,76.0,Beverages,58.1,steady,,-1.09,-1.28,+10bp 10-yr yield → -0.8%,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,117.045,121.77,0.04037,-0.01789,closed
+2026-12-01,EW,watch,vcp,thrust,Choppy / mixed,Focus,0.224,79.0,Medical Devices,78.5,steady,,0.0,0.0,,,,November jobs report (nonfarm payrolls) 2026-12-04,,,,,,medium,2,0,104.46,106.31,0.01771,-0.01789,closed
 2026-12-02,AMGN,cand,round,thrust,Choppy / mixed,Focus,0.242,85.0,Large-cap Pharma,80.1,steady,,0.0,0.0,,,,Nonfarm payrolls (Nov) 2026-12-04,,,,,,high,2,1,,,,,pending
 2026-12-02,ANF,cand,round,thrust,Choppy / mixed,Focus,0.242,97.0,Consumer Brands,87.7,confirmed,warming,0.0,0.0,,,,Nonfarm payrolls (Nov) 2026-12-04,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
 2026-12-02,DHT,cand,pullback,thrust,Choppy / mixed,Focus,0.206,88.0,Tankers & Shipping,68.8,bouncing,,2.02,1.45,+10bp 10-yr yield → +1.2%,,,Nonfarm payrolls (Nov) 2026-12-04,,,,,,high,1,1,,,,,pending
@@ -850,3 +850,28 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-12-08,GPN,watch,vcp,thrust,Choppy / mixed,Focus,0.243,80.0,Payments & Networks,67.7,neutral,,0.92,-2.58,+10bp 10-yr yield → -1.8%,,,FOMC rate decision and projections 2026-12-09,,,,,,high,1,1,,,,,pending
 2026-12-08,KOD,watch,vcp,thrust,Choppy / mixed,Focus,0.243,99.0,Mid-cap Biotech,74.0,neutral,,0.0,0.0,,,,FOMC rate decision and projections 2026-12-09,,,,,,high,2,1,,,,,pending
 2026-12-08,VIA,watch,kq,thrust,Choppy / mixed,Focus,0.167,98.0,Enterprise SaaS,74.8,fading,,0.0,0.0,,,,FOMC rate decision and projections 2026-12-09,,,,,,high,2,1,,,,,pending
+2026-12-09,ABNB,cand,rotation,thrust,Choppy / mixed,Focus,0.317,88.0,Travel & Gig Platforms,41.6,new,,1.62,0.54,+10bp 10-yr yield → -1.2%,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,ADP,cand,vcp,thrust,Choppy / mixed,Focus,0.226,86.0,Business Services & Data,70.8,fading,,1.32,0.44,+10bp 10-yr yield → -1.0%,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,AMGN,cand,vcp,thrust,Choppy / mixed,Focus,0.226,88.0,Large-cap Pharma,83.0,fading,,1.02,0.34,+10bp 10-yr yield → -0.7%,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,AMRX,cand,pullback,thrust,Choppy / mixed,Focus,0.194,94.0,Large-cap Pharma,83.0,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,ANF,cand,pullback,thrust,Choppy / mixed,Focus,0.194,96.0,Consumer Brands,93.9,confirmed,warming,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,BOX,cand,round,thrust,Choppy / mixed,Focus,0.236,95.0,Enterprise SaaS,67.4,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,BTSG,cand,rotation,thrust,Choppy / mixed,Focus,0.317,91.0,Healthcare Providers,78.2,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,CBOE,cand,round,thrust,Choppy / mixed,Focus,0.236,89.0,Exchanges & Financial Data,91.0,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,CMBT,cand,rotation,thrust,Choppy / mixed,Focus,0.317,86.0,Tankers & Shipping,81.8,new,warming,-1.5,-0.5,+10bp 10-yr yield → +1.1%,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,EWTX,cand,round,thrust,Choppy / mixed,Focus,0.236,91.0,Mid-cap Biotech,80.0,neutral,,2.63,0.87,+10bp 10-yr yield → -1.9%,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,FIGS,cand,pullback,thrust,Choppy / mixed,Focus,0.194,96.0,Consumer Brands,93.9,confirmed,warming,2.83,0.94,+10bp 10-yr yield → -2.0%,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,LFST,cand,rotation,thrust,Choppy / mixed,Focus,0.317,96.0,Healthcare Providers,78.2,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,PACS,cand,rotation,thrust,Choppy / mixed,Focus,0.317,86.0,Healthcare Providers,78.2,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,PRCH,cand,round,thrust,Choppy / mixed,Focus,0.236,99.0,P&C Insurers,70.2,fading,,1.49,1.1,+1% oil → -0.3%,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,SYRE,cand,pullback,thrust,Choppy / mixed,Focus,0.194,97.0,Immunology & Inflammation,94.4,confirmed,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,TFX,cand,vcp,thrust,Choppy / mixed,Focus,0.226,88.0,Medical Devices,74.7,fading,,1.69,0.56,+10bp 10-yr yield → -1.2%,,,November CPI 2026-12-10,,,,,,high,1,1,,,,,pending
+2026-12-09,VTRS,cand,pullback,thrust,Choppy / mixed,Focus,0.194,91.0,Large-cap Pharma,83.0,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,WTW,cand,vcp,thrust,Choppy / mixed,Focus,0.226,77.0,Insurance Brokers,82.1,steady,,1.05,0.35,+10bp 10-yr yield → -0.8%,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,ZS,pick1,round,thrust,Choppy / mixed,Focus,0.236,96.0,Cybersecurity Platforms,95.2,confirmed,ignition,-0.53,6.84,+1% dollar → +2.9%,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,U,pick2,kq,thrust,Choppy / mixed,Focus,0.158,96.0,Gaming Publishers & Platforms,79.0,confirmed,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,AZTA,watch,round,thrust,Choppy / mixed,Focus,0.236,96.0,Life Science Tools,82.1,fading,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,ETON,watch,kq,thrust,Choppy / mixed,Focus,0.158,99.0,Mid-cap Biotech,80.0,neutral,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,KOD,watch,vcp,thrust,Choppy / mixed,Focus,0.226,99.0,Mid-cap Biotech,80.0,neutral,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
+2026-12-09,MRSH,watch,vcp,thrust,Choppy / mixed,Focus,0.226,80.0,Insurance Brokers,82.1,steady,,1.32,-2.4,+10bp 10-yr yield → -0.8%; +1% dollar → -1.2%,,,November CPI 2026-12-10,,,,,,high,2,1,,,,,pending
+2026-12-09,RSKD,watch,kq,thrust,Choppy / mixed,Focus,0.158,98.0,Identity & Security Tools,98.6,confirmed,,0.0,0.0,,,,November CPI 2026-12-10,,,,,,high,3,1,,,,,pending
