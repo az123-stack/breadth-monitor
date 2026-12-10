@@ -1,11 +1,11 @@
 {
  "date": "2026-12-10",
- "asof": "2026-12-10T08:31",
+ "asof": "2026-12-10T08:42",
  "data_date": "2026-12-09",
  "longs": [],
  "shorts": [
   {
-   "t": "CIEN",
+   "t": "ADBE",
    "side": "short",
    "cats": [
     {
@@ -15,77 +15,61 @@
     },
     {
      "kind": "group",
-     "label": "Data Center Networking moving together",
-     "detail": "group gapping -2.5%, #53 on Strength",
+     "label": "Enterprise SaaS moving together",
+     "detail": "group gapping -1.2%, #45 on Strength",
      "peers": [
       {
-       "t": "CIEN",
-       "gap": -0.0746
+       "t": "ADBE",
+       "gap": -0.0622
       },
       {
-       "t": "CSCO",
-       "gap": -0.0115
+       "t": "NAVN",
+       "gap": -0.0233
       },
       {
-       "t": "ANET",
-       "gap": -0.0091
+       "t": "TEAM",
+       "gap": -0.0177
       },
       {
-       "t": "FFIV",
-       "gap": -0.0034
+       "t": "CRM",
+       "gap": -0.016
+      },
+      {
+       "t": "INTU",
+       "gap": -0.0153
+      },
+      {
+       "t": "MNDY",
+       "gap": -0.0151
+      },
+      {
+       "t": "IOT",
+       "gap": -0.0125
+      },
+      {
+       "t": "NOW",
+       "gap": -0.0082
       }
      ]
     }
    ],
    "ncat": 2,
    "extra": false,
-   "name": "Ciena Corporation",
-   "sub": "Data Center Networking",
-   "gap": -0.0746,
-   "gap_adr": -1.09,
-   "rs": 24.0,
-   "off_hi": -0.5855,
-   "adr": 6.83,
-   "dv": 824,
-   "score": 7,
-   "why": [
-    "gap -7.5%",
-    "earnings since the last close",
-    "RS 24",
-    "downtrend, -59% off high",
-    "Data Center Networking gapping -2.5%",
-    "$0.8B/day"
-   ],
-   "warn": [],
-   "earn": "since the last close",
-   "news": null
-  },
-  {
-   "t": "ADBE",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "earnings",
-     "label": "Earnings",
-     "detail": "reported since the last close"
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
    "name": "Adobe Inc.",
    "sub": "Enterprise SaaS",
-   "gap": -0.0628,
-   "gap_adr": -1.72,
+   "gap": -0.0622,
+   "gap_adr": -1.7,
    "rs": 19.0,
    "off_hi": -0.4263,
    "adr": 3.66,
    "dv": 884,
-   "score": 7,
+   "score": 8,
    "why": [
-    "gap -6.3%",
+    "gap -6.2%",
     "earnings since the last close",
     "RS 19",
     "downtrend, -43% off high",
+    "Enterprise SaaS gapping -1.2%",
     "$0.9B/day"
    ],
    "warn": [],
@@ -124,95 +108,6 @@
    "news": "Gapping down about 18.5% on its fiscal Q4 report due Dec 10 before the open; the stock was already down ~21% since the guidance raise on a higher tax rate, tariff/currency margin pressure and rising i"
   },
   {
-   "t": "AU",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "driver",
-     "label": "Gold",
-     "detail": "gold miner",
-     "tie": "critical",
-     "beta": 1.86,
-     "rank": 2,
-     "of": 8,
-     "driver_gap": -0.0156,
-     "proxy": "GLD",
-     "proxy_gap": -0.0174,
-     "peers": [
-      {
-       "t": "GFI",
-       "tie": "critical",
-       "beta": 1.95,
-       "gap": -0.0125
-      },
-      {
-       "t": "AU",
-       "tie": "critical",
-       "beta": 1.86,
-       "gap": -0.012
-      },
-      {
-       "t": "AEM",
-       "tie": "critical",
-       "beta": 1.85,
-       "gap": -0.0182
-      },
-      {
-       "t": "KGC",
-       "tie": "critical",
-       "beta": 1.7,
-       "gap": -0.0183
-      },
-      {
-       "t": "NEM",
-       "tie": "critical",
-       "beta": 1.63,
-       "gap": -0.0182
-      },
-      {
-       "t": "WPM",
-       "tie": "major",
-       "beta": 1.86,
-       "gap": -0.0204
-      },
-      {
-       "t": "RGLD",
-       "tie": "major",
-       "beta": 1.47,
-       "gap": -0.0138
-      },
-      {
-       "t": "FNV",
-       "tie": "major",
-       "beta": 1.31,
-       "gap": -0.0119
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "AngloGold Ashanti plc",
-   "sub": "Gold Majors & Royalties",
-   "gap": -0.012,
-   "gap_adr": -0.32,
-   "rs": 32.0,
-   "off_hi": -0.3503,
-   "adr": 3.71,
-   "dv": 218,
-   "score": 6,
-   "why": [
-    "lagging the Gold drop: 1.9x beta \u2192 ~-3.2% expected, only -1.2% so far (catch-down risk)",
-    "tied to Gold (critical tie: gold miner)",
-    "high beta: moves 1.9x the driver",
-    "RS 32",
-    "downtrend, -35% off high"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
-  },
-  {
    "t": "SYM",
    "side": "short",
    "cats": [
@@ -223,7 +118,7 @@
      "peers": [
       {
        "t": "SYM",
-       "gap": -0.07
+       "gap": -0.0661
       },
       {
        "t": "KSCP",
@@ -231,7 +126,7 @@
       },
       {
        "t": "SERV",
-       "gap": -0.0026
+       "gap": -0.007
       },
       {
        "t": "RR",
@@ -244,15 +139,15 @@
    "extra": false,
    "name": "Symbotic Inc.",
    "sub": "Industrial & Surgical Robots",
-   "gap": -0.07,
-   "gap_adr": -1.1,
+   "gap": -0.0661,
+   "gap_adr": -1.04,
    "rs": 18.0,
    "off_hi": -0.5189,
    "adr": 6.38,
    "dv": 66,
    "score": 5,
    "why": [
-    "gap -7.0%",
+    "gap -6.6%",
     "RS 18",
     "downtrend, -52% off high",
     "Industrial & Surgical Robots gapping -2.7%"
@@ -269,15 +164,15 @@
    "extra": false,
    "name": "Target Corporation",
    "sub": "Mass Merchants & Grocers",
-   "gap": -0.031,
-   "gap_adr": -1.04,
+   "gap": -0.0336,
+   "gap_adr": -1.12,
    "rs": 89.0,
    "off_hi": -0.0503,
    "adr": 2.99,
    "dv": 734,
    "score": 1,
    "why": [
-    "gap -3.1%",
+    "gap -3.4%",
     "$0.7B/day"
    ],
    "warn": [],
@@ -286,81 +181,78 @@
   }
  ],
  "top": [
-  "CIEN",
   "ADBE",
   "BIRK",
-  "AU",
   "SYM"
  ],
  "need_why": [
-  "AU",
   "SYM"
  ],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0266,
+   "gap": -0.0269,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0416,
-   "drive": -0.0416,
+   "proxy_gap": -0.043,
+   "drive": -0.043,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0432,
+     "gap": -0.0426,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.64
     },
     {
      "t": "MARA",
-     "gap": -0.0356,
+     "gap": -0.0344,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.39
     },
     {
      "t": "HUT",
-     "gap": -0.0043,
+     "gap": -0.0208,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.19
     },
     {
      "t": "CLSK",
-     "gap": -0.0281,
+     "gap": -0.0356,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.17
     },
     {
      "t": "RIOT",
-     "gap": -0.0232,
+     "gap": -0.0254,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.93
     },
     {
      "t": "GLXY",
-     "gap": -0.0213,
+     "gap": -0.0046,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.28
     },
     {
      "t": "COIN",
-     "gap": -0.0315,
+     "gap": -0.0273,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": -0.0256,
+     "gap": -0.0246,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.96
@@ -370,53 +262,53 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": -0.0156,
+   "gap": -0.0194,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "GLD",
-   "proxy_gap": -0.0174,
-   "drive": -0.0174,
+   "proxy_gap": -0.0173,
+   "drive": -0.0173,
    "names": [
     {
      "t": "GFI",
-     "gap": -0.0125,
+     "gap": -0.0135,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.95
     },
     {
      "t": "AU",
-     "gap": -0.012,
+     "gap": -0.0268,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.86
     },
     {
      "t": "AEM",
-     "gap": -0.0182,
+     "gap": -0.0229,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.85
     },
     {
      "t": "KGC",
-     "gap": -0.0183,
+     "gap": -0.0242,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.7
     },
     {
      "t": "NEM",
-     "gap": -0.0182,
+     "gap": -0.0199,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.63
     },
     {
      "t": "WPM",
-     "gap": -0.0204,
+     "gap": -0.0226,
      "how": "precious-metals streamer",
      "tie": "major",
      "beta": 1.86
