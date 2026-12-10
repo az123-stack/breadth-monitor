@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "asof": "2026-12-10T06:43",
+ "asof": "2026-12-10T06:54",
  "data_date": "2026-12-09",
  "longs": [],
  "shorts": [
@@ -20,7 +20,7 @@
      "peers": [
       {
        "t": "ADBE",
-       "gap": -0.0591
+       "gap": -0.0599
       },
       {
        "t": "TEAM",
@@ -35,12 +35,12 @@
        "gap": -0.0132
       },
       {
-       "t": "INTU",
-       "gap": -0.0097
+       "t": "CRM",
+       "gap": -0.0101
       },
       {
-       "t": "CRM",
-       "gap": -0.0084
+       "t": "INTU",
+       "gap": -0.0097
       },
       {
        "t": "VEEV",
@@ -57,15 +57,15 @@
    "extra": false,
    "name": "Adobe Inc.",
    "sub": "Enterprise SaaS",
-   "gap": -0.0591,
-   "gap_adr": -1.61,
+   "gap": -0.0599,
+   "gap_adr": -1.64,
    "rs": 19.0,
    "off_hi": -0.4263,
    "adr": 3.66,
    "dv": 884,
    "score": 8,
    "why": [
-    "gap -5.9%",
+    "gap -6.0%",
     "earnings since the last close",
     "RS 19",
     "downtrend, -43% off high",
@@ -90,15 +90,15 @@
    "extra": true,
    "name": "Birkenstock Holding plc",
    "sub": null,
-   "gap": -0.1822,
-   "gap_adr": -4.34,
+   "gap": -0.1763,
+   "gap_adr": -4.2,
    "rs": 31.0,
    "off_hi": -0.3363,
    "adr": 4.2,
    "dv": 58,
    "score": 6,
    "why": [
-    "big gap -18.2% (-4.3 ADR)",
+    "big gap -17.6% (-4.2 ADR)",
     "earnings since the last close",
     "RS 31",
     "downtrend, -34% off high"
@@ -117,25 +117,25 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0293,
+   "gap": -0.0313,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0395,
-   "drive": -0.0395,
+   "proxy_gap": -0.0398,
+   "drive": -0.0398,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0387,
+     "gap": -0.0418,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.64
     },
     {
      "t": "MARA",
-     "gap": -0.0344,
+     "gap": -0.038,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.39
@@ -149,14 +149,14 @@
     },
     {
      "t": "CLSK",
-     "gap": -0.0281,
+     "gap": -0.0338,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.17
     },
     {
      "t": "RIOT",
-     "gap": -0.0286,
+     "gap": -0.0302,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.93
@@ -170,14 +170,14 @@
     },
     {
      "t": "COIN",
-     "gap": -0.0288,
+     "gap": -0.0291,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": -0.0223,
+     "gap": -0.0241,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.96
@@ -187,14 +187,14 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": -0.0228,
+   "gap": -0.0226,
    "same": 1.0,
    "n": 6,
    "fires": true,
    "dir": "down",
    "proxy": "GLD",
-   "proxy_gap": -0.0167,
-   "drive": -0.0167,
+   "proxy_gap": -0.0189,
+   "drive": -0.0189,
    "names": [
     {
      "t": "GFI",
@@ -205,7 +205,7 @@
     },
     {
      "t": "AU",
-     "gap": -0.0238,
+     "gap": -0.0225,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.86
