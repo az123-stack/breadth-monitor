@@ -1,8 +1,96 @@
 {
  "date": "2026-12-11",
- "asof": "2026-12-11T07:59",
+ "asof": "2026-12-11T08:10",
  "data_date": "2026-12-10",
- "longs": [],
+ "longs": [
+  {
+   "t": "NEM",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "driver",
+     "label": "Gold",
+     "detail": "gold miner",
+     "tie": "critical",
+     "beta": 1.62,
+     "rank": 5,
+     "of": 8,
+     "driver_gap": 0.0271,
+     "proxy": "GLD",
+     "proxy_gap": 0.0072,
+     "peers": [
+      {
+       "t": "GFI",
+       "tie": "critical",
+       "beta": 1.93,
+       "gap": 0.0402
+      },
+      {
+       "t": "AU",
+       "tie": "critical",
+       "beta": 1.87,
+       "gap": 0.0334
+      },
+      {
+       "t": "AEM",
+       "tie": "critical",
+       "beta": 1.84,
+       "gap": 0.028
+      },
+      {
+       "t": "KGC",
+       "tie": "critical",
+       "beta": 1.68,
+       "gap": 0.0263
+      },
+      {
+       "t": "NEM",
+       "tie": "critical",
+       "beta": 1.62,
+       "gap": 0.0193
+      },
+      {
+       "t": "WPM",
+       "tie": "major",
+       "beta": 1.86,
+       "gap": 0.0275
+      },
+      {
+       "t": "RGLD",
+       "tie": "major",
+       "beta": 1.42,
+       "gap": 0.0215
+      },
+      {
+       "t": "FNV",
+       "tie": "major",
+       "beta": 1.32,
+       "gap": 0.0203
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Newmont Corporation",
+   "sub": "Gold Majors & Royalties",
+   "gap": 0.0193,
+   "gap_adr": 0.54,
+   "rs": 50.0,
+   "off_hi": -0.2052,
+   "adr": 3.59,
+   "dv": 727,
+   "score": 3,
+   "why": [
+    "lagging the Gold move: 1.6x beta \u2192 ~+4.4% expected, only +1.9% so far",
+    "high-beta Gold name (1.6x)",
+    "second catalyst: Gold basket gapping up"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  }
+ ],
  "shorts": [
   {
    "t": "PL",
@@ -20,7 +108,7 @@
      "peers": [
       {
        "t": "PL",
-       "gap": -0.1464
+       "gap": -0.1414
       },
       {
        "t": "ECHO",
@@ -28,7 +116,7 @@
       },
       {
        "t": "ASTS",
-       "gap": -0.0056
+       "gap": -0.0096
       },
       {
        "t": "IRDM",
@@ -49,15 +137,15 @@
    "extra": false,
    "name": "Planet Labs PBC",
    "sub": "Satellite Connectivity & Imaging",
-   "gap": -0.1464,
-   "gap_adr": -1.98,
+   "gap": -0.1414,
+   "gap_adr": -1.91,
    "rs": 12.0,
    "off_hi": -0.7612,
    "adr": 7.4,
    "dv": 111,
    "score": 8,
    "why": [
-    "big gap -14.6% (-2.0 ADR)",
+    "big gap -14.1% (-1.9 ADR)",
     "earnings since the last close",
     "RS 12",
     "downtrend, -76% off high",
@@ -81,15 +169,15 @@
    "extra": true,
    "name": "RH",
    "sub": null,
-   "gap": -0.0947,
-   "gap_adr": -1.5,
+   "gap": -0.0844,
+   "gap_adr": -1.34,
    "rs": 7.0,
    "off_hi": -0.6424,
    "adr": 6.3,
    "dv": 77,
    "score": 7,
    "why": [
-    "big gap -9.5% (-1.5 ADR)",
+    "big gap -8.4% (-1.3 ADR)",
     "earnings since the last close",
     "RS 7",
     "downtrend, -64% off high"
@@ -110,15 +198,15 @@
      "beta": 0.55,
      "rank": 3,
      "of": 9,
-     "driver_gap": -0.0287,
+     "driver_gap": -0.0301,
      "proxy": "USO",
-     "proxy_gap": -0.042,
+     "proxy_gap": -0.0396,
      "peers": [
       {
        "t": "APA",
        "tie": "critical",
        "beta": 0.69,
-       "gap": -0.0383
+       "gap": -0.0502
       },
       {
        "t": "DVN",
@@ -130,13 +218,13 @@
        "t": "OXY",
        "tie": "critical",
        "beta": 0.55,
-       "gap": -0.0358
+       "gap": -0.0333
       },
       {
        "t": "COP",
        "tie": "critical",
        "beta": 0.53,
-       "gap": -0.0299
+       "gap": -0.0307
       },
       {
        "t": "EOG",
@@ -160,30 +248,30 @@
        "t": "HAL",
        "tie": "major",
        "beta": 0.32,
-       "gap": -0.0195
+       "gap": -0.0212
       }
      ]
     },
     {
      "kind": "group",
      "label": "Shale E&P moving together",
-     "detail": "group gapping -2.9%, #105 on Strength",
+     "detail": "group gapping -2.8%, #105 on Strength",
      "peers": [
       {
-       "t": "SM",
-       "gap": -0.0444
-      },
-      {
        "t": "APA",
-       "gap": -0.0383
+       "gap": -0.0502
       },
       {
-       "t": "OXY",
-       "gap": -0.0358
+       "t": "SM",
+       "gap": -0.0431
       },
       {
        "t": "DVN",
        "gap": -0.0344
+      },
+      {
+       "t": "OXY",
+       "gap": -0.0333
       },
       {
        "t": "PR",
@@ -198,8 +286,8 @@
        "gap": -0.0299
       },
       {
-       "t": "TPL",
-       "gap": -0.0216
+       "t": "TALO",
+       "gap": -0.0191
       }
      ]
     }
@@ -208,19 +296,139 @@
    "extra": false,
    "name": "Occidental Petroleum Corporation",
    "sub": "Shale E&P",
-   "gap": -0.0358,
-   "gap_adr": -1.59,
+   "gap": -0.0333,
+   "gap_adr": -1.48,
    "rs": 48.0,
    "off_hi": -0.2205,
    "adr": 2.25,
    "dv": 502,
    "score": 6,
    "why": [
-    "gap -3.6%",
+    "gap -3.3%",
     "tied to Oil (critical tie: oil producer)",
     "downtrend, under the 50 EMA",
-    "Shale E&P gapping -2.9%",
+    "Shale E&P gapping -2.8%",
     "$0.5B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "COP",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "driver",
+     "label": "Oil",
+     "detail": "oil and gas producer",
+     "tie": "critical",
+     "beta": 0.53,
+     "rank": 4,
+     "of": 9,
+     "driver_gap": -0.0301,
+     "proxy": "USO",
+     "proxy_gap": -0.0396,
+     "peers": [
+      {
+       "t": "APA",
+       "tie": "critical",
+       "beta": 0.69,
+       "gap": -0.0502
+      },
+      {
+       "t": "DVN",
+       "tie": "critical",
+       "beta": 0.6,
+       "gap": -0.0344
+      },
+      {
+       "t": "OXY",
+       "tie": "critical",
+       "beta": 0.55,
+       "gap": -0.0333
+      },
+      {
+       "t": "COP",
+       "tie": "critical",
+       "beta": 0.53,
+       "gap": -0.0307
+      },
+      {
+       "t": "EOG",
+       "tie": "critical",
+       "beta": 0.45,
+       "gap": -0.0299
+      },
+      {
+       "t": "XOM",
+       "tie": "major",
+       "beta": 0.42,
+       "gap": -0.0285
+      },
+      {
+       "t": "CVX",
+       "tie": "major",
+       "beta": 0.41,
+       "gap": -0.0278
+      },
+      {
+       "t": "HAL",
+       "tie": "major",
+       "beta": 0.32,
+       "gap": -0.0212
+      }
+     ]
+    },
+    {
+     "kind": "group",
+     "label": "Integrated & Large-cap Oil moving together",
+     "detail": "group gapping -3.2%, #80 on Strength",
+     "peers": [
+      {
+       "t": "TTE",
+       "gap": -0.0327
+      },
+      {
+       "t": "CVE",
+       "gap": -0.0324
+      },
+      {
+       "t": "COP",
+       "gap": -0.0307
+      },
+      {
+       "t": "SU",
+       "gap": -0.0299
+      },
+      {
+       "t": "XOM",
+       "gap": -0.0285
+      },
+      {
+       "t": "CVX",
+       "gap": -0.0278
+      }
+     ]
+    }
+   ],
+   "ncat": 2,
+   "extra": false,
+   "name": "ConocoPhillips",
+   "sub": "Integrated & Large-cap Oil",
+   "gap": -0.0307,
+   "gap_adr": -1.4,
+   "rs": 76.0,
+   "off_hi": -0.1237,
+   "adr": 2.2,
+   "dv": 879,
+   "score": 6,
+   "why": [
+    "gap -3.1%",
+    "tied to Oil (critical tie: oil and gas producer)",
+    "downtrend, under the 50 EMA",
+    "Integrated & Large-cap Oil gapping -3.2%",
+    "$0.9B/day"
    ],
    "warn": [],
    "earn": null,
@@ -238,15 +446,15 @@
      "beta": 0.6,
      "rank": 2,
      "of": 9,
-     "driver_gap": -0.0287,
+     "driver_gap": -0.0301,
      "proxy": "USO",
-     "proxy_gap": -0.042,
+     "proxy_gap": -0.0396,
      "peers": [
       {
        "t": "APA",
        "tie": "critical",
        "beta": 0.69,
-       "gap": -0.0383
+       "gap": -0.0502
       },
       {
        "t": "DVN",
@@ -258,13 +466,13 @@
        "t": "OXY",
        "tie": "critical",
        "beta": 0.55,
-       "gap": -0.0358
+       "gap": -0.0333
       },
       {
        "t": "COP",
        "tie": "critical",
        "beta": 0.53,
-       "gap": -0.0299
+       "gap": -0.0307
       },
       {
        "t": "EOG",
@@ -288,30 +496,30 @@
        "t": "HAL",
        "tie": "major",
        "beta": 0.32,
-       "gap": -0.0195
+       "gap": -0.0212
       }
      ]
     },
     {
      "kind": "group",
      "label": "Shale E&P moving together",
-     "detail": "group gapping -2.9%, #105 on Strength",
+     "detail": "group gapping -2.8%, #105 on Strength",
      "peers": [
       {
-       "t": "SM",
-       "gap": -0.0444
-      },
-      {
        "t": "APA",
-       "gap": -0.0383
+       "gap": -0.0502
       },
       {
-       "t": "OXY",
-       "gap": -0.0358
+       "t": "SM",
+       "gap": -0.0431
       },
       {
        "t": "DVN",
        "gap": -0.0344
+      },
+      {
+       "t": "OXY",
+       "gap": -0.0333
       },
       {
        "t": "PR",
@@ -326,8 +534,8 @@
        "gap": -0.0299
       },
       {
-       "t": "TPL",
-       "gap": -0.0216
+       "t": "TALO",
+       "gap": -0.0191
       }
      ]
     }
@@ -347,7 +555,7 @@
     "gap -3.4%",
     "tied to Oil (critical tie: oil and gas producer)",
     "downtrend, under the 50 EMA",
-    "Shale E&P gapping -2.9%"
+    "Shale E&P gapping -2.8%"
    ],
    "warn": [],
    "earn": null,
@@ -360,11 +568,11 @@
     {
      "kind": "group",
      "label": "Life Insurers moving together",
-     "detail": "group gapping -1.1%, #104 on Strength",
+     "detail": "group gapping -1.6%, #104 on Strength",
      "peers": [
       {
        "t": "PFG",
-       "gap": -0.0674
+       "gap": -0.0814
       },
       {
        "t": "MET",
@@ -381,17 +589,17 @@
    "extra": false,
    "name": "Principal Financial Group, Inc.",
    "sub": "Life Insurers",
-   "gap": -0.0674,
-   "gap_adr": -2.42,
+   "gap": -0.0814,
+   "gap_adr": -2.93,
    "rs": 48.0,
    "off_hi": -0.1904,
    "adr": 2.78,
    "dv": 121,
    "score": 4,
    "why": [
-    "big gap -6.7% (-2.4 ADR)",
+    "big gap -8.1% (-2.9 ADR)",
     "downtrend, under the 50 EMA",
-    "Life Insurers gapping -1.1%"
+    "Life Insurers gapping -1.6%"
    ],
    "warn": [],
    "earn": null,
@@ -404,19 +612,19 @@
     {
      "kind": "group",
      "label": "Integrated & Large-cap Oil moving together",
-     "detail": "group gapping -3.1%, #80 on Strength",
+     "detail": "group gapping -3.0%, #80 on Strength",
      "peers": [
-      {
-       "t": "CVE",
-       "gap": -0.0346
-      },
       {
        "t": "TTE",
        "gap": -0.0327
       },
       {
+       "t": "CVE",
+       "gap": -0.0324
+      },
+      {
        "t": "COP",
-       "gap": -0.0299
+       "gap": -0.0307
       },
       {
        "t": "SU",
@@ -447,7 +655,7 @@
    "why": [
     "big gap -3.3% (-2.4 ADR)",
     "downtrend, under the 50 EMA",
-    "Integrated & Large-cap Oil gapping -3.1%"
+    "Integrated & Large-cap Oil gapping -3.0%"
    ],
    "warn": [],
    "earn": null,
@@ -492,7 +700,7 @@
       },
       {
        "t": "PSX",
-       "gap": -0.025
+       "gap": -0.0279
       }
      ]
     }
@@ -516,98 +724,37 @@
    "warn": [],
    "earn": null,
    "news": null
-  },
-  {
-   "t": "SM",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Shale E&P moving together",
-     "detail": "group gapping -3.2%, #105 on Strength",
-     "peers": [
-      {
-       "t": "SM",
-       "gap": -0.0444
-      },
-      {
-       "t": "APA",
-       "gap": -0.0383
-      },
-      {
-       "t": "OXY",
-       "gap": -0.0358
-      },
-      {
-       "t": "DVN",
-       "gap": -0.0344
-      },
-      {
-       "t": "PR",
-       "gap": -0.0313
-      },
-      {
-       "t": "OVV",
-       "gap": -0.0301
-      },
-      {
-       "t": "EOG",
-       "gap": -0.0299
-      },
-      {
-       "t": "TPL",
-       "gap": -0.0216
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "SM Energy Company",
-   "sub": "Shale E&P",
-   "gap": -0.0444,
-   "gap_adr": -1.08,
-   "rs": 61.0,
-   "off_hi": -0.2846,
-   "adr": 4.1,
-   "dv": 94,
-   "score": 3,
-   "why": [
-    "gap -4.4%",
-    "downtrend, -28% off high",
-    "Shale E&P gapping -3.2%"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
   }
  ],
  "top": [
   "PL",
   "RH",
   "OXY",
+  "COP",
   "DVN"
  ],
  "need_why": [
   "OXY",
-  "DVN"
+  "COP",
+  "DVN",
+  "PFG"
  ],
  "drivers": [
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0287,
+   "gap": -0.0301,
    "same": 1.0,
    "n": 9,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.042,
-   "drive": -0.042,
+   "proxy_gap": -0.0396,
+   "drive": -0.0396,
    "names": [
     {
      "t": "APA",
-     "gap": -0.0383,
+     "gap": -0.0502,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.69
@@ -621,14 +768,14 @@
     },
     {
      "t": "OXY",
-     "gap": -0.0358,
+     "gap": -0.0333,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.55
     },
     {
      "t": "COP",
-     "gap": -0.0299,
+     "gap": -0.0307,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.53
@@ -656,7 +803,7 @@
     },
     {
      "t": "HAL",
-     "gap": -0.0195,
+     "gap": -0.0212,
      "how": "oilfield services: drilling activity follows oil",
      "tie": "major",
      "beta": 0.32
@@ -673,25 +820,25 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": 0.0274,
+   "gap": 0.0271,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "GLD",
-   "proxy_gap": 0.0065,
-   "drive": 0.0274,
+   "proxy_gap": 0.0072,
+   "drive": 0.0271,
    "names": [
     {
      "t": "GFI",
-     "gap": 0.0394,
+     "gap": 0.0402,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.93
     },
     {
      "t": "AU",
-     "gap": 0.032,
+     "gap": 0.0334,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.87
@@ -705,14 +852,14 @@
     },
     {
      "t": "KGC",
-     "gap": 0.0264,
+     "gap": 0.0263,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.68
     },
     {
      "t": "NEM",
-     "gap": 0.0238,
+     "gap": 0.0193,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.62
