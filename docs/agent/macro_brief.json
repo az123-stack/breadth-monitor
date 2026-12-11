@@ -1,48 +1,50 @@
 {
- "for_date": "2026-12-09",
- "written": "2026-12-10T12:04Z",
- "headline": "CPI hits at 8:30 AM ET today, a day after the Fed hiked 25 bp and signaled at least two more hikes in 2027.",
+ "for_date": "2026-12-10",
+ "written": "2026-12-11T12:04Z",
+ "headline": "Stocks sold off about 3% on CPI day, extending a two-month slide (S&P 500 roughly 10% below its Oct 6 high) after the Fed hiked and signaled more hikes in 2027, with AI-buildout fears and the Nvidia CEO scandal hitting tech.",
  "risk": "high",
- "rates": "The 10-year yield eased about 4 bp to roughly 4.96% on Dec 9 after the hike, with the 30-year bond auction at 1:00 PM ET today a further test.",
- "fed": "The Fed raised rates 25 bp on Dec 9 on a 12-0 vote, the dot plot shows at least two more hikes in 2027, and Barkin, Goolsbee, Waller and Cook speak Friday.",
- "oil": "Brent sits near $91 and WTI near $83 (Dec 4 levels), held in a $90-95 range as a 2027 supply-surplus outlook and US stock builds offset Hormuz and Houthi attack risks.",
- "geo": "Middle East shipping attacks (Strait of Hormuz, Houthi strikes on Saudi targets) and Trump tariff threats remain background risks.",
+ "rates": "The 10-year yield is near 4.9% and the 30-year near 5.3%, with the curve at its flattest in two years after the Fed's hawkish dots.",
+ "fed": "The Fed (Chair Warsh) raised rates 12-0 to 4.00%-4.25% on Dec 9 and the dots imply at least another half-point of hikes in 2027, with a January hike priced about 69% on Polymarket.",
+ "oil": "WTI is near $77 and Brent near $85, down about 5% to the lowest since August as the Iran-war risk premium fades and Hormuz shipments recover.",
+ "geo": "Scandal over Nvidia CEO Jensen Huang's alleged ties to a woman accused of Chinese intelligence links is still spreading, and new US tariff threats from late November linger.",
  "events": [
   {
-   "date": "2026-12-10",
-   "time": "8:30 AM ET",
-   "name": "CPI (headline and core)",
+   "date": "2026-12-14",
+   "time": "After close ET",
+   "name": "Oracle earnings (cloud growth, data-center financing)",
    "impact": "high"
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-16",
    "time": "8:30 AM ET",
-   "name": "Initial jobless claims",
+   "name": "November retail sales",
    "impact": "medium"
   },
   {
-   "date": "2026-12-10",
-   "time": "1:00 PM ET",
-   "name": "30-year Treasury bond auction",
+   "date": "2026-12-17",
+   "time": "Before open ET",
+   "name": "Accenture and Cintas earnings",
    "impact": "medium"
   },
   {
-   "date": "2026-12-11",
-   "time": "9:40 AM ET",
-   "name": "Fed speakers Barkin and Goolsbee",
+   "date": "2026-12-17",
+   "time": "After close ET",
+   "name": "Micron earnings (margins, backlog)",
    "impact": "medium"
   },
   {
-   "date": "2026-12-11",
-   "time": "2:00 PM ET",
-   "name": "Fed speakers Waller and Cook",
+   "date": "2026-12-17",
+   "time": "After close ET",
+   "name": "Nike earnings",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-  "https://finance.yahoo.com/economy/policy/articles/fed-decision-cpi-key-economic-212327801.html",
-  "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks",
-  "https://journalarta.com/en/2026/12/07/treasury-yields-steady-ahead-of-fed-rate-decision/"
+  "https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-rocky-week-5081456",
+  "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+  "https://unusualwhales.com/news/cpi-report-live-updates-november-2026",
+  "https://www.atlas-stocks.com/calendar/earnings/next-week",
+  "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026",
+  "https://worldoil.com/news/2026/11/1/opec-subgroup-keeps-oil-production-quotas-unchanged-for-december/"
  ]
 }
