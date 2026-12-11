@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-10T16:55",
+ "updated": "2026-12-11T16:58",
  "stories": [
   {
    "id": "ai-spending-repriced",
    "title": "AI spending gets repriced",
    "status": "peaking",
    "started": "2026-10-02",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Investors now want proof that AI spending pays back in cash, so money is leaving AI hardware and, as of Oct 29, software too.",
-   "changed": "Dec 10: the AI-funding scare hit all at once. A data-center project paused for lack of financing sent hardware and software both lower; memory gave back more than yesterday's bounce.",
+   "changed": "Dec 11: the first day of the counter-trade (a chip rally) printed, but breadth did not join; it needs to hold 3+ sessions.",
    "thesis": {
     "what": "On Dec 8 software bounced (Enterprise SaaS +1.9%) while most AI hardware slipped again (custom silicon, chip equipment and optical -0.9%, memory -0.6%). Data Center Power & Cooling (+2.3%) was the exception (Google close estimates).",
     "why": "Investors want proof that AI spending pays back. Added in the last two sessions: a [report that OpenAI's revenue has stalled](https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html), [Nvidia's late filing and control weaknesses](https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/) and [a call that memory prices are near a peak](https://parameter.io/why-is-micron-mu-stock-falling-monday-bernstein-points-to-a-memory-price-peak/).",
     "how": "Suppliers, cloud builders and lenders are priced on that customer continuing to order. Funds cut those first and park in earnings that don't depend on AI compute: health care, staples, and software whose own reports are rewarded.",
     "real": "Today agreed with the story, mildly: hardware lagged on an up day. Staples on the long side fell (Packaged Foods -1.0%), so the rotation was into software, not into shelter.",
-    "confirm": "Confirm or break: Broadcom after the close Dec 9, Oracle Dec 14, Micron Dec 17. A chip rally that holds 3+ sessions would break it. **Update Dec 10:** CPI matched forecasts and Broadcom beat, yet stocks fell anyway because the Nscale financing pause and the hike path dominated."
+    "confirm": "Confirm or break: Broadcom after the close Dec 9, Oracle Dec 14, Micron Dec 17. A chip rally that holds 3+ sessions would break it. **Update Dec 10:** CPI matched forecasts and Broadcom beat, yet stocks fell anyway because the Nscale financing pause and the hike path dominated. **Update Dec 11:** chips bounced 4%+ after a washout, day 1 of the 3-session test; equal-weight and small caps fell, so it is a narrow bounce. Oracle (Dec 14) and Micron (Dec 17) decide it."
    },
    "timeline": [
     {
@@ -37,230 +37,6 @@
      "url": "https://invezz.com/news/2026/10/15/servicenow-stock-rises-6-as-investors-rotate-to-enterprise-software-stocks/",
      "source": "Invezz",
      "reaction": "Enterprise SaaS +6.0%"
-    },
-    {
-     "date": "2026-10-16",
-     "event": "Reuters flags credit-funded data-center spending squeezing Alphabet and Meta cash flow; CoreWeave −12%",
-     "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-16-2026",
-     "source": "TheStreet",
-     "reaction": "Neoclouds −10.4%, thrust fails its first test"
-    },
-    {
-     "date": "2026-10-21",
-     "event": "Super Micro raises its revenue forecast to $18.5–19.5B; AI hardware bounces",
-     "url": "https://ts2.tech/en/nasdaq-rises-0-6-as-ai-hardware-gains-divide-wall-street/",
-     "source": "ts2",
-     "reaction": "Data-center power +5%, neoclouds +4%: the seesaw"
-    },
-    {
-     "date": "2026-10-22",
-     "event": "Meta funds AI with non-voting shares, Tesla cuts capex, Lam guides below consensus",
-     "url": "https://www.koreatimes.co.kr/world/20261023/wall-street-sinks-as-nasdaq-falls-over-2-on-ai-cost-worries",
-     "source": "Korea Times",
-     "reaction": "Semicap −11.9%, optical −10.7%; Enterprise SaaS +4.1%, IT services +6.1%"
-    },
-    {
-     "date": "2026-10-23",
-     "event": "Tesla cut full-year capex guidance about 20% and Meta kept capex with little detail; S&P and Nasdaq touched five-week lows before Nasdaq recovered to flat",
-     "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-23-2026",
-     "source": "TheStreet",
-     "reaction": "QQQ −0.01%, Semicap +1.2%, Optical +0.9%, Bloom Energy −11%; 64% of dollar volume in falling stocks"
-    },
-    {
-     "date": "2026-10-26",
-     "event": "Anthropic files publicly for its IPO (about $16.3B revenue in the first half vs $4.6B for all of 2025; $9B spent on AI infrastructure); Nvidia, Broadcom and Micron jump, Lumentum +10% on a StoneX Buy; Meta says it will raise up to $95B for AI infrastructure, starting with $35B in stock",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-october-26-dow-sp-500-nasdaq-101153035.html",
-     "source": "Yahoo Finance",
-     "reaction": "QQQ +1.11%, Memory +2.5%, Custom Silicon +2.5%, Optical +4.3%; Meta −1.8%; Enterprise SaaS −1.2%; 38% of dollar volume in falling stocks (estimate)"
-    },
-    {
-     "date": "2026-10-27",
-     "event": "Meta plans to raise up to $95B for AI infrastructure, starting with a $35B stock offering; Nvidia to invest $3B. Tech and chips rally for a second day on the Anthropic IPO filing.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-october-27-dow-sp-500-nasdaq-081901995.html",
-     "source": "Yahoo Finance",
-     "reaction": "QQQ +1.27%, AI hardware groups +6% to +8%, Enterprise SaaS −2.9%"
-    },
-    {
-     "date": "2026-10-28",
-     "event": "Microsoft beats (EPS $4.89 vs $4.73, cloud $63.9B vs $61.62B; shares about +4% after hours); Alphabet misses on EPS ($2.12 vs $2.99; about −8.7% after hours). Earlier SK Hynix (+13%) said memory shortage runs into 2030 and Oracle (+10.7%) targeted at least $225B fiscal-2030 revenue.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-october-28-dow-sp-500-nasdaq-fed-meeting-decision-big-tech-earnings-130508769.html",
-     "source": "Yahoo Finance",
-     "reaction": "Memory +5.5%, Neoclouds +6.4%, Optical +4.6%, Enterprise SaaS slipped"
-    },
-    {
-     "date": "2026-10-29",
-     "event": "Alphabet falls about 12–13%, its worst day since its 2004 IPO: cloud +103% but search growth slowed to 12% from 17%, capex $51.4B, free cash flow −$9.1B. Microsoft (Azure +48%) holds up. ServiceNow −25%, Fortinet −21% (cut service revenue forecast), software ETF IGV −4%; Marvell −11% on unconfirmed Lumentum talk.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-october-29-dow-sp-500-nasdaq-alphabet-microsoft-earnings-130305714.html",
-     "source": "Yahoo Finance",
-     "reaction": "QQQ −1.42%, Hyperscalers −3.7%, Custom Silicon −4.8%, Enterprise SaaS −3.4%, Cybersecurity −3.8%"
-    },
-    {
-     "date": "2026-10-29",
-     "event": "After the close: Amazon holds 2026 capex at $220B; trailing free cash flow is an outflow of $42.4B; shares fell as much as 10% after hours before trimming.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-october-29-dow-sp-500-nasdaq-alphabet-microsoft-earnings-130305714.html",
-     "source": "Yahoo Finance",
-     "reaction": "After-hours only; check tomorrow's open"
-    },
-    {
-     "date": "2026-10-30",
-     "event": "Intel closes down about 29% on a weak Q4 outlook and sluggish PC sales tied to higher memory prices. Amazon reports a record 12-month free cash outflow above $42B on roughly $77B of quarterly capex.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-october-30-dow-sp-500-nasdaq-amazon-intel-131609630.html",
-     "source": "Yahoo Finance",
-     "reaction": "QQQ -3.47%, SPY -1.77%, 77% of dollar volume in falling stocks; Memory & Storage Media -8.5%, Custom Silicon -8.4%, Hyperscalers -2.5%"
-    },
-    {
-     "date": "2026-10-30",
-     "event": "Social platforms hit too: Reddit about -24% on weak user numbers and forecast, Roblox about -16%, Pinterest about -6% on a revenue miss.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-october-30-dow-sp-500-nasdaq-amazon-intel-131609630.html",
-     "source": "Yahoo Finance",
-     "reaction": "Social & Ad Platforms -6.0%"
-    },
-    {
-     "date": "2026-11-02",
-     "event": "Oracle announces a $10B common stock sale alongside bond sales; CNBC ties the move to funding the AI buildout. Marvell agrees to buy Lumentum in an all-stock deal (enterprise value $115B).",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-2-2026",
-     "source": "StockTitan",
-     "reaction": "Oracle about -8.7%, Marvell -12.7%, Lumentum -18.6%; Custom Silicon -7.4%, Optical -6.9%, Memory -6.9% (Google close)"
-    },
-    {
-     "date": "2026-11-03",
-     "event": "Chips bounce after Monday's close left the chip index about 22% under its Oct. 6 high (second bear market since June); memory and equipment lead.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-3-dow-sp-500-nasdaq-midterms-amd-earnings-141143244.html",
-     "source": "Yahoo Finance",
-     "reaction": "Memory & Storage +3.0%, Semicap +4.5%, Custom Silicon +4.0%; QQQ +0.62%, RSP −0.33%"
-    },
-    {
-     "date": "2026-11-03",
-     "event": "Software reports punished on the forward number: Shopify missed revenue and order value, Dynatrace guided weak, Gartner fell despite a Q3 beat; Palantir revenue +96% but new U.S. business contract value only +11%.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-3-2026",
-     "source": "StockTitan",
-     "reaction": "Shopify −8.7%, Dynatrace −14.7%, Gartner −13.4%, Palantir −1.7%"
-    },
-    {
-     "date": "2026-11-03",
-     "event": "Apple's record quarter ($114.5B, +12%) came with a disappointing holiday-quarter margin forecast; rising memory chip costs cited.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-3-2026",
-     "source": "StockTitan",
-     "reaction": "Apple −1.9%, Consumer Hardware −1.2%"
-    },
-    {
-     "date": "2026-11-04",
-     "event": "Chips lag a broad rally: Micron −6.6%, AMD slips after a Q3 beat; investors leave AI-linked names on data-center restriction worries while Apple and Microsoft hit records",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-rallies-1500-points-sp-500-nasdaq-midterm-elections-democrats-sweep-201207340.html",
-     "source": "Yahoo Finance",
-     "reaction": "Custom Silicon −8.1%, Memory −7.5%, Semicap −6.4%; the winners side also gave back (seesaw)"
-    },
-    {
-     "date": "2026-11-05",
-     "event": "AI unwind spreads: chip index (SOX) −12.25%, Nasdaq closes in correction under its 200-day average, VIX +70% to 28. Drivers: fear a Democratic Congress slows data-center building (UBS: about 30% of expected 2028 additions at risk) and funds taking profits on 2026's winners. Micron −17.5%, AMD −17.3%, Marvell −16.4%, Nvidia −9.3%.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-5-2026",
-     "source": "StockTitan",
-     "reaction": "SPY −4.4%, QQQ −6.5%; Memory −18.3%, Custom Silicon −16.5%, Optical −16.1%; 93% of dollar volume in falling stocks"
-    },
-    {
-     "date": "2026-11-05",
-     "event": "Official numbers: S&P 500 −4.36%, Nasdaq −5.52%, SOX −12.25%, VIX 28.18, its biggest one-day jump in over two years; Nomura strategist called it hedge funds protecting profits before year-end rather than a fundamental break.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-5-dow-sp-500-nasdaq-plunge-chip-stocks-melt-down-193726491.html",
-     "source": "Yahoo Finance",
-     "reaction": "IT Services +2.3% and Gaming +5.7% rose while almost everything else fell"
-    },
-    {
-     "date": "2026-11-06",
-     "event": "Chips win back about a third of Thursday's crash: the chip index bounced about 4% after its 12% plunge, Nvidia +2.8%, AMD +11%, Intel +7.7%; Jefferies called the selloff 'reactionary, not a fundamental reset'. Software kept falling on results: Atlassian −16.2%, Five9 −17.6%.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-6-2026",
-     "source": "StockTitan",
-     "reaction": "Sold-hardest groups +6.8% vs held-up −0.6% (Google estimates); Custom Silicon +8.8%, Neoclouds +10.4%; Enterprise SaaS −3.4%"
-    },
-    {
-     "date": "2026-11-09",
-     "event": "Buyers return to AI and chips after four weekly Nasdaq declines; Alphabet unveils two new TPU chips; Nvidia falls on a board probe of its CEO",
-     "url": "https://leprivatebanker.com/2026/11/09/nasdaq-surges-2-5-to-claw-back-part-of-correction-as-chipmakers-rally-even-with-nvidia-down-on-board-probe-of-huang/",
-     "source": "Le Private Banker",
-     "reaction": "Custom Silicon +11.2%, Semicap +9.9%, Memory +8.0%, Hyperscalers +3.0%; ~21% of dollars in falling stocks (Google est.)"
-    },
-    {
-     "date": "2026-11-10",
-     "event": "Nvidia falls 5.5% to $168.89 for a second day on the board's investigation into its CEO; hot CPI pushes the 10-year up 7 bp to 4.93%",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-10-dow-sp-500-nasdaq-inflation-data-cpi-090627830.html",
-     "source": "Yahoo Finance",
-     "reaction": "Optical -4.1%, AI Applications -2.7%, SPY -0.37%, QQQ -0.68%"
-    },
-    {
-     "date": "2026-11-11",
-     "event": "CoreWeave Q3: revenue +168% to $3.66B, backlog $132.5B (from $104B in June), 2026 revenue guide raised to $13.0–$13.3B, ~$9B of customer prepayments expected over three months; still a $709M net loss and nearly $47B of debt. Memory names (Sandisk, Micron, SK Hynix) each rose 10%+; Nvidia +2.9% despite a Baird downgrade.",
-     "url": "https://finance.biggo.com/news/5f809b64-01e7-4105-8f47-266c3146c6fb",
-     "source": "BigGo Finance",
-     "reaction": "CRWV ~+25%, Neoclouds +11.3%, Memory +11.0%, QQQ +2.31% vs SPY +1.32% (Google estimates)"
-    },
-    {
-     "date": "2026-11-12",
-     "event": "AI hardware sold again after Wednesday's CoreWeave pop; Nvidia's board probe into CEO Huang (special committee, no findings or timetable) still hangs over the group. No new development dated today found.",
-     "url": "https://www.ibtimes.co.uk/nvidia-shares-fall-jensen-huang-board-investigation-foreign-intelligence-1831112",
-     "source": "IBTimes",
-     "reaction": "Neoclouds -4.5%, Optical -3.4%, Semicap -2.4%, Memory -1.9% (Google close estimates); SPY -0.35%, QQQ -0.32%"
-    },
-    {
-     "date": "2026-11-13",
-     "event": "Nvidia CEO Jensen Huang resigned; CFO Colette Kress is interim and the FT reported the board approached Arm's CEO as a successor. AMD fell about 9% and Broadcom over 5%; investors again questioned whether AI spending will pay back.",
-     "url": "https://www.ibtimes.com/wall-street-nvidia-selloff-weekly-rebound-3809754",
-     "source": "IBTimes",
-     "reaction": "Custom Silicon -4.7%, Neoclouds -4.9%, Optical -4.8%, Memory -4.1%, Semicap -3.9%; QQQ -1.20%, SPY -0.36% (Google close estimates)"
-    },
-    {
-     "date": "2026-11-16",
-     "event": "Chip index fell 4.6% (Nvidia -4.2%, Intel and Micron over 6%, CoreWeave -6.2%, Nebius -7.5%) as a new U.S. rule limited China's access to top AI chips and Huang's exit weighed; the Nasdaq Composite closed more than 10% below its Oct 6 record (a correction).",
-     "url": "https://www.koreatimes.co.kr/world/20261117/nasdaq-sp-500-fall-over-1-in-run-up-to-nvidia-results-anthropic-debut",
-     "source": "Reuters via Korea Times",
-     "reaction": "Memory -6.7%, Custom Silicon -6.9%, Semicap -6.0%, Data Center Power -5.5%, Hyperscalers -3.2%; QQQ -2.67%, SPY -1.91%, VIX +18.7% (Google close estimates)"
-    },
-    {
-     "date": "2026-11-17",
-     "event": "AI stocks led the market lower into Nvidia earnings: Nvidia fell as much as 3.7% before closing near -2.4%, AMD flipped from a gain to -3.4%, CoreWeave -1.3%; banks fell on worries an AI pullback hurts the economy. Results were due after the close.",
-     "url": "https://www.wptf.com/2026/11/17/wall-street-shakes-again-as-nvidia-and-other-jittery-ai-stocks-swing-lower/",
-     "source": "WPTF / AP",
-     "reaction": "SPY -1.01%, QQQ -0.73%, Hyperscalers -1.6%, VIX +11.1%; 79% of dollars in falling stocks (Google close estimates)"
-    },
-    {
-     "date": "2026-11-18",
-     "event": "Nvidia beat and guided above estimates, but its shares still fell on uncertainty after co-founder Jensen Huang's sudden departure; chips jumped pre-market then faded.",
-     "url": "https://lufkindailynews.com/news_reuters/business/wall-street-ends-mixed-after-nvidia-earnings-fed-minutes/article_757d7e1e-451b-5fc3-914c-44086229e225.html",
-     "source": "Reuters via Lufkin Daily News",
-     "reaction": "Hyperscalers +0.7%, Memory & Storage +0.1%; QQQ +0.39%"
-    },
-    {
-     "date": "2026-11-19",
-     "event": "Morning AI rebound (Nasdaq futures +2%) failed: AMD hit by a short-seller report, Anthropic faded from its open, and Nasdaq closed -2.2%. 27 of 30 chip-index members fell.",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262313953-us-stock-nasdaq-falls-anthropic-ipo-debut-amd-short-report-tradingkey",
-     "source": "TradingKey",
-     "reaction": "Hyperscalers -3.1%, QQQ -2.19%, VIX +15.8% (Google close estimates)"
-    },
-    {
-     "date": "2026-11-20",
-     "event": "Nasdaq Composite fell about 5% (worst week since 2020) as Nvidia dropped roughly 12–14% after a Reuters-reported SEC probe of its accounting (single source; the SEC report itself not found) and the AI-favorites chip index fell 11%. Intuit plunged after cutting its annual revenue growth forecast.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-plunges-5-day-anthropic-211724232.html",
-     "source": "Reuters via Yahoo Finance",
-     "reaction": "Memory & Storage -13.6%, Custom Silicon & Networking -13.2%, Hyperscalers -4.8%, QQQ -5.67%, VIX +26.2% (Google close estimates)"
-    },
-    {
-     "date": "2026-11-23",
-     "event": "Nvidia's board reinstates Jensen Huang as CEO; the leadership overhang that hit AI hardware lifts and the Nasdaq has its best day since April 2025",
-     "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-     "source": "CNBC",
-     "reaction": "Nvidia ~+31%; QQQ +7.00%, SPY +4.71%; Custom Silicon +18.4% net inflow, Memory +14.3%, Neoclouds +16.7%; held-up basket only +2.0%"
-    },
-    {
-     "date": "2026-11-24",
-     "event": "Monday's Nvidia rally is handed back; HPE guides its Cloud & AI operating margin to about 14% from 18.4%",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html",
-     "source": "Yahoo Finance",
-     "reaction": "Memory -9.3% and Custom Silicon -12.5% (net flow), QQQ -1.99%, equal-weight RSP +0.54% (Google close estimates)"
-    },
-    {
-     "date": "2026-11-24",
-     "event": "After the close Dell reports $54.9B revenue vs $49.3B expected, a record $132.3B AI server backlog, and raises its yearly forecast",
-     "url": "https://1027wbow.com/2026/11/24/dell-lifts-annual-forecasts-after-record-quarter-on-surging-ai-server-demand/",
-     "source": "Reuters via WBOW",
-     "reaction": "Released after the close; reaction due Nov 25"
     },
     {
      "date": "2026-11-24",
@@ -422,6 +198,13 @@
      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky",
      "source": "Stock Market Today (Vista)",
      "reaction": "S&P 500 -2.9%, Nasdaq -3.0%, VIX +26%; Nvidia about -5%, AMD -6%, Intel -7%; memory & storage -6.1%, hyperscalers -2.6%, enterprise SaaS -2.7%; Adobe gapped -5.0%"
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Chips rebound: the semiconductor index regains about 4.2% after Thursday's 4.7% drop, led by Broadcom (+8.7%) and Micron (+6.6%); the source gives no cause. Korean memory makers fall 8% (SK Hynix) and 5.6% (Samsung) overnight.",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+     "source": "The Company Chronicle",
+     "reaction": "Custom silicon & networking chips +4.8%, memory & storage +2.6%, neoclouds -7.5%, Nasdaq-100 +1.26% (Google close estimates); IWM -0.33%, RSP -0.16%"
     }
    ],
    "groups": {
@@ -474,7 +257,7 @@
      "why": "Tests Bernstein's memory-peak call."
     }
    ],
-   "trade": "- **AI hardware:** stand aside, memory included; don't buy the first bounce, wait for a 21 EMA reclaim that holds.\n- **Software:** only names whose own report is rewarded and holds the gap.\n- **Stop:** the pullback or gap-day low.\n- **Into Oracle (Dec 14) and Micron (Dec 17):** keep new positions small; a bounce on a buyback unlock was not proof of demand, and today gave it back.\n- **Counter-trade:** a chip rally that holds 3+ sessions after Broadcom.",
+   "trade": "- **AI hardware:** stand aside, memory included; don't buy the first bounce, wait for a 21 EMA reclaim that holds.\n- **Software:** only names whose own report is rewarded and holds the gap.\n- **Stop:** the pullback or gap-day low.\n- **Into Oracle (Dec 14) and Micron (Dec 17):** keep new positions small; a bounce on a buyback unlock was not proof of demand, and today gave it back.\n- **Counter-trade:** a chip rally that holds 3+ sessions after Broadcom. Day 1 printed Dec 11 (+4% on the semiconductor index) on thin breadth; do not buy it until day 3.",
    "related": [
     "rates-near-5",
     "it-services-rerating",
@@ -1237,6 +1020,27 @@
       "Memory & Storage Media"
      ],
      "note": "Dec 10: the AI-funding scare hit all at once. A data-center project paused for lack of financing sent hardware and software both lower; memory gave back more than yesterday's bounce."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "peaking",
+     "long": [
+      "IT Services & Consulting",
+      "Enterprise SaaS",
+      "Business Services & Data",
+      "Household & Personal Care",
+      "Packaged Foods"
+     ],
+     "short": [
+      "Semicap Equipment",
+      "Optical Components & Transceivers",
+      "AI Servers & Integrators",
+      "Custom Silicon & Networking Chips",
+      "Neoclouds & GPU Hosting",
+      "Data Center Power & Cooling",
+      "Memory & Storage Media"
+     ],
+     "note": "Dec 11: the first day of the counter-trade (a chip rally) printed, but breadth did not join; it needs to hold 3+ sessions."
     }
    ]
   },
@@ -1245,9 +1049,9 @@
    "title": "Security spending wave: post-quantum push, deals, beats",
    "status": "peaking",
    "started": "2026-11-23",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "A government post-quantum encryption directive, a $44B CrowdStrike-Zscaler deal and strong earnings are pulling money into cybersecurity while crypto sells on the same encryption worry.",
-   "changed": "Dec 10: no new news; the group fell with the market but lost less than the sold-hardest groups. The story's price check still agrees.",
+   "changed": "",
    "thesis": {
     "what": "On Dec 8 Cybersecurity Platforms rose 5.5% and Identity & Security Tools 6.1% (Google close estimates) against SPY +0.45%, after falling 5.4% and 3.5% on Monday. Defense IT rose 2.5%; quantum fell 3.8%.",
     "why": "Three drivers in ten days: CrowdStrike agreed to buy Zscaler for about $43.9B in stock ([SEC filing](https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm)); earnings beats at Netskope ([Investing.com](https://in.investing.com/news/earnings/netskope-stock-climbs-on-earnings-beat-and-strong-guidance-5736317)) and Okta; and the NSA's call to immediately accelerate post-quantum cryptography, backed by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle ([Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/tech-majors-commit-encryption-standard-083216516.html)). On Dec 8 [Wedbush raised targets across the group](https://longbridge.com/en/news/308036063) and the State Department [confirmed a breach](https://api.finexus.net/api/news/earnings/135026/html).",
@@ -1529,6 +1333,22 @@
       "Bitcoin Treasury Companies"
      ],
      "note": "Dec 10: no new news; the group fell with the market but lost less than the sold-hardest groups. The story's price check still agrees."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "peaking",
+     "long": [
+      "Identity & Security Tools",
+      "Cybersecurity Platforms",
+      "Quantum Computing",
+      "Defense IT & Services"
+     ],
+     "short": [
+      "Bitcoin Miners",
+      "Crypto Exchanges & Brokers",
+      "Bitcoin Treasury Companies"
+     ],
+     "note": ""
     }
    ]
   },
@@ -1537,14 +1357,14 @@
    "title": "AI credit squeeze: data-center debt is the tell",
    "status": "building",
    "started": "2026-10-15",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Lenders are pulling back from AI data-center debt; the stocks most dependent on borrowing (neoclouds, Oracle) bounce hardest and fail fastest, and credit hasn't confirmed any bounce yet.",
-   "changed": "Dec 10: the credit tell showed up. Data-center financing stress (Nscale pause, Oracle default insurance pricier than junk-bond yield) turned yesterday's neocloud bounce into a drop.",
+   "changed": "Dec 11: chips bounced but the debt-funded neoclouds fell 7.5% as Nscale was reported weighing a sale of its data center.",
    "thesis": {
     "what": "The cost of insuring AI borrowers against default has hit records (Oracle five-year CDS 288 bp, CoreWeave past 1,000 bp in mid-October), single-B junk spreads widened to 367 bp in the Nov 5 selloff, and banks are now stress-testing data-center cash flows and contract cancellation clauses. On the dashboard: neoclouds −22% since the Nov 4 thrust eve; HYG/IEI −1.1% over 5 sessions and just 0.1% off its 25-day low. On Nov 25 the records widened again: Oracle 356 bp and CoreWeave 1,314 bp ([Disruption Banking](https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/)).",
     "why": "The build-out needs far more money than hyperscaler cash flow covers; the gap is filled by bonds, private credit and data-center ABS. When lenders get picky, the borrowers that need the next loan to finish a project (neoclouds, Oracle's leased campuses) get repriced first; cash-rich hyperscalers much less.",
     "how": "Two speeds. Cash-funded giants (Amazon, Microsoft, Alphabet) hold up better; debt-funded builders and tenants (CoreWeave, Nebius, Oracle, data-center developers) swing hardest both ways. Credit spreads move before equity confirms.",
-    "real": "Today agreed with the story: neoclouds (-0.5%) lagged SPY (+0.45%) and did not bounce after Monday. I found no sign that credit has eased.",
+    "real": "Today agreed with the story: neoclouds (-0.5%) lagged SPY (+0.45%) and did not bounce after Monday. I found no sign that credit has eased. **Dec 11:** neoclouds -7.5% while chips bounced: the gap between cash-funded and debt-funded AI names widened again.",
     "confirm": "**Easing:** HYG/IEI rising for a week and neoclouds holding a bounce 3+ sessions. **Worsening:** Oracle's results (Dec 14) show funding strain, a pulled data-center bond deal, or Oracle downgrade talk. **Update Dec 10:** the 'worsening' case is now partly in view; Oracle's Dec 14 results are the next test."
    },
    "timeline": [
@@ -1652,6 +1472,13 @@
      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky",
      "source": "Stock Market Today (Vista)",
      "reaction": "CoreWeave and Nebius fell; Caterpillar slid (slated to supply power to the site); S&P 500 -2.9%"
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Nscale is reportedly weighing a sale of its West Virginia data center over funding difficulties; the site was meant to supply computing power to Anthropic under a deal worth up to $45B.",
+     "url": "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/",
+     "source": "Eurasia Business News",
+     "reaction": "Neoclouds & GPU hosting -7.5% on a day chips rose 4.8% (custom silicon); Google close estimates"
     }
    ],
    "groups": {
@@ -1796,6 +1623,16 @@
       "AI Servers & Integrators"
      ],
      "note": "Dec 10: the credit tell showed up. Data-center financing stress (Nscale pause, Oracle default insurance pricier than junk-bond yield) turned yesterday's neocloud bounce into a drop."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "building",
+     "long": [],
+     "short": [
+      "Neoclouds & GPU Hosting",
+      "AI Servers & Integrators"
+     ],
+     "note": "Dec 11: chips bounced but the debt-funded neoclouds fell 7.5% as Nscale was reported weighing a sale of its data center."
     }
    ]
   },
@@ -1804,9 +1641,9 @@
    "title": "Bitcoin breaks down: liquidity drain meets encryption scare",
    "status": "building",
    "started": "2026-11-05",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Bitcoin broke its July low and then $50,000 as an encryption scare and the AI selloff hit a market already losing ETF money and leverage.",
-   "changed": "Dec 10: Wednesday's relief bounce failed. Bitcoin lost $50,000 again.",
+   "changed": "",
    "thesis": {
     "what": "Bitcoin was about $47,100 early Dec 8, about 21% lower over the week ([CryptoTicker](https://cryptoticker.io/en/crypto-market-december-8-2026/)). Ethereum Treasury fell 2.4% and Bitcoin Miners 1.1%; Crypto Exchanges rose 2.4% (Google close estimates).",
     "why": "Two layers. Money had already been leaving: ETF outflows, forced selling and 5% rates. On top came [fear that new AI math research and quantum computing could one day weaken crypto's encryption](https://finance.yahoo.com/markets/crypto/articles/strategy-coinbase-shares-plunge-amid-160400627.html), after the NSA's Dec 2 warning. No practical break has been shown.",
@@ -2056,6 +1893,17 @@
       "Bitcoin Miners"
      ],
      "note": "Dec 10: Wednesday's relief bounce failed. Bitcoin lost $50,000 again."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "building",
+     "long": [],
+     "short": [
+      "Crypto Exchanges & Brokers",
+      "Ethereum Treasury Companies",
+      "Bitcoin Miners"
+     ],
+     "note": ""
     }
    ]
   },
@@ -2064,9 +1912,9 @@
    "title": "Deals and trial data pull money into biotech",
    "status": "peaking",
    "started": "2026-11-23",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Strong trial data and a $41B takeover are drawing money into biotech and pharma while AI hardware swings.",
-   "changed": "Dec 10: obesity & metabolic drugs +4.3% were one of the few inflow groups; no new driver found.",
+   "changed": "",
    "thesis": {
     "what": "On Dec 8 Oncology Biotech fell 5.2%, Gene Editing 2.8% and Immunology 2.2% while SPY rose 0.45%; Large-cap Biotech and Pharma slipped 0.4% (Google close estimates).",
     "why": "Company news with hard numbers: Kymera's mid-stage eczema trial ([Investing.com](https://www.investing.com/news/stock-market-news/kymera-shares-jump-29-after-positive-midstage-eczema-trial-5045346)) and Sanofi agreeing to buy Insmed for about $41B in cash ([CNBC](https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html)).",
@@ -2366,6 +2214,21 @@
      ],
      "short": [],
      "note": "Dec 10: obesity & metabolic drugs +4.3% were one of the few inflow groups; no new driver found."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "peaking",
+     "long": [
+      "Immunology & Inflammation",
+      "Large-cap Biotech",
+      "Oncology Biotech",
+      "Large-cap Pharma",
+      "Gene Editing",
+      "CROs",
+      "AI Drug Discovery & Synbio"
+     ],
+     "short": [],
+     "note": ""
     }
    ]
   },
@@ -2374,9 +2237,9 @@
    "title": "Choppy markets pay the exchanges",
    "status": "building",
    "started": "2026-12-02",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Heavy hedging in rates and stock-index futures is filling exchange order books, and the group has climbed into the Strength top 10.",
-   "changed": "Dec 10: no group news found; a 2.9% S&P drop and VIX +26% should keep hedging volume heavy, but I could not source exchange volume for today.",
+   "changed": "",
    "thesis": {
     "what": "Exchanges & Financial Data rose 1.4% on Dec 8 against SPY +0.45% (Google close estimates).",
     "why": "[CME's November average daily volume rose 19% to 39.5 million contracts](https://www.stocktitan.net/news/CME/cme-group-hits-record-november-adv-of-39-5-million-contracts-up-19-zu87xotvnshq.html), a November record: interest-rate products rose 19% and equity-index products 29% to an all-time monthly record. This is one company's volume; I found no data yet for the rest of the group.",
@@ -2483,6 +2346,15 @@
      ],
      "short": [],
      "note": "Dec 10: no group news found; a 2.9% S&P drop and VIX +26% should keep hedging volume heavy, but I could not source exchange volume for today."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "building",
+     "long": [
+      "Exchanges & Financial Data"
+     ],
+     "short": [],
+     "note": ""
     }
    ]
   },
@@ -2491,7 +2363,7 @@
    "title": "Gulf attacks keep oil above $100",
    "status": "resolved",
    "started": "2026-10-09",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Houthi attacks on Saudi sites and Hormuz shipping pushed Brent from about $98 to over $110 in two weeks; refiners and drillers lead, airlines lose.",
    "changed": "Resolved Nov 6: Brent is back under $100 and price has disagreed with the story for 5+ sessions (long groups −19% over 5 days). The shock premium is gone; a new attack would reopen it.",
    "thesis": {
@@ -3184,6 +3056,21 @@
       "Airlines"
      ],
      "note": "Resolved Nov 6: Brent is back under $100 and price has disagreed with the story for 5+ sessions (long groups −19% over 5 days). The shock premium is gone; a new attack would reopen it."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "resolved",
+     "long": [
+      "Refiners",
+      "Shale E&P",
+      "Integrated & Large-cap Oil",
+      "Tankers & Shipping",
+      "Oil Services & Drillers"
+     ],
+     "short": [
+      "Airlines"
+     ],
+     "note": "Resolved Nov 6: Brent is back under $100 and price has disagreed with the story for 5+ sessions (long groups −19% over 5 days). The shock premium is gone; a new attack would reopen it."
     }
    ],
    "resolved": "2026-11-06"
@@ -3193,7 +3080,7 @@
    "title": "Managed care repairs on better Medicare ratings",
    "status": "resolved",
    "started": "2026-10-09",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Better Medicare star ratings and UnitedHealth's beat-and-raise are pulling managed care out of its slump.",
    "changed": "Resolved Nov 24: price has disagreed for 5+ sessions (the group is about -14% vs SPY over 5 days). Today's +2.5% bounce with no driver found does not restore the repair story.",
    "thesis": {
@@ -3576,6 +3463,15 @@
      ],
      "short": [],
      "note": "Resolved Nov 24: price has disagreed for 5+ sessions (the group is about -14% vs SPY over 5 days). Today's +2.5% bounce with no driver found does not restore the repair story."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "resolved",
+     "long": [
+      "Managed Care"
+     ],
+     "short": [],
+     "note": "Resolved Nov 24: price has disagreed for 5+ sessions (the group is about -14% vs SPY over 5 days). Today's +2.5% bounce with no driver found does not restore the repair story."
     }
    ],
    "resolved": "2026-11-24"
@@ -3585,7 +3481,7 @@
    "title": "SpaceX eyes cell sites; towers up, carriers down",
    "status": "resolved",
    "started": "2026-10-23",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Reports that SpaceX wants about 80,000 US cell sites for a wireless network lift tower landlords and hit AT&T and T-Mobile.",
    "changed": "Resolved Nov 24: price has disagreed for weeks (long groups lagging the carriers) and no deal or follow-up confirmation was added.",
    "thesis": {
@@ -4058,6 +3954,18 @@
       "Wireless Carriers"
      ],
      "note": "Resolved Nov 24: price has disagreed for weeks (long groups lagging the carriers) and no deal or follow-up confirmation was added."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "resolved",
+     "long": [
+      "Tower REITs",
+      "Launch & Space Systems"
+     ],
+     "short": [
+      "Wireless Carriers"
+     ],
+     "note": "Resolved Nov 24: price has disagreed for weeks (long groups lagging the carriers) and no deal or follow-up confirmation was added."
     }
    ],
    "resolved": "2026-11-24"
@@ -4067,7 +3975,7 @@
    "title": "Making room for Anthropic: the IPO supply test",
    "status": "resolved",
    "started": "2026-10-26",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "A record ~$90B Anthropic offering prices Nov 18. The theory says funds sell AI winners to pay for it; the one pattern the data shows (SpaceX, n=1) is that stand-in stocks get dumped once the real one trades.",
    "changed": "Resolved Nov 24: the story's own break test fired - after pricing, AI hardware kept falling and Anthropic closed under its $83 issue price, so the selling was about AI itself, not making room for the IPO. Followed by the AI credit squeeze story.",
    "thesis": {
@@ -4425,6 +4333,17 @@
       "AI Servers & Integrators"
      ],
      "note": "Resolved Nov 24: the story's own break test fired - after pricing, AI hardware kept falling and Anthropic closed under its $83 issue price, so the selling was about AI itself, not making room for the IPO. Followed by the AI credit squeeze story."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "resolved",
+     "long": [],
+     "short": [
+      "Neoclouds & GPU Hosting",
+      "Custom Silicon & Networking Chips",
+      "AI Servers & Integrators"
+     ],
+     "note": "Resolved Nov 24: the story's own break test fired - after pricing, AI hardware kept falling and Anthropic closed under its $83 issue price, so the selling was about AI itself, not making room for the IPO. Followed by the AI credit squeeze story."
     }
    ],
    "resolved": "2026-11-25"
@@ -4434,7 +4353,7 @@
    "title": "IT services: from AI loser to AI implementer",
    "status": "resolved",
    "started": "2026-10-02",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "After being sold as AI losers, IT services and consulting are being re-rated as the firms that will implement AI, and they're absorbing money leaving AI hardware.",
    "changed": "Resolved Nov 27: merged into 'AI spending gets repriced'. It traded as the other side of the AI seesaw, not as its own story.",
    "thesis": {
@@ -4883,6 +4802,16 @@
      ],
      "short": [],
      "note": "Resolved Nov 27: merged into 'AI spending gets repriced'. It traded as the other side of the AI seesaw, not as its own story."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "resolved",
+     "long": [
+      "IT Services & Consulting",
+      "India IT Services"
+     ],
+     "short": [],
+     "note": "Resolved Nov 27: merged into 'AI spending gets repriced'. It traded as the other side of the AI seesaw, not as its own story."
     }
    ],
    "resolved": "2026-11-27"
@@ -4892,7 +4821,7 @@
    "title": "Gold and silver lose the safe-haven bid",
    "status": "resolved",
    "started": "2026-11-05",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "With the 10-year near 5%, a December Fed hike priced and the dollar at a 1-year high, gold and silver are being sold even on fear days: holding a metal that pays nothing has got expensive, and leveraged funds are unwinding.",
    "changed": "Resolved Nov 27: merged into the rates story, which drives it. Gold's +2% bounce today did not confirm a turn.",
    "thesis": {
@@ -5072,6 +5001,16 @@
       "Silver Miners"
      ],
      "note": "Resolved Nov 27: merged into the rates story, which drives it. Gold's +2% bounce today did not confirm a turn."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "resolved",
+     "long": [],
+     "short": [
+      "Gold Majors & Royalties",
+      "Silver Miners"
+     ],
+     "note": "Resolved Nov 27: merged into the rates story, which drives it. Gold's +2% bounce today did not confirm a turn."
     }
    ],
    "resolved": "2026-11-27"
@@ -5081,7 +5020,7 @@
    "title": "Hot inflation keeps the 10-year near 5%",
    "status": "resolved",
    "started": "2026-10-14",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Hot inflation and firm data keep the 10-year around 5% with a December hike expected, so long-dated growth stays under pressure.",
    "changed": "Resolved Dec 4: price disagreed over both 5 and 20 days (the pressured groups beat the market). Today's drop in them came with the AI selloff, not rates. A hawkish Fed on Dec 9 could reopen it.",
    "thesis": {
@@ -5789,6 +5728,19 @@
       "Residential Solar & Yieldcos"
      ],
      "note": "Resolved Dec 4: price disagreed over both 5 and 20 days (the pressured groups beat the market). Today's drop in them came with the AI selloff, not rates. A hawkish Fed on Dec 9 could reopen it."
+    },
+    {
+     "date": "2026-12-11",
+     "status": "resolved",
+     "long": [],
+     "short": [
+      "Nuclear Reactors (SMR)",
+      "Quantum Computing",
+      "Homebuilders",
+      "REITs",
+      "Residential Solar & Yieldcos"
+     ],
+     "note": "Resolved Dec 4: price disagreed over both 5 and 20 days (the pressured groups beat the market). Today's drop in them came with the AI selloff, not rates. A hawkish Fed on Dec 9 could reopen it."
     }
    ],
    "resolved": "2026-12-04"
@@ -5798,7 +5750,7 @@
    "title": "Holiday shopper picks value: off-price and teen retail beat",
    "status": "resolved",
    "started": "2026-11-18",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "summary": "Retail earnings week is pointing to a solid, value-led holiday: TJX beat and expects sales to accelerate, Abercrombie jumped ~20% on results, and off-price retail was a top group on Nov 24.",
    "changed": "Resolved Dec 4: the theme faded into name-by-name results with no new holiday sales data; today's retail gain (mass merchants +1.6%) looked like shelter.",
    "thesis": {
@@ -5994,6 +5946,17 @@
     },
     {
      "date": "2026-12-10",
+     "status": "resolved",
+     "long": [
+      "Apparel & Footwear Brands",
+      "Mass Merchants & Grocers",
+      "Consumer Brands"
+     ],
+     "short": [],
+     "note": "Resolved Dec 4: the theme faded into name-by-name results with no new holiday sales data; today's retail gain (mass merchants +1.6%) looked like shelter."
+    },
+    {
+     "date": "2026-12-11",
      "status": "resolved",
      "long": [
       "Apparel & Footwear Brands",
