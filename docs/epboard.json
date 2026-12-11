@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "asof": "2026-12-11T06:22",
+ "asof": "2026-12-11T06:32",
  "data_date": "2026-12-10",
  "longs": [
   {
@@ -15,21 +15,21 @@
      "beta": 1.68,
      "rank": 4,
      "of": 7,
-     "driver_gap": 0.0294,
+     "driver_gap": 0.0283,
      "proxy": "GLD",
-     "proxy_gap": 0.0113,
+     "proxy_gap": 0.0112,
      "peers": [
       {
        "t": "GFI",
        "tie": "critical",
        "beta": 1.93,
-       "gap": 0.0432
+       "gap": 0.0383
       },
       {
        "t": "AU",
        "tie": "critical",
        "beta": 1.87,
-       "gap": 0.0402
+       "gap": 0.0375
       },
       {
        "t": "AEM",
@@ -76,7 +76,7 @@
    "dv": 162,
    "score": 2,
    "why": [
-    "lagging the Gold move: 1.7x beta \u2192 ~+4.9% expected, only +2.3% so far",
+    "lagging the Gold move: 1.7x beta \u2192 ~+4.8% expected, only +2.3% so far",
     "high-beta Gold name (1.7x)",
     "second catalyst: Gold basket gapping up"
    ],
@@ -100,23 +100,27 @@
     {
      "kind": "group",
      "label": "Satellite Connectivity & Imaging moving together",
-     "detail": "group gapping -3.4%, #79 on Strength",
+     "detail": "group gapping -2.6%, #79 on Strength",
      "peers": [
       {
        "t": "PL",
-       "gap": -0.1278
+       "gap": -0.1181
       },
       {
        "t": "ECHO",
        "gap": -0.01
       },
       {
+       "t": "ASTS",
+       "gap": -0.0008
+      },
+      {
        "t": "IRDM",
        "gap": -0.0007
       },
       {
-       "t": "ASTS",
-       "gap": 0.0006
+       "t": "BKSY",
+       "gap": 0.0
       }
      ]
     }
@@ -125,19 +129,19 @@
    "extra": false,
    "name": "Planet Labs PBC",
    "sub": "Satellite Connectivity & Imaging",
-   "gap": -0.1278,
-   "gap_adr": -1.73,
+   "gap": -0.1181,
+   "gap_adr": -1.6,
    "rs": 12.0,
    "off_hi": -0.7612,
    "adr": 7.4,
    "dv": 111,
    "score": 8,
    "why": [
-    "big gap -12.8% (-1.7 ADR)",
+    "big gap -11.8% (-1.6 ADR)",
     "earnings since the last close",
     "RS 12",
     "downtrend, -76% off high",
-    "Satellite Connectivity & Imaging gapping -3.4%"
+    "Satellite Connectivity & Imaging gapping -2.6%"
    ],
    "warn": [],
    "earn": "since the last close",
@@ -157,15 +161,15 @@
    "extra": true,
    "name": "RH",
    "sub": null,
-   "gap": -0.1089,
-   "gap_adr": -1.73,
+   "gap": -0.1016,
+   "gap_adr": -1.61,
    "rs": 7.0,
    "off_hi": -0.6424,
    "adr": 6.3,
    "dv": 77,
    "score": 7,
    "why": [
-    "big gap -10.9% (-1.7 ADR)",
+    "big gap -10.2% (-1.6 ADR)",
     "earnings since the last close",
     "RS 7",
     "downtrend, -64% off high"
@@ -186,9 +190,9 @@
      "beta": 0.55,
      "rank": 2,
      "of": 8,
-     "driver_gap": -0.0266,
+     "driver_gap": -0.0264,
      "proxy": "USO",
-     "proxy_gap": -0.0479,
+     "proxy_gap": -0.0467,
      "peers": [
       {
        "t": "DVN",
@@ -200,7 +204,7 @@
        "t": "OXY",
        "tie": "critical",
        "beta": 0.55,
-       "gap": -0.0318
+       "gap": -0.0308
       },
       {
        "t": "COP",
@@ -255,7 +259,7 @@
       },
       {
        "t": "OXY",
-       "gap": -0.0318
+       "gap": -0.0308
       },
       {
        "t": "EOG",
@@ -276,15 +280,15 @@
    "extra": false,
    "name": "Occidental Petroleum Corporation",
    "sub": "Shale E&P",
-   "gap": -0.0318,
-   "gap_adr": -1.41,
+   "gap": -0.0308,
+   "gap_adr": -1.37,
    "rs": 48.0,
    "off_hi": -0.2205,
    "adr": 2.25,
    "dv": 502,
    "score": 6,
    "why": [
-    "gap -3.2%",
+    "gap -3.1%",
     "tied to Oil (critical tie: oil producer)",
     "downtrend, under the 50 EMA",
     "Shale E&P gapping -2.6%",
@@ -306,9 +310,9 @@
      "beta": 0.6,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.0266,
+     "driver_gap": -0.0264,
      "proxy": "USO",
-     "proxy_gap": -0.0479,
+     "proxy_gap": -0.0467,
      "peers": [
       {
        "t": "DVN",
@@ -320,7 +324,7 @@
        "t": "OXY",
        "tie": "critical",
        "beta": 0.55,
-       "gap": -0.0318
+       "gap": -0.0308
       },
       {
        "t": "COP",
@@ -375,7 +379,7 @@
       },
       {
        "t": "OXY",
-       "gap": -0.0318
+       "gap": -0.0308
       },
       {
        "t": "EOG",
@@ -477,15 +481,15 @@
    "extra": true,
    "name": "GameStop Corp. Class A",
    "sub": null,
-   "gap": -0.132,
-   "gap_adr": -3.56,
+   "gap": -0.1344,
+   "gap_adr": -3.62,
    "rs": 74.0,
    "off_hi": -0.0996,
    "adr": 3.71,
    "dv": 208,
    "score": 2,
    "why": [
-    "big gap -13.2% (-3.6 ADR)"
+    "big gap -13.4% (-3.6 ADR)"
    ],
    "warn": [],
    "earn": null,
@@ -499,15 +503,15 @@
    "extra": false,
    "name": "Chewy, Inc.",
    "sub": "E-Commerce Marketplaces",
-   "gap": -0.0582,
-   "gap_adr": -1.33,
+   "gap": -0.0609,
+   "gap_adr": -1.39,
    "rs": 75.0,
    "off_hi": -0.3096,
    "adr": 4.39,
    "dv": 217,
    "score": 2,
    "why": [
-    "gap -5.8%",
+    "gap -6.1%",
     "downtrend, -31% off high"
    ],
    "warn": [],
@@ -521,7 +525,7 @@
     {
      "kind": "group",
      "label": "Tankers & Shipping moving together",
-     "detail": "group gapping -2.4%, #11 on Strength",
+     "detail": "group gapping -2.3%, #11 on Strength",
      "peers": [
       {
        "t": "CMBT",
@@ -537,11 +541,11 @@
       },
       {
        "t": "HAFN",
-       "gap": -0.0296
+       "gap": -0.0286
       },
       {
        "t": "ECO",
-       "gap": -0.0287
+       "gap": -0.0266
       },
       {
        "t": "DHT",
@@ -571,7 +575,7 @@
    "score": 1,
    "why": [
     "gap -3.1%",
-    "Tankers & Shipping gapping -2.4%"
+    "Tankers & Shipping gapping -2.3%"
    ],
    "warn": [],
    "earn": null,
@@ -593,25 +597,25 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": 0.0294,
+   "gap": 0.0283,
    "same": 1.0,
    "n": 7,
    "fires": true,
    "dir": "up",
    "proxy": "GLD",
-   "proxy_gap": 0.0113,
-   "drive": 0.0294,
+   "proxy_gap": 0.0112,
+   "drive": 0.0283,
    "names": [
     {
      "t": "GFI",
-     "gap": 0.0432,
+     "gap": 0.0383,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.93
     },
     {
      "t": "AU",
-     "gap": 0.0402,
+     "gap": 0.0375,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.87
@@ -656,14 +660,14 @@
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0266,
+   "gap": -0.0264,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0479,
-   "drive": -0.0479,
+   "proxy_gap": -0.0467,
+   "drive": -0.0467,
    "names": [
     {
      "t": "DVN",
@@ -674,7 +678,7 @@
     },
     {
      "t": "OXY",
-     "gap": -0.0318,
+     "gap": -0.0308,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.55
