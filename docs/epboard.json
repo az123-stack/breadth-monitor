@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "asof": "2026-12-11T05:49",
+ "asof": "2026-12-11T06:00",
  "data_date": "2026-12-10",
  "longs": [],
  "shorts": [
@@ -16,23 +16,23 @@
     {
      "kind": "group",
      "label": "Satellite Connectivity & Imaging moving together",
-     "detail": "group gapping -3.3%, #79 on Strength",
+     "detail": "group gapping -3.6%, #79 on Strength",
      "peers": [
       {
        "t": "PL",
-       "gap": -0.1214
+       "gap": -0.1294
       },
       {
        "t": "ECHO",
        "gap": -0.01
       },
       {
-       "t": "IRDM",
-       "gap": -0.0007
+       "t": "ASTS",
+       "gap": -0.0024
       },
       {
-       "t": "ASTS",
-       "gap": 0.0007
+       "t": "IRDM",
+       "gap": -0.0007
       }
      ]
     }
@@ -41,19 +41,19 @@
    "extra": false,
    "name": "Planet Labs PBC",
    "sub": "Satellite Connectivity & Imaging",
-   "gap": -0.1214,
-   "gap_adr": -1.64,
+   "gap": -0.1294,
+   "gap_adr": -1.75,
    "rs": 12.0,
    "off_hi": -0.7612,
    "adr": 7.4,
    "dv": 111,
    "score": 8,
    "why": [
-    "big gap -12.1% (-1.6 ADR)",
+    "big gap -12.9% (-1.7 ADR)",
     "earnings since the last close",
     "RS 12",
     "downtrend, -76% off high",
-    "Satellite Connectivity & Imaging gapping -3.3%"
+    "Satellite Connectivity & Imaging gapping -3.6%"
    ],
    "warn": [],
    "earn": "since the last close",
@@ -73,15 +73,15 @@
    "extra": true,
    "name": "RH",
    "sub": null,
-   "gap": -0.1112,
-   "gap_adr": -1.76,
+   "gap": -0.1055,
+   "gap_adr": -1.68,
    "rs": 7.0,
    "off_hi": -0.6424,
    "adr": 6.3,
    "dv": 77,
    "score": 7,
    "why": [
-    "big gap -11.1% (-1.8 ADR)",
+    "big gap -10.6% (-1.7 ADR)",
     "earnings since the last close",
     "RS 7",
     "downtrend, -64% off high"
@@ -102,15 +102,15 @@
      "beta": 0.55,
      "rank": 2,
      "of": 7,
-     "driver_gap": -0.0229,
+     "driver_gap": -0.0233,
      "proxy": "USO",
-     "proxy_gap": -0.0522,
+     "proxy_gap": -0.0516,
      "peers": [
       {
        "t": "DVN",
        "tie": "critical",
        "beta": 0.6,
-       "gap": -0.019
+       "gap": -0.0209
       },
       {
        "t": "OXY",
@@ -128,7 +128,7 @@
        "t": "XOM",
        "tie": "major",
        "beta": 0.42,
-       "gap": -0.0237
+       "gap": -0.0283
       },
       {
        "t": "CVX",
@@ -146,7 +146,7 @@
        "t": "SLB",
        "tie": "major",
        "beta": 0.19,
-       "gap": -0.0202
+       "gap": -0.0167
       }
      ]
     },
@@ -173,7 +173,7 @@
       },
       {
        "t": "DVN",
-       "gap": -0.019
+       "gap": -0.0209
       }
      ]
     }
@@ -207,11 +207,15 @@
     {
      "kind": "group",
      "label": "Integrated & Large-cap Oil moving together",
-     "detail": "group gapping -2.4%, #80 on Strength",
+     "detail": "group gapping -2.5%, #80 on Strength",
      "peers": [
       {
        "t": "TTE",
        "gap": -0.0352
+      },
+      {
+       "t": "XOM",
+       "gap": -0.0283
       },
       {
        "t": "SU",
@@ -220,10 +224,6 @@
       {
        "t": "CVX",
        "gap": -0.0242
-      },
-      {
-       "t": "XOM",
-       "gap": -0.0237
       },
       {
        "t": "COP",
@@ -250,7 +250,7 @@
    "why": [
     "big gap -3.5% (-2.6 ADR)",
     "downtrend, under the 50 EMA",
-    "Integrated & Large-cap Oil gapping -2.4%"
+    "Integrated & Large-cap Oil gapping -2.5%"
    ],
    "warn": [],
    "earn": null,
@@ -264,15 +264,15 @@
    "extra": true,
    "name": "GameStop Corp. Class A",
    "sub": null,
-   "gap": -0.1326,
-   "gap_adr": -3.58,
+   "gap": -0.1288,
+   "gap_adr": -3.47,
    "rs": 74.0,
    "off_hi": -0.0996,
    "adr": 3.71,
    "dv": 208,
    "score": 2,
    "why": [
-    "big gap -13.3% (-3.6 ADR)"
+    "big gap -12.9% (-3.5 ADR)"
    ],
    "warn": [],
    "earn": null,
@@ -286,15 +286,15 @@
    "extra": false,
    "name": "Chewy, Inc.",
    "sub": "E-Commerce Marketplaces",
-   "gap": -0.0543,
-   "gap_adr": -1.24,
+   "gap": -0.0551,
+   "gap_adr": -1.25,
    "rs": 75.0,
    "off_hi": -0.3096,
    "adr": 4.39,
    "dv": 217,
    "score": 2,
    "why": [
-    "gap -5.4%",
+    "gap -5.5%",
     "downtrend, -31% off high"
    ],
    "warn": [],
@@ -319,12 +319,12 @@
        "gap": -0.0312
       },
       {
-       "t": "HAFN",
-       "gap": -0.0306
+       "t": "FRO",
+       "gap": -0.0307
       },
       {
-       "t": "FRO",
-       "gap": -0.0299
+       "t": "HAFN",
+       "gap": -0.0306
       },
       {
        "t": "ECO",
@@ -332,7 +332,7 @@
       },
       {
        "t": "DHT",
-       "gap": -0.027
+       "gap": -0.0266
       },
       {
        "t": "ZIM",
@@ -378,25 +378,25 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": 0.0265,
+   "gap": 0.0266,
    "same": 1.0,
-   "n": 6,
+   "n": 7,
    "fires": true,
    "dir": "up",
    "proxy": "GLD",
-   "proxy_gap": 0.0108,
-   "drive": 0.0265,
+   "proxy_gap": 0.0101,
+   "drive": 0.0266,
    "names": [
     {
      "t": "GFI",
-     "gap": 0.0415,
+     "gap": 0.0438,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.93
     },
     {
      "t": "AU",
-     "gap": 0.0388,
+     "gap": 0.0386,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.87
@@ -428,24 +428,31 @@
      "how": "precious-metals streamer",
      "tie": "major",
      "beta": 1.86
+    },
+    {
+     "t": "RGLD",
+     "gap": 0.0249,
+     "how": "royalty and streaming",
+     "tie": "major",
+     "beta": 1.42
     }
    ]
   },
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0229,
+   "gap": -0.0233,
    "same": 1.0,
    "n": 7,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0522,
-   "drive": -0.0522,
+   "proxy_gap": -0.0516,
+   "drive": -0.0516,
    "names": [
     {
      "t": "DVN",
-     "gap": -0.019,
+     "gap": -0.0209,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.6
@@ -466,7 +473,7 @@
     },
     {
      "t": "XOM",
-     "gap": -0.0237,
+     "gap": -0.0283,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.42
@@ -487,7 +494,7 @@
     },
     {
      "t": "SLB",
-     "gap": -0.0202,
+     "gap": -0.0167,
      "how": "oilfield services",
      "tie": "major",
      "beta": 0.19
