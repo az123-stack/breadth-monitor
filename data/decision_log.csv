@@ -875,12 +875,12 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-12-09,KOD,watch,vcp,thrust,Choppy / mixed,Focus,0.236,99.0,Mid-cap Biotech,80.0,neutral,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,,,,,,high,3,1,,,,,pending
 2026-12-09,MRSH,watch,vcp,thrust,Choppy / mixed,Focus,0.236,80.0,Insurance Brokers,82.1,steady,,1.32,-2.4,+10bp 10-yr yield → -0.8%; +1% dollar → -1.2%,,,CPI (headline and core) 2026-12-10,earnings date check only,earnings_only,none,unknown,,high,2,1,,,,,pending
 2026-12-09,RSKD,watch,kq,thrust,Choppy / mixed,Focus,0.158,98.0,Identity & Security Tools,98.6,confirmed,,0.0,0.0,,,,CPI (headline and core) 2026-12-10,No clear catalyst found; search returned only the older Rackspace Q4 2025 results and a price drop story.,full,none,none,,high,3,1,,,,,pending
-2026-12-10,BTSG,cand,rotation,weak,Deteriorating,Focus,0.199,92.0,Healthcare Providers,88.1,fading,,0.0,0.0,,,,,,,,,,high,2,1,,,,,pending
-2026-12-10,CMBT,cand,rotation,weak,Deteriorating,Focus,0.199,90.0,Tankers & Shipping,87.9,confirmed,warming,-1.43,-0.67,+10bp 10-yr yield → +1.0%,,,,,,,,,high,3,1,,,,,pending
-2026-12-10,LFST,cand,rotation,weak,Deteriorating,Focus,0.199,96.0,Healthcare Providers,88.1,fading,,0.0,0.0,,,,,,,,,,high,2,1,,,,,pending
-2026-12-10,SPOT,cand,rotation,weak,Deteriorating,Focus,0.199,82.0,Streaming & Media,83.6,new,,2.29,1.07,+10bp 10-yr yield → -1.6%,,,,,,,,,high,2,1,,,,,pending
-2026-12-10,KOD,pick1,kq,weak,Deteriorating,Focus,0.299,99.0,Mid-cap Biotech,77.8,neutral,,0.0,0.0,,,,,,,,,,high,2,1,,,,,pending
-2026-12-10,U,pick2,rotation,weak,Deteriorating,Focus,0.199,96.0,Gaming Publishers & Platforms,83.2,confirmed,,0.0,0.0,,,,,,,,,,high,3,1,,,,,pending
-2026-12-10,AZTA,watch,kq,weak,Deteriorating,Focus,0.299,96.0,Life Science Tools,74.0,fading,,0.0,0.0,,,,,,,,,,high,2,1,,,,,pending
-2026-12-10,ETON,watch,kq,weak,Deteriorating,Focus,0.299,99.0,Mid-cap Biotech,77.8,neutral,,0.0,0.0,,,,,,,,,,high,2,1,,,,,pending
-2026-12-10,SAIL,watch,kq,weak,Deteriorating,Focus,0.299,92.0,Identity & Security Tools,98.0,steady,,0.0,0.0,,,,,,,,,,high,3,1,,,,,pending
+2026-12-10,BTSG,cand,rotation,weak,Deteriorating,Focus,0.197,92.0,Healthcare Providers,88.1,fading,,0.0,0.0,,,,"Oracle earnings (cloud growth, data-center financing) 2026-12-14",,,,,,high,2,1,,,,,pending
+2026-12-10,CMBT,cand,rotation,weak,Deteriorating,Focus,0.197,90.0,Tankers & Shipping,87.9,confirmed,warming,-1.43,-0.67,+10bp 10-yr yield → +1.0%,,,"Oracle earnings (cloud growth, data-center financing) 2026-12-14",,,,,,high,3,1,,,,,pending
+2026-12-10,LFST,cand,rotation,weak,Deteriorating,Focus,0.197,96.0,Healthcare Providers,88.1,fading,,0.0,0.0,,,,"Oracle earnings (cloud growth, data-center financing) 2026-12-14",,,,,,high,2,1,,,,,pending
+2026-12-10,SPOT,cand,rotation,weak,Deteriorating,Focus,0.197,82.0,Streaming & Media,83.6,new,,2.29,1.07,+10bp 10-yr yield → -1.6%,,,"Oracle earnings (cloud growth, data-center financing) 2026-12-14",,,,,,high,2,1,,,,,pending
+2026-12-10,KOD,pick1,kq,weak,Deteriorating,Focus,0.299,99.0,Mid-cap Biotech,77.8,neutral,,0.0,0.0,,,,"Oracle earnings (cloud growth, data-center financing) 2026-12-14",,,,,,high,2,1,,,,,pending
+2026-12-10,U,pick2,rotation,weak,Deteriorating,Focus,0.197,96.0,Gaming Publishers & Platforms,83.2,confirmed,,0.0,0.0,,,,"Oracle earnings (cloud growth, data-center financing) 2026-12-14",,,,,,high,3,1,,,,,pending
+2026-12-10,AZTA,watch,kq,weak,Deteriorating,Focus,0.299,96.0,Life Science Tools,74.0,fading,,0.0,0.0,,,,"Oracle earnings (cloud growth, data-center financing) 2026-12-14",,,,,,high,2,1,,,,,pending
+2026-12-10,ETON,watch,kq,weak,Deteriorating,Focus,0.299,99.0,Mid-cap Biotech,77.8,neutral,,0.0,0.0,,,,"Oracle earnings (cloud growth, data-center financing) 2026-12-14",,,,,,high,2,1,,,,,pending
+2026-12-10,SAIL,watch,kq,weak,Deteriorating,Focus,0.299,92.0,Identity & Security Tools,98.0,steady,,0.0,0.0,,,,"Oracle earnings (cloud growth, data-center financing) 2026-12-14",earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
