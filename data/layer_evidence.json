@@ -74,9 +74,9 @@
   }
  },
  "log": {
-  "asof": "2026-12-11",
-  "closed": 757,
-  "dates": 34,
+  "asof": "2026-12-12",
+  "closed": 778,
+  "dates": 35,
   "catalyst_positive": {
    "n_good": 65,
    "n_bad": 57,
@@ -120,26 +120,26 @@
    "passed": false
   },
   "macro_tailwind": {
-   "n_good": 189,
-   "n_bad": 132,
-   "avg_good": -0.01202,
-   "avg_bad": -0.00105,
-   "dates": 18,
-   "diff": -0.01097,
-   "t": 1.21,
+   "n_good": 192,
+   "n_bad": 140,
+   "avg_good": -0.01187,
+   "avg_bad": 0.00103,
+   "dates": 19,
+   "diff": -0.0129,
+   "t": 1.06,
    "halves": [
     0.04885,
-    -0.00973
+    -0.01251
    ],
    "passed": false
   },
   "more_support": {
    "n_good": 28,
-   "n_bad": 380,
+   "n_bad": 392,
    "avg_good": 0.00453,
-   "avg_bad": -0.00124,
+   "avg_bad": -0.001,
    "dates": 14,
-   "diff": 0.00577,
+   "diff": 0.00553,
    "t": 0.62,
    "halves": [
     0.00035,
@@ -160,10 +160,10 @@
   },
   "brief_low_risk": {
    "n_good": 0,
-   "n_bad": 572,
-   "dates": 26,
+   "n_bad": 593,
+   "dates": 27,
    "avg_good": null,
-   "avg_bad": -0.01176,
+   "avg_bad": -0.01126,
    "test": "welch over dates",
    "diff": null,
    "t": null,
