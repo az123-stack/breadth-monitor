@@ -1,35 +1,35 @@
 {
  "macro_fit": {
-  "asof": "2026-12-05",
-  "signals": 6838,
-  "from": "2025-05-19",
-  "to": "2026-11-25",
+  "asof": "2026-12-12",
+  "signals": 6983,
+  "from": "2025-05-27",
+  "to": "2026-12-03",
   "rule": "tailwind = macro moves of the last 5 sessions imply > +0.25% for the stock (real sensitivities only); headwind < -0.25%; result = actionable 5-session return of each Trade Setups signal",
   "tail5": {
-   "n_good": 1047,
-   "n_bad": 840,
-   "avg_good": 0.0068,
-   "avg_bad": 0.00863,
-   "dates": 230,
-   "diff": -0.00183,
-   "t": 0.25,
+   "n_good": 1066,
+   "n_bad": 855,
+   "avg_good": 0.00671,
+   "avg_bad": 0.00695,
+   "dates": 236,
+   "diff": -0.00024,
+   "t": 0.04,
    "halves": [
-    -0.00425,
-    0.0076
+    -0.00785,
+    0.00838
    ],
    "passed": false
   },
   "tail20": {
-   "n_good": 1075,
-   "n_bad": 903,
-   "avg_good": 0.00952,
-   "avg_bad": 0.0086,
-   "dates": 227,
-   "diff": 0.00092,
-   "t": -0.31,
+   "n_good": 1084,
+   "n_bad": 933,
+   "avg_good": 0.00832,
+   "avg_bad": 0.00796,
+   "dates": 233,
+   "diff": 0.00036,
+   "t": -0.94,
    "halves": [
-    -0.00065,
-    -0.00342
+    -0.00589,
+    -0.00602
    ],
    "passed": false
   },
@@ -37,9 +37,9 @@
   "by_setup": {
    "ath": {
     "n_good": 236,
-    "n_bad": 146,
-    "diff": 0.00297,
-    "t": 0.04
+    "n_bad": 149,
+    "diff": 0.00251,
+    "t": -0.28
    },
    "kq": {
     "n_good": 12,
@@ -48,28 +48,28 @@
     "t": null
    },
    "pullback": {
-    "n_good": 148,
-    "n_bad": 236,
-    "diff": 0.00948,
-    "t": 0.56
+    "n_good": 149,
+    "n_bad": 235,
+    "diff": 0.00878,
+    "t": 0.53
    },
    "rotation": {
-    "n_good": 257,
-    "n_bad": 199,
-    "diff": -0.01631,
-    "t": -0.62
+    "n_good": 259,
+    "n_bad": 201,
+    "diff": -0.01267,
+    "t": -0.51
    },
    "round": {
-    "n_good": 315,
-    "n_bad": 208,
-    "diff": -0.00154,
-    "t": 0.39
+    "n_good": 327,
+    "n_bad": 216,
+    "diff": 0.00194,
+    "t": 0.46
    },
    "vcp": {
-    "n_good": 79,
-    "n_bad": 41,
-    "diff": -0.00107,
-    "t": -1.29
+    "n_good": 83,
+    "n_bad": 44,
+    "diff": -0.00021,
+    "t": -1.19
    }
   }
  },
