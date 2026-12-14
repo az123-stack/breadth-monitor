@@ -1,83 +1,12 @@
 {
  "date": "2026-12-14",
- "asof": "2026-12-14T06:11",
+ "asof": "2026-12-14T06:22",
  "data_date": "2026-12-11",
  "longs": [],
  "shorts": [],
  "top": [],
  "need_why": [],
- "drivers": [
-  {
-   "name": "Gold",
-   "why": "the gold price drives miners' margins",
-   "gap": -0.0202,
-   "same": 1.0,
-   "n": 8,
-   "fires": true,
-   "dir": "down",
-   "proxy": "GLD",
-   "proxy_gap": -0.0109,
-   "drive": -0.0109,
-   "names": [
-    {
-     "t": "GFI",
-     "gap": -0.0207,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.94
-    },
-    {
-     "t": "AU",
-     "gap": -0.028,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.87
-    },
-    {
-     "t": "AEM",
-     "gap": -0.0233,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.84
-    },
-    {
-     "t": "KGC",
-     "gap": -0.0183,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.68
-    },
-    {
-     "t": "NEM",
-     "gap": -0.0227,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.62
-    },
-    {
-     "t": "WPM",
-     "gap": -0.0109,
-     "how": "precious-metals streamer",
-     "tie": "major",
-     "beta": 1.85
-    },
-    {
-     "t": "RGLD",
-     "gap": -0.0209,
-     "how": "royalty and streaming",
-     "tie": "major",
-     "beta": 1.41
-    },
-    {
-     "t": "FNV",
-     "gap": -0.0165,
-     "how": "royalty and streaming",
-     "tie": "major",
-     "beta": 1.29
-    }
-   ]
-  }
- ],
+ "drivers": [],
  "seen": [
   "AU",
   "WPM"
