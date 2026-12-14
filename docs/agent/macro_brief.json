@@ -1,50 +1,74 @@
 {
- "for_date": "2026-12-10",
- "written": "2026-12-11T12:04Z",
- "headline": "Stocks sold off about 3% on CPI day, extending a two-month slide (S&P 500 roughly 10% below its Oct 6 high) after the Fed hiked and signaled more hikes in 2027, with AI-buildout fears and the Nvidia CEO scandal hitting tech.",
+ "for_date": "2026-12-11",
+ "written": "2026-12-14T12:04Z",
+ "headline": "A nervous AI trade steadies after selling off, with Oracle (today) and Micron (Thursday) as the next tests and the 10-year yield still near 4.9% after last week's Fed hike.",
  "risk": "high",
- "rates": "The 10-year yield is near 4.9% and the 30-year near 5.3%, with the curve at its flattest in two years after the Fed's hawkish dots.",
- "fed": "The Fed (Chair Warsh) raised rates 12-0 to 4.00%-4.25% on Dec 9 and the dots imply at least another half-point of hikes in 2027, with a January hike priced about 69% on Polymarket.",
- "oil": "WTI is near $77 and Brent near $85, down about 5% to the lowest since August as the Iran-war risk premium fades and Hormuz shipments recover.",
- "geo": "Scandal over Nvidia CEO Jensen Huang's alleged ties to a woman accused of Chinese intelligence links is still spreading, and new US tariff threats from late November linger.",
+ "rates": "The 10-year is about 4.90%, the 2-year 4.78% and the 30-year 5.27% this morning, after the Fed hiked to 4.00-4.25% on Dec 9 and projected further hikes in 2027.",
+ "fed": "No FOMC decision this week (next is Jan 26-27); Musalem speaks today, Bowman Tuesday and Wednesday, and Williams Tuesday.",
+ "oil": "Brent is near $85 and WTI near $78, bouncing after Friday's roughly 6% drop as Houthi attacks on Saudi targets revive supply worries.",
+ "geo": "Houthi attacks on Saudi Arabia and disputed Iranian claims of tankers hitting mines in Hormuz keep supply risk live; the House passed a resolution to end hostilities with Iran, and Trump and Xi are due to dine Tuesday night.",
  "events": [
   {
    "date": "2026-12-14",
-   "time": "After close ET",
-   "name": "Oracle earnings (cloud growth, data-center financing)",
+   "time": "after close",
+   "name": "Oracle earnings",
    "impact": "high"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "8:30 AM ET",
+   "name": "PPI (November) and Empire State manufacturing",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "1:15 PM ET",
+   "name": "Fed's Williams speaks",
+   "impact": "medium"
   },
   {
    "date": "2026-12-16",
    "time": "8:30 AM ET",
-   "name": "November retail sales",
+   "name": "Retail sales (November)",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "9:45 AM ET",
+   "name": "S&P Global flash PMIs (December)",
    "impact": "medium"
   },
   {
    "date": "2026-12-17",
-   "time": "Before open ET",
-   "name": "Accenture and Cintas earnings",
+   "time": "8:30 AM ET",
+   "name": "Jobless claims, housing starts, Philly Fed",
    "impact": "medium"
   },
   {
    "date": "2026-12-17",
-   "time": "After close ET",
-   "name": "Micron earnings (margins, backlog)",
-   "impact": "medium"
+   "time": "after close",
+   "name": "Micron earnings",
+   "impact": "high"
   },
   {
    "date": "2026-12-17",
-   "time": "After close ET",
+   "time": "after close",
    "name": "Nike earnings",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:00 AM ET",
+   "name": "University of Michigan sentiment and inflation expectations (final)",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-rocky-week-5081456",
-  "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
-  "https://unusualwhales.com/news/cpi-report-live-updates-november-2026",
-  "https://www.atlas-stocks.com/calendar/earnings/next-week",
-  "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026",
-  "https://worldoil.com/news/2026/11/1/opec-subgroup-keeps-oil-production-quotas-unchanged-for-december/"
+  "https://morningbeat.net/article/finance/4761588/us-treasurys-edge-higher-as-investors-weigh-further-rates-hikes",
+  "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+  "https://www.brecorder.com/news/40453501/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+  "https://home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-14-2026-14122026",
+  "https://investrade.com/weekly-event-calendar-12-14-2026-12-18-2026/",
+  "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
  ]
 }
