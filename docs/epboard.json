@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "asof": "2026-12-14T09:16",
+ "asof": "2026-12-14T09:27",
  "data_date": "2026-12-11",
  "longs": [
   {
@@ -10,11 +10,11 @@
     {
      "kind": "group",
      "label": "Immunology & Inflammation moving together",
-     "detail": "group gapping +3.8%, #6 on Strength",
+     "detail": "group gapping +3.5%, #6 on Strength",
      "peers": [
       {
        "t": "ORKA",
-       "gap": 0.1215
+       "gap": 0.111
       },
       {
        "t": "TGTX",
@@ -36,19 +36,19 @@
    "extra": false,
    "name": "Oruka Therapeutics, Inc.",
    "sub": "Immunology & Inflammation",
-   "gap": 0.1215,
-   "gap_adr": 2.26,
+   "gap": 0.111,
+   "gap_adr": 2.07,
    "rs": 97.0,
    "off_hi": -0.1856,
    "adr": 5.37,
    "dv": 98,
    "score": 7,
    "why": [
-    "EP-size gap +12%",
+    "EP-size gap +11%",
     "catalyst agent: strong news",
     "RS 97",
     "#6 group (Immunology & Inflammation)",
-    "second catalyst: Immunology & Inflammation gapping +3.8%"
+    "second catalyst: Immunology & Inflammation gapping +3.5%"
    ],
    "warn": [],
    "earn": null,
@@ -62,15 +62,15 @@
    "extra": true,
    "name": "Lincoln National Corp.",
    "sub": null,
-   "gap": 0.0809,
-   "gap_adr": 2.39,
+   "gap": 0.0666,
+   "gap_adr": 1.97,
    "rs": 29.0,
    "off_hi": -0.2719,
    "adr": 3.38,
    "dv": 69,
-   "score": 2,
+   "score": 0,
    "why": [
-    "EP-size gap +8%"
+    "gap +6.7%"
    ],
    "warn": [],
    "earn": null,
@@ -85,19 +85,19 @@
     {
      "kind": "group",
      "label": "Rare Earths & Critical Minerals moving together",
-     "detail": "group gapping -2.8%, #153 on Strength",
+     "detail": "group gapping -2.9%, #153 on Strength",
      "peers": [
       {
        "t": "USAR",
-       "gap": -0.1411
+       "gap": -0.1384
       },
       {
        "t": "MP",
-       "gap": -0.0275
+       "gap": -0.0236
       },
       {
        "t": "UAMY",
-       "gap": -0.0099
+       "gap": -0.0198
       },
       {
        "t": "NB",
@@ -105,7 +105,7 @@
       },
       {
        "t": "TMC",
-       "gap": 0.0232
+       "gap": 0.0258
       }
      ]
     }
@@ -114,18 +114,18 @@
    "extra": false,
    "name": "USA Rare Earth, Inc.",
    "sub": "Rare Earths & Critical Minerals",
-   "gap": -0.1411,
-   "gap_adr": -1.36,
+   "gap": -0.1384,
+   "gap_adr": -1.33,
    "rs": 1.0,
    "off_hi": -0.8055,
    "adr": 10.38,
    "dv": 105,
    "score": 6,
    "why": [
-    "big gap -14.1% (-1.4 ADR)",
+    "big gap -13.8% (-1.3 ADR)",
     "RS 1",
     "downtrend, -81% off high",
-    "Rare Earths & Critical Minerals gapping -2.8%"
+    "Rare Earths & Critical Minerals gapping -2.9%"
    ],
    "warn": [],
    "earn": null,
@@ -145,15 +145,15 @@
    "extra": false,
    "name": "Bristol-Myers Squibb Co.",
    "sub": "Large-cap Pharma",
-   "gap": -0.0681,
-   "gap_adr": -2.61,
+   "gap": -0.073,
+   "gap_adr": -2.8,
    "rs": 60.0,
    "off_hi": -0.1273,
    "adr": 2.61,
    "dv": 702,
    "score": 6,
    "why": [
-    "big gap -6.8% (-2.6 ADR)",
+    "big gap -7.3% (-2.8 ADR)",
     "catalyst agent: strong bad news",
     "downtrend, under the 50 EMA",
     "$0.7B/day"
@@ -176,15 +176,15 @@
    "extra": false,
    "name": "Boeing Company",
    "sub": "Commercial Aerospace",
-   "gap": -0.0374,
-   "gap_adr": -1.29,
+   "gap": -0.0383,
+   "gap_adr": -1.32,
    "rs": 18.0,
    "off_hi": -0.3715,
    "adr": 2.89,
    "dv": 1328,
    "score": 4,
    "why": [
-    "gap -3.7%",
+    "gap -3.8%",
     "RS 18",
     "downtrend, -37% off high",
     "$1.3B/day"
@@ -200,7 +200,6 @@
   "BMY"
  ],
  "need_why": [
-  "LNC",
   "USAR"
  ],
  "drivers": [],
