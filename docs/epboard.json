@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "asof": "2026-12-14T08:43",
+ "asof": "2026-12-14T08:54",
  "data_date": "2026-12-11",
  "longs": [
   {
@@ -17,15 +17,15 @@
    "extra": false,
    "name": "Oruka Therapeutics, Inc.",
    "sub": "Immunology & Inflammation",
-   "gap": 0.1482,
-   "gap_adr": 2.76,
+   "gap": 0.1333,
+   "gap_adr": 2.48,
    "rs": 97.0,
    "off_hi": -0.1856,
    "adr": 5.37,
    "dv": 98,
    "score": 6,
    "why": [
-    "EP-size gap +15%",
+    "EP-size gap +13%",
     "catalyst agent: strong news",
     "RS 97",
     "#6 group (Immunology & Inflammation)"
@@ -59,6 +59,38 @@
  ],
  "shorts": [
   {
+   "t": "BA",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "news",
+     "label": "News",
+     "detail": "Dec 14: GE's fix for a seal in the 777X's GE9X engine failed validation testing, raising delay risk for a stock already near its 52-week low."
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Boeing Company",
+   "sub": "Commercial Aerospace",
+   "gap": -0.0465,
+   "gap_adr": -1.61,
+   "rs": 18.0,
+   "off_hi": -0.3715,
+   "adr": 2.89,
+   "dv": 1328,
+   "score": 7,
+   "why": [
+    "gap -4.7%",
+    "headline mover: a $1B/day name 1.6 ADRs out of range always has news",
+    "RS 18",
+    "downtrend, -37% off high",
+    "$1.3B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": "Dec 14: GE's fix for a seal in the 777X's GE9X engine failed validation testing, raising delay risk for a stock already near its 52-week low."
+  },
+  {
    "t": "BMY",
    "side": "short",
    "cats": [
@@ -72,8 +104,8 @@
    "extra": false,
    "name": "Bristol-Myers Squibb Co.",
    "sub": "Large-cap Pharma",
-   "gap": -0.072,
-   "gap_adr": -2.76,
+   "gap": -0.0718,
+   "gap_adr": -2.75,
    "rs": 60.0,
    "off_hi": -0.1273,
    "adr": 2.61,
@@ -88,40 +120,10 @@
    "warn": [],
    "earn": null,
    "news": "Dec 14: the Phase 3 LIBREXIA Stroke trial of blood thinner milvexian missed its primary endpoint; the atrial fibrillation trial reads out in Q1 2027."
-  },
-  {
-   "t": "BA",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "news",
-     "label": "News",
-     "detail": "Dec 14: GE's fix for a seal in the 777X's GE9X engine failed validation testing, raising delay risk for a stock already near its 52-week low."
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Boeing Company",
-   "sub": "Commercial Aerospace",
-   "gap": -0.0373,
-   "gap_adr": -1.29,
-   "rs": 18.0,
-   "off_hi": -0.3715,
-   "adr": 2.89,
-   "dv": 1328,
-   "score": 4,
-   "why": [
-    "gap -3.7%",
-    "RS 18",
-    "downtrend, -37% off high",
-    "$1.3B/day"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": "Dec 14: GE's fix for a seal in the 777X's GE9X engine failed validation testing, raising delay risk for a stock already near its 52-week low."
   }
  ],
  "top": [
+  "BA",
   "ORKA",
   "BMY"
  ],
