@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "asof": "2026-12-14T07:38",
+ "asof": "2026-12-14T07:49",
  "data_date": "2026-12-11",
  "longs": [
   {
@@ -17,15 +17,15 @@
    "extra": false,
    "name": "Oruka Therapeutics, Inc.",
    "sub": "Immunology & Inflammation",
-   "gap": 0.1481,
-   "gap_adr": 2.76,
+   "gap": 0.1216,
+   "gap_adr": 2.26,
    "rs": 97.0,
    "off_hi": -0.1856,
    "adr": 5.37,
    "dv": 98,
    "score": 6,
    "why": [
-    "EP-size gap +15%",
+    "EP-size gap +12%",
     "catalyst agent: strong news",
     "RS 97",
     "#6 group (Immunology & Inflammation)"
@@ -37,6 +37,37 @@
  ],
  "shorts": [
   {
+   "t": "BMY",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "news",
+     "label": "News",
+     "detail": "Dec 14: the Phase 3 LIBREXIA Stroke trial of blood thinner milvexian missed its primary endpoint; the atrial fibrillation trial reads out in Q1 2027."
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Bristol-Myers Squibb Co.",
+   "sub": "Large-cap Pharma",
+   "gap": -0.0801,
+   "gap_adr": -3.07,
+   "rs": 60.0,
+   "off_hi": -0.1273,
+   "adr": 2.61,
+   "dv": 702,
+   "score": 6,
+   "why": [
+    "big gap -8.0% (-3.1 ADR)",
+    "catalyst agent: strong bad news",
+    "downtrend, under the 50 EMA",
+    "$0.7B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": "Dec 14: the Phase 3 LIBREXIA Stroke trial of blood thinner milvexian missed its primary endpoint; the atrial fibrillation trial reads out in Q1 2027."
+  },
+  {
    "t": "BA",
    "side": "short",
    "cats": [
@@ -47,11 +78,11 @@
      "peers": [
       {
        "t": "BA",
-       "gap": -0.0405
+       "gap": -0.0393
       },
       {
        "t": "GE",
-       "gap": -0.0265
+       "gap": -0.0268
       },
       {
        "t": "HWM",
@@ -81,15 +112,15 @@
    "extra": false,
    "name": "Boeing Company",
    "sub": "Commercial Aerospace",
-   "gap": -0.0405,
-   "gap_adr": -1.4,
+   "gap": -0.0393,
+   "gap_adr": -1.36,
    "rs": 18.0,
    "off_hi": -0.3715,
    "adr": 2.89,
    "dv": 1328,
-   "score": 6,
+   "score": 5,
    "why": [
-    "gap -4.1%",
+    "gap -3.9%",
     "RS 18",
     "downtrend, -37% off high",
     "Commercial Aerospace gapping -1.1%",
@@ -98,43 +129,12 @@
    "warn": [],
    "earn": null,
    "news": "Dec 14: GE's fix for a seal in the 777X's GE9X engine failed validation testing, raising delay risk for a stock already near its 52-week low."
-  },
-  {
-   "t": "BMY",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "news",
-     "label": "News",
-     "detail": "Dec 14: the Phase 3 LIBREXIA Stroke trial of blood thinner milvexian missed its primary endpoint; the atrial fibrillation trial reads out in Q1 2027."
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Bristol-Myers Squibb Co.",
-   "sub": "Large-cap Pharma",
-   "gap": -0.0902,
-   "gap_adr": -3.45,
-   "rs": 60.0,
-   "off_hi": -0.1273,
-   "adr": 2.61,
-   "dv": 702,
-   "score": 6,
-   "why": [
-    "big gap -9.0% (-3.5 ADR)",
-    "catalyst agent: strong bad news",
-    "downtrend, under the 50 EMA",
-    "$0.7B/day"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": "Dec 14: the Phase 3 LIBREXIA Stroke trial of blood thinner milvexian missed its primary endpoint; the atrial fibrillation trial reads out in Q1 2027."
   }
  ],
  "top": [
-  "BA",
   "ORKA",
-  "BMY"
+  "BMY",
+  "BA"
  ],
  "need_why": [],
  "drivers": [],
