@@ -1,14 +1,164 @@
 {
  "date": "2026-12-14",
- "asof": "2026-12-14T06:54",
+ "asof": "2026-12-14T07:05",
  "data_date": "2026-12-11",
- "longs": [],
- "shorts": [],
- "top": [],
- "need_why": [],
+ "longs": [
+  {
+   "t": "ORKA",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": false,
+   "name": "Oruka Therapeutics, Inc.",
+   "sub": "Immunology & Inflammation",
+   "gap": 0.1162,
+   "gap_adr": 2.16,
+   "rs": 97.0,
+   "off_hi": -0.1856,
+   "adr": 5.37,
+   "dv": 98,
+   "score": 5,
+   "why": [
+    "EP-size gap +12%",
+    "RS 97",
+    "#6 group (Immunology & Inflammation)"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  }
+ ],
+ "shorts": [
+  {
+   "t": "BA",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Commercial Aerospace moving together",
+     "detail": "group gapping -2.3%, #29 on Strength",
+     "peers": [
+      {
+       "t": "BA",
+       "gap": -0.0367
+      },
+      {
+       "t": "GE",
+       "gap": -0.0367
+      },
+      {
+       "t": "ATI",
+       "gap": 0.004
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Boeing Company",
+   "sub": "Commercial Aerospace",
+   "gap": -0.0367,
+   "gap_adr": -1.27,
+   "rs": 18.0,
+   "off_hi": -0.3715,
+   "adr": 2.89,
+   "dv": 1328,
+   "score": 5,
+   "why": [
+    "gap -3.7%",
+    "RS 18",
+    "downtrend, -37% off high",
+    "Commercial Aerospace gapping -2.3%",
+    "$1.3B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "BMY",
+   "side": "short",
+   "cats": [],
+   "ncat": 0,
+   "extra": false,
+   "name": "Bristol-Myers Squibb Co.",
+   "sub": "Large-cap Pharma",
+   "gap": -0.0868,
+   "gap_adr": -3.33,
+   "rs": 60.0,
+   "off_hi": -0.1273,
+   "adr": 2.61,
+   "dv": 702,
+   "score": 4,
+   "why": [
+    "big gap -8.7% (-3.3 ADR)",
+    "downtrend, under the 50 EMA",
+    "$0.7B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "GE",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Commercial Aerospace moving together",
+     "detail": "group gapping -2.3%, #29 on Strength",
+     "peers": [
+      {
+       "t": "BA",
+       "gap": -0.0367
+      },
+      {
+       "t": "GE",
+       "gap": -0.0367
+      },
+      {
+       "t": "ATI",
+       "gap": 0.004
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "GE Aerospace",
+   "sub": "Commercial Aerospace",
+   "gap": -0.0367,
+   "gap_adr": -1.39,
+   "rs": 73.0,
+   "off_hi": -0.1097,
+   "adr": 2.64,
+   "dv": 1612,
+   "score": 2,
+   "why": [
+    "gap -3.7%",
+    "Commercial Aerospace gapping -2.3%",
+    "$1.6B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  }
+ ],
+ "top": [
+  "BA"
+ ],
+ "need_why": [
+  "ORKA",
+  "BA",
+  "BMY"
+ ],
  "drivers": [],
  "seen": [
   "AU",
+  "BA",
+  "BMY",
+  "GE",
+  "ORKA",
   "WPM"
  ],
  "reported": [
