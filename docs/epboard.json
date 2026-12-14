@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "asof": "2026-12-14T08:22",
+ "asof": "2026-12-14T08:32",
  "data_date": "2026-12-11",
  "longs": [
   {
@@ -17,8 +17,8 @@
    "extra": false,
    "name": "Oruka Therapeutics, Inc.",
    "sub": "Immunology & Inflammation",
-   "gap": 0.1529,
-   "gap_adr": 2.85,
+   "gap": 0.1486,
+   "gap_adr": 2.77,
    "rs": 97.0,
    "off_hi": -0.1856,
    "adr": 5.37,
@@ -33,6 +33,28 @@
    "warn": [],
    "earn": null,
    "news": "Dec 14: positive week-52 psoriasis data for ORKA-001 (89% of no-dose complete responders stayed clear), supporting yearly dosing; Phase 3 to start Q1 2027."
+  },
+  {
+   "t": "LNC",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "Lincoln National Corp.",
+   "sub": null,
+   "gap": 0.0704,
+   "gap_adr": 2.08,
+   "rs": 29.0,
+   "off_hi": -0.2719,
+   "adr": 3.38,
+   "dv": 69,
+   "score": 0,
+   "why": [
+    "gap +7.0%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
   }
  ],
  "shorts": [
@@ -50,15 +72,15 @@
    "extra": false,
    "name": "Bristol-Myers Squibb Co.",
    "sub": "Large-cap Pharma",
-   "gap": -0.0751,
-   "gap_adr": -2.88,
+   "gap": -0.0696,
+   "gap_adr": -2.67,
    "rs": 60.0,
    "off_hi": -0.1273,
    "adr": 2.61,
    "dv": 702,
    "score": 6,
    "why": [
-    "big gap -7.5% (-2.9 ADR)",
+    "big gap -7.0% (-2.7 ADR)",
     "catalyst agent: strong bad news",
     "downtrend, under the 50 EMA",
     "$0.7B/day"
@@ -82,7 +104,7 @@
    "name": "Boeing Company",
    "sub": "Commercial Aerospace",
    "gap": -0.0377,
-   "gap_adr": -1.31,
+   "gap_adr": -1.3,
    "rs": 18.0,
    "off_hi": -0.3715,
    "adr": 2.89,
@@ -110,6 +132,7 @@
   "BA",
   "BMY",
   "GE",
+  "LNC",
   "ORKA",
   "WPM"
  ],
