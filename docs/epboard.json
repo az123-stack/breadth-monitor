@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "asof": "2026-12-14T08:54",
+ "asof": "2026-12-14T09:05",
  "data_date": "2026-12-11",
  "longs": [
   {
@@ -8,27 +8,47 @@
    "side": "long",
    "cats": [
     {
+     "kind": "group",
+     "label": "Immunology & Inflammation moving together",
+     "detail": "group gapping +3.7%, #6 on Strength",
+     "peers": [
+      {
+       "t": "ORKA",
+       "gap": 0.1162
+      },
+      {
+       "t": "TGTX",
+       "gap": 0.0049
+      },
+      {
+       "t": "SYRE",
+       "gap": -0.011
+      }
+     ]
+    },
+    {
      "kind": "news",
      "label": "News",
      "detail": "Dec 14: positive week-52 psoriasis data for ORKA-001 (89% of no-dose complete responders stayed clear), supporting yearly dosing; Phase 3 to start Q1 2027."
     }
    ],
-   "ncat": 1,
+   "ncat": 2,
    "extra": false,
    "name": "Oruka Therapeutics, Inc.",
    "sub": "Immunology & Inflammation",
-   "gap": 0.1333,
-   "gap_adr": 2.48,
+   "gap": 0.1162,
+   "gap_adr": 2.16,
    "rs": 97.0,
    "off_hi": -0.1856,
    "adr": 5.37,
    "dv": 98,
-   "score": 6,
+   "score": 7,
    "why": [
-    "EP-size gap +13%",
+    "EP-size gap +12%",
     "catalyst agent: strong news",
     "RS 97",
-    "#6 group (Immunology & Inflammation)"
+    "#6 group (Immunology & Inflammation)",
+    "second catalyst: Immunology & Inflammation gapping +3.7%"
    ],
    "warn": [],
    "earn": null,
@@ -42,15 +62,15 @@
    "extra": true,
    "name": "Lincoln National Corp.",
    "sub": null,
-   "gap": 0.0704,
-   "gap_adr": 2.08,
+   "gap": 0.0725,
+   "gap_adr": 2.14,
    "rs": 29.0,
    "off_hi": -0.2719,
    "adr": 3.38,
    "dv": 69,
    "score": 0,
    "why": [
-    "gap +7.0%"
+    "gap +7.2%"
    ],
    "warn": [],
    "earn": null,
@@ -72,15 +92,15 @@
    "extra": false,
    "name": "Boeing Company",
    "sub": "Commercial Aerospace",
-   "gap": -0.0465,
-   "gap_adr": -1.61,
+   "gap": -0.0454,
+   "gap_adr": -1.57,
    "rs": 18.0,
    "off_hi": -0.3715,
    "adr": 2.89,
    "dv": 1328,
    "score": 7,
    "why": [
-    "gap -4.7%",
+    "gap -4.5%",
     "headline mover: a $1B/day name 1.6 ADRs out of range always has news",
     "RS 18",
     "downtrend, -37% off high",
@@ -123,8 +143,8 @@
   }
  ],
  "top": [
-  "BA",
   "ORKA",
+  "BA",
   "BMY"
  ],
  "need_why": [],
