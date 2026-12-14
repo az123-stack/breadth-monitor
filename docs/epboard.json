@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "asof": "2026-12-14T07:49",
+ "asof": "2026-12-14T08:00",
  "data_date": "2026-12-11",
  "longs": [
   {
@@ -17,15 +17,15 @@
    "extra": false,
    "name": "Oruka Therapeutics, Inc.",
    "sub": "Immunology & Inflammation",
-   "gap": 0.1216,
-   "gap_adr": 2.26,
+   "gap": 0.1491,
+   "gap_adr": 2.78,
    "rs": 97.0,
    "off_hi": -0.1856,
    "adr": 5.37,
    "dv": 98,
    "score": 6,
    "why": [
-    "EP-size gap +12%",
+    "EP-size gap +15%",
     "catalyst agent: strong news",
     "RS 97",
     "#6 group (Immunology & Inflammation)"
@@ -50,15 +50,15 @@
    "extra": false,
    "name": "Bristol-Myers Squibb Co.",
    "sub": "Large-cap Pharma",
-   "gap": -0.0801,
-   "gap_adr": -3.07,
+   "gap": -0.0778,
+   "gap_adr": -2.98,
    "rs": 60.0,
    "off_hi": -0.1273,
    "adr": 2.61,
    "dv": 702,
    "score": 6,
    "why": [
-    "big gap -8.0% (-3.1 ADR)",
+    "big gap -7.8% (-3.0 ADR)",
     "catalyst agent: strong bad news",
     "downtrend, under the 50 EMA",
     "$0.7B/day"
@@ -78,11 +78,11 @@
      "peers": [
       {
        "t": "BA",
-       "gap": -0.0393
+       "gap": -0.0385
       },
       {
        "t": "GE",
-       "gap": -0.0268
+       "gap": -0.0245
       },
       {
        "t": "HWM",
@@ -90,7 +90,7 @@
       },
       {
        "t": "HEI",
-       "gap": 0.0004
+       "gap": 0.0006
       },
       {
        "t": "ATI",
@@ -112,8 +112,8 @@
    "extra": false,
    "name": "Boeing Company",
    "sub": "Commercial Aerospace",
-   "gap": -0.0393,
-   "gap_adr": -1.36,
+   "gap": -0.0385,
+   "gap_adr": -1.33,
    "rs": 18.0,
    "off_hi": -0.3715,
    "adr": 2.89,
