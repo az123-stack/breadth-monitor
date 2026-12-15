@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "asof": "2026-12-15T06:32",
+ "asof": "2026-12-15T06:43",
  "data_date": "2026-12-14",
  "longs": [],
  "shorts": [
@@ -16,15 +16,15 @@
      "beta": 1.55,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.0079,
+     "driver_gap": -0.0072,
      "proxy": "IBIT",
-     "proxy_gap": -0.0232,
+     "proxy_gap": -0.0251,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.55,
-       "gap": -0.012
+       "gap": -0.0151
       },
       {
        "t": "MARA",
@@ -54,7 +54,7 @@
        "t": "GLXY",
        "tie": "major",
        "beta": 1.25,
-       "gap": -0.0045
+       "gap": 0.0022
       },
       {
        "t": "COIN",
@@ -66,7 +66,7 @@
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.93,
-       "gap": -0.0097
+       "gap": -0.0076
       }
      ]
     }
@@ -75,15 +75,15 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": -0.012,
-   "gap_adr": -0.16,
+   "gap": -0.0151,
+   "gap_adr": -0.2,
    "rs": 2.0,
    "off_hi": -0.7003,
    "adr": 7.72,
    "dv": 1463,
    "score": 8,
    "why": [
-    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.6% expected, only -1.2% so far (catch-down risk)",
+    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.9% expected, only -1.5% so far (catch-down risk)",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 2",
@@ -105,18 +105,18 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0079,
-   "same": 1.0,
+   "gap": -0.0072,
+   "same": 0.88,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0232,
-   "drive": -0.0232,
+   "proxy_gap": -0.0251,
+   "drive": -0.0251,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.012,
+     "gap": -0.0151,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.55
@@ -151,7 +151,7 @@
     },
     {
      "t": "GLXY",
-     "gap": -0.0045,
+     "gap": 0.0022,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.25
@@ -165,7 +165,7 @@
     },
     {
      "t": "HOOD",
-     "gap": -0.0097,
+     "gap": -0.0076,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.93
