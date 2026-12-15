@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-14T13:14:16Z",
+ "updated": "2026-12-15T13:13:15Z",
  "episodes": [
+  {
+   "id": "2026-12-15-am",
+   "date": "2026-12-15",
+   "slot": "am",
+   "format": "two_host",
+   "format_name": "Two-host show",
+   "title": "Oracle lifts futures; PPI at 8:30 AM",
+   "name": "2026-12-15-am-two_host-130911.mp3",
+   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-15-am-two_host-130911.mp3",
+   "bytes": 2726064,
+   "seconds": 454,
+   "words": 1279,
+   "summary": "Data today. 8:30 AM November PPI (producer prices). Consensus is a small fall, about minus 0.2 percent for the month and plus 0.2 percent core (other previews say minus 0.1 percent). This is written before the release. The Fed raised rates Dec 9 and signaled more hikes, so a hot print would hit growth stocks first. Where we are. Scenario A: money is leaving still holds. Official data through Monday: 67 percent of dollar volume in falling stocks (net minus 225 billion dollars), 67 stocks up 4 pe",
+   "published": "2026-12-15T13:13:15Z"
+  },
   {
    "id": "2026-12-14-am",
    "date": "2026-12-14",
@@ -195,21 +210,6 @@
    "words": 880,
    "summary": "Data today. 8:30 AM October PCE inflation (core seen 0.3 percent on the month, 3.2 percent on the year) and Q3 GDP, second estimate. Markets price about a 96 percent chance of a December rate hike, so a hot number hurts growth stocks. The data card covers the reaction. Where we are. Still W: selling paused, no side picked. Officially, Tuesday had 56.9 percent of dollar volume in falling stocks (net minus 96 billion dollars), 253 stocks up 4 percent+ against 126 down, 53 new highs, 84 new lows,",
    "published": "2026-11-25T13:10:45Z"
-  },
-  {
-   "id": "2026-11-24-am",
-   "date": "2026-11-24",
-   "slot": "am",
-   "format": "narrative",
-   "format_name": "Story-first",
-   "title": "Retail gaps up, AI gives back Monday's thrust",
-   "name": "2026-11-24-am-narrative-130942.mp3",
-   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-11-24-am-narrative-130942.mp3",
-   "bytes": 2652048,
-   "seconds": 442,
-   "words": 1226,
-   "summary": "Where we are. Scenario B (money is coming back) holds on official numbers for Nov 23: only 11.8 percent of dollar volume in falling stocks, net plus 668 billion dollars, 339 stocks up 4 percent+ against 26 down, new lows fell to 72 (from 339) and new highs are still just 22, T2108 36.5. That is a real thrust day after a washout. This morning the market hands part of it back. Pre-market (7:47 AM ET): S and P futures minus 1.03 percent, Nasdaq-100 minus 1.82 percent, Russell 2000 minus 0.64 percen",
-   "published": "2026-11-24T13:13:32Z"
   }
  ]
 }
