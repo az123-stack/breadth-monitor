@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "asof": "2026-12-15T06:43",
+ "asof": "2026-12-15T06:54",
  "data_date": "2026-12-14",
  "longs": [],
  "shorts": [
@@ -16,15 +16,15 @@
      "beta": 1.55,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.0072,
+     "driver_gap": -0.0073,
      "proxy": "IBIT",
-     "proxy_gap": -0.0251,
+     "proxy_gap": -0.0247,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.55,
-       "gap": -0.0151
+       "gap": -0.0155
       },
       {
        "t": "MARA",
@@ -60,13 +60,13 @@
        "t": "COIN",
        "tie": "major",
        "beta": 1.13,
-       "gap": -0.0115
+       "gap": -0.0117
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.93,
-       "gap": -0.0076
+       "gap": -0.0075
       }
      ]
     }
@@ -75,7 +75,7 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": -0.0151,
+   "gap": -0.0155,
    "gap_adr": -0.2,
    "rs": 2.0,
    "off_hi": -0.7003,
@@ -83,7 +83,7 @@
    "dv": 1463,
    "score": 8,
    "why": [
-    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.9% expected, only -1.5% so far (catch-down risk)",
+    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.8% expected, only -1.6% so far (catch-down risk)",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 2",
@@ -105,18 +105,18 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0072,
+   "gap": -0.0073,
    "same": 0.88,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0251,
-   "drive": -0.0251,
+   "proxy_gap": -0.0247,
+   "drive": -0.0247,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0151,
+     "gap": -0.0155,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.55
@@ -158,14 +158,14 @@
     },
     {
      "t": "COIN",
-     "gap": -0.0115,
+     "gap": -0.0117,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "HOOD",
-     "gap": -0.0076,
+     "gap": -0.0075,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.93
