@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "asof": "2026-12-15T08:09",
+ "asof": "2026-12-15T08:20",
  "data_date": "2026-12-14",
  "longs": [
   {
@@ -14,15 +14,15 @@
      "peers": [
       {
        "t": "KOD",
-       "gap": 0.1108
+       "gap": 0.1089
       },
       {
        "t": "MANE",
-       "gap": 0.0482
+       "gap": 0.0521
       },
       {
        "t": "NVAX",
-       "gap": 0.0314
+       "gap": 0.0303
       },
       {
        "t": "SRPT",
@@ -30,7 +30,7 @@
       },
       {
        "t": "MRNA",
-       "gap": 0.0175
+       "gap": 0.0197
       },
       {
        "t": "RVMD",
@@ -56,8 +56,8 @@
    "extra": false,
    "name": "Kodiak Sciences Inc",
    "sub": "Mid-cap Biotech",
-   "gap": 0.1108,
-   "gap_adr": 1.94,
+   "gap": 0.1089,
+   "gap_adr": 1.91,
    "rs": 99.0,
    "off_hi": -0.0322,
    "adr": 5.7,
@@ -72,6 +72,63 @@
    "warn": [],
    "earn": null,
    "news": "Gap +14%: retinal-disease biotech up hugely this year after tabirafusp wet AMD data (Sept 28 surge); no confirmed Dec 14 trigger found."
+  },
+  {
+   "t": "RLAY",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Oncology Biotech moving together",
+     "detail": "group gapping +2.2%, #12 on Strength",
+     "peers": [
+      {
+       "t": "RLAY",
+       "gap": 0.1144
+      },
+      {
+       "t": "NRIX",
+       "gap": 0.0274
+      },
+      {
+       "t": "IBRX",
+       "gap": 0.0045
+      },
+      {
+       "t": "SLS",
+       "gap": 0.0031
+      },
+      {
+       "t": "IOVA",
+       "gap": -0.0016
+      },
+      {
+       "t": "ERAS",
+       "gap": -0.0154
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Relay Therapeutics, Inc.",
+   "sub": "Oncology Biotech",
+   "gap": 0.1144,
+   "gap_adr": 2.02,
+   "rs": 95.0,
+   "off_hi": -0.0795,
+   "adr": 5.67,
+   "dv": 55,
+   "score": 6,
+   "why": [
+    "EP-size gap +11%",
+    "RS 95",
+    "near its high",
+    "second catalyst: Oncology Biotech gapping +2.2%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
   },
   {
    "t": "ORCL",
@@ -90,7 +147,7 @@
      "beta": 0.83,
      "rank": 2,
      "of": 8,
-     "driver_gap": 0.0235,
+     "driver_gap": 0.0234,
      "proxy": null,
      "proxy_gap": null,
      "peers": [
@@ -98,76 +155,76 @@
        "t": "CRWV",
        "tie": "critical",
        "beta": 1.51,
-       "gap": 0.022
+       "gap": 0.0207
       },
       {
        "t": "ORCL",
        "tie": "critical",
        "beta": 0.83,
-       "gap": 0.0609
+       "gap": 0.0557
       },
       {
        "t": "AMD",
        "tie": "major",
        "beta": 1.14,
-       "gap": 0.016
+       "gap": 0.0167
       },
       {
        "t": "AVGO",
        "tie": "major",
        "beta": 0.66,
-       "gap": 0.0229
+       "gap": 0.0232
       },
       {
        "t": "NBIS",
        "tie": "partial",
        "beta": 1.59,
-       "gap": 0.0259
+       "gap": 0.0264
       },
       {
        "t": "ARM",
        "tie": "partial",
        "beta": 1.23,
-       "gap": 0.017
+       "gap": 0.0199
       },
       {
        "t": "NVDA",
        "tie": "partial",
        "beta": 0.9,
-       "gap": 0.0065
+       "gap": 0.0068
       },
       {
        "t": "MSFT",
        "tie": "partial",
        "beta": 0.15,
-       "gap": 0.0164
+       "gap": 0.0182
       }
      ]
     },
     {
      "kind": "group",
      "label": "Hyperscalers moving together",
-     "detail": "group gapping +1.6%, #93 on Strength",
+     "detail": "group gapping +1.5%, #93 on Strength",
      "peers": [
       {
        "t": "ORCL",
-       "gap": 0.0609
-      },
-      {
-       "t": "META",
-       "gap": 0.0195
+       "gap": 0.0557
       },
       {
        "t": "MSFT",
-       "gap": 0.0164
+       "gap": 0.0182
+      },
+      {
+       "t": "META",
+       "gap": 0.0179
       },
       {
        "t": "AMZN",
-       "gap": 0.0162
+       "gap": 0.0166
       },
       {
        "t": "GOOGL",
-       "gap": 0.0109
+       "gap": 0.0112
       }
      ]
     }
@@ -176,15 +233,15 @@
    "extra": false,
    "name": "Oracle Corp",
    "sub": "Hyperscalers",
-   "gap": 0.0609,
-   "gap_adr": 1.19,
+   "gap": 0.0557,
+   "gap_adr": 1.09,
    "rs": 8.0,
    "off_hi": -0.606,
    "adr": 5.12,
    "dv": 3522,
    "score": 2,
    "why": [
-    "gap +6.1%",
+    "gap +5.6%",
     "earnings since the last close",
     "second catalyst: OpenAI basket gapping up"
    ],
@@ -195,76 +252,104 @@
    "news": null
   }
  ],
- "shorts": [],
- "top": [
-  "KOD"
+ "shorts": [
+  {
+   "t": "ACI",
+   "side": "short",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "Albertsons Companies, Inc.",
+   "sub": null,
+   "gap": -0.0394,
+   "gap_adr": -1.1,
+   "rs": 24.0,
+   "off_hi": -0.3612,
+   "adr": 3.57,
+   "dv": 96,
+   "score": 2,
+   "why": [
+    "gap -3.9%",
+    "RS 24",
+    "downtrend, -36% off high"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  }
  ],
- "need_why": [],
+ "top": [
+  "KOD",
+  "RLAY"
+ ],
+ "need_why": [
+  "RLAY"
+ ],
  "drivers": [
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": 0.0235,
+   "gap": 0.0234,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0235,
+   "drive": 0.0234,
    "names": [
     {
      "t": "CRWV",
-     "gap": 0.022,
+     "gap": 0.0207,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.51
     },
     {
      "t": "ORCL",
-     "gap": 0.0609,
+     "gap": 0.0557,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.83
     },
     {
      "t": "AMD",
-     "gap": 0.016,
+     "gap": 0.0167,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.14
     },
     {
      "t": "AVGO",
-     "gap": 0.0229,
+     "gap": 0.0232,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.66
     },
     {
      "t": "NBIS",
-     "gap": 0.0259,
+     "gap": 0.0264,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.59
     },
     {
      "t": "ARM",
-     "gap": 0.017,
+     "gap": 0.0199,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.23
     },
     {
      "t": "NVDA",
-     "gap": 0.0065,
+     "gap": 0.0068,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.9
     },
     {
      "t": "MSFT",
-     "gap": 0.0164,
+     "gap": 0.0182,
      "how": "largest outside shareholder, Azure partner; diversified",
      "tie": "partial",
      "beta": 0.15
@@ -274,14 +359,14 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": 0.0222,
+   "gap": 0.0223,
    "same": 1.0,
    "n": 7,
    "fires": true,
    "dir": "up",
    "proxy": "GLD",
-   "proxy_gap": 0.0126,
-   "drive": 0.0126,
+   "proxy_gap": 0.0132,
+   "drive": 0.0132,
    "names": [
     {
      "t": "GFI",
@@ -292,21 +377,21 @@
     },
     {
      "t": "AU",
-     "gap": 0.0212,
+     "gap": 0.0229,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.89
     },
     {
      "t": "AEM",
-     "gap": 0.0169,
+     "gap": 0.0196,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.87
     },
     {
      "t": "KGC",
-     "gap": 0.0201,
+     "gap": 0.0164,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.7
@@ -340,7 +425,8 @@
   "ACI",
   "KOD",
   "MSTR",
-  "ORCL"
+  "ORCL",
+  "RLAY"
  ],
  "reported": [
   "ABVX",
