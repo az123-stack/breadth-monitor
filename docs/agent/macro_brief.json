@@ -1,74 +1,54 @@
 {
- "for_date": "2026-12-11",
- "written": "2026-12-14T12:04Z",
- "headline": "A nervous AI trade steadies after selling off, with Oracle (today) and Micron (Thursday) as the next tests and the 10-year yield still near 4.9% after last week's Fed hike.",
- "risk": "high",
- "rates": "The 10-year is about 4.90%, the 2-year 4.78% and the 30-year 5.27% this morning, after the Fed hiked to 4.00-4.25% on Dec 9 and projected further hikes in 2027.",
- "fed": "No FOMC decision this week (next is Jan 26-27); Musalem speaks today, Bowman Tuesday and Wednesday, and Williams Tuesday.",
- "oil": "Brent is near $85 and WTI near $78, bouncing after Friday's roughly 6% drop as Houthi attacks on Saudi targets revive supply worries.",
- "geo": "Houthi attacks on Saudi Arabia and disputed Iranian claims of tankers hitting mines in Hormuz keep supply risk live; the House passed a resolution to end hostilities with Iran, and Trump and Xi are due to dine Tuesday night.",
+ "for_date": "2026-12-14",
+ "written": "2026-12-15T12:03Z",
+ "headline": "After last week's Fed hike and an AI-led selloff, markets get PPI today and retail sales plus flash PMIs Wednesday while oil drops on Iran de-escalation hopes.",
+ "risk": "medium",
+ "rates": "The 10-year yield closed at 4.93% on Dec 10, down from 5.08% a week earlier, in a 4.84%-5.31% range since mid-September.",
+ "fed": "The Fed hiked 25 bp on Dec 9 and signaled more hikes in 2027 (FedWatch showed about 80% odds of a January hike); Vice Chair Bowman testifies to the Senate Banking Committee today and Musalem speaks Monday.",
+ "oil": "Brent settled near $84.77 and WTI near $77.20 after a roughly 6% drop on Iran de-escalation hopes, weaker Chinese imports, rising US inventories and expected output increases.",
+ "geo": "Iran-conflict de-escalation hopes (narrow House vote curbing unauthorized military action, new Israeli coalition government) are cutting the oil risk premium; a reported hack of 80+ US agencies is a side headline.",
  "events": [
-  {
-   "date": "2026-12-14",
-   "time": "after close",
-   "name": "Oracle earnings",
-   "impact": "high"
-  },
   {
    "date": "2026-12-15",
    "time": "8:30 AM ET",
-   "name": "PPI (November) and Empire State manufacturing",
+   "name": "PPI final demand (Nov)",
    "impact": "medium"
   },
   {
    "date": "2026-12-15",
-   "time": "1:15 PM ET",
-   "name": "Fed's Williams speaks",
+   "time": "TBD ET",
+   "name": "Fed Vice Chair Bowman Senate Banking testimony",
    "impact": "medium"
   },
   {
    "date": "2026-12-16",
    "time": "8:30 AM ET",
-   "name": "Retail sales (November)",
+   "name": "Retail sales (Nov)",
    "impact": "medium"
   },
   {
    "date": "2026-12-16",
    "time": "9:45 AM ET",
-   "name": "S&P Global flash PMIs (December)",
+   "name": "Flash manufacturing and services PMIs (Dec)",
    "impact": "medium"
   },
   {
    "date": "2026-12-17",
    "time": "8:30 AM ET",
-   "name": "Jobless claims, housing starts, Philly Fed",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "after close",
-   "name": "Micron earnings",
-   "impact": "high"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "after close",
-   "name": "Nike earnings",
+   "name": "Housing starts and jobless claims",
    "impact": "medium"
   },
   {
    "date": "2026-12-18",
    "time": "10:00 AM ET",
-   "name": "University of Michigan sentiment and inflation expectations (final)",
+   "name": "Final UMich sentiment; triple witching",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://morningbeat.net/article/finance/4761588/us-treasurys-edge-higher-as-investors-weigh-further-rates-hikes",
-  "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-  "https://www.brecorder.com/news/40453501/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-  "https://home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-14-2026-14122026",
-  "https://investrade.com/weekly-event-calendar-12-14-2026-12-18-2026/",
-  "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
+  "https://247wallst.com/investing/2026/12/13/the-fed-just-raised-rates-5-economic-reports-this-week-could-shake-wall-street/",
+  "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw",
+  "https://finviz.com/news/432829/inflation-ai-concerns-dominate-fed-heavy-week",
+  "https://gulfnews.com/amp/story/business%2Fenergy%2Foil-crashes-up-to-6-as-peace-hopes-shifting-politics-shake-energy-markets-1.500782535"
  ]
 }
