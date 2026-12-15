@@ -1,53 +1,8 @@
 {
  "date": "2026-12-15",
- "asof": "2026-12-15T07:15",
+ "asof": "2026-12-15T07:26",
  "data_date": "2026-12-14",
  "longs": [
-  {
-   "t": "ABSI",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "AI Drug Discovery & Synbio moving together",
-     "detail": "group gapping +22.9%, #42 on Strength",
-     "peers": [
-      {
-       "t": "ABSI",
-       "gap": 0.6521
-      },
-      {
-       "t": "RXRX",
-       "gap": 0.0217
-      },
-      {
-       "t": "ABCL",
-       "gap": 0.0133
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Absci Corporation",
-   "sub": "AI Drug Discovery & Synbio",
-   "gap": 0.6521,
-   "gap_adr": 6.79,
-   "rs": 99.0,
-   "off_hi": -0.1805,
-   "adr": 9.61,
-   "dv": 45,
-   "score": 7,
-   "why": [
-    "EP-size gap +65%",
-    "6.8 ADRs (an extreme move: news or a deal)",
-    "RS 99",
-    "second catalyst: AI Drug Discovery & Synbio gapping +22.9%"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
-  },
   {
    "t": "KOD",
    "side": "long",
@@ -55,19 +10,23 @@
     {
      "kind": "group",
      "label": "Mid-cap Biotech moving together",
-     "detail": "group gapping +2.1%, #20 on Strength",
+     "detail": "group gapping +2.8%, #20 on Strength",
      "peers": [
       {
        "t": "KOD",
        "gap": 0.1323
       },
       {
-       "t": "MRNA",
-       "gap": 0.0163
+       "t": "MANE",
+       "gap": 0.0396
       },
       {
        "t": "NVAX",
        "gap": 0.015
+      },
+      {
+       "t": "MRNA",
+       "gap": 0.0135
       },
       {
        "t": "SRPT",
@@ -82,13 +41,18 @@
        "gap": 0.003
       },
       {
-       "t": "MANE",
-       "gap": -0.0447
+       "t": "XERS",
+       "gap": 0.0005
       }
      ]
+    },
+    {
+     "kind": "news",
+     "label": "News",
+     "detail": "Gap +14%: retinal-disease biotech up hugely this year after tabirafusp wet AMD data (Sept 28 surge); no confirmed Dec 14 trigger found."
     }
    ],
-   "ncat": 1,
+   "ncat": 2,
    "extra": false,
    "name": "Kodiak Sciences Inc",
    "sub": "Mid-cap Biotech",
@@ -103,11 +67,11 @@
     "EP-size gap +13%",
     "RS 99",
     "near its high",
-    "second catalyst: Mid-cap Biotech gapping +2.1%"
+    "second catalyst: Mid-cap Biotech gapping +2.8%"
    ],
    "warn": [],
    "earn": null,
-   "news": null
+   "news": "Gap +14%: retinal-disease biotech up hugely this year after tabirafusp wet AMD data (Sept 28 surge); no confirmed Dec 14 trigger found."
   }
  ],
  "shorts": [
@@ -123,39 +87,39 @@
      "beta": 1.55,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.0042,
+     "driver_gap": -0.003,
      "proxy": "IBIT",
-     "proxy_gap": -0.0221,
+     "proxy_gap": -0.0224,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.55,
-       "gap": -0.0102
+       "gap": -0.0079
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.32,
-       "gap": 0.0
+       "gap": -0.0002
       },
       {
        "t": "HUT",
        "tie": "critical",
        "beta": 1.17,
-       "gap": 0.0033
+       "gap": 0.0017
       },
       {
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.11,
-       "gap": -0.0115
+       "gap": -0.0107
       },
       {
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.9,
-       "gap": -0.0062
+       "gap": -0.0012
       },
       {
        "t": "GLXY",
@@ -167,13 +131,13 @@
        "t": "COIN",
        "tie": "major",
        "beta": 1.13,
-       "gap": -0.0075
+       "gap": -0.0054
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.93,
-       "gap": -0.0046
+       "gap": -0.0036
       }
      ]
     }
@@ -182,15 +146,15 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": -0.0102,
-   "gap_adr": -0.13,
+   "gap": -0.0079,
+   "gap_adr": -0.1,
    "rs": 2.0,
    "off_hi": -0.7003,
    "adr": 7.72,
    "dv": 1463,
    "score": 8,
    "why": [
-    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.4% expected, only -1.0% so far (catch-down risk)",
+    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.5% expected, only -0.8% so far (catch-down risk)",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 2",
@@ -199,63 +163,60 @@
    ],
    "warn": [],
    "earn": null,
-   "news": null
+   "news": "Bitcoin-treasury stock tracks BTC; Strategy keeps buying bitcoin and funding with buybacks/offerings; recent bounce on bitcoin rebound Dec 9. No fresh hard catalyst confirmed for today."
   }
  ],
  "top": [
   "MSTR",
-  "ABSI",
   "KOD"
  ],
  "need_why": [
-  "ABSI",
-  "KOD",
   "MSTR"
  ],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0042,
+   "gap": -0.003,
    "same": 0.75,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0221,
-   "drive": -0.0221,
+   "proxy_gap": -0.0224,
+   "drive": -0.0224,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0102,
+     "gap": -0.0079,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.55
     },
     {
      "t": "MARA",
-     "gap": 0.0,
+     "gap": -0.0002,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.32
     },
     {
      "t": "HUT",
-     "gap": 0.0033,
+     "gap": 0.0017,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.17
     },
     {
      "t": "CLSK",
-     "gap": -0.0115,
+     "gap": -0.0107,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.11
     },
     {
      "t": "RIOT",
-     "gap": -0.0062,
+     "gap": -0.0012,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.9
@@ -269,14 +230,14 @@
     },
     {
      "t": "COIN",
-     "gap": -0.0075,
+     "gap": -0.0054,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "HOOD",
-     "gap": -0.0046,
+     "gap": -0.0036,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.93
