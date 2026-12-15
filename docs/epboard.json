@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "asof": "2026-12-15T08:42",
+ "asof": "2026-12-15T08:53",
  "data_date": "2026-12-14",
  "longs": [
   {
@@ -10,31 +10,31 @@
     {
      "kind": "group",
      "label": "Mid-cap Biotech moving together",
-     "detail": "group gapping +3.2%, #20 on Strength",
+     "detail": "group gapping +3.0%, #20 on Strength",
      "peers": [
       {
        "t": "KOD",
-       "gap": 0.1313
+       "gap": 0.1235
       },
       {
        "t": "MANE",
        "gap": 0.0521
       },
       {
-       "t": "NVAX",
-       "gap": 0.0314
-      },
-      {
        "t": "SRPT",
        "gap": 0.0293
       },
       {
-       "t": "MRNA",
-       "gap": 0.0149
+       "t": "NVAX",
+       "gap": 0.0237
       },
       {
        "t": "RVMD",
        "gap": 0.0139
+      },
+      {
+       "t": "MRNA",
+       "gap": 0.0109
       },
       {
        "t": "PCVX",
@@ -56,79 +56,22 @@
    "extra": false,
    "name": "Kodiak Sciences Inc",
    "sub": "Mid-cap Biotech",
-   "gap": 0.1313,
-   "gap_adr": 2.3,
+   "gap": 0.1235,
+   "gap_adr": 2.17,
    "rs": 99.0,
    "off_hi": -0.0322,
    "adr": 5.7,
    "dv": 118,
    "score": 6,
    "why": [
-    "EP-size gap +13%",
+    "EP-size gap +12%",
     "RS 99",
     "near its high",
-    "second catalyst: Mid-cap Biotech gapping +3.2%"
+    "second catalyst: Mid-cap Biotech gapping +3.0%"
    ],
    "warn": [],
    "earn": null,
    "news": "Gap +14%: retinal-disease biotech up hugely this year after tabirafusp wet AMD data (Sept 28 surge); no confirmed Dec 14 trigger found."
-  },
-  {
-   "t": "RLAY",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Oncology Biotech moving together",
-     "detail": "group gapping +1.7%, #12 on Strength",
-     "peers": [
-      {
-       "t": "RLAY",
-       "gap": 0.0981
-      },
-      {
-       "t": "NRIX",
-       "gap": 0.0274
-      },
-      {
-       "t": "SLS",
-       "gap": 0.0032
-      },
-      {
-       "t": "IOVA",
-       "gap": -0.0016
-      },
-      {
-       "t": "ERAS",
-       "gap": -0.0104
-      },
-      {
-       "t": "IBRX",
-       "gap": -0.0152
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Relay Therapeutics, Inc.",
-   "sub": "Oncology Biotech",
-   "gap": 0.0981,
-   "gap_adr": 1.73,
-   "rs": 95.0,
-   "off_hi": -0.0795,
-   "adr": 5.67,
-   "dv": 55,
-   "score": 6,
-   "why": [
-    "EP-size gap +10%",
-    "RS 95",
-    "near its high",
-    "second catalyst: Oncology Biotech gapping +1.7%"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
   },
   {
    "t": "ORCL",
@@ -142,27 +85,27 @@
     {
      "kind": "group",
      "label": "Hyperscalers moving together",
-     "detail": "group gapping +2.3%, #93 on Strength",
+     "detail": "group gapping +2.2%, #93 on Strength",
      "peers": [
       {
        "t": "ORCL",
-       "gap": 0.0556
+       "gap": 0.0545
       },
       {
        "t": "META",
-       "gap": 0.0248
+       "gap": 0.0192
       },
       {
        "t": "AMZN",
-       "gap": 0.0158
+       "gap": 0.0173
       },
       {
        "t": "MSFT",
-       "gap": 0.0135
+       "gap": 0.0133
       },
       {
        "t": "GOOGL",
-       "gap": 0.0075
+       "gap": 0.0071
       }
      ]
     }
@@ -171,194 +114,56 @@
    "extra": false,
    "name": "Oracle Corp",
    "sub": "Hyperscalers",
-   "gap": 0.0556,
-   "gap_adr": 1.09,
+   "gap": 0.0545,
+   "gap_adr": 1.06,
    "rs": 8.0,
    "off_hi": -0.606,
    "adr": 5.12,
    "dv": 3522,
    "score": 2,
    "why": [
-    "gap +5.6%",
+    "gap +5.4%",
     "earnings since the last close",
-    "second catalyst: Hyperscalers gapping +2.3%"
+    "second catalyst: Hyperscalers gapping +2.2%"
    ],
    "warn": [
     "-61% off its high"
    ],
    "earn": "since the last close",
    "news": null
-  },
+  }
+ ],
+ "shorts": [
   {
-   "t": "AEM",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "driver",
-     "label": "Gold",
-     "detail": "gold miner",
-     "tie": "critical",
-     "beta": 1.87,
-     "rank": 3,
-     "of": 8,
-     "driver_gap": 0.0213,
-     "proxy": "GLD",
-     "proxy_gap": 0.0092,
-     "peers": [
-      {
-       "t": "GFI",
-       "tie": "critical",
-       "beta": 1.98,
-       "gap": 0.0207
-      },
-      {
-       "t": "AU",
-       "tie": "critical",
-       "beta": 1.89,
-       "gap": 0.022
-      },
-      {
-       "t": "AEM",
-       "tie": "critical",
-       "beta": 1.87,
-       "gap": 0.0196
-      },
-      {
-       "t": "KGC",
-       "tie": "critical",
-       "beta": 1.7,
-       "gap": 0.0229
-      },
-      {
-       "t": "NEM",
-       "tie": "critical",
-       "beta": 1.65,
-       "gap": 0.0242
-      },
-      {
-       "t": "WPM",
-       "tie": "major",
-       "beta": 1.87,
-       "gap": 0.0293
-      },
-      {
-       "t": "RGLD",
-       "tie": "major",
-       "beta": 1.43,
-       "gap": 0.02
-      },
-      {
-       "t": "FNV",
-       "tie": "major",
-       "beta": 1.3,
-       "gap": 0.012
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Agnico Eagle Mines Ltd.",
-   "sub": "Gold Majors & Royalties",
-   "gap": 0.0196,
-   "gap_adr": 0.52,
-   "rs": 36.0,
-   "off_hi": -0.3478,
-   "adr": 3.81,
-   "dv": 354,
-   "score": 2,
+   "t": "ACI",
+   "side": "short",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "Albertsons Companies, Inc.",
+   "sub": null,
+   "gap": -0.0403,
+   "gap_adr": -1.13,
+   "rs": 24.0,
+   "off_hi": -0.3612,
+   "adr": 3.57,
+   "dv": 96,
+   "score": 3,
    "why": [
-    "lagging the Gold move: 1.9x beta \u2192 ~+4.0% expected, only +2.0% so far",
-    "high-beta Gold name (1.9x)",
-    "second catalyst: Gold basket gapping up"
+    "gap -4.0%",
+    "RS 24",
+    "downtrend, -36% off high"
    ],
-   "warn": [
-    "-35% off its high"
-   ],
+   "warn": [],
    "earn": null,
    "news": null
   }
  ],
- "shorts": [],
  "top": [
-  "KOD",
-  "RLAY"
+  "KOD"
  ],
- "need_why": [
-  "RLAY"
- ],
- "drivers": [
-  {
-   "name": "Gold",
-   "why": "the gold price drives miners' margins",
-   "gap": 0.0213,
-   "same": 1.0,
-   "n": 8,
-   "fires": true,
-   "dir": "up",
-   "proxy": "GLD",
-   "proxy_gap": 0.0092,
-   "drive": 0.0213,
-   "names": [
-    {
-     "t": "GFI",
-     "gap": 0.0207,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.98
-    },
-    {
-     "t": "AU",
-     "gap": 0.022,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.89
-    },
-    {
-     "t": "AEM",
-     "gap": 0.0196,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.87
-    },
-    {
-     "t": "KGC",
-     "gap": 0.0229,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.7
-    },
-    {
-     "t": "NEM",
-     "gap": 0.0242,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.65
-    },
-    {
-     "t": "WPM",
-     "gap": 0.0293,
-     "how": "precious-metals streamer",
-     "tie": "major",
-     "beta": 1.87
-    },
-    {
-     "t": "RGLD",
-     "gap": 0.02,
-     "how": "royalty and streaming",
-     "tie": "major",
-     "beta": 1.43
-    },
-    {
-     "t": "FNV",
-     "gap": 0.012,
-     "how": "royalty and streaming",
-     "tie": "major",
-     "beta": 1.3
-    }
-   ]
-  }
- ],
+ "need_why": [],
+ "drivers": [],
  "seen": [
   "ABSI",
   "ACI",
