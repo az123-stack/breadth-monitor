@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "asof": "2026-12-15T07:59",
+ "asof": "2026-12-15T08:09",
  "data_date": "2026-12-14",
  "longs": [
   {
@@ -14,11 +14,15 @@
      "peers": [
       {
        "t": "KOD",
-       "gap": 0.1307
+       "gap": 0.1108
       },
       {
        "t": "MANE",
        "gap": 0.0482
+      },
+      {
+       "t": "NVAX",
+       "gap": 0.0314
       },
       {
        "t": "SRPT",
@@ -26,11 +30,7 @@
       },
       {
        "t": "MRNA",
-       "gap": 0.0165
-      },
-      {
-       "t": "NVAX",
-       "gap": 0.015
+       "gap": 0.0175
       },
       {
        "t": "RVMD",
@@ -56,15 +56,15 @@
    "extra": false,
    "name": "Kodiak Sciences Inc",
    "sub": "Mid-cap Biotech",
-   "gap": 0.1307,
-   "gap_adr": 2.29,
+   "gap": 0.1108,
+   "gap_adr": 1.94,
    "rs": 99.0,
    "off_hi": -0.0322,
    "adr": 5.7,
    "dv": 118,
    "score": 6,
    "why": [
-    "EP-size gap +13%",
+    "EP-size gap +11%",
     "RS 99",
     "near its high",
     "second catalyst: Mid-cap Biotech gapping +3.1%"
@@ -90,7 +90,7 @@
      "beta": 0.83,
      "rank": 2,
      "of": 8,
-     "driver_gap": 0.0201,
+     "driver_gap": 0.0235,
      "proxy": null,
      "proxy_gap": null,
      "peers": [
@@ -98,76 +98,76 @@
        "t": "CRWV",
        "tie": "critical",
        "beta": 1.51,
-       "gap": 0.0176
+       "gap": 0.022
       },
       {
        "t": "ORCL",
        "tie": "critical",
        "beta": 0.83,
-       "gap": 0.0454
+       "gap": 0.0609
       },
       {
        "t": "AMD",
        "tie": "major",
        "beta": 1.14,
-       "gap": 0.0159
+       "gap": 0.016
       },
       {
        "t": "AVGO",
        "tie": "major",
        "beta": 0.66,
-       "gap": 0.0215
+       "gap": 0.0229
       },
       {
        "t": "NBIS",
        "tie": "partial",
        "beta": 1.59,
-       "gap": 0.0213
+       "gap": 0.0259
       },
       {
        "t": "ARM",
        "tie": "partial",
        "beta": 1.23,
-       "gap": 0.0186
+       "gap": 0.017
       },
       {
        "t": "NVDA",
        "tie": "partial",
        "beta": 0.9,
-       "gap": 0.0066
+       "gap": 0.0065
       },
       {
        "t": "MSFT",
        "tie": "partial",
        "beta": 0.15,
-       "gap": 0.0137
+       "gap": 0.0164
       }
      ]
     },
     {
      "kind": "group",
      "label": "Hyperscalers moving together",
-     "detail": "group gapping +1.4%, #93 on Strength",
+     "detail": "group gapping +1.6%, #93 on Strength",
      "peers": [
       {
        "t": "ORCL",
-       "gap": 0.0454
+       "gap": 0.0609
       },
       {
        "t": "META",
-       "gap": 0.0181
-      },
-      {
-       "t": "AMZN",
-       "gap": 0.0157
+       "gap": 0.0195
       },
       {
        "t": "MSFT",
-       "gap": 0.0137
+       "gap": 0.0164
+      },
+      {
+       "t": "AMZN",
+       "gap": 0.0162
       },
       {
        "t": "GOOGL",
-       "gap": 0.0086
+       "gap": 0.0109
       }
      ]
     }
@@ -176,15 +176,15 @@
    "extra": false,
    "name": "Oracle Corp",
    "sub": "Hyperscalers",
-   "gap": 0.0454,
-   "gap_adr": 0.89,
+   "gap": 0.0609,
+   "gap_adr": 1.19,
    "rs": 8.0,
    "off_hi": -0.606,
    "adr": 5.12,
    "dv": 3522,
    "score": 2,
    "why": [
-    "gap +4.5%",
+    "gap +6.1%",
     "earnings since the last close",
     "second catalyst: OpenAI basket gapping up"
    ],
@@ -204,70 +204,133 @@
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": 0.0201,
+   "gap": 0.0235,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0201,
+   "drive": 0.0235,
    "names": [
     {
      "t": "CRWV",
-     "gap": 0.0176,
+     "gap": 0.022,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.51
     },
     {
      "t": "ORCL",
-     "gap": 0.0454,
+     "gap": 0.0609,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.83
     },
     {
      "t": "AMD",
-     "gap": 0.0159,
+     "gap": 0.016,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.14
     },
     {
      "t": "AVGO",
-     "gap": 0.0215,
+     "gap": 0.0229,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.66
     },
     {
      "t": "NBIS",
-     "gap": 0.0213,
+     "gap": 0.0259,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.59
     },
     {
      "t": "ARM",
-     "gap": 0.0186,
+     "gap": 0.017,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.23
     },
     {
      "t": "NVDA",
-     "gap": 0.0066,
+     "gap": 0.0065,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.9
     },
     {
      "t": "MSFT",
-     "gap": 0.0137,
+     "gap": 0.0164,
      "how": "largest outside shareholder, Azure partner; diversified",
      "tie": "partial",
      "beta": 0.15
+    }
+   ]
+  },
+  {
+   "name": "Gold",
+   "why": "the gold price drives miners' margins",
+   "gap": 0.0222,
+   "same": 1.0,
+   "n": 7,
+   "fires": true,
+   "dir": "up",
+   "proxy": "GLD",
+   "proxy_gap": 0.0126,
+   "drive": 0.0126,
+   "names": [
+    {
+     "t": "GFI",
+     "gap": 0.0317,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.98
+    },
+    {
+     "t": "AU",
+     "gap": 0.0212,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.89
+    },
+    {
+     "t": "AEM",
+     "gap": 0.0169,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.87
+    },
+    {
+     "t": "KGC",
+     "gap": 0.0201,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.7
+    },
+    {
+     "t": "NEM",
+     "gap": 0.0242,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.65
+    },
+    {
+     "t": "WPM",
+     "gap": 0.0293,
+     "how": "precious-metals streamer",
+     "tie": "major",
+     "beta": 1.87
+    },
+    {
+     "t": "FNV",
+     "gap": 0.012,
+     "how": "royalty and streaming",
+     "tie": "major",
+     "beta": 1.3
     }
    ]
   }
