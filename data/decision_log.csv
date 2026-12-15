@@ -893,12 +893,12 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-12-11,AZTA,watch,kq,weak,Deteriorating,Focus,0.269,96.0,Life Science Tools,71.5,fading,,0.0,0.0,,,,Oracle earnings 2026-12-14,,,,,,high,2,1,,,,,pending
 2026-12-11,REPL,watch,kq,weak,Deteriorating,Focus,0.269,99.0,Oncology Biotech,85.9,steady,,0.0,0.0,,,,Oracle earnings 2026-12-14,,,,,,high,3,1,,,,,pending
 2026-12-11,RSKD,watch,kq,weak,Deteriorating,Focus,0.269,98.0,Identity & Security Tools,98.6,steady,,0.0,0.0,,,,Oracle earnings 2026-12-14,"Nov 11 quarter beat estimates (revenue up about 41%), but the CEO and directors have been selling heavily into the rise.",full,mixed,real,"heavy insider selling: CEO sold 403,665 shares Dec 10 and more Dec 11",high,3,1,,,,,pending
-2026-12-14,BTSG,cand,rotation,weak,Deteriorating,Focus,0.205,93.0,Healthcare Providers,89.9,fading,,0.0,0.0,,,,Micron earnings 2026-12-17,,,,,,high,2,1,,,,,pending
-2026-12-14,CON,cand,rotation,weak,Deteriorating,Focus,0.205,96.0,Healthcare Providers,89.9,fading,,0.0,0.0,,,,Micron earnings 2026-12-17,,,,,,high,2,1,,,,,pending
-2026-12-14,LFST,cand,rotation,weak,Deteriorating,Focus,0.205,96.0,Healthcare Providers,89.9,fading,,0.0,0.0,,,,Micron earnings 2026-12-17,,,,,,high,2,1,,,,,pending
-2026-12-14,THC,cand,rotation,weak,Deteriorating,Focus,0.205,89.0,Healthcare Providers,89.9,fading,,0.0,0.0,,,,Micron earnings 2026-12-17,,,,,,high,1,1,,,,,pending
-2026-12-14,RLAY,pick1,rotation,weak,Deteriorating,Focus,0.205,95.0,Oncology Biotech,85.0,steady,,2.05,4.17,+10bp 10-yr yield → -1.4%,,,Micron earnings 2026-12-17,,,,,,high,3,1,,,,,pending
-2026-12-14,KOD,pick2,kq,weak,Deteriorating,Focus,0.286,99.0,Mid-cap Biotech,81.1,confirmed,,0.0,0.0,,,,Micron earnings 2026-12-17,,,,,,high,3,1,,,,,pending
-2026-12-14,AZTA,watch,kq,weak,Deteriorating,Focus,0.286,96.0,Life Science Tools,73.4,fading,,0.0,0.0,,,,Micron earnings 2026-12-17,,,,,,high,2,1,,,,,pending
-2026-12-14,REPL,watch,kq,weak,Deteriorating,Focus,0.286,99.0,Oncology Biotech,85.0,steady,,0.0,0.0,,,,Micron earnings 2026-12-17,,,,,,high,3,1,,,,,pending
-2026-12-14,RSKD,watch,kq,weak,Deteriorating,Focus,0.286,98.0,Identity & Security Tools,98.3,steady,,0.0,0.0,,,,Micron earnings 2026-12-17,,,,,,high,3,1,,,,,pending
+2026-12-14,BTSG,cand,rotation,weak,Deteriorating,Focus,0.205,93.0,Healthcare Providers,89.9,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
+2026-12-14,CON,cand,rotation,weak,Deteriorating,Focus,0.205,96.0,Healthcare Providers,89.9,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
+2026-12-14,LFST,cand,rotation,weak,Deteriorating,Focus,0.205,96.0,Healthcare Providers,89.9,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
+2026-12-14,THC,cand,rotation,weak,Deteriorating,Focus,0.205,89.0,Healthcare Providers,89.9,fading,,0.0,0.0,,,,,,,,,,medium,1,0,,,,,pending
+2026-12-14,RLAY,pick1,rotation,weak,Deteriorating,Focus,0.205,95.0,Oncology Biotech,85.0,steady,,2.05,4.17,+10bp 10-yr yield → -1.4%,,,,,,,,,medium,3,0,,,,,pending
+2026-12-14,KOD,pick2,kq,weak,Deteriorating,Focus,0.286,99.0,Mid-cap Biotech,81.1,confirmed,,0.0,0.0,,,,,Gap +14%: retinal-disease biotech up hugely this year after tabirafusp wet AMD data (Sept 28 surge); no confirmed Dec 14 trigger found.,full,positive,real,,medium,4,0,,,,,pending
+2026-12-14,AZTA,watch,kq,weak,Deteriorating,Focus,0.286,96.0,Life Science Tools,73.4,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
+2026-12-14,REPL,watch,kq,weak,Deteriorating,Focus,0.286,99.0,Oncology Biotech,85.0,steady,,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
+2026-12-14,RSKD,watch,kq,weak,Deteriorating,Focus,0.286,98.0,Identity & Security Tools,98.3,steady,,0.0,0.0,,,,,Strong Q3 2026 with accelerating revenue and gross profit growth; hit 52-week high late Oct. No new catalyst this week found.,full,positive,real,,medium,4,0,,,,,pending
