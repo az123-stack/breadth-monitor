@@ -1,8 +1,111 @@
 {
  "date": "2026-12-15",
- "asof": "2026-12-15T06:54",
+ "asof": "2026-12-15T07:04",
  "data_date": "2026-12-14",
- "longs": [],
+ "longs": [
+  {
+   "t": "ABSI",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "AI Drug Discovery & Synbio moving together",
+     "detail": "group gapping +18.1%, #42 on Strength",
+     "peers": [
+      {
+       "t": "ABSI",
+       "gap": 0.5024
+      },
+      {
+       "t": "RXRX",
+       "gap": 0.0253
+      },
+      {
+       "t": "ABCL",
+       "gap": 0.0166
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Absci Corporation",
+   "sub": "AI Drug Discovery & Synbio",
+   "gap": 0.5024,
+   "gap_adr": 5.23,
+   "rs": 99.0,
+   "off_hi": -0.1805,
+   "adr": 9.61,
+   "dv": 45,
+   "score": 7,
+   "why": [
+    "EP-size gap +50%",
+    "5.2 ADRs (an extreme move: news or a deal)",
+    "RS 99",
+    "second catalyst: AI Drug Discovery & Synbio gapping +18.1%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "KOD",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Mid-cap Biotech moving together",
+     "detail": "group gapping +2.7%, #20 on Strength",
+     "peers": [
+      {
+       "t": "KOD",
+       "gap": 0.1423
+      },
+      {
+       "t": "NVAX",
+       "gap": 0.015
+      },
+      {
+       "t": "SRPT",
+       "gap": 0.0127
+      },
+      {
+       "t": "VIR",
+       "gap": 0.0051
+      },
+      {
+       "t": "MRNA",
+       "gap": 0.0036
+      },
+      {
+       "t": "MANE",
+       "gap": -0.0195
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Kodiak Sciences Inc",
+   "sub": "Mid-cap Biotech",
+   "gap": 0.1423,
+   "gap_adr": 2.5,
+   "rs": 99.0,
+   "off_hi": -0.0322,
+   "adr": 5.7,
+   "dv": 118,
+   "score": 6,
+   "why": [
+    "EP-size gap +14%",
+    "RS 99",
+    "near its high",
+    "second catalyst: Mid-cap Biotech gapping +2.7%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  }
+ ],
  "shorts": [
   {
    "t": "MSTR",
@@ -16,21 +119,21 @@
      "beta": 1.55,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.0073,
+     "driver_gap": -0.0048,
      "proxy": "IBIT",
-     "proxy_gap": -0.0247,
+     "proxy_gap": -0.0221,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.55,
-       "gap": -0.0155
+       "gap": -0.01
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.32,
-       "gap": -0.0068
+       "gap": 0.0
       },
       {
        "t": "HUT",
@@ -48,7 +151,7 @@
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.9,
-       "gap": -0.0049
+       "gap": -0.0043
       },
       {
        "t": "GLXY",
@@ -60,13 +163,13 @@
        "t": "COIN",
        "tie": "major",
        "beta": 1.13,
-       "gap": -0.0117
+       "gap": -0.0091
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.93,
-       "gap": -0.0075
+       "gap": -0.0034
       }
      ]
     }
@@ -75,15 +178,15 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": -0.0155,
-   "gap_adr": -0.2,
+   "gap": -0.01,
+   "gap_adr": -0.13,
    "rs": 2.0,
    "off_hi": -0.7003,
    "adr": 7.72,
    "dv": 1463,
    "score": 8,
    "why": [
-    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.8% expected, only -1.6% so far (catch-down risk)",
+    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.4% expected, only -1.0% so far (catch-down risk)",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 2",
@@ -96,34 +199,38 @@
   }
  ],
  "top": [
-  "MSTR"
+  "MSTR",
+  "ABSI",
+  "KOD"
  ],
  "need_why": [
+  "ABSI",
+  "KOD",
   "MSTR"
  ],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0073,
+   "gap": -0.0048,
    "same": 0.88,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0247,
-   "drive": -0.0247,
+   "proxy_gap": -0.0221,
+   "drive": -0.0221,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0155,
+     "gap": -0.01,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.55
     },
     {
      "t": "MARA",
-     "gap": -0.0068,
+     "gap": 0.0,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.32
@@ -144,7 +251,7 @@
     },
     {
      "t": "RIOT",
-     "gap": -0.0049,
+     "gap": -0.0043,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.9
@@ -158,14 +265,14 @@
     },
     {
      "t": "COIN",
-     "gap": -0.0117,
+     "gap": -0.0091,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "HOOD",
-     "gap": -0.0075,
+     "gap": -0.0034,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.93
@@ -174,6 +281,8 @@
   }
  ],
  "seen": [
+  "ABSI",
+  "KOD",
   "MSTR"
  ],
  "reported": [
