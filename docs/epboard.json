@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "asof": "2026-12-15T07:26",
+ "asof": "2026-12-15T07:37",
  "data_date": "2026-12-14",
  "longs": [
   {
@@ -10,11 +10,11 @@
     {
      "kind": "group",
      "label": "Mid-cap Biotech moving together",
-     "detail": "group gapping +2.8%, #20 on Strength",
+     "detail": "group gapping +3.0%, #20 on Strength",
      "peers": [
       {
        "t": "KOD",
-       "gap": 0.1323
+       "gap": 0.1442
       },
       {
        "t": "MANE",
@@ -26,7 +26,7 @@
       },
       {
        "t": "MRNA",
-       "gap": 0.0135
+       "gap": 0.0148
       },
       {
        "t": "SRPT",
@@ -56,18 +56,18 @@
    "extra": false,
    "name": "Kodiak Sciences Inc",
    "sub": "Mid-cap Biotech",
-   "gap": 0.1323,
-   "gap_adr": 2.32,
+   "gap": 0.1442,
+   "gap_adr": 2.53,
    "rs": 99.0,
    "off_hi": -0.0322,
    "adr": 5.7,
    "dv": 118,
    "score": 6,
    "why": [
-    "EP-size gap +13%",
+    "EP-size gap +14%",
     "RS 99",
     "near its high",
-    "second catalyst: Mid-cap Biotech gapping +2.8%"
+    "second catalyst: Mid-cap Biotech gapping +3.0%"
    ],
    "warn": [],
    "earn": null,
@@ -76,177 +76,38 @@
  ],
  "shorts": [
   {
-   "t": "MSTR",
+   "t": "ACI",
    "side": "short",
-   "cats": [
-    {
-     "kind": "driver",
-     "label": "Bitcoin",
-     "detail": "bitcoin treasury company: its value is mostly bitcoin",
-     "tie": "critical",
-     "beta": 1.55,
-     "rank": 1,
-     "of": 8,
-     "driver_gap": -0.003,
-     "proxy": "IBIT",
-     "proxy_gap": -0.0224,
-     "peers": [
-      {
-       "t": "MSTR",
-       "tie": "critical",
-       "beta": 1.55,
-       "gap": -0.0079
-      },
-      {
-       "t": "MARA",
-       "tie": "critical",
-       "beta": 1.32,
-       "gap": -0.0002
-      },
-      {
-       "t": "HUT",
-       "tie": "critical",
-       "beta": 1.17,
-       "gap": 0.0017
-      },
-      {
-       "t": "CLSK",
-       "tie": "critical",
-       "beta": 1.11,
-       "gap": -0.0107
-      },
-      {
-       "t": "RIOT",
-       "tie": "critical",
-       "beta": 0.9,
-       "gap": -0.0012
-      },
-      {
-       "t": "GLXY",
-       "tie": "major",
-       "beta": 1.25,
-       "gap": 0.0034
-      },
-      {
-       "t": "COIN",
-       "tie": "major",
-       "beta": 1.13,
-       "gap": -0.0054
-      },
-      {
-       "t": "HOOD",
-       "tie": "partial",
-       "beta": 0.93,
-       "gap": -0.0036
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Strategy Inc",
-   "sub": "Bitcoin Treasury Companies",
-   "gap": -0.0079,
-   "gap_adr": -0.1,
-   "rs": 2.0,
-   "off_hi": -0.7003,
-   "adr": 7.72,
-   "dv": 1463,
-   "score": 8,
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "Albertsons Companies, Inc.",
+   "sub": null,
+   "gap": -0.0394,
+   "gap_adr": -1.1,
+   "rs": 24.0,
+   "off_hi": -0.3612,
+   "adr": 3.57,
+   "dv": 96,
+   "score": 2,
    "why": [
-    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.5% expected, only -0.8% so far (catch-down risk)",
-    "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
-    "high beta: moves 1.6x the driver",
-    "RS 2",
-    "downtrend, -70% off high",
-    "$1.5B/day"
+    "gap -3.9%",
+    "RS 24",
+    "downtrend, -36% off high"
    ],
    "warn": [],
    "earn": null,
-   "news": "Bitcoin-treasury stock tracks BTC; Strategy keeps buying bitcoin and funding with buybacks/offerings; recent bounce on bitcoin rebound Dec 9. No fresh hard catalyst confirmed for today."
+   "news": null
   }
  ],
  "top": [
-  "MSTR",
   "KOD"
  ],
- "need_why": [
-  "MSTR"
- ],
- "drivers": [
-  {
-   "name": "Bitcoin",
-   "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.003,
-   "same": 0.75,
-   "n": 8,
-   "fires": true,
-   "dir": "down",
-   "proxy": "IBIT",
-   "proxy_gap": -0.0224,
-   "drive": -0.0224,
-   "names": [
-    {
-     "t": "MSTR",
-     "gap": -0.0079,
-     "how": "bitcoin treasury company: its value is mostly bitcoin",
-     "tie": "critical",
-     "beta": 1.55
-    },
-    {
-     "t": "MARA",
-     "gap": -0.0002,
-     "how": "bitcoin miner",
-     "tie": "critical",
-     "beta": 1.32
-    },
-    {
-     "t": "HUT",
-     "gap": 0.0017,
-     "how": "bitcoin miner",
-     "tie": "critical",
-     "beta": 1.17
-    },
-    {
-     "t": "CLSK",
-     "gap": -0.0107,
-     "how": "bitcoin miner",
-     "tie": "critical",
-     "beta": 1.11
-    },
-    {
-     "t": "RIOT",
-     "gap": -0.0012,
-     "how": "bitcoin miner",
-     "tie": "critical",
-     "beta": 0.9
-    },
-    {
-     "t": "GLXY",
-     "gap": 0.0034,
-     "how": "crypto financial services",
-     "tie": "major",
-     "beta": 1.25
-    },
-    {
-     "t": "COIN",
-     "gap": -0.0054,
-     "how": "crypto exchange",
-     "tie": "major",
-     "beta": 1.13
-    },
-    {
-     "t": "HOOD",
-     "gap": -0.0036,
-     "how": "crypto trading revenue; also stocks and options",
-     "tie": "partial",
-     "beta": 0.93
-    }
-   ]
-  }
- ],
+ "need_why": [],
+ "drivers": [],
  "seen": [
   "ABSI",
+  "ACI",
   "KOD",
   "MSTR"
  ],
