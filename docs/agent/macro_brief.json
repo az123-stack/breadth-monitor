@@ -1,54 +1,50 @@
 {
- "for_date": "2026-12-14",
- "written": "2026-12-15T12:03Z",
- "headline": "After last week's Fed hike and an AI-led selloff, markets get PPI today and retail sales plus flash PMIs Wednesday while oil drops on Iran de-escalation hopes.",
- "risk": "medium",
- "rates": "The 10-year yield closed at 4.93% on Dec 10, down from 5.08% a week earlier, in a 4.84%-5.31% range since mid-September.",
- "fed": "The Fed hiked 25 bp on Dec 9 and signaled more hikes in 2027 (FedWatch showed about 80% odds of a January hike); Vice Chair Bowman testifies to the Senate Banking Committee today and Musalem speaks Monday.",
- "oil": "Brent settled near $84.77 and WTI near $77.20 after a roughly 6% drop on Iran de-escalation hopes, weaker Chinese imports, rising US inventories and expected output increases.",
- "geo": "Iran-conflict de-escalation hopes (narrow House vote curbing unauthorized military action, new Israeli coalition government) are cutting the oil risk premium; a reported hack of 80+ US agencies is a side headline.",
+ "for_date": "2026-12-15",
+ "written": "2026-12-16T12:04Z",
+ "headline": "The AI-led tech selloff (Nvidia down again Tuesday) meets a Fed still leaning to hikes, with retail sales today and Micron earnings Thursday as the next tests.",
+ "risk": "high",
+ "rates": "Markets lean to another hike in January (about 85% odds on CME FedWatch in the latest report found), with the 10-year yield last quoted near 4.87% (stamped Dec 11).",
+ "fed": "The Fed raised rates 25bp to 4.00%-4.25% on Dec 9 in a 12-0 vote, and its median projection shows further hikes in 2027.",
+ "oil": "Brent is near $84 and WTI near $77, bouncing from four-month lows on a surprise US crude stock draw and tanker attacks, while 2027 surplus forecasts cap gains.",
+ "geo": "The Iran war is stalled with no ceasefire: tankers are being hit around the Strait of Hormuz and the US has rejected Iran's conditions for reopening it.",
  "events": [
-  {
-   "date": "2026-12-15",
-   "time": "8:30 AM ET",
-   "name": "PPI final demand (Nov)",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "TBD ET",
-   "name": "Fed Vice Chair Bowman Senate Banking testimony",
-   "impact": "medium"
-  },
   {
    "date": "2026-12-16",
    "time": "8:30 AM ET",
-   "name": "Retail sales (Nov)",
+   "name": "Retail sales (November)",
    "impact": "medium"
   },
   {
    "date": "2026-12-16",
    "time": "9:45 AM ET",
-   "name": "Flash manufacturing and services PMIs (Dec)",
+   "name": "S&P Global flash PMIs (December)",
    "impact": "medium"
   },
   {
    "date": "2026-12-17",
-   "time": "8:30 AM ET",
-   "name": "Housing starts and jobless claims",
+   "time": "8:15 AM ET",
+   "name": "ECB rate decision (Bank of England at 7:00 AM)",
    "impact": "medium"
   },
   {
-   "date": "2026-12-18",
-   "time": "10:00 AM ET",
-   "name": "Final UMich sentiment; triple witching",
-   "impact": "medium"
+   "date": "2026-12-17",
+   "time": "4:30 PM ET",
+   "name": "Micron earnings (results after close, call 4:30 PM)",
+   "impact": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "8:30 AM ET",
+   "name": "PCE inflation (November) and Q3 GDP third estimate",
+   "impact": "high"
   }
  ],
  "sources": [
-  "https://247wallst.com/investing/2026/12/13/the-fed-just-raised-rates-5-economic-reports-this-week-could-shake-wall-street/",
-  "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw",
-  "https://finviz.com/news/432829/inflation-ai-concerns-dominate-fed-heavy-week",
-  "https://gulfnews.com/amp/story/business%2Fenergy%2Foil-crashes-up-to-6-as-peace-hopes-shifting-politics-shake-energy-markets-1.500782535"
+  "https://bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street",
+  "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+  "https://kalkine.com/news/general-news/10-year-treasury-yield-edges-up-after-hotter-core-producer-price-data",
+  "https://www.ibtimes.com.au/oil-prices-rebound-us-stockpile-drop-middle-east-attacks-1880618",
+  "https://newslantern.com/news/24061/2026-12-15/us-and-iran-trade-claims-over-tanker-hit-in-strait-of-hormuz-as",
+  "https://vanderbiltreport.com/week-ahead-december-14-20-2026/"
  ]
 }
