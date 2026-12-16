@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "asof": "2026-12-16T05:49",
+ "asof": "2026-12-16T06:00",
  "data_date": "2026-12-15",
  "longs": [],
  "shorts": [
@@ -15,22 +15,22 @@
      "tie": "critical",
      "beta": 1.56,
      "rank": 1,
-     "of": 7,
-     "driver_gap": -0.0081,
+     "of": 8,
+     "driver_gap": -0.0054,
      "proxy": "IBIT",
-     "proxy_gap": -0.0386,
+     "proxy_gap": -0.0374,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.56,
-       "gap": -0.0252
+       "gap": -0.0248
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.43,
-       "gap": -0.0139
+       "gap": -0.0116
       },
       {
        "t": "HUT",
@@ -42,13 +42,19 @@
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.16,
-       "gap": -0.0046
+       "gap": 0.0
       },
       {
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.96,
        "gap": -0.0006
+      },
+      {
+       "t": "GLXY",
+       "tie": "major",
+       "beta": 1.28,
+       "gap": 0.0038
       },
       {
        "t": "COIN",
@@ -60,7 +66,7 @@
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.98,
-       "gap": -0.0067
+       "gap": -0.0048
       }
      ]
     }
@@ -69,15 +75,15 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": -0.0252,
-   "gap_adr": -0.33,
+   "gap": -0.0248,
+   "gap_adr": -0.32,
    "rs": 2.0,
    "off_hi": -0.7119,
    "adr": 7.72,
    "dv": 1420,
    "score": 8,
    "why": [
-    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-6.0% expected, only -2.5% so far (catch-down risk)",
+    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-5.8% expected, only -2.5% so far (catch-down risk)",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 2",
@@ -95,7 +101,7 @@
     {
      "kind": "group",
      "label": "Mid-cap Biotech moving together",
-     "detail": "group gapping -4.0%, #12 on Strength",
+     "detail": "group gapping -4.1%, #12 on Strength",
      "peers": [
       {
        "t": "PRAX",
@@ -103,7 +109,7 @@
       },
       {
        "t": "NVAX",
-       "gap": 0.0076
+       "gap": 0.0028
       },
       {
        "t": "MRNA",
@@ -125,7 +131,7 @@
    "score": 3,
    "why": [
     "big gap -13.8% (-2.2 ADR)",
-    "Mid-cap Biotech gapping -4.0%"
+    "Mid-cap Biotech gapping -4.1%"
    ],
    "warn": [],
    "earn": null,
@@ -143,25 +149,25 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0081,
-   "same": 0.86,
-   "n": 7,
+   "gap": -0.0054,
+   "same": 0.75,
+   "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0386,
-   "drive": -0.0386,
+   "proxy_gap": -0.0374,
+   "drive": -0.0374,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0252,
+     "gap": -0.0248,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.56
     },
     {
      "t": "MARA",
-     "gap": -0.0139,
+     "gap": -0.0116,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.43
@@ -175,7 +181,7 @@
     },
     {
      "t": "CLSK",
-     "gap": -0.0046,
+     "gap": 0.0,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.16
@@ -188,6 +194,13 @@
      "beta": 0.96
     },
     {
+     "t": "GLXY",
+     "gap": 0.0038,
+     "how": "crypto financial services",
+     "tie": "major",
+     "beta": 1.28
+    },
+    {
      "t": "COIN",
      "gap": -0.0198,
      "how": "crypto exchange",
@@ -196,7 +209,7 @@
     },
     {
      "t": "HOOD",
-     "gap": -0.0067,
+     "gap": -0.0048,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.98
