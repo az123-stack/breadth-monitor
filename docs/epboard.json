@@ -1,8 +1,33 @@
 {
  "date": "2026-12-16",
- "asof": "2026-12-16T09:14",
+ "asof": "2026-12-16T09:25",
  "data_date": "2026-12-15",
  "longs": [
+  {
+   "t": "ALKS",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "Alkermes Inc. plc",
+   "sub": null,
+   "gap": 0.1519,
+   "gap_adr": 3.72,
+   "rs": 94.0,
+   "off_hi": -0.0331,
+   "adr": 4.08,
+   "dv": 96,
+   "score": 6,
+   "why": [
+    "EP-size gap +15%",
+    "3.7 ADRs",
+    "RS 94",
+    "near its high"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
   {
    "t": "JBL",
    "side": "long",
@@ -15,19 +40,23 @@
     {
      "kind": "group",
      "label": "AI Servers & Integrators moving together",
-     "detail": "group gapping +7.6%, #128 on Strength",
+     "detail": "group gapping +7.3%, #128 on Strength",
      "peers": [
       {
        "t": "JBL",
-       "gap": 0.2081
+       "gap": 0.1955
       },
       {
        "t": "FLEX",
-       "gap": 0.0951
+       "gap": 0.0936
+      },
+      {
+       "t": "TTMI",
+       "gap": 0.0809
       },
       {
        "t": "CLS",
-       "gap": 0.0754
+       "gap": 0.08
       },
       {
        "t": "SANM",
@@ -35,19 +64,15 @@
       },
       {
        "t": "WYFI",
-       "gap": 0.0733
-      },
-      {
-       "t": "TTMI",
-       "gap": 0.0673
+       "gap": 0.0449
       },
       {
        "t": "PLXS",
        "gap": 0.0321
       },
       {
-       "t": "SMCI",
-       "gap": 0.0308
+       "t": "BHE",
+       "gap": 0.03
       }
      ]
     }
@@ -56,18 +81,18 @@
    "extra": false,
    "name": "Jabil Inc.",
    "sub": "AI Servers & Integrators",
-   "gap": 0.2081,
-   "gap_adr": 5.0,
+   "gap": 0.1955,
+   "gap_adr": 4.7,
    "rs": 30.0,
    "off_hi": -0.4462,
    "adr": 4.16,
    "dv": 292,
-   "score": 6,
+   "score": 5,
    "why": [
-    "EP-size gap +21%",
-    "5.0 ADRs (an extreme move: news or a deal)",
+    "EP-size gap +20%",
+    "4.7 ADRs",
     "earnings since the last close",
-    "second catalyst: AI Servers & Integrators gapping +7.6%"
+    "second catalyst: AI Servers & Integrators gapping +7.3%"
    ],
    "warn": [
     "-45% off its high"
@@ -76,27 +101,64 @@
    "news": null
   },
   {
-   "t": "ALKS",
+   "t": "MXL",
    "side": "long",
-   "cats": [],
-   "ncat": 0,
-   "extra": true,
-   "name": "Alkermes Inc. plc",
-   "sub": null,
-   "gap": 0.1431,
-   "gap_adr": 3.51,
-   "rs": 94.0,
-   "off_hi": -0.0331,
-   "adr": 4.08,
-   "dv": 96,
-   "score": 6,
-   "why": [
-    "EP-size gap +14%",
-    "3.5 ADRs",
-    "RS 94",
-    "near its high"
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Custom Silicon & Networking Chips moving together",
+     "detail": "group gapping +6.3%, #120 on Strength",
+     "peers": [
+      {
+       "t": "MXL",
+       "gap": 0.0806
+      },
+      {
+       "t": "ALAB",
+       "gap": 0.0729
+      },
+      {
+       "t": "SMTC",
+       "gap": 0.0728
+      },
+      {
+       "t": "SITM",
+       "gap": 0.0665
+      },
+      {
+       "t": "CRDO",
+       "gap": 0.0651
+      },
+      {
+       "t": "MRVL",
+       "gap": 0.0491
+      },
+      {
+       "t": "AVGO",
+       "gap": 0.0366
+      }
+     ]
+    }
    ],
-   "warn": [],
+   "ncat": 1,
+   "extra": false,
+   "name": "MaxLinear, Inc.",
+   "sub": "Custom Silicon & Networking Chips",
+   "gap": 0.0806,
+   "gap_adr": 0.94,
+   "rs": 91.0,
+   "off_hi": -0.6643,
+   "adr": 8.56,
+   "dv": 123,
+   "score": 4,
+   "why": [
+    "EP-size gap +8%",
+    "RS 91",
+    "second catalyst: Custom Silicon & Networking Chips gapping +6.3%"
+   ],
+   "warn": [
+    "-66% off its high"
+   ],
    "earn": null,
    "news": null
   },
@@ -108,8 +170,8 @@
    "extra": true,
    "name": "Xenon Pharmaceuticals Inc",
    "sub": null,
-   "gap": 0.27,
-   "gap_adr": 7.63,
+   "gap": 0.2655,
+   "gap_adr": 7.5,
    "rs": 25.0,
    "off_hi": -0.4035,
    "adr": 3.54,
@@ -117,7 +179,7 @@
    "score": 3,
    "why": [
     "EP-size gap +27%",
-    "7.6 ADRs (an extreme move: news or a deal)"
+    "7.5 ADRs (an extreme move: news or a deal)"
    ],
    "warn": [
     "-40% off its high"
@@ -132,19 +194,23 @@
     {
      "kind": "group",
      "label": "AI Servers & Integrators moving together",
-     "detail": "group gapping +7.6%, #128 on Strength",
+     "detail": "group gapping +7.3%, #128 on Strength",
      "peers": [
       {
        "t": "JBL",
-       "gap": 0.2081
+       "gap": 0.1955
       },
       {
        "t": "FLEX",
-       "gap": 0.0951
+       "gap": 0.0936
+      },
+      {
+       "t": "TTMI",
+       "gap": 0.0809
       },
       {
        "t": "CLS",
-       "gap": 0.0754
+       "gap": 0.08
       },
       {
        "t": "SANM",
@@ -152,19 +218,15 @@
       },
       {
        "t": "WYFI",
-       "gap": 0.0733
-      },
-      {
-       "t": "TTMI",
-       "gap": 0.0673
+       "gap": 0.0449
       },
       {
        "t": "PLXS",
        "gap": 0.0321
       },
       {
-       "t": "SMCI",
-       "gap": 0.0308
+       "t": "BHE",
+       "gap": 0.03
       }
      ]
     }
@@ -173,16 +235,16 @@
    "extra": false,
    "name": "Flex Ltd.",
    "sub": "AI Servers & Integrators",
-   "gap": 0.0951,
-   "gap_adr": 1.39,
+   "gap": 0.0936,
+   "gap_adr": 1.37,
    "rs": 27.0,
    "off_hi": -0.5524,
    "adr": 6.85,
    "dv": 426,
    "score": 2,
    "why": [
-    "EP-size gap +10%",
-    "second catalyst: AI Servers & Integrators gapping +7.6%"
+    "EP-size gap +9%",
+    "second catalyst: AI Servers & Integrators gapping +7.3%"
    ],
    "warn": [
     "-55% off its high"
@@ -205,31 +267,31 @@
       },
       {
        "t": "AEHR",
-       "gap": 0.077
+       "gap": 0.086
+      },
+      {
+       "t": "FORM",
+       "gap": 0.073
       },
       {
        "t": "ONTO",
        "gap": 0.0718
       },
       {
-       "t": "FORM",
-       "gap": 0.0659
-      },
-      {
        "t": "KLAC",
-       "gap": 0.064
+       "gap": 0.0674
       },
       {
        "t": "UCTT",
        "gap": 0.0633
       },
       {
-       "t": "TER",
-       "gap": 0.0601
+       "t": "LRCX",
+       "gap": 0.0543
       },
       {
-       "t": "LRCX",
-       "gap": 0.0565
+       "t": "COHU",
+       "gap": 0.0512
       }
      ]
     }
@@ -256,6 +318,71 @@
    "news": null
   },
   {
+   "t": "TTMI",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "AI Servers & Integrators moving together",
+     "detail": "group gapping +7.3%, #128 on Strength",
+     "peers": [
+      {
+       "t": "JBL",
+       "gap": 0.1955
+      },
+      {
+       "t": "FLEX",
+       "gap": 0.0936
+      },
+      {
+       "t": "TTMI",
+       "gap": 0.0809
+      },
+      {
+       "t": "CLS",
+       "gap": 0.08
+      },
+      {
+       "t": "SANM",
+       "gap": 0.0741
+      },
+      {
+       "t": "WYFI",
+       "gap": 0.0449
+      },
+      {
+       "t": "PLXS",
+       "gap": 0.0321
+      },
+      {
+       "t": "BHE",
+       "gap": 0.03
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "TTM Technologies Inc",
+   "sub": "AI Servers & Integrators",
+   "gap": 0.0809,
+   "gap_adr": 1.02,
+   "rs": 6.0,
+   "off_hi": -0.736,
+   "adr": 7.92,
+   "dv": 251,
+   "score": 2,
+   "why": [
+    "EP-size gap +8%",
+    "second catalyst: AI Servers & Integrators gapping +7.3%"
+   ],
+   "warn": [
+    "-74% off its high"
+   ],
+   "earn": null,
+   "news": null
+  },
+  {
    "t": "INSW",
    "side": "long",
    "cats": [
@@ -270,11 +397,15 @@
       },
       {
        "t": "ECO",
-       "gap": 0.0416
+       "gap": 0.0403
       },
       {
        "t": "LPG",
        "gap": 0.0329
+      },
+      {
+       "t": "FRO",
+       "gap": 0.0314
       },
       {
        "t": "DHT",
@@ -285,16 +416,12 @@
        "gap": 0.0304
       },
       {
-       "t": "FRO",
-       "gap": 0.0302
+       "t": "CMBT",
+       "gap": 0.0217
       },
       {
        "t": "HAFN",
-       "gap": 0.0218
-      },
-      {
-       "t": "CMBT",
-       "gap": 0.0217
+       "gap": 0.0206
       }
      ]
     }
@@ -318,54 +445,6 @@
    "warn": [],
    "earn": null,
    "news": null
-  },
-  {
-   "t": "CBRS",
-   "side": "long",
-   "cats": [],
-   "ncat": 0,
-   "extra": true,
-   "name": "Cerebras Systems Inc. Class A Common Stock",
-   "sub": null,
-   "gap": 0.0965,
-   "gap_adr": 0.97,
-   "rs": 6.0,
-   "off_hi": -0.6497,
-   "adr": 9.92,
-   "dv": 1275,
-   "score": 1,
-   "why": [
-    "EP-size gap +10%"
-   ],
-   "warn": [
-    "-65% off its high"
-   ],
-   "earn": null,
-   "news": null
-  },
-  {
-   "t": "STM",
-   "side": "long",
-   "cats": [],
-   "ncat": 0,
-   "extra": false,
-   "name": "STMicroelectronics N.V.",
-   "sub": null,
-   "gap": 0.0871,
-   "gap_adr": 1.98,
-   "rs": 56.0,
-   "off_hi": -0.5092,
-   "adr": 4.4,
-   "dv": 414,
-   "score": 1,
-   "why": [
-    "EP-size gap +9%"
-   ],
-   "warn": [
-    "-51% off its high"
-   ],
-   "earn": null,
-   "news": null
   }
  ],
  "shorts": [
@@ -376,19 +455,19 @@
     {
      "kind": "group",
      "label": "Silver Miners moving together",
-     "detail": "group gapping -1.6%, #141 on Strength",
+     "detail": "group gapping -1.5%, #141 on Strength",
      "peers": [
       {
        "t": "AG",
-       "gap": -0.1096
+       "gap": -0.1121
       },
       {
        "t": "ASM",
-       "gap": -0.027
+       "gap": -0.0323
       },
       {
        "t": "CDE",
-       "gap": -0.0267
+       "gap": -0.0259
       },
       {
        "t": "HL",
@@ -407,8 +486,8 @@
        "gap": -0.0228
       },
       {
-       "t": "USAS",
-       "gap": -0.0218
+       "t": "SSRM",
+       "gap": -0.0212
       }
      ]
     },
@@ -422,19 +501,19 @@
    "extra": false,
    "name": "FIRST MAJESTIC SILVER CORP",
    "sub": "Silver Miners",
-   "gap": -0.1096,
-   "gap_adr": -2.2,
+   "gap": -0.1121,
+   "gap_adr": -2.25,
    "rs": 10.0,
    "off_hi": -0.6326,
    "adr": 4.98,
    "dv": 145,
    "score": 8,
    "why": [
-    "big gap -11.0% (-2.2 ADR)",
+    "big gap -11.2% (-2.3 ADR)",
     "catalyst agent: strong bad news",
     "RS 10",
     "downtrend, -63% off high",
-    "Silver Miners gapping -1.6%"
+    "Silver Miners gapping -1.5%"
    ],
    "warn": [],
    "earn": null,
@@ -452,57 +531,57 @@
      "beta": 1.56,
      "rank": 1,
      "of": 8,
-     "driver_gap": 0.0076,
+     "driver_gap": 0.0028,
      "proxy": "IBIT",
-     "proxy_gap": -0.0382,
+     "proxy_gap": -0.0452,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.56,
-       "gap": -0.0247
+       "gap": -0.0291
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.43,
-       "gap": 0.0066
+       "gap": 0.0046
       },
       {
        "t": "HUT",
        "tie": "critical",
        "beta": 1.21,
-       "gap": 0.0371
+       "gap": 0.0311
       },
       {
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.16,
-       "gap": 0.0123
+       "gap": 0.013
       },
       {
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.96,
-       "gap": 0.0215
+       "gap": 0.0135
       },
       {
        "t": "GLXY",
        "tie": "major",
        "beta": 1.28,
-       "gap": 0.0216
+       "gap": 0.0125
       },
       {
        "t": "COIN",
        "tie": "major",
        "beta": 1.19,
-       "gap": -0.0151
+       "gap": -0.0254
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.98,
-       "gap": 0.0017
+       "gap": 0.002
       }
      ]
     },
@@ -516,15 +595,15 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": -0.0247,
-   "gap_adr": -0.32,
+   "gap": -0.0291,
+   "gap_adr": -0.38,
    "rs": 2.0,
    "off_hi": -0.7119,
    "adr": 7.72,
    "dv": 1420,
    "score": 8,
    "why": [
-    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-6.0% expected, only -2.5% so far (catch-down risk)",
+    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-7.1% expected, only -2.9% so far (catch-down risk)",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 2",
@@ -542,15 +621,19 @@
     {
      "kind": "group",
      "label": "Mid-cap Biotech moving together",
-     "detail": "group gapping -1.5%, #12 on Strength",
+     "detail": "group gapping -1.7%, #12 on Strength",
      "peers": [
       {
        "t": "PRAX",
-       "gap": -0.1496
+       "gap": -0.1561
       },
       {
        "t": "AXSM",
-       "gap": -0.0421
+       "gap": -0.0368
+      },
+      {
+       "t": "MANE",
+       "gap": -0.0297
       },
       {
        "t": "PCVX",
@@ -561,20 +644,16 @@
        "gap": -0.0143
       },
       {
-       "t": "ROIV",
-       "gap": 0.0
+       "t": "MRNA",
+       "gap": -0.0028
       },
       {
        "t": "EXEL",
-       "gap": 0.0015
+       "gap": -0.0015
       },
       {
-       "t": "MRNA",
-       "gap": 0.0021
-      },
-      {
-       "t": "SRPT",
-       "gap": 0.003
+       "t": "ROIV",
+       "gap": 0.0
       }
      ]
     },
@@ -588,17 +667,17 @@
    "extra": false,
    "name": "Praxis Precision Medicines, Inc.",
    "sub": "Mid-cap Biotech",
-   "gap": -0.1496,
-   "gap_adr": -2.43,
+   "gap": -0.1561,
+   "gap_adr": -2.54,
    "rs": 91.0,
    "off_hi": -0.0492,
    "adr": 6.15,
    "dv": 221,
    "score": 5,
    "why": [
-    "big gap -15.0% (-2.4 ADR)",
+    "big gap -15.6% (-2.5 ADR)",
     "catalyst agent: strong bad news",
-    "Mid-cap Biotech gapping -1.5%"
+    "Mid-cap Biotech gapping -1.7%"
    ],
    "warn": [],
    "earn": null,
@@ -618,80 +697,19 @@
    "extra": false,
    "name": "HEICO Corporation",
    "sub": "Commercial Aerospace",
-   "gap": -0.0434,
-   "gap_adr": -1.67,
+   "gap": -0.0462,
+   "gap_adr": -1.78,
    "rs": 81.0,
    "off_hi": -0.0514,
    "adr": 2.59,
    "dv": 162,
    "score": 3,
    "why": [
-    "gap -4.3%",
+    "gap -4.6%",
     "earnings since the last close"
    ],
    "warn": [],
    "earn": "since the last close",
-   "news": null
-  },
-  {
-   "t": "UNH",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Managed Care moving together",
-     "detail": "group gapping -1.3%, #85 on Strength",
-     "peers": [
-      {
-       "t": "UNH",
-       "gap": -0.0366
-      },
-      {
-       "t": "CNC",
-       "gap": -0.0165
-      },
-      {
-       "t": "CVS",
-       "gap": -0.0112
-      },
-      {
-       "t": "ELV",
-       "gap": -0.0093
-      },
-      {
-       "t": "CI",
-       "gap": -0.0085
-      },
-      {
-       "t": "HUM",
-       "gap": -0.0085
-      },
-      {
-       "t": "OSCR",
-       "gap": -0.0031
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "UNITEDHEALTH GROUP INCORPORATED (Delaware)",
-   "sub": "Managed Care",
-   "gap": -0.0366,
-   "gap_adr": -1.0,
-   "rs": 52.0,
-   "off_hi": -0.2683,
-   "adr": 3.65,
-   "dv": 2298,
-   "score": 3,
-   "why": [
-    "gap -3.7%",
-    "downtrend, -27% off high",
-    "Managed Care gapping -1.3%",
-    "$2.3B/day"
-   ],
-   "warn": [],
-   "earn": null,
    "news": null
   }
  ],
@@ -703,77 +721,77 @@
  ],
  "need_why": [
   "ALKS",
+  "MXL",
   "XENE",
   "FLEX",
   "ICHR",
-  "CBRS",
-  "STM"
+  "TTMI"
  ],
  "drivers": [
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": 0.0408,
+   "gap": 0.042,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0408,
+   "drive": 0.042,
    "names": [
     {
      "t": "CRWV",
-     "gap": 0.0562,
+     "gap": 0.0592,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.52
     },
     {
      "t": "ORCL",
-     "gap": 0.0335,
+     "gap": 0.04,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.87
     },
     {
      "t": "AMD",
-     "gap": 0.0707,
+     "gap": 0.0691,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.12
     },
     {
      "t": "AVGO",
-     "gap": 0.0379,
+     "gap": 0.0366,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.67
     },
     {
      "t": "NBIS",
-     "gap": 0.0375,
+     "gap": 0.0372,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.61
     },
     {
      "t": "ARM",
-     "gap": 0.0655,
+     "gap": 0.0707,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.18
     },
     {
      "t": "NVDA",
-     "gap": 0.0208,
+     "gap": 0.0195,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.9
     },
     {
      "t": "MSFT",
-     "gap": 0.0041,
+     "gap": 0.004,
      "how": "largest outside shareholder, Azure partner; diversified",
      "tie": "partial",
      "beta": 0.15
@@ -783,18 +801,18 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": -0.023,
+   "gap": -0.0221,
    "same": 1.0,
    "n": 7,
    "fires": true,
    "dir": "down",
    "proxy": "GLD",
-   "proxy_gap": -0.0178,
-   "drive": -0.0178,
+   "proxy_gap": -0.0166,
+   "drive": -0.0166,
    "names": [
     {
      "t": "GFI",
-     "gap": -0.0236,
+     "gap": -0.0223,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.96
@@ -815,21 +833,21 @@
     },
     {
      "t": "KGC",
-     "gap": -0.0237,
+     "gap": -0.0226,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.68
     },
     {
      "t": "NEM",
-     "gap": -0.0239,
+     "gap": -0.0249,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.63
     },
     {
      "t": "WPM",
-     "gap": -0.0272,
+     "gap": -0.0217,
      "how": "precious-metals streamer",
      "tie": "major",
      "beta": 1.86
@@ -846,18 +864,18 @@
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": 0.0098,
+   "gap": 0.0077,
    "same": 1.0,
-   "n": 8,
+   "n": 9,
    "fires": true,
    "dir": "up",
    "proxy": "USO",
-   "proxy_gap": 0.0288,
-   "drive": 0.0288,
+   "proxy_gap": 0.0268,
+   "drive": 0.0268,
    "names": [
     {
      "t": "APA",
-     "gap": 0.0118,
+     "gap": 0.0053,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.76
@@ -871,28 +889,35 @@
     },
     {
      "t": "OXY",
-     "gap": 0.0102,
+     "gap": 0.0094,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.57
     },
     {
+     "t": "FANG",
+     "gap": 0.003,
+     "how": "Permian oil producer",
+     "tie": "critical",
+     "beta": 0.57
+    },
+    {
      "t": "COP",
-     "gap": 0.007,
+     "gap": 0.0058,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.54
     },
     {
      "t": "XOM",
-     "gap": 0.0063,
+     "gap": 0.0038,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.45
     },
     {
      "t": "CVX",
-     "gap": 0.0066,
+     "gap": 0.0043,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.44
@@ -906,7 +931,7 @@
     },
     {
      "t": "SLB",
-     "gap": 0.0093,
+     "gap": 0.0106,
      "how": "oilfield services",
      "tie": "major",
      "beta": 0.26
@@ -916,67 +941,67 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.0076,
+   "gap": 0.0028,
    "same": 0.75,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0382,
-   "drive": -0.0382,
+   "proxy_gap": -0.0452,
+   "drive": -0.0452,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0247,
+     "gap": -0.0291,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.56
     },
     {
      "t": "MARA",
-     "gap": 0.0066,
+     "gap": 0.0046,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.43
     },
     {
      "t": "HUT",
-     "gap": 0.0371,
+     "gap": 0.0311,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.21
     },
     {
      "t": "CLSK",
-     "gap": 0.0123,
+     "gap": 0.013,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.16
     },
     {
      "t": "RIOT",
-     "gap": 0.0215,
+     "gap": 0.0135,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.96
     },
     {
      "t": "GLXY",
-     "gap": 0.0216,
+     "gap": 0.0125,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.28
     },
     {
      "t": "COIN",
-     "gap": -0.0151,
+     "gap": -0.0254,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": 0.0017,
+     "gap": 0.002,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.98
@@ -996,9 +1021,11 @@
   "INSW",
   "JBL",
   "MSTR",
+  "MXL",
   "NBIS",
   "PRAX",
   "STM",
+  "TTMI",
   "UNH",
   "XENE"
  ],
