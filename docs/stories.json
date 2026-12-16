@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:56",
+ "updated": "2026-12-16T16:57",
  "stories": [
   {
    "id": "ai-spending-repriced",
@@ -23,6 +23,13 @@
      "url": "https://www.thestar.com.my/tech/tech-news/2026/10/02/accenture039s-forecast-eases-ai-disruption-fears-lifts-battered-it-services-stocks",
      "source": "The Star",
      "reaction": "IT services start re-rating"
+    },
+    {
+     "date": "2026-12-04",
+     "event": "WSJ report: OpenAI's annualized revenue about $50B, flat over two months and nearly 20% below its internal quarterly target",
+     "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+     "source": "Yahoo Finance",
+     "reaction": "Custom silicon -8.5%, neoclouds -9.7%, Nvidia -7.8% (Google close estimates)"
     },
     {
      "date": "2026-12-04",
@@ -107,13 +114,6 @@
      "url": "https://www.tradingview.com/news/gurufocus:e6037e508094b:0-nvidia-stocks-fall-2-69-after-reuters-reports-halt-to-china-compliant-ai-chip-shipments/",
      "source": "TradingView",
      "reaction": "NVDA -3.6%, memory -1.8%, custom silicon +0.9% (Google close est.)"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "Micron and Apple expand their partnership (about $8.5B of purchases, new chips from 2028); chip stocks lead a market rally",
-     "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html",
-     "source": "Yahoo Finance",
-     "reaction": "Memory +10.5%, custom silicon +8.8%, semicap +8.7% (estimates)"
     },
     {
      "date": "2026-12-16",
@@ -1376,6 +1376,13 @@
      "reaction": "Neoclouds start the slide into November"
     },
     {
+     "date": "2026-11-30",
+     "event": "Neoclouds bounce a second day; a Motley Fool column argues tighter debt markets favor cash-rich Alphabet over debt-funded builders",
+     "url": "https://www.fool.com/investing/2026/11/30/why-alphabet-stock-popped-today-and-why-it-could-win-out-in-an-ai-related-shakeout/",
+     "source": "Motley Fool",
+     "reaction": "Neoclouds +7.6%; Hyperscalers +2.4%"
+    },
+    {
      "date": "2026-12-02",
      "event": "CoreWeave speeds up a $4.3B loan backed by chips serving a Meta contract after more than $8B of orders; its unsecured 2032 notes trade below 75 cents (about 16.7% yield), Startup Fortune reports citing Bloomberg",
      "url": "https://startupfortune.com/coreweave-speeds-up-43-billion-loan-sale-after-lenders-offer-more-than-8-billion/",
@@ -1458,13 +1465,6 @@
      "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
      "source": "The Company Chronicle",
      "reaction": "SPY -1.27%, 10-year about 4.84% (-2 bp)"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "Traders price about an 83% chance of a January Fed hike, up from 74% a week earlier",
-     "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-     "source": "Invezz",
-     "reaction": "TLT -0.84% (estimate)"
     },
     {
      "date": "2026-12-16",
@@ -1677,6 +1677,13 @@
     },
     {
      "date": "2026-12-02",
+     "event": "Lilly rises about 2.7% on a higher UBS target, an AI drug-discovery deal and cancer-drug data due at the ASH meeting",
+     "url": "https://api.finexus.net/api/news/earnings/131383/html",
+     "source": "Finexus",
+     "reaction": "Largest net dollar inflow group: Large-cap Pharma"
+    },
+    {
+     "date": "2026-12-02",
      "event": "Health care rallies as a sector; IQVIA up on an RBC reiteration with no other company news",
      "url": "https://www.gurufocus.com/news/9235277/iqvia-iqv-stock-is-up-51-today-rbc-outperform-rating-health-care-rally",
      "source": "GuruFocus",
@@ -1758,13 +1765,6 @@
      "url": "https://www.fool.com/investing/2026/12/15/why-pfizer-stock-dropped-today/",
      "source": "The Motley Fool",
      "reaction": "PFE -4.9%, large-cap pharma -1.6% (Google close est.)"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "Alkermes and Xenon jump on trial data; Annexon falls after a Phase 3 miss and Praxis after an FDA rejection",
-     "url": "https://investrade.com/market-review-december-16-2026/",
-     "source": "Investrade",
-     "reaction": "Immunology +3.3%, large-cap pharma -0.3% (estimates)"
     },
     {
      "date": "2026-12-16",
@@ -2060,6 +2060,13 @@
      "reaction": "Crypto Exchanges & Brokers and Bitcoin Treasury Companies slide"
     },
     {
+     "date": "2026-11-25",
+     "event": "Bitcoin about $58,564 early Wednesday, down 27% in a month, at its July low area",
+     "url": "https://fortune.com/article/price-of-bitcoin-11-25-2026/",
+     "source": "Fortune",
+     "reaction": "Bitcoin Miners +1.8%, Ethereum Treasury +0.4% (Google close estimates)"
+    },
+    {
      "date": "2026-11-27",
      "event": "Bitcoin stays near $60,000 and lags a broad stock rally",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
@@ -2142,13 +2149,6 @@
      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-fall-3-96-183730969.html",
      "source": "Yahoo Finance",
      "reaction": "COIN -4.6%, CRCL -6.0%, HOOD -4.5%; crypto exchanges -4.0% (Google close est.)"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "Bitcoin dips below $43,000 as the dollar strengthens and a Fed official points to more hikes; it does not follow stocks higher",
-     "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-     "source": "CoinDesk",
-     "reaction": "Crypto exchanges -2.2% (estimate)"
     },
     {
      "date": "2026-12-16",
