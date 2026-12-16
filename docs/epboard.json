@@ -1,61 +1,31 @@
 {
  "date": "2026-12-16",
- "asof": "2026-12-16T06:11",
+ "asof": "2026-12-16T06:21",
  "data_date": "2026-12-15",
  "longs": [
   {
-   "t": "JBL",
+   "t": "EXK",
    "side": "long",
-   "cats": [
-    {
-     "kind": "earnings",
-     "label": "Earnings",
-     "detail": "reported since the last close"
-    },
-    {
-     "kind": "group",
-     "label": "AI Servers & Integrators moving together",
-     "detail": "group gapping +3.0%, #128 on Strength",
-     "peers": [
-      {
-       "t": "JBL",
-       "gap": 0.0461
-      },
-      {
-       "t": "TTMI",
-       "gap": 0.0337
-      },
-      {
-       "t": "CLS",
-       "gap": 0.024
-      },
-      {
-       "t": "SMCI",
-       "gap": 0.018
-      }
-     ]
-    }
-   ],
-   "ncat": 2,
+   "cats": [],
+   "ncat": 0,
    "extra": false,
-   "name": "Jabil Inc.",
-   "sub": "AI Servers & Integrators",
-   "gap": 0.0461,
-   "gap_adr": 1.11,
-   "rs": 30.0,
-   "off_hi": -0.4462,
-   "adr": 4.16,
-   "dv": 292,
+   "name": "Endeavour Silver Corp.",
+   "sub": "Silver Miners",
+   "gap": 0.2015,
+   "gap_adr": 3.44,
+   "rs": 15.0,
+   "off_hi": -0.5578,
+   "adr": 5.85,
+   "dv": 49,
    "score": 2,
    "why": [
-    "gap +4.6%",
-    "earnings since the last close",
-    "second catalyst: AI Servers & Integrators gapping +3.0%"
+    "EP-size gap +20%",
+    "3.4 ADRs"
    ],
    "warn": [
-    "-45% off its high"
+    "-56% off its high"
    ],
-   "earn": "since the last close",
+   "earn": null,
    "news": null
   }
  ],
@@ -72,21 +42,21 @@
      "beta": 1.56,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.004,
+     "driver_gap": -0.0032,
      "proxy": "IBIT",
-     "proxy_gap": -0.0331,
+     "proxy_gap": -0.0334,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.56,
-       "gap": -0.0187
+       "gap": -0.0183
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.43,
-       "gap": -0.007
+       "gap": -0.0093
       },
       {
        "t": "HUT",
@@ -116,13 +86,13 @@
        "t": "COIN",
        "tie": "major",
        "beta": 1.19,
-       "gap": -0.0198
+       "gap": -0.0144
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.98,
-       "gap": -0.0034
+       "gap": -0.0005
       }
      ]
     }
@@ -131,7 +101,7 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": -0.0187,
+   "gap": -0.0183,
    "gap_adr": -0.24,
    "rs": 2.0,
    "off_hi": -0.7119,
@@ -139,12 +109,37 @@
    "dv": 1420,
    "score": 8,
    "why": [
-    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-5.2% expected, only -1.9% so far (catch-down risk)",
+    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-5.2% expected, only -1.8% so far (catch-down risk)",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 2",
     "downtrend, -71% off high",
     "$1.4B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "AG",
+   "side": "short",
+   "cats": [],
+   "ncat": 0,
+   "extra": false,
+   "name": "FIRST MAJESTIC SILVER CORP",
+   "sub": "Silver Miners",
+   "gap": -0.0518,
+   "gap_adr": -1.04,
+   "rs": 10.0,
+   "off_hi": -0.6326,
+   "adr": 4.98,
+   "dv": 145,
+   "score": 5,
+   "why": [
+    "gap -5.2%",
+    "RS 10",
+    "downtrend, -63% off high",
+    "Silver Miners weak (#141)"
    ],
    "warn": [],
    "earn": null,
@@ -157,11 +152,11 @@
     {
      "kind": "group",
      "label": "Mid-cap Biotech moving together",
-     "detail": "group gapping -4.1%, #12 on Strength",
+     "detail": "group gapping -4.3%, #12 on Strength",
      "peers": [
       {
        "t": "PRAX",
-       "gap": -0.138
+       "gap": -0.1483
       },
       {
        "t": "AXSM",
@@ -182,16 +177,16 @@
    "extra": false,
    "name": "Praxis Precision Medicines, Inc.",
    "sub": "Mid-cap Biotech",
-   "gap": -0.138,
-   "gap_adr": -2.24,
+   "gap": -0.1483,
+   "gap_adr": -2.41,
    "rs": 91.0,
    "off_hi": -0.0492,
    "adr": 6.15,
    "dv": 221,
    "score": 3,
    "why": [
-    "big gap -13.8% (-2.2 ADR)",
-    "Mid-cap Biotech gapping -4.1%"
+    "big gap -14.8% (-2.4 ADR)",
+    "Mid-cap Biotech gapping -4.3%"
    ],
    "warn": [],
    "earn": null,
@@ -202,32 +197,34 @@
   "MSTR"
  ],
  "need_why": [
+  "EXK",
   "MSTR",
+  "AG",
   "PRAX"
  ],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.004,
+   "gap": -0.0032,
    "same": 0.75,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0331,
-   "drive": -0.0331,
+   "proxy_gap": -0.0334,
+   "drive": -0.0334,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0187,
+     "gap": -0.0183,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.56
     },
     {
      "t": "MARA",
-     "gap": -0.007,
+     "gap": -0.0093,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.43
@@ -262,14 +259,14 @@
     },
     {
      "t": "COIN",
-     "gap": -0.0198,
+     "gap": -0.0144,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": -0.0034,
+     "gap": -0.0005,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.98
@@ -278,6 +275,8 @@
   }
  ],
  "seen": [
+  "AG",
+  "EXK",
   "JBL",
   "MSTR",
   "PRAX"
