@@ -7,6 +7,13 @@ be very ruthless"). Being a theme is not enough. A catalyst gets on only with a 
   driver   the driver itself (bitcoin, oil, gas, gold, copper, 10-yr yield, Nvidia) moved 2+ normal days AND its stocks went with it
   stock    one heavyweight ($100B+ or $2B+ traded a day) jumped or sank 2+ normal days on its own news and its closest look-alikes
            followed. Not listed if the move belongs to a catalyst that fired that day (Exxon on an oil day is oil, not Exxon).
+  market   (Adam, Dec 15: "which catalyst led to today's overall fall?") SPY itself moved MKT_Z+ normal days and MKT_MIN+ with MKT_SHARE+
+           of the S&P 500 the same way. Everything above is measured vs SPY, so it cannot see what sinks everything at once. Its name
+           (Fed, inflation, AI ...) is read by keyword from the evening write-up of that day (docs/story.json): likely, not proven.
+           Its lines are the stocks that moved the index most (market cap x move), not business ties.
+TIME FRAMES (Adam, same night): Now = weights that fade, as below. 1 / 3 / 5 / 10 / 20 sessions = no fading: a catalyst is in if
+it had a shock inside the window and the move STUCK (start to end it is still STUCK+ normal days x sqrt(k) the same way), or if the window
+taken as one move is a shock by itself, or Nvidia alone moved the index (PULL) even if its group held up (NEED[k] normal days x sqrt(k)). A pop that was given back drops out.
 Weight = shock size x share of its stocks that reacted (x how tightly a group really trades together), then it FADES: halves every HALF sessions while the group is still moving, every
 QUIET sessions once it goes quiet; a new shock resets it. Below KEEP it is off the map. 30 is a ceiling, never a quota.
 "Still moving" = a 1+ normal-day move, or the driver (no driver: the group vs SPY) within EDGE of its 20-session low after a drop, or
@@ -23,6 +30,7 @@ Link 0-100 = half tie (critical 100, major 70, partial 40) + half moves (correla
 All thresholds are design choices, not fitted or tested for returns. Not a buy signal. Layer `catalyst_map` in data/layers.json.
 """
 import json
+import re
 
 import numpy as np
 import pandas as pd
@@ -40,6 +48,10 @@ G1, G5 = 0.015, 0.04                   # smallest group move vs SPY that can cou
 TOGETHER, TOGETHER_DRV = 0.70, 0.60    # share of tied stocks going the same way
 HALF, QUIET, KEEP = 3.0, 1.5, 1.25     # half-life in sessions while moving / once quiet; weight needed to stay on
 EDGE = 0.03                            # how near the 20-session extreme counts as still going
+NEED = {1: 2.0, 3: 2.25, 5: 2.5, 10: 2.5, 20: 2.5}        # the time frames, and normal days a window move must be worth
+MKT_Z, MKT_MIN, MKT_SHARE, MKT_LINKS = 1.75, 0.01, 0.75, 30   # whole market: size, smallest SPY move, share of the S&P 500, lines kept
+PULL = 0.15                             # a driver that is an S&P stock also counts when its own move vs SPY is worth this many index points x sqrt(k)
+STUCK = 1.0                            # normal days x sqrt(k) a window move must still be worth
 TRAIL = 25                             # sessions replayed to work out today's weight
 CAP, DV_BIG = 1e11, 2e9                # heavyweights: market cap, or average $ traded a day
 S1, S5 = 0.035, 0.08                   # smallest single-stock move (1 / 5 sessions)
@@ -229,6 +241,61 @@ def fade(s, still):
     return pd.Series(out, index=s.index)
 
 
+def window(b, sd, e, d, k, coh=1.0, points=False, s=None):
+    """The last k sessions: {s, mv, tg, drv} if the catalyst qualifies over them, else None. b, sd, d: series; e: signed stock moves;
+    s: its 1- and 5-session shocks (one inside the window counts if the move stuck)."""
+    if len(b) < k + 41:
+        return None
+    mv, s0 = b.iloc[-k:].sum(), sd.iloc[-k]                   # judged by what was normal BEFORE the window
+    z = mv / (s0 * k ** 0.5)
+    tot = e.iloc[-k:].sum(min_count=k)
+    tg = float((np.sign(tot.dropna()) == np.sign(mv)).mean()) if tot.notna().any() else 0.0
+    q = min(abs(z), Z_CAP) * tg * coh if abs(z) >= NEED[k] and abs(mv) >= G1 * k ** 0.5 and tg >= TOGETHER else 0.0
+    dm = None
+    if d is not None:
+        dm = float(d.iloc[-k:].sum())
+        dz = dm / (normal(d).iloc[-k] * k ** 0.5)
+        if abs(dz) >= NEED[k] and abs(dm) >= (0.08 if points else 0.03) * k ** 0.5 and abs(z) >= 0.75 and np.sign(z) == np.sign(dz) and tg >= TOGETHER_DRV:
+            q = max(q, min(abs(dz), Z_CAP) * tg)
+    if s is not None and abs(z) >= STUCK and tg >= TOGETHER_DRV:
+        for i in range(len(b) - k, len(b)):
+            hit = b.iloc[i] if abs(b.iloc[i]) >= sd.iloc[i] else b.iloc[max(0, i - 4):i + 1].sum()      # the way that shock went
+            if s.iloc[i] > q and np.sign(hit) == np.sign(mv):
+                q = s.iloc[i]
+    return {"s": float(q), "mv": float(mv), "tg": tg, "drv": dm} if q >= KEEP else None
+
+
+CAUSES = [("the Fed", ("fed", "hike", "hikes", "tightening", "fomc", "powell", "rate fear", "rate cut")), ("inflation", ("inflation", "cpi", "ppi", "pce", "producer prices")),
+          ("AI", ("ai", "nvidia", "chips", "chip", "openai", "anthropic", "data-center", "hyperscalers")), ("jobs", ("jobs", "payrolls", "unemployment")),
+          ("oil", ("oil", "crude", "brent")), ("tariffs", ("tariff", "tariffs", "trade war", "trade truce")), ("politics", ("congress", "election", "shutdown", "white house")),
+          ("credit", ("credit", "funding", "default", "junk")), ("war", ("war", "missile", "attack", "strikes"))]
+
+
+def why_market(chapters, days):
+    """Likely cause of a market-wide move: (short label, headline dict) from the evening write-ups of `days` (worst day first)."""
+    score, head = {}, None
+    for n, day in enumerate(days):
+        c = next((c for c in chapters if c.get("date") == day and c.get("slot") == "pm"), None)
+        if not c:
+            continue
+        md = c.get("md") or ""
+        i = md.find("Why it's moving")
+        part = [l.strip()[2:] for l in (md[i:] if i >= 0 else "").split("\n") if l.strip().startswith("- ")]
+        lead = next((l for l in part if re.match(r"\**(the )?whole market", l, re.I)), part[0] if part else "")
+        plain = re.sub(r"\*\*", "", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", lead))
+        for txt, wt in ((c.get("title") or "", 3), (plain, 1)):
+            for lab, kw in CAUSES:
+                hits = sum(bool(re.search(rf"(?<![\w-]){re.escape(k)}(?![\w-])", txt, re.I)) for k in kw)
+                score[lab] = score.get(lab, 0) + wt * min(hits, 2)
+        if head is None and plain:
+            url = re.search(r"\]\((https?://[^)]+)\)", lead)
+            cut = plain if len(plain) <= 330 else plain[:330].rsplit(" ", 1)[0] + " …"
+            head = {"txt": cut, "date": day, "src": "Evening write-up", "url": url.group(1) if url else None}
+    top = sorted((x for x in score.items() if x[1] >= 2), key=lambda x: -x[1])
+    labs = [x[0] for x in top[:2] if x[1] >= top[0][1] * 0.5]
+    return " and ".join(labs), head
+
+
 def _peers(R, t):
     """Correlation of every stock's market-free moves with t's (R: residuals, already centred)."""
     A = R.to_numpy()
@@ -239,6 +306,14 @@ def _peers(R, t):
         v = (a * y).sum(0) / np.sqrt((a ** 2).sum(0) * (y ** 2).sum(0))
     v[ok.sum(0) < MIN_OBS] = np.nan
     return pd.Series(v, index=R.columns).drop([t, BENCH], errors="ignore").dropna()
+
+
+def _spx():
+    p = C.DATA_DIR / "index_members.csv"
+    if not p.exists():
+        return []
+    d = pd.read_csv(p, dtype=str)
+    return sorted(set(d.loc[d["index"] == "SPX", "ticker"]))
 
 
 def heavyweights(columns, caps, dv, names):
@@ -305,7 +380,12 @@ def _short(name, t):
     s = (name or t).split(",")[0].split(" Class ")[0]
     for w in (" Inc.", " Inc", " Corporation", " Corp.", " Corp", " Company", " Companies", " Holdings", " Holding", " Group", " plc", " PLC", " NV", " N.V.", " Ltd.", " Ltd", " Limited", " Co."):
         s = s[:-len(w)] if s.endswith(w) else s
-    return s.rstrip(" &") or t
+    s = s.rstrip(" &")
+    return s if s and len(s) <= 22 else t
+
+
+def _first(name, t):
+    return re.sub(r"[^a-z0-9&-]", "", (name or t).split()[0].lower()) or t.lower()
 
 
 EARN = ("earnings", "revenue", "results", "guidance", "quarter", "outlook", "reports", "beat")
@@ -375,39 +455,67 @@ def build(adjusted, theme_data, subthemes, path=None):
     pool = [t for t, s in stocks.items() if t in raw.columns and s.get("name") and not any(w in s["name"] for w in ("ETF", "Fund", "Trust"))
             and dv20.get(t, 0) >= MIN_DV]
     f4 = lambda v: None if v is None or not np.isfinite(v) else round(float(v), 4)
-    rows, watch, gone = [], [], []
+    capw = pd.Series({t: caps[t] for t in _spx() if caps.get(t) and t in raw.columns}, dtype=float)
+    capw = capw / capw.sum()
+    rows, watch, gone, cats, wins = [], [], [], {}, {k: [] for k in NEED}
     for cid, g in G.items():
         c, b, w, s = g["c"], g["b"], g["w"], g["s"]
-        tied, d = g["tied"], g["d"]
-        mv, score = g["mv"], g["score"]
+        tied, d, mv, score = g["tied"], g["d"], g["mv"], g["score"]
         links = [[t, link(tie, mv.get(t)), tie[0], None if mv.get(t) is None else round(mv[t], 2), sign, how] for t, (tie, how, sign) in tied.items()]
         links.sort(key=lambda x: (-x[1], -(x[3] or 0), x[0]))
         hit = [i for i in range(max(0, len(s) - TRAIL), len(s)) if s.iloc[i] > 0]
-        base = {"id": cid, "name": c["name"], "kind": "group", "sd": f4(nxt_normal(b)), "dsd": None if d is None or c.get("driver") == "tnx" else f4(nxt_normal(d)), "drv": c.get("driver"), "coh": round(g["coh"], 2),
-                "core": g["core"], "links": links, "what": c["what"], "w": round(float(w.iloc[-1]), 2)}
+        st = next((x for x in stories if x.get("id") == c.get("story")), None)
+        news, nxt = _news(c, stories, brief, asof)
+        news = news if news and _about(news.get("txt"), c.get("kw")) and news.get("status") != "resolved" else None
+        cats[cid] = {"id": cid, "name": c["name"], "kind": "group", "sd": f4(nxt_normal(b)), "dsd": None if d is None or c.get("driver") == "tnx" else f4(nxt_normal(d)),
+                     "drv": c.get("driver"), "driver": c.get("driver") if d is not None else None, "coh": round(g["coh"], 2), "core": g["core"], "links": links,
+                     "what": c["what"], "next": nxt, "extra": []}
+        sgn = pd.Series({t: tied[t][2] for t in g["core"]})
+
+        def story_for(day, k):
+            h = _when(st, day, k, c.get("kw"))
+            if not h and news and (news.get("date") or "") >= ds(day - pd.Timedelta(days=4 + (k - 1) * 1.5)):
+                h = news
+            return h, news if news and news is not h and (news.get("date") or "") > ((h or {}).get("date") or ds(day)) else None
+        for k in NEED:
+            dt = c.get("driver")
+            pull = float(capw[dt] * ex[dt].iloc[-k:].sum() * 100) if dt in capw.index else 0.0
+            q = window(b, normal(b), ex[g["core"]] * sgn, d, k, g["coh"], c.get("driver") == "tnx", s)
+            if abs(pull) >= PULL * k ** 0.5:
+                dm = float(close[dt].iloc[-1] / close[dt].iloc[-k - 1] - 1)
+                dz = abs(d.iloc[-k:].sum() / (normal(d).iloc[-k] * k ** 0.5))
+                alone = float(min(dz, Z_CAP)) * 0.6                    # the index felt it even if its group did not follow
+                if np.sign(dm) == np.sign(pull) and alone >= KEEP and (not q or alone > q["s"] or np.sign(q["mv"]) != np.sign(dm)):
+                    mvk = float(b.iloc[-k:].sum())
+                    q = {"s": alone, "mv": mvk, "tg": 0.0, "drv": dm, "pull": float(capw[dt] * dm * 100)}
+            if q:
+                h, late = story_for(s.index[-1], k)
+                wins[k].append({"id": cid, "w": round(q["s"], 2), "cause": h, "latest": late, "since": ds(s.index[-k]),
+                                "shock": {"date": asof, "ago": 0, "k": k, "win": 1, "mv": f4(q["mv"]), "tg": round(q["tg"], 2), "drv": f4(q["drv"]), "pull": None if "pull" not in q else round(q["pull"], 2)}})
+        base = {"id": cid, "w": round(float(w.iloc[-1]), 2)}
         if w.iloc[-1] < KEEP:
             if (w.iloc[-6:-1] >= KEEP).any():
                 last = [i for i in range(len(w) - 6, len(w) - 1) if w.iloc[i] >= KEEP][-1]
                 gone.append({"name": c["name"], "date": ds(w.index[last + 1]), "shock": ds(s.index[hit[-1]]) if hit else None})
-            watch.append({**base, "links": links[:15]})
+            watch.append(cid)
             continue
         i = hit[-1]
         first = i                                              # start of this episode: back while the weight never dropped under KEEP
         while first > 0 and w.iloc[first - 1] >= KEEP:
             first -= 1
         k = int(g["k"].iloc[i])
-        st = next((x for x in stories if x.get("id") == c.get("story")), None)
-        news, nxt = _news(c, stories, brief, asof)
         day = s.index[i]
-        cause = _when(st, day, k, c.get("kw"))
-        if not cause and news and _about(news.get("txt"), c.get("kw")) and (news.get("date") or "") >= ds(day - pd.Timedelta(days=4)) and news.get("status") != "resolved":
-            cause = news
-        latest = news if news and _about(news.get("txt"), c.get("kw")) and news.get("status") != "resolved" and (news.get("date") or "") > ((cause or {}).get("date") or ds(day)) else None
-        x = {**base, "next": nxt, "cause": cause, "latest": latest, "driver": c.get("driver") if d is not None else None,
+        cause, latest = story_for(day, k)
+        x = {**base, "cause": cause, "latest": latest,
              "shock": {"date": ds(day), "ago": len(s) - 1 - i, "k": k, "mv": f4(b.iloc[i - k + 1:i + 1].sum()), "tg": round(float(g["tg"].iloc[i]), 2),
                        "drv": None if d is None else f4(d.iloc[i - k + 1:i + 1].sum())},
              "since": ds(s.index[first]), "d1": f4(b.iloc[-1]), "d5": f4(b.iloc[-5:].sum()), "drv1": None if d is None else f4(d.iloc[-1]),
-             "drv5": None if d is None else f4(d.iloc[-5:].sum()), "hist": [round(float(v), 2) for v in w.iloc[-15:]], "extra": []}
+             "drv5": None if d is None else f4(d.iloc[-5:].sum()), "hist": [round(float(v), 2) for v in w.iloc[-15:]]}
+        rows.append(x)
+    used = {x["id"] for L in [rows, *wins.values()] for x in L}
+    for cid in used:
+        g, x = G[cid], cats[cid]
+        c, tied, d, score = g["c"], g["tied"], g["d"], g["score"]
         if R0 is not None:
             _, s0 = moves_with(R0, tied, None if d is None else d.iloc[-2 * WINDOW:-WINDOW])
             for t in pool:
@@ -417,14 +525,13 @@ def build(adjusted, theme_data, subthemes, path=None):
                 p = s0(t)
                 if p is not None and p * np.sign(v) >= EXTRA_PRIOR:
                     x["extra"].append([t, round(v, 2)])
-        rows.append(x)
     # a look-alike belongs to the one catalyst it follows most closely
     best = {}
-    for x in rows:
+    for x in (cats[i] for i in sorted(used)):
         for t, v in x["extra"]:
             if t not in best or abs(v) > abs(best[t][1]):
                 best[t] = (x["id"], v)
-    for x in rows:
+    for x in (cats[i] for i in used):
         x["extra"] = sorted((e for e in x["extra"] if best[e[0]][0] == x["id"]), key=lambda e: -abs(e[1]))[:EXTRA_MAX]
 
     def owned(t, day, sign):
@@ -436,6 +543,7 @@ def build(adjusted, theme_data, subthemes, path=None):
                 return True
         return False
     hits, sd = big_stocks(raw, close, dv, caps, names, owned)
+    shock_days = hits
     last = {}
     for h in hits:                                             # the strongest surviving shock per stock
         t = h["t"]
@@ -448,7 +556,7 @@ def build(adjusted, theme_data, subthemes, path=None):
             last[t] = h
     for t, h in last.items():
         short = _short(names.get(t), t)
-        words = {t.lower(), short.split()[0].lower()}
+        words = {t.lower(), _first(names.get(t), t)}
         ev = [e for st in stories for e in (st.get("timeline") or []) if e.get("event") and _near(e["date"], h["day"], 1)
               and words & set(e["event"].lower().replace("'s", "").replace(",", "").replace("(", " ").split())]
         e = max(ev, key=lambda e: e["date"]) if ev else None
@@ -468,6 +576,100 @@ def build(adjusted, theme_data, subthemes, path=None):
                      "hist": ([0.0] * 15 + [round(v, 2) for v in h["hist"]])[-15:], "extra": [], "core": [p[0] for p in h["peers"]],
                      "links": [[p, int(round(min(cr / FULL, 1) * 100)), "f", cr, sgn, f"{'rose' if m > 0 else 'fell'} {abs(m) * 100:.1f}% the same day"]
                                for p, cr, m in sorted(h["peers"], key=lambda p: -p[1])]})
+    # heavyweights over each window: same rules as a 1-session shock, look-alikes picked before the window
+    nsd = normal(ex)
+    for k in NEED:
+        mv, z = ex.iloc[-k:].sum(min_count=k), ex.iloc[-k:].sum(min_count=k) / (nsd.iloc[-k] * k ** 0.5)
+        tot = close.iloc[-1] / close.iloc[-k - 1] - 1
+        w = raw.iloc[-k - WINDOW:-k]
+        R = residuals(w.mask(w.abs() > MAX_DAY), w[BENCH])
+        mine = {x["id"]: np.sign(x["shock"]["mv"]) for x in wins[k]}
+        hits = []
+        for t in heavyweights(raw.columns, caps, dv, names):
+            if not abs(tot[t]) >= S1 or np.sign(tot[t]) != np.sign(mv[t]):          # beat SPY but went nowhere itself: not a catalyst
+                continue
+            was = max((h["s"] for h in shock_days if h["t"] == t and h["i"] >= len(raw) - k and np.sign(h["ex"]) == np.sign(mv[t])), default=0) if abs(z[t]) >= STUCK else 0
+            if (not was and not (abs(z[t]) >= NEED[k] and abs(mv[t]) >= S1 * k ** 0.5)) or t not in R.columns:
+                continue
+            sg = np.sign(mv[t])
+            if any(t == G[i]["c"].get("driver") or (G[i]["tied"].get(t) and G[i]["tied"][t][0] != "partial" and G[i]["tied"][t][2] * v == sg) for i, v in mine.items()):
+                continue
+            pr = _peers(R, t)
+            pr = pr[pr >= PEER_MIN].nlargest(PEERS)
+            got = [p for p in pr.index if sg * z[p] >= 1 and sg * mv[p] >= 0.01 * k ** 0.5]
+            if len(got) < FOLLOW_N or len(got) / len(pr) < FOLLOW:
+                continue
+            q = max(was, min(abs(z[t]), Z_CAP) * (0.5 + 0.5 * len(got) / len(pr)) if abs(z[t]) >= NEED[k] else 0)
+            if q >= KEEP:
+                hits.append((abs(mv[t]) * max(caps.get(t, 0), dv[t].iloc[-20:].mean() * 50), t, float(q), got, pr))
+        seen = set()
+        for _, t, q, got, pr in sorted(hits, key=lambda h: -h[0]):
+            if t not in seen:
+                prior_row = next((x for x in rows if x["id"] == "x-" + t), None)
+                wins[k].append({"id": "x-" + t, "kind": "stock", "t": t, "driver": t, "w": round(q, 2), "next": [], "extra": [], "core": got, "latest": None,
+                                "name": prior_row["name"] if prior_row and k <= 5 and np.sign(prior_row["shock"]["mv"]) == np.sign(tot[t]) else f"{_short(names.get(t), t)} {'run' if tot[t] > 0 else 'slide'}" if k > 1 else f"{_short(names.get(t), t)} {'jump' if tot[t] > 0 else 'drop'}",
+                                "cause": prior_row["cause"] if prior_row else None, "since": ds(raw.index[-k]),
+                                "what": f"One heavyweight's own move. Shown because {len(got)} of its {len(pr)} closest look-alikes moved with it.",
+                                "shock": {"date": asof, "ago": 0, "k": k, "win": 1, "mv": f4(tot[t]), "tg": round(len(got) / len(pr), 2), "drv": None},
+                                "links": [[p, int(round(min(pr[p] / FULL, 1) * 100)), "f", round(float(pr[p]), 2), 1 if tot[t] > 0 else -1,
+                                           f"{'up' if tot[p] > 0 else 'down'} {abs(tot[p]) * 100:.1f}% in the same stretch"] for p in got]})
+            seen |= set(got)
+    # the whole market: what SPY-relative measures can't see
+    spx = [t for t in _spx() if t in raw.columns]
+    chapters = _json(C.DOCS_DIR / "story.json").get("chapters") or []
+    groups = {g: [t for t in m if t in raw.columns] for g, m in subthemes.groupby("subtheme")["ticker"].apply(list).items()}
+    spy, msd = raw[BENCH], normal(raw[BENCH])
+
+    def market(k, end, win):
+        """Whole-market row for the k sessions ending at position `end` (inclusive); a window also counts a 1-day shock inside it that stuck."""
+        a, z = end - k + 1, None
+        tot = close.iloc[end] / close.iloc[a - 1] - 1
+        mv = float(tot[BENCH])
+        z = mv / (msd.iloc[a] * k ** 0.5)
+        S = tot[spx].dropna()
+        if len(S) < 100:
+            return None
+        tg = float((np.sign(S) == np.sign(mv)).mean())
+        big = min(abs(z), Z_CAP) * tg if abs(z) >= MKT_Z and abs(mv) >= MKT_MIN * k ** 0.5 and tg >= MKT_SHARE else 0
+        if k > 1 and abs(z) >= STUCK and tg >= 0.5:
+            one = [market(1, i, 0) for i in range(a, end + 1)]
+            big = max([big] + [x["s"] for x in one if x and np.sign(x["shock"]["mv"]) == np.sign(mv)])
+        if not big:
+            return None
+        sg = 1 if mv > 0 else -1
+        cap = pd.Series({t: caps[t] for t in S.index if caps.get(t)}, dtype=float)
+        con = (cap / cap.sum() * S[cap.index] * 100 * sg).nlargest(MKT_LINKS) if len(cap) else pd.Series(dtype=float)
+        con = con[con > 0]
+        days = [i for i in range(a, end + 1) if sg * spy.iloc[i] >= msd.iloc[i] * 0.9] or [end]
+        lab, head = why_market(chapters, [ds(raw.index[i]) for i in sorted(days, key=lambda i: -sg * spy.iloc[i])])
+        gm = pd.Series({g: tot[m].mean() for g, m in groups.items() if len(m) >= 4}).dropna()
+        hardest = (gm * sg).nlargest(5).index
+        return {"id": "market", "kind": "market", "name": f"Whole market {'rally' if sg > 0 else 'drop'}" + (f": {lab}" if lab else ""), "s": float(big),
+                "what": "Nearly everything moved together, so this is bigger than any one group.", "cause": head, "latest": None, "next": [], "extra": [], "core": [], "driver": None,
+                "hard": [[g, f4(gm[g])] for g in hardest], "since": ds(raw.index[a]),
+                "shock": {"date": ds(raw.index[end]), "ago": len(raw) - 1 - end, "k": k, "win": win, "mv": f4(mv), "tg": round(tg, 2), "drv": None},
+                "links": [[t, int(round(45 + 55 * v / con.iloc[0])), "i", None, sg, f"{'up' if S[t] > 0 else 'down'} {abs(S[t]) * 100:.1f}%, {'added' if sg > 0 else 'cost'} the S&P about {v:.2f}%"]
+                          for t, v in con.items()]}
+    for k in NEED:
+        x = market(k, len(raw) - 1, 1)
+        if x:
+            x["w"] = round(x.pop("s"), 2)
+            wins[k].append(x)
+    lv = (1 + spy.fillna(0)).cumprod()
+    lo, hi = lv.rolling(20, min_periods=5).min(), lv.rolling(20, min_periods=5).max()
+    w, mh, mrow = 0.0, [], None
+    for i in range(len(raw) - TRAIL, len(raw)):
+        x = market(1, i, 0)
+        going = abs(spy.iloc[i]) >= msd.iloc[i] or (mrow and (lv.iloc[i] <= lo.iloc[i] * (1 + EDGE) if mrow["shock"]["mv"] < 0 else lv.iloc[i] >= hi.iloc[i] * (1 - EDGE)))
+        w *= 0.5 ** (1 / (HALF if going else QUIET))
+        if x:
+            w, mrow = max(w, x["s"]), x
+        mh.append(round(w, 2))
+    if mrow and w >= KEEP:
+        mrow.pop("s")
+        rows.append({**mrow, "w": round(w, 2), "hist": mh[-15:]})
+    elif mrow and any(v >= KEEP for v in mh[-6:-1]):
+        gone.append({"name": mrow["name"], "date": ds(raw.index[len(raw) - len(mh) + max(i for i, v in enumerate(mh) if v >= KEEP) + 1]), "shock": mrow["shock"]["date"]})
     last60 = r.iloc[-WINDOW:]
     R = residuals(last60, last60[BENCH])
     big = {}
@@ -477,11 +679,15 @@ def build(adjusted, theme_data, subthemes, path=None):
             pr = pr[pr >= PEER_MIN].nlargest(PEERS)
             if len(pr) >= FOLLOW_N:
                 big[t] = [_short(names.get(t), t), f4(nxt_normal(ex[t])), [[p, round(float(v), 2), f4(nxt_normal(ex[p]))] for p, v in pr.items()]]
-    rows.sort(key=lambda x: (-x["w"], x["name"]))
+    rows.sort(key=lambda x: (-x["w"], x["id"]))
     shown = rows[:SHOW]
     other = {}                                       # tied names outside our theme lists: the page has no row for them
-    for t in ({l[0] for x in shown for l in x["links"]} | {x["t"] for x in shown if x["kind"] == "stock"}) - set(stocks):
+    frames = {k: sorted(L, key=lambda x: (-x["w"], x["id"]))[:SHOW] for k, L in wins.items()}
+    every = [x for L in [shown, *frames.values()] for x in L]
+    tick = {l[0] for x in [*cats.values(), *every] for l in x.get("links") or []} | {e[0] for x in cats.values() for e in x["extra"]} | {x["t"] for x in every if x.get("t")}
+    rets = {t: [f4(close[t].iloc[-1] / close[t].iloc[-k - 1] - 1) for k in NEED] for t in sorted(tick) if t in close.columns}
+    for t in tick - set(stocks):
         other[t] = {"name": names.get(t, ""), "today": f4(raw[t].iloc[-1]), "d5": f4(close[t].iloc[-1] / close[t].iloc[-6] - 1)}
     gone.sort(key=lambda x: x["date"], reverse=True)
-    return {"date": asof, "reviewed": cfg.get("reviewed"), "window": WINDOW, "pool": len(G), "rows": shown, "watch": watch, "gone": gone[:10], "other": other, "big": big,
+    return {"date": asof, "reviewed": cfg.get("reviewed"), "window": WINDOW, "pool": len(G), "rows": shown, "watch": watch, "cats": cats, "frames": frames, "ks": list(NEED), "rets": rets, "mkt": {"sd": f4(nxt_normal(spy)), "z": MKT_Z, "min": MKT_MIN, "share": MKT_SHARE, "n": MKT_LINKS}, "gone": gone[:10], "other": other, "big": big,
             "cfg": {"drv": TOGETHER_DRV, "s1": S1, "follow": FOLLOW, "follow_n": FOLLOW_N, "full": FULL, "z": Z_MIN, "cap": Z_CAP, "g1": G1, "together": TOGETHER, "half": HALF, "quiet": QUIET, "keep": KEEP, "max": SHOW}}

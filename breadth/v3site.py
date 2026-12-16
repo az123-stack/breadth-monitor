@@ -109,7 +109,7 @@ CSS = """
 /* Catalyst map (Dec 16 2026) */
 .cmhead { padding: 12px 14px; margin-bottom: 12px; } .cmh { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; } .cmh h2 { margin: 0; font-size: 17px; }
 .cmsum { font-size: 14px; color: var(--text-secondary); } .cmh .filters { display: flex; gap: 8px; flex-wrap: wrap; } .cmlv { color: var(--critical); font-weight: 700; }
-.cmrules { margin-top: 8px; } .cmrules summary { cursor: pointer; font-size: 13px; color: var(--s1); } .cmrules div { margin-top: 6px; max-width: 1000px; line-height: 1.5; }
+.cmfr { margin-top: 10px; } .cmrules { margin-top: 8px; } .cmrules summary { cursor: pointer; font-size: 13px; color: var(--s1); } .cmrules div { margin-top: 6px; max-width: 1000px; line-height: 1.5; }
 .cmbody { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 12px; align-items: start; margin-bottom: 12px; } .cmmap { padding: 0; overflow: hidden; } .cmsvg { display: block; }
 .cmside { padding: 14px; max-height: 800px; overflow: auto; } .cmside h2 { font-size: 16px; margin: 0 0 8px; } .cmside h3 { font-size: 13px; margin: 16px 0 4px; } .cmside p { font-size: 13.5px; line-height: 1.5; margin: 0 0 10px; } .cmback { margin-bottom: 10px; }
 .cml line { stroke: var(--text-muted); opacity: .38; } .cml line.opp { stroke: var(--s2); stroke-dasharray: 6 4; opacity: .6; } .cml line.x { stroke-dasharray: 1.5 4; stroke-linecap: round; opacity: .7; }

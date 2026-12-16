@@ -19,6 +19,10 @@ week it broke $45,000, and Nvidia wasn't on it. Two fixes: (1) a 5-session trigg
 days; (2) "normal day" = median move over 120 sessions instead of a 60-day standard deviation, which a few wild weeks inflate until a crash
 looks ordinary. A slide still at its 20-session low fades slower.
 
+**Whole market + time frames (same night).** Everything was measured vs SPY, so a day when the whole market fell (Dec 15) had no entry. Added a
+whole-market trigger: SPY 1.75+ normal days, 1%+, 75%+ of the S&P 500 the same way = 18 of the last 250 sessions. Its cause label is read by
+keyword from the evening write-up: likely, not proven. Time frames show what hit inside the window and stuck.
+
 **Limits.** Ties are our judgement. Headlines are matched by date and keyword, so they are context, not proven causes. Heavyweight detection
 needs market caps (S&P 500 + Nasdaq-100) or $2B+ a day traded. Thresholds tuned on the same year they were replayed on.
 

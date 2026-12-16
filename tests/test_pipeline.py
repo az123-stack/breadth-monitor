@@ -2592,6 +2592,21 @@ def test_catalyst_map():
     mv, _ = M.moves_with(res, {**{t: ("critical", "x", 1) for t in "ABCR"}, "H": ("critical", "x", -1)})
     assert mv["A"] > 0.7 and mv["H"] > 0.7 and abs(mv["R"]) < 0.45, mv                                  # hurt names flipped, outsider exposed
     assert M.link("critical", None) == 100 and M.link("partial", 0.6) == 70 and M.link("critical", -0.5) == 50
+    # time frames: a pop inside the window that stuck counts, one that was given back does not
+    sd, e = pd.Series(0.01, index=range(80)), None
+    for back, want in ((0.0, True), (-0.08, False)):
+        b = pd.Series(0.0, index=range(80)); b.iloc[-4] = 0.08; b.iloc[-2] = back
+        s = pd.Series(0.0, index=range(80)); s.iloc[-4] = 4.0
+        got = M.window(b, sd, pd.DataFrame({i: b for i in range(5)}), None, 5, s=s)
+        assert bool(got) == want, (back, got)
+    assert M.window(pd.Series([0.0] * 76 + [0.08, 0, 0, 0]), sd, pd.DataFrame({i: [0.0] * 76 + [0.08, 0, 0, 0] for i in range(5)}), None, 1, s=None) is None
+    # the whole market's likely cause comes from that evening's write-up, whole words only, never invented
+    ch = [{"date": "2026-12-15", "slot": "pm", "title": "Oracle's lift fails; Fed talk sinks the market",
+           "md": "**Why it's moving:**\n- **The whole market, macro:** Williams said [inflation is too high](https://x.com/a).\n- **Chips:** x"}]
+    lab, head = M.why_market(ch, ["2026-12-15"])
+    assert lab == "the Fed" and head["url"] == "https://x.com/a" and "Williams said inflation is too high" in head["txt"], (lab, head)
+    assert M.why_market(ch, ["2026-12-14"]) == ("", None)
+    assert M.why_market([{**ch[0], "title": "Retail said: federal warehouse", "md": "Why it's moving\n- paid again"}], ["2026-12-15"])[0] == ""
     h = v3site.page(TEMPLATE.read_text())
     assert "gcat: renderCatMap" in h and "function renderCatMap" in h and '["gcat", "Catalyst map"]' in h
     return "ok"

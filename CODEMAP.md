@@ -1021,5 +1021,10 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   module docstring): group, driver (IBIT, USO, UNG, GLD, CPER, NVDA, 10-yr), or a heavyweight whose look-alikes followed (`big_stocks`, ids
   x-TICKER). Weight halves every 3 sessions while moving, 1.5 once quiet; under KEEP 1.25 it is off. Payload: rows (in play), watch (hidden
   pool, for live firing), gone (dropped in the last 5 sessions), big (heavyweights' look-alikes for live), other (names outside our themes).
+  Dec 15 evening (Adam: "which catalyst led to today's overall fall?", then "whole market sounds good ... also time frames"): **Whole market** row
+  (id market; SPY 1.75+ normal days, 1%+, 75%+ of the S&P 500 the same way; named by `why_market` from the evening chapter in docs/story.json;
+  lines = biggest index movers) and **time frames** Now / Today / 3 / 5 / 10 / 20 sessions (`window`, `NEED`, `STUCK`; `PULL` lets Nvidia in on index
+  impact alone). Payload: `cats` = full pool entries once, rows / frames[k] = only what changes (page joins them in `cmFull`), `rets` = returns per
+  window, watch = ids. Frames of 3+ sessions stay at the close; Today is live during the session.
   Browser `cmLive` repeats the 1-session rules on Google prices (adds weight only, no fading intraday): change a rule in both places.
   `cmLayout` is deterministic; labels never overlap. Headlines are "around then", never claimed as the cause. Upkeep = edit the JSON.
