@@ -18,6 +18,7 @@ from .site import TEMPLATE, embed
 THEMEDASH_JS = Path(__file__).with_name("v3_themedash.js")
 ORACLE_JS = Path(__file__).with_name("v3_oracle.js")
 TABS_JS = Path(__file__).with_name("v3_tabs.js")
+CATMAP_JS = Path(__file__).with_name("v3_catmap.js")
 
 # parent key, label, [(sub-tab key = v1 renderer key, label)]
 NAV = [
@@ -25,7 +26,7 @@ NAV = [
     ("brief", "Brief", [("bbase", "Trade now"), ("bwhat", "What to trade"), ("bfront", "Front page"), ("bstories", "Trade stories"), ("readout", "Read-out")]),   # Nov 15: news-site Brief
     # Nov 4 (Adam: "add intraday and premarket tabs … under their own parent tab where breadth will also reside")
     ("market", "Market", [("breadth", "Breadth"), ("premarket", "Pre-market"), ("intraday", "Intraday"), ("mcheck", "Checklist")]),   # Nov 11: Checklist
-    ("groups", "Groups", [("themes", "Themes"), ("themedash", "Theme Dash"), ("oracle", "Oracle"), ("grotation", "Rotation"), ("gpop", "Pop watch"), ("gstairs", "Stair steps"), ("gbio", "Biotech"), ("grsrank", "RS ranks")]),   # Nov 24: Since the bottom removed (Adam: "not the bottom anymore")   # Nov 4: RS ranks   # Nov 4: Pop watch
+    ("groups", "Groups", [("themes", "Themes"), ("themedash", "Theme Dash"), ("oracle", "Oracle"), ("gcat", "Catalyst map"), ("grotation", "Rotation"), ("gpop", "Pop watch"), ("gstairs", "Stair steps"), ("gbio", "Biotech"), ("grsrank", "RS ranks")]),   # Nov 24: Since the bottom removed (Adam: "not the bottom anymore")   # Nov 4: RS ranks   # Nov 4: Pop watch
     ("stocks", "Stocks", [("stocks", "Stocks"), ("sstrong", "Strongest"), ("sinplay", "In Play"), ("sheavy", "Heavy lifters"), ("sairev", "AI Revenue"), ("ssetups", "Setups"), ("sleaders", "Leadership")]),   # Nov 5: In Play   # Nov 4: Strongest (every RS 90+ name, nothing missed)   # Oct 31: Setups (third row: Lined-up buys); Rotation = money card only   # Oct 31 (Adam: "add another parent for stocks and start building that out")
 ]
 
@@ -105,6 +106,25 @@ CSS = """
 .art .stbody table, .art .stbody .htiles { font-family: Inter, system-ui, sans-serif; font-size: 14px; }
 .art .stbody .sttl li { margin: 0 0 10px; }
 .nearlier .ri { display: grid; grid-template-columns: 66px 1fr; gap: 8px; align-items: baseline; }
+/* Catalyst map (Dec 16 2026) */
+.cmhead { padding: 12px 14px; margin-bottom: 12px; } .cmh { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; } .cmh h2 { margin: 0; font-size: 17px; }
+.cmsum { font-size: 14px; color: var(--text-secondary); } .cmh .filters { display: flex; gap: 8px; flex-wrap: wrap; } .cmlv { color: var(--critical); font-weight: 700; }
+.cmrules { margin-top: 8px; } .cmrules summary { cursor: pointer; font-size: 13px; color: var(--s1); } .cmrules div { margin-top: 6px; max-width: 1000px; line-height: 1.5; }
+.cmbody { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 12px; align-items: start; margin-bottom: 12px; } .cmmap { padding: 0; overflow: hidden; } .cmsvg { display: block; }
+.cmside { padding: 14px; max-height: 800px; overflow: auto; } .cmside h2 { font-size: 16px; margin: 0 0 8px; } .cmside h3 { font-size: 13px; margin: 16px 0 4px; } .cmside p { font-size: 13.5px; line-height: 1.5; margin: 0 0 10px; } .cmback { margin-bottom: 10px; }
+.cml line { stroke: var(--text-muted); opacity: .38; } .cml line.opp { stroke: var(--s2); stroke-dasharray: 6 4; opacity: .6; } .cml line.x { stroke-dasharray: 1.5 4; stroke-linecap: round; opacity: .7; }
+.cmc, .cms { cursor: pointer; outline: none; } .cmc text, .cms text { text-anchor: middle; font-family: Inter, system-ui, sans-serif; pointer-events: none; }
+.cmc rect { fill: var(--text-primary); } .cmc text { fill: var(--surface-1); font-weight: 700; } .cmc.live rect { fill: var(--critical); } .cmc.live text { fill: #fff; }
+.cms rect { fill: var(--surface-1); stroke: var(--border); } .cms text { fill: var(--text-primary); font-weight: 600; } .cms.multi rect { stroke: var(--text-primary); stroke-width: 1.6; } .cms.sel rect { stroke: var(--s1); stroke-width: 2.5; }
+.cms.u1 rect { fill: color-mix(in srgb, var(--good) 14%, var(--surface-1)); } .cms.u2 rect { fill: color-mix(in srgb, var(--good) 34%, var(--surface-1)); }
+.cms.d1 rect { fill: color-mix(in srgb, var(--critical) 14%, var(--surface-1)); } .cms.d2 rect { fill: color-mix(in srgb, var(--critical) 34%, var(--surface-1)); }
+.cmc:focus-visible rect, .cms:focus-visible rect { stroke: var(--s1); stroke-width: 3; }
+.cmsvg.hot .cml line { opacity: .06; } .cmsvg.hot .cml line.on { opacity: .95; } .cmsvg.hot g[data-id] { opacity: .22; } .cmsvg.hot g[data-id].on { opacity: 1; }
+.cmkey { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 8px 12px 10px; font-size: 12px; border-top: 1px solid var(--grid); } .cmkey i { display: inline-block; width: 22px; border-top: 2px solid var(--text-muted); vertical-align: middle; margin-right: 5px; } .cmkey .k2 { border-top: 2px dashed var(--s2); } .cmkey .k3 { border-top: 2px dotted var(--text-muted); } .cmkey .km { border: 1.6px solid var(--text-primary); border-radius: 4px; padding: 0 4px; font-size: 11px; }
+.cmlist { display: flex; flex-direction: column; } .cmrow { display: flex; justify-content: space-between; align-items: center; gap: 8px; font: inherit; text-align: left; color: inherit; background: none; border: 0; border-bottom: 1px solid var(--grid); padding: 8px 4px; cursor: pointer; min-height: 44px; } .cmrow:hover { background: var(--surface-0); }
+.cmn b { display: block; font-size: 13.5px; } .cmn small { font-size: 12px; } .cmw { display: flex; align-items: center; gap: 8px; flex: none; font-size: 13px; } .cmsp polyline { fill: none; stroke: var(--s1); stroke-width: 1.6; } .cmsp line { stroke: var(--text-muted); stroke-dasharray: 2 3; stroke-width: 1; }
+.cmcs { padding-left: 18px; font-size: 13.5px; line-height: 1.5; } .cmcs li { margin-bottom: 8px; } .cmgone { line-height: 1.7; } .cmtab { margin-bottom: 12px; } .cmtab .head { padding: 12px 14px; } .cmtab .head h2 { font-size: 16px; margin: 0; } .cmtab .tkl { color: inherit; text-decoration: none; } .cmtab .tkl:hover { text-decoration: underline; } .cmgo, .cmnews a { color: var(--s1); } .cmwhy { white-space: normal; min-width: 180px; max-width: 320px; }
+@media (max-width: 900px) { .cmbody { grid-template-columns: minmax(0, 1fr); } .cmside { max-height: none; } }
 /* v3 (Oct 30 2026): parent tabs → sub-tabs */
 .ptabs { display: flex; gap: 6px; margin: 0 0 6px; overflow-x: auto; scrollbar-width: none; }
 .ptabs::-webkit-scrollbar { display: none; }
@@ -263,7 +283,7 @@ SWAPS = [
     # Oct 31: on Theme Dash, live refreshes repaint the groups in place so the TradingView chart isn't reloaded
     ('function rerenderPanel() {\n  const panel = document.querySelector(".panel"); if (!panel) return;\n',
      'function rerenderPanel() {\n  const panel = document.querySelector(".panel"); if (!panel) return;\n'
-     '  if (TAB === "themedash" && TD_PAINT && TD_PAINT()) return;\n',
+     '  if (TAB === "themedash" && TD_PAINT && TD_PAINT()) return;\n  if (TAB === "gcat" && CM_PAINT && CM_PAINT()) return;\n',
      "Theme Dash repaints in place on live refresh"),
     ('const TABS = [["readout", "Read-out"], ["breadth", "Breadth"], ["premarket", "Pre-market"], ["intraday", "Intraday"], ["themes", "Themes"],\n'
      '  ["rotation", "Rotation"], ["biotech", "Biotech"], ["setups", "Setups"], ["stocks", "Stocks"], ["stories", "Trade Stories"]];\n'
@@ -285,7 +305,7 @@ SWAPS = [
     ('function pulseCard(T) {', PULSE_V3, "compact long / short cards (v1 version kept as pulseCardV1)"),
     (MODE_BTN_OLD, MODE_BTN_NEW, "Light / Dark switch in the header"),
     (MODE_JS_OLD, MODE_JS_NEW, "Light / Dark switch behaviour"),
-    ('  const R = { themes: renderThemesTab,', '  const R = { bbase: renderTradeNow, bwhat: renderWhatToTrade, themedash: renderThemeDash, oracle: renderOracle, grotation: renderGroupRotation, ssetups: renderStockSetups, sleaders: renderLeadership, sstrong: renderStrongest, sinplay: renderInPlay, sheavy: renderHeavy, mcheck: renderChecklist, bfront: renderFrontPage, bstories: renderNewsStories, gstairs: renderStairsV3, gbio: renderBiotech, sairev: renderAIRev, breadth: renderBreadthV3, gpop: renderPopWatch, gemerge: renderEmerge, grsrank: renderRsRanks, themes: renderThemesTab,', "Theme Dash renderer"),
+    ('  const R = { themes: renderThemesTab,', '  const R = { bbase: renderTradeNow, bwhat: renderWhatToTrade, themedash: renderThemeDash, oracle: renderOracle, gcat: renderCatMap, grotation: renderGroupRotation, ssetups: renderStockSetups, sleaders: renderLeadership, sstrong: renderStrongest, sinplay: renderInPlay, sheavy: renderHeavy, mcheck: renderChecklist, bfront: renderFrontPage, bstories: renderNewsStories, gstairs: renderStairsV3, gbio: renderBiotech, sairev: renderAIRev, breadth: renderBreadthV3, gpop: renderPopWatch, gemerge: renderEmerge, grsrank: renderRsRanks, themes: renderThemesTab,', "Theme Dash renderer"),
     ('function renderTab(panel) {', None, "Theme Dash code (v3_themedash.js) before renderTab"),
     # Nov 4 (Adam): Market health lives on Stocks → Leadership, and the stat tiles aren't needed ("I just look at the charts") →
     # v3 Breadth = regime, macro strip, washout card, signals, charts, table. v1 keeps them.
@@ -313,7 +333,7 @@ def page(template_text):
         if n != 1:
             raise ValueError(f"v3 build: expected the v1 template to contain this exactly once ({why}); found {n}")
         if new is None and old.startswith("function renderTab"):
-            new = THEMEDASH_JS.read_text() + "\n" + ORACLE_JS.read_text() + "\n" + TABS_JS.read_text() + "\n" + old
+            new = THEMEDASH_JS.read_text() + "\n" + ORACLE_JS.read_text() + "\n" + TABS_JS.read_text() + "\n" + CATMAP_JS.read_text() + "\n" + old
         elif new is None:
             new = NAV_JS % json.dumps([[k, l, [list(s) for s in subs]] for k, l, subs in NAV])
         html = html.replace(old, new, 1)

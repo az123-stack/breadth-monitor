@@ -704,6 +704,20 @@
     "R-2026-12-05-market-health-score"
    ],
    "notes": "Adam, Dec 5 2026; describes, doesn't time the index"
+  },
+  {
+   "id": "catalyst_map",
+   "name": "Catalyst map (what is heavily in play, stocks tied to it)",
+   "kind": "code",
+   "owner": "daily update",
+   "status": "info",
+   "where": "catmap.py → DATA.themes.catmap; v3 Groups → Catalyst map",
+   "what": "Shock-triggered catalysts that fade by the session, with each stock's business tie and how closely it trades with them",
+   "affects_picks": false,
+   "evidence": [
+    "R-2026-12-16-catalyst-map"
+   ],
+   "notes": "Adam, Dec 16 2026; thresholds chosen by eye, no return test yet"
   }
  ]
 }

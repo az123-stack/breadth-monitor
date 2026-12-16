@@ -2546,6 +2546,57 @@ def test_market_health():
     assert X["date"] == "2026-01-05" and X["label"] == "Terrible" and len(X["factors"]) == 8 and X["d1"] < -8
     return "ok"
 
+
+def test_catalyst_map():
+    """catmap: no shock = off the map; a shared shock puts it on; weight fades and drops; a new shock resets; a lone mover is not a
+    group catalyst; the shipped pool names real sub-themes; the v3 tab is wired."""
+    import json
+    import tempfile
+    import numpy as np
+    from breadth import catmap as M, v3site
+    from breadth.site import TEMPLATE
+    data = Path(__file__).resolve().parent.parent / "data"
+    cfg = M.load(data / "catalyst_map.json")
+    subs = set(pd.read_csv(data / "subthemes.csv", dtype=str)["subtheme"].str.strip())
+    bad = [(c["id"], s) for c in cfg["catalysts"] for k in ("subs", "hurt_subs") for s in (c.get(k) or {}) if s not in subs]
+    assert not bad, bad
+    n, days = 200, pd.bdate_range("2026-01-02", periods=200)
+    p = Path(tempfile.mkdtemp()) / "m.json"
+    p.write_text(json.dumps({"catalysts": [{"id": "g", "name": "Group", "what": "x", "subs": {"S": ["critical", "in it"]}}]}))
+    names = [f"T{i}" for i in range(8)]
+
+    def run(shocks, lone=False):
+        rng = np.random.default_rng(3)
+        spy, f = rng.normal(0, 0.006, n), rng.normal(0, 0.008, n)
+        for a in range(n - 20, n):
+            f[a] = 0.002 * (-1) ** a                                        # a calm last month, so only the planted shocks count
+        rets = {"SPY": spy}
+        for i, t in enumerate(names):
+            r = spy + f + rng.normal(0, 0.004, n)
+            for a in shocks:
+                r[a] += 0.08 if (i == 0 or not lone) else 0
+            rets[t] = r
+        bars = pd.concat([pd.DataFrame({"date": days, "ticker": t, "c": 50 * np.cumprod(1 + r), "v": 1e6}) for t, r in rets.items()], ignore_index=True)
+        T = {"stocks": [{"t": t, "name": t} for t in names]}
+        return M.compute(bars, T, pd.DataFrame({"subtheme": "S", "ticker": names}), p)[-1]["g"]
+    assert run([])["w"].iloc[-1] < M.KEEP
+    w = run([n - 15])["w"]
+    assert w.iloc[n - 15] >= 4 and w.iloc[n - 14] < w.iloc[n - 15] and w.iloc[-1] < M.KEEP, w.iloc[-16:].round(2).tolist()
+    w = run([n - 15, n - 2])["w"]
+    assert w.iloc[n - 3] < M.KEEP <= w.iloc[-1], w.iloc[-16:].round(2).tolist()
+    assert run([n - 3], lone=True)["s"].iloc[n - 3] == 0
+    f = M.fade(pd.Series([4.0, 0, 0, 0]), pd.Series([True] * 4)); assert abs(f.iloc[3] - 2) < 1e-9       # half in 3 sessions
+    f = M.fade(pd.Series([4.0, 0, 0, 0]), pd.Series([False] * 4)); assert abs(f.iloc[3] - 1) < 1e-9      # quiet: twice as fast
+    rng = np.random.default_rng(5); e = rng.normal(0, 0.01, 60); z = lambda s=0.003: rng.normal(0, s, 60)
+    res = pd.DataFrame({"A": e + z(), "B": e + z(), "C": e + z(), "H": -e + z(), "R": z(0.01)})
+    mv, _ = M.moves_with(res, {**{t: ("critical", "x", 1) for t in "ABCR"}, "H": ("critical", "x", -1)})
+    assert mv["A"] > 0.7 and mv["H"] > 0.7 and abs(mv["R"]) < 0.45, mv                                  # hurt names flipped, outsider exposed
+    assert M.link("critical", None) == 100 and M.link("partial", 0.6) == 70 and M.link("critical", -0.5) == 50
+    h = v3site.page(TEMPLATE.read_text())
+    assert "gcat: renderCatMap" in h and "function renderCatMap" in h and '["gcat", "Catalyst map"]' in h
+    return "ok"
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

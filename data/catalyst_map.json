@@ -1,0 +1,1531 @@
+{
+ "about": "Catalyst map (breadth/catmap.py, v3 Groups -> Catalyst map; Adam, Dec 16 2026). A pool of market-moving forces and the stocks tied to each. tie = how much of the business rides on it: critical / major / partial (a judgement, with the reason in plain words). subs = whole sub-themes from subthemes.csv; names = single stocks (a name entry beats its sub-theme's entry). hurt_subs / hurt_names = stocks that lose when the catalyst gains. driver = what the stocks are measured against: a ticker in our bars (IBIT, USO, UNG, GLD, CPER, NVDA: same closing time as the stocks) or a data/macro.json series (tnx); none = the catalyst's own basket. story = an id in docs/stories.json and brief = a key in docs/agent/macro_brief.json: their latest line replaces 'now' automatically. kw = a headline must contain one of these words to be shown for this catalyst (when several share a story). now/date/src/url = the last headline written by hand; only shown when it falls close to a shock. This is only the WATCH POOL: the page shows a catalyst only while it is in play (a fresh shock its stocks reacted to, fading every session), at most 30, so add freely; a ticker without bars is skipped.",
+ "reviewed": "2026-12-16",
+ "catalysts": [
+  {
+   "id": "nvidia",
+   "name": "Nvidia",
+   "what": "The AI bellwether. When it lurches, its suppliers, server builders, customers and chip rivals get marked up or down with it.",
+   "story": "ai-spending-repriced",
+   "driver": "NVDA",
+   "names": {
+    "TSM": [
+     "critical",
+     "makes Nvidia's chips"
+    ],
+    "SMCI": [
+     "critical",
+     "most of its servers use Nvidia chips"
+    ],
+    "DELL": [
+     "major",
+     "sells Nvidia servers"
+    ],
+    "HPE": [
+     "partial",
+     "sells Nvidia servers"
+    ],
+    "CRWV": [
+     "critical",
+     "rents out Nvidia chips"
+    ],
+    "NBIS": [
+     "critical",
+     "rents out Nvidia chips"
+    ],
+    "IREN": [
+     "major",
+     "rents out Nvidia chips"
+    ],
+    "APLD": [
+     "major",
+     "hosts Nvidia-based AI clouds"
+    ],
+    "MU": [
+     "major",
+     "memory on Nvidia boards"
+    ],
+    "FN": [
+     "critical",
+     "builds Nvidia's optical links"
+    ],
+    "COHR": [
+     "major",
+     "lasers for Nvidia networking"
+    ],
+    "LITE": [
+     "major",
+     "lasers for Nvidia networking"
+    ],
+    "AMD": [
+     "major",
+     "closest rival in AI chips"
+    ],
+    "AVGO": [
+     "major",
+     "rival: custom AI chips"
+    ],
+    "MRVL": [
+     "major",
+     "custom AI chips and links"
+    ],
+    "ARM": [
+     "major",
+     "chip designs inside Nvidia processors"
+    ],
+    "VRT": [
+     "major",
+     "cools and powers Nvidia racks"
+    ],
+    "ANET": [
+     "partial",
+     "network switches for AI clusters"
+    ],
+    "ASML": [
+     "partial",
+     "machines behind advanced chips"
+    ],
+    "AMAT": [
+     "partial",
+     "chip-making tools"
+    ],
+    "LRCX": [
+     "partial",
+     "chip-making tools"
+    ],
+    "KLAC": [
+     "partial",
+     "chip-making tools"
+    ],
+    "MPWR": [
+     "major",
+     "power chips on Nvidia boards"
+    ],
+    "AMKR": [
+     "partial",
+     "packages advanced chips"
+    ],
+    "ORCL": [
+     "partial",
+     "large buyer of Nvidia chips"
+    ],
+    "MSFT": [
+     "partial",
+     "large buyer of Nvidia chips"
+    ],
+    "META": [
+     "partial",
+     "large buyer of Nvidia chips"
+    ]
+   },
+   "kw": [
+    "nvidia"
+   ]
+  },
+  {
+   "id": "ai-capex",
+   "name": "AI data-center spending",
+   "what": "Big tech's budget for AI data centers. It is the order book for chips, servers, networking and builders.",
+   "now": "Consensus has US hyperscaler spending near $1.14T in fiscal 2027; the argument now is who funds it and what it earns.",
+   "date": "2026-12-15",
+   "src": "Pepperstone",
+   "url": "https://pepperstone.com/en-ae/insights/market-analysis/equities/2027-outlook-10-biggest-market-themes",
+   "story": "ai-spending-repriced",
+   "subs": {
+    "AI Accelerators & GPUs": [
+     "critical",
+     "sells the AI chips"
+    ],
+    "AI Servers & Integrators": [
+     "critical",
+     "builds the AI servers"
+    ],
+    "Enterprise AI Infrastructure (Servers, Storage, HCI)": [
+     "major",
+     "servers and storage"
+    ],
+    "Custom Silicon & Networking Chips": [
+     "critical",
+     "custom AI and networking chips"
+    ],
+    "Data Center Networking": [
+     "major",
+     "data-center switches and gear"
+    ],
+    "Data Center Power & Cooling": [
+     "critical",
+     "powers and cools data centers"
+    ],
+    "Hyperscalers": [
+     "major",
+     "the buyer: its own spending budget"
+    ],
+    "Semicap Equipment": [
+     "partial",
+     "tools for the chip plants"
+    ]
+   },
+   "names": {
+    "TSM": [
+     "critical",
+     "makes nearly all advanced AI chips"
+    ],
+    "APH": [
+     "major",
+     "connectors inside AI racks"
+    ],
+    "GLW": [
+     "major",
+     "fiber for data centers"
+    ]
+   },
+   "kw": [
+    "capex",
+    "spending",
+    "data center",
+    "data-center"
+   ]
+  },
+  {
+   "id": "ai-credit",
+   "name": "AI debt and funding",
+   "what": "Whether lenders keep financing data centers. The most borrowed names swing hardest.",
+   "story": "ai-credit-squeeze",
+   "subs": {
+    "Neoclouds & GPU Hosting": [
+     "critical",
+     "rents out AI computing, funded largely with debt"
+    ],
+    "AI Servers & Integrators": [
+     "partial",
+     "sells to the borrowers"
+    ]
+   },
+   "names": {
+    "ORCL": [
+     "critical",
+     "heavy data-center borrowing and negative free cash flow"
+    ],
+    "CRWV": [
+     "critical",
+     "debt-funded AI cloud"
+    ],
+    "DELL": [
+     "partial",
+     "sells servers to neoclouds"
+    ],
+    "VRT": [
+     "partial",
+     "equipment for leveraged builders"
+    ]
+   }
+  },
+  {
+   "id": "ai-labs",
+   "name": "OpenAI and Anthropic growth",
+   "what": "The two labs' sales growth decides whether the huge compute contracts get used and paid for.",
+   "now": "The WSJ reported on Dec 3 that OpenAI's annualized revenue sat near $50B for about two months; CoreWeave fell 12% the next day.",
+   "date": "2026-12-04",
+   "src": "XenoSpectrum (citing WSJ)",
+   "url": "https://xenospectrum.com/en/openai-anthropic-revenue-gap-growth/",
+   "names": {
+    "ORCL": [
+     "critical",
+     "OpenAI is the bulk of its contracted backlog"
+    ],
+    "CRWV": [
+     "critical",
+     "OpenAI is a top customer"
+    ],
+    "AMD": [
+     "major",
+     "multi-year GPU supply deal with OpenAI"
+    ],
+    "AVGO": [
+     "major",
+     "custom AI chip partner"
+    ],
+    "NVDA": [
+     "partial",
+     "supplier and investor; many other buyers"
+    ],
+    "MSFT": [
+     "partial",
+     "large OpenAI shareholder and cloud partner"
+    ],
+    "AMZN": [
+     "partial",
+     "Anthropic investor and cloud partner"
+    ],
+    "GOOGL": [
+     "partial",
+     "Anthropic investor; cloud and chip partner"
+    ],
+    "ANT": [
+     "critical",
+     "the company itself"
+    ],
+    "ARM": [
+     "partial",
+     "SoftBank-linked chip designer"
+    ],
+    "NBIS": [
+     "partial",
+     "AI cloud tied to lab demand"
+    ]
+   }
+  },
+  {
+   "id": "memory",
+   "name": "Memory chip prices",
+   "what": "Prices of DRAM and flash memory. When supply is tight, memory makers' profit jumps; when it loosens, it falls fast.",
+   "now": "Flash (NAND) prices are weakening into Micron's report, testing its tight-supply outlook for 2027-28.",
+   "date": "2026-12-11",
+   "src": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/",
+   "next": [
+    {
+     "date": "2026-12-17",
+     "name": "Micron earnings"
+    }
+   ],
+   "subs": {
+    "Memory & Storage Media": [
+     "critical",
+     "makes memory or storage"
+    ],
+    "Semicap Equipment": [
+     "partial",
+     "tools for memory plants"
+    ]
+   },
+   "names": {
+    "LRCX": [
+     "major",
+     "memory plants are a core customer"
+    ],
+    "P": [
+     "partial",
+     "buys flash for its storage systems"
+    ],
+    "NTAP": [
+     "partial",
+     "buys flash for its storage systems"
+    ]
+   },
+   "hurt_names": {
+    "HPQ": [
+     "partial",
+     "pays for memory in PCs"
+    ]
+   }
+  },
+  {
+   "id": "optics",
+   "name": "AI optics and networking",
+   "what": "Moving data between AI chips: optical links, lasers, and the chips that drive them.",
+   "story": "ai-spending-repriced",
+   "subs": {
+    "Optical Components & Transceivers": [
+     "critical",
+     "lasers and optical links"
+    ],
+    "Custom Silicon & Networking Chips": [
+     "major",
+     "networking and signal chips"
+    ],
+    "Data Center Networking": [
+     "major",
+     "switches and optical systems"
+    ]
+   },
+   "names": {
+    "AXTI": [
+     "critical",
+     "wafers for lasers"
+    ],
+    "KEYS": [
+     "partial",
+     "tests optical gear"
+    ],
+    "VIAV": [
+     "major",
+     "tests optical networks"
+    ],
+    "APH": [
+     "partial",
+     "high-speed connectors"
+    ]
+   },
+   "kw": [
+    "optic",
+    "networking",
+    "broadcom",
+    "laser"
+   ]
+  },
+  {
+   "id": "chip-plants",
+   "name": "Chip plants and US chipmaking",
+   "what": "New chip factories and the push to build chips in the US: equipment makers and contract chipmakers.",
+   "subs": {
+    "Semicap Equipment": [
+     "critical",
+     "sells the chip-making tools"
+    ],
+    "Foundry": [
+     "critical",
+     "makes chips for others"
+    ]
+   },
+   "names": {
+    "ACMR": [
+     "major",
+     "chip-cleaning tools"
+    ],
+    "GFS": [
+     "major",
+     "US contract chipmaker"
+    ],
+    "AMKR": [
+     "major",
+     "packages chips"
+    ]
+   }
+  },
+  {
+   "id": "power-ai",
+   "name": "Electricity for AI",
+   "what": "Data centers need more power than the grid has. Pays turbine makers, on-site power, grid builders and power plants.",
+   "now": "GE Vernova's order backlog reached $197B in Q3 as gas turbines stay sold out.",
+   "date": "2026-12",
+   "src": "Motley Fool",
+   "url": "https://www.webull.com/news/16038827401479168",
+   "subs": {
+    "Gas Turbines & Grid Equipment": [
+     "critical",
+     "turbines, transformers and grid gear"
+    ],
+    "Independent Power Producers": [
+     "critical",
+     "sells power to data centers"
+    ],
+    "Data Center Power & Cooling": [
+     "major",
+     "power gear inside the data center"
+    ],
+    "Grid & Electrical Contractors": [
+     "major",
+     "builds lines and electrical systems"
+    ]
+   },
+   "names": {
+    "BE": [
+     "critical",
+     "on-site fuel cells for data centers"
+    ],
+    "CAT": [
+     "major",
+     "generators and gas engines"
+    ],
+    "CMI": [
+     "major",
+     "backup generators"
+    ],
+    "GNRC": [
+     "partial",
+     "backup generators"
+    ],
+    "ETN": [
+     "major",
+     "electrical gear"
+    ],
+    "AEP": [
+     "partial",
+     "utility with heavy data-center demand"
+    ],
+    "D": [
+     "partial",
+     "utility for Virginia's data centers"
+    ]
+   }
+  },
+  {
+   "id": "nuclear",
+   "name": "Nuclear restart and uranium",
+   "what": "New reactors, restarts and the uranium fuel they need, pushed by AI power demand.",
+   "now": "Small-reactor stocks have been sold with AI: Oklo was down 86% from its high in November.",
+   "date": "2026-11-09",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/11/09/oklo-down-86-from-its-high-will-shares-soar-when/",
+   "subs": {
+    "Nuclear Reactors (SMR)": [
+     "critical",
+     "designs small reactors"
+    ],
+    "Uranium Miners": [
+     "critical",
+     "mines uranium"
+    ],
+    "Nuclear Fuel & Enrichment": [
+     "critical",
+     "makes reactor fuel and parts"
+    ]
+   },
+   "names": {
+    "CEG": [
+     "major",
+     "largest US nuclear plant owner"
+    ],
+    "VST": [
+     "partial",
+     "owns nuclear plants"
+    ],
+    "TLN": [
+     "major",
+     "nuclear plant that supplies data centers"
+    ]
+   }
+  },
+  {
+   "id": "ai-software",
+   "name": "AI agents vs. software",
+   "what": "Whether AI brings software firms new sales or replaces them. One earnings report can flip the group.",
+   "story": "ai-spending-repriced",
+   "subs": {
+    "Enterprise SaaS": [
+     "critical",
+     "business software AI could lift or replace"
+    ],
+    "AI Applications & Platforms": [
+     "critical",
+     "sells AI software"
+    ],
+    "Data & Observability": [
+     "major",
+     "the data AI runs on"
+    ],
+    "Developer & DevOps Tools": [
+     "major",
+     "coding tools, where AI agents hit first"
+    ],
+    "IT Services & Consulting": [
+     "major",
+     "installs AI, or loses work to it"
+    ],
+    "Design & Engineering Software": [
+     "partial",
+     "design software adding AI"
+    ]
+   },
+   "kw": [
+    "software",
+    "saas"
+   ]
+  },
+  {
+   "id": "cyber",
+   "name": "Cybersecurity spending and deals",
+   "what": "Takeovers, new encryption rules and AI-driven threats pushing up security budgets.",
+   "story": "cyber-pqc-spending",
+   "subs": {
+    "Cybersecurity Platforms": [
+     "critical",
+     "security platform"
+    ],
+    "Identity & Security Tools": [
+     "critical",
+     "identity and security tools"
+    ],
+    "Post-Quantum Security": [
+     "major",
+     "quantum-safe encryption"
+    ]
+   },
+   "names": {
+    "BAH": [
+     "partial",
+     "government security contractor"
+    ],
+    "CACI": [
+     "partial",
+     "government security contractor"
+    ]
+   }
+  },
+  {
+   "id": "quantum",
+   "name": "Quantum computing",
+   "what": "Progress, government money and encryption deadlines. Small stocks that move as a pack.",
+   "story": "cyber-pqc-spending",
+   "subs": {
+    "Quantum Computing": [
+     "critical",
+     "builds quantum computers or parts"
+    ],
+    "Post-Quantum Security": [
+     "major",
+     "defends against quantum code-breaking"
+    ]
+   },
+   "names": {
+    "IBM": [
+     "partial",
+     "large quantum program"
+    ],
+    "HON": [
+     "partial",
+     "major Quantinuum shareholder"
+    ],
+    "FORM": [
+     "partial",
+     "cryogenic test gear for quantum labs"
+    ]
+   },
+   "kw": [
+    "quantum"
+   ]
+  },
+  {
+   "id": "rates",
+   "name": "Fed hikes and the 10-year yield",
+   "what": "The cost of money. Rising yields squeeze housing, real estate and long-dated growth.",
+   "brief": "fed",
+   "driver": "tnx",
+   "subs": {
+    "Life Insurers": [
+     "major",
+     "earns more on its bonds when yields rise"
+    ]
+   },
+   "names": {
+    "SCHW": [
+     "partial",
+     "earns interest on client cash"
+    ],
+    "IBKR": [
+     "partial",
+     "earns interest on client cash"
+    ]
+   },
+   "hurt_subs": {
+    "Homebuilders": [
+     "critical",
+     "mortgage rates set demand"
+    ],
+    "REITs": [
+     "major",
+     "borrows to own property"
+    ],
+    "Tower REITs": [
+     "major",
+     "debt-heavy landlord"
+    ],
+    "Building Products": [
+     "major",
+     "follows housing activity"
+    ],
+    "Regulated Utilities": [
+     "partial",
+     "dividend stock that competes with bonds"
+    ],
+    "Residential Solar & Yieldcos": [
+     "major",
+     "customers finance the panels"
+    ],
+    "Regional & Community Banks": [
+     "partial",
+     "bond losses and deposit costs"
+    ]
+   },
+   "hurt_names": {
+    "OPEN": [
+     "major",
+     "buys and resells homes with debt"
+    ],
+    "UWMC": [
+     "critical",
+     "mortgage lender"
+    ],
+    "RKT": [
+     "critical",
+     "mortgage lender"
+    ]
+   }
+  },
+  {
+   "id": "oil",
+   "name": "Oil price and the Gulf",
+   "what": "Iran and shipping risk, OPEC supply. Higher oil pays producers and costs airlines and cruise lines.",
+   "brief": "oil",
+   "driver": "USO",
+   "subs": {
+    "Shale E&P": [
+     "critical",
+     "sells oil"
+    ],
+    "Integrated & Large-cap Oil": [
+     "critical",
+     "sells oil"
+    ],
+    "Oil Services & Drillers": [
+     "major",
+     "drills when prices are high"
+    ],
+    "Refiners": [
+     "partial",
+     "earns the gap between crude and fuel"
+    ],
+    "Tankers & Shipping": [
+     "partial",
+     "freight rates jump on Gulf risk"
+    ]
+   },
+   "hurt_subs": {
+    "Airlines": [
+     "major",
+     "fuel is a top cost"
+    ]
+   },
+   "hurt_names": {
+    "CCL": [
+     "major",
+     "fuel cost, unhedged"
+    ],
+    "NCLH": [
+     "partial",
+     "fuel cost"
+    ],
+    "RCL": [
+     "partial",
+     "fuel cost"
+    ]
+   }
+  },
+  {
+   "id": "natgas",
+   "name": "Natural gas and LNG exports",
+   "what": "Winter weather, record exports and power demand set the gas price.",
+   "now": "Gas flows to LNG export plants are near records; futures jumped about 6% on Dec 10. Storage is still above its five-year range.",
+   "date": "2026-12-11",
+   "src": "Kalshi digest (citing Reuters, EIA)",
+   "url": "https://kalshi.com/markets/kxnatgasw/natural-gas-weekly/kxnatgasw-26dec1817",
+   "driver": "UNG",
+   "subs": {
+    "Natural Gas Producers": [
+     "critical",
+     "sells natural gas"
+    ],
+    "LNG & Midstream": [
+     "major",
+     "moves or exports gas"
+    ]
+   },
+   "names": {
+    "LNG": [
+     "critical",
+     "largest US LNG exporter"
+    ],
+    "VG": [
+     "critical",
+     "LNG exporter"
+    ],
+    "TPL": [
+     "partial",
+     "gas and oil royalties"
+    ]
+   }
+  },
+  {
+   "id": "gold",
+   "name": "Gold and silver",
+   "what": "Metals move against the dollar and real yields. Miners swing more than the metal.",
+   "story": "metals-unwind",
+   "driver": "GLD",
+   "subs": {
+    "Gold Majors & Royalties": [
+     "critical",
+     "gold miner or royalty owner"
+    ],
+    "Gold Mid-tiers": [
+     "critical",
+     "gold miner"
+    ],
+    "Silver Miners": [
+     "critical",
+     "silver miner"
+    ]
+   }
+  },
+  {
+   "id": "copper",
+   "name": "Copper and industrial metals",
+   "what": "Mine supply, China demand and tariffs. Copper also feeds the grid and data-center buildout.",
+   "now": "Copper bounced on Dec 1 after its worst month in 15 years.",
+   "date": "2026-12-01",
+   "src": "Reuters via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-01/copper-price-bounces-after-worst-monthly-loss-15-years-stocks-gain",
+   "driver": "CPER",
+   "subs": {
+    "Copper Miners": [
+     "critical",
+     "mines copper"
+    ],
+    "Diversified Miners": [
+     "major",
+     "mines copper and iron ore"
+    ],
+    "Aluminum": [
+     "major",
+     "makes aluminum"
+    ],
+    "Steel": [
+     "partial",
+     "makes steel"
+    ]
+   }
+  },
+  {
+   "id": "rare-earths",
+   "name": "Rare earths and critical minerals",
+   "what": "China controls supply, so trade headlines and US government money move these fast.",
+   "now": "The US said on Dec 10 it will extend its China trade truce, which covers critical minerals.",
+   "date": "2026-12-10",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+   "next": [
+    {
+     "date": "2027-01-10",
+     "name": "Original truce expiry"
+    }
+   ],
+   "subs": {
+    "Rare Earths & Critical Minerals": [
+     "critical",
+     "non-China supply"
+    ]
+   },
+   "names": {
+    "UUUU": [
+     "major",
+     "rare earths as well as uranium"
+    ],
+    "IDR": [
+     "major",
+     "rare earths and gold"
+    ],
+    "CRML": [
+     "critical",
+     "rare earth project"
+    ],
+    "PPTA": [
+     "major",
+     "antimony and gold mine"
+    ],
+    "LAC": [
+     "partial",
+     "US lithium with government backing"
+    ]
+   }
+  },
+  {
+   "id": "china-trade",
+   "name": "US-China trade and tariffs",
+   "what": "The truce, chip export rules and tariffs. Moves Chinese internet stocks and US firms that sell to or make in China.",
+   "now": "The US said on Dec 10 it will extend its trade truce with China, which had been due to expire Jan 10.",
+   "date": "2026-12-10",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+   "next": [
+    {
+     "date": "2027-01-10",
+     "name": "Original truce expiry"
+    }
+   ],
+   "subs": {
+    "China Internet": [
+     "critical",
+     "Chinese company"
+    ],
+    "Solar Manufacturers": [
+     "partial",
+     "tariffs decide who can sell in the US"
+    ]
+   },
+   "names": {
+    "NIO": [
+     "critical",
+     "Chinese EV maker"
+    ],
+    "XPEV": [
+     "critical",
+     "Chinese EV maker"
+    ],
+    "LI": [
+     "critical",
+     "Chinese EV maker"
+    ],
+    "PONY": [
+     "critical",
+     "Chinese robotaxi company"
+    ],
+    "WRD": [
+     "critical",
+     "Chinese robotaxi company"
+    ],
+    "HSAI": [
+     "critical",
+     "Chinese lidar maker"
+    ],
+    "NKE": [
+     "partial",
+     "sells in China, makes in Asia"
+    ],
+    "AAPL": [
+     "partial",
+     "sells and builds in China"
+    ],
+    "WYNN": [
+     "major",
+     "Macau casinos"
+    ],
+    "LVS": [
+     "major",
+     "Macau casinos"
+    ]
+   }
+  },
+  {
+   "id": "bitcoin",
+   "name": "Bitcoin and crypto",
+   "what": "Bitcoin's price drives miners, exchanges and companies that hold coins.",
+   "story": "crypto-deleveraging",
+   "driver": "IBIT",
+   "subs": {
+    "Bitcoin Miners": [
+     "critical",
+     "mines bitcoin"
+    ],
+    "Bitcoin Treasury Companies": [
+     "critical",
+     "holds bitcoin"
+    ],
+    "Crypto Exchanges & Brokers": [
+     "critical",
+     "earns crypto trading fees"
+    ],
+    "Ethereum Treasury Companies": [
+     "critical",
+     "holds ether"
+    ]
+   },
+   "names": {
+    "GLXY": [
+     "major",
+     "crypto finance and data centers"
+    ],
+    "XYZ": [
+     "partial",
+     "holds bitcoin, bitcoin products"
+    ],
+    "IREN": [
+     "partial",
+     "bitcoin miner turned AI host"
+    ],
+    "CIFR": [
+     "partial",
+     "bitcoin miner turned AI host"
+    ],
+    "WULF": [
+     "partial",
+     "bitcoin miner turned AI host"
+    ]
+   }
+  },
+  {
+   "id": "stablecoins",
+   "name": "Digital payments and fintech lending",
+   "what": "Stablecoins, buy-now-pay-later and online banks taking share, plus the health of borrowers.",
+   "subs": {
+    "Digital Banks & Lenders": [
+     "critical",
+     "online lender or bank"
+    ],
+    "Payments & Networks": [
+     "major",
+     "moves payments"
+    ]
+   },
+   "names": {
+    "CRCL": [
+     "critical",
+     "issues the USDC stablecoin"
+    ],
+    "COIN": [
+     "major",
+     "shares USDC income"
+    ],
+    "HOOD": [
+     "major",
+     "trading and banking app"
+    ]
+   }
+  },
+  {
+   "id": "biotech",
+   "name": "Biotech deals and trial data",
+   "what": "Takeovers and drug results. Each buyout lifts the next likely target.",
+   "story": "biotech-deals-data",
+   "subs": {
+    "Immunology & Inflammation": [
+     "critical",
+     "hot area for data and deals"
+    ],
+    "Oncology Biotech": [
+     "critical",
+     "cancer drug data"
+    ],
+    "Mid-cap Biotech": [
+     "critical",
+     "takeover-sized drug developer"
+    ],
+    "Gene Editing": [
+     "major",
+     "gene-editing data"
+    ],
+    "Large-cap Biotech": [
+     "partial",
+     "buyer, or a target itself"
+    ],
+    "CROs": [
+     "partial",
+     "runs the trials"
+    ]
+   }
+  },
+  {
+   "id": "obesity",
+   "name": "Obesity drugs",
+   "what": "GLP-1 demand, new pills and Medicare coverage.",
+   "now": "Lilly says it can launch a new obesity drug every year for four or five years; Medicare's $50-a-month pilot runs through 2027.",
+   "date": "2026-12-08",
+   "src": "Pharmaceutical Executive",
+   "url": "https://www.pharmexec.com/view/eli-lilly-expand-obesity-market-positioning-report",
+   "subs": {
+    "Obesity & Metabolic": [
+     "critical",
+     "obesity or metabolic drug developer"
+    ]
+   },
+   "names": {
+    "LLY": [
+     "critical",
+     "obesity drugs are its main growth engine"
+    ],
+    "NVO": [
+     "critical",
+     "makes Wegovy and Ozempic"
+    ],
+    "AMGN": [
+     "partial",
+     "obesity drug in trials"
+    ],
+    "PFE": [
+     "partial",
+     "bought into obesity drugs"
+    ],
+    "HIMS": [
+     "major",
+     "sells weight-loss drugs online"
+    ],
+    "WST": [
+     "partial",
+     "parts for injection pens"
+    ],
+    "WW": [
+     "major",
+     "weight-loss clinics"
+    ]
+   }
+  },
+  {
+   "id": "ai-drugs",
+   "name": "AI drug discovery and genomics",
+   "what": "AI-designed drugs, gene sequencing and the tools behind them.",
+   "subs": {
+    "AI Drug Discovery & Synbio": [
+     "critical",
+     "uses AI to design drugs"
+    ],
+    "Genomics & Diagnostics": [
+     "major",
+     "gene sequencing and tests"
+    ]
+   },
+   "names": {
+    "CERT": [
+     "major",
+     "drug-simulation software"
+    ]
+   }
+  },
+  {
+   "id": "health-insurance",
+   "name": "Medicare and health insurance",
+   "what": "Government payment rates, star ratings and medical costs.",
+   "story": "managed-care-repair",
+   "subs": {
+    "Managed Care": [
+     "critical",
+     "health insurer"
+    ],
+    "Healthcare Providers": [
+     "major",
+     "paid by insurers and Medicare"
+    ]
+   }
+  },
+  {
+   "id": "defense",
+   "name": "Defense budget",
+   "what": "The size of the military budget and who wins the contracts.",
+   "now": "The White House is pressing Congress for a $1.5T military request, with the annual defense bill due before year-end.",
+   "date": "2026-12-05",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/05/trump-keeps-pushing-a-1-5-trillion-defense-budget-here-are-the-defense-stocks-to-watch/",
+   "next": [
+    {
+     "date": "2026-12-31",
+     "name": "Defense bill (NDAA) target"
+    }
+   ],
+   "subs": {
+    "Defense Primes": [
+     "critical",
+     "top weapons contractor"
+    ],
+    "Defense Tech & Electronics": [
+     "critical",
+     "defense electronics and tech"
+    ],
+    "Defense IT & Services": [
+     "major",
+     "government IT contractor"
+    ]
+   },
+   "names": {
+    "PLTR": [
+     "major",
+     "military software"
+    ],
+    "AVAV": [
+     "major",
+     "attack drones"
+    ],
+    "HWM": [
+     "partial",
+     "fighter-jet parts"
+    ],
+    "ATI": [
+     "partial",
+     "titanium for jets"
+    ]
+   }
+  },
+  {
+   "id": "drones",
+   "name": "Drones and counter-drones",
+   "what": "Pentagon drone money and rules against Chinese drones.",
+   "now": "The fiscal 2027 request asks about $54B for the Pentagon's drone warfare group, against about $226M the year before.",
+   "date": "2026-04",
+   "src": "Harvard TagTeam news feed",
+   "url": "https://tagteam.harvard.edu/hub_feeds/3382/feed_items/18141320",
+   "subs": {
+    "Military Drones & Counter-UAS": [
+     "critical",
+     "makes military drones or defenses"
+    ],
+    "eVTOL & Air Taxis": [
+     "partial",
+     "electric aircraft with military uses"
+    ]
+   },
+   "names": {
+    "KTOS": [
+     "critical",
+     "jet-powered drones"
+    ],
+    "DRS": [
+     "partial",
+     "counter-drone systems"
+    ],
+    "AXON": [
+     "partial",
+     "counter-drone systems"
+    ],
+    "TDY": [
+     "partial",
+     "drone sensors"
+    ]
+   }
+  },
+  {
+   "id": "space",
+   "name": "Space and satellites",
+   "what": "Launch milestones, SpaceX as a listed stock, and military space contracts.",
+   "now": "Rocket Lab and other small space stocks led an early-December rebound while SpaceX lagged them.",
+   "date": "2026-12",
+   "src": "24/7 Wall St.",
+   "url": "https://www.webull.com/news/16031002235528192",
+   "subs": {
+    "Launch & Space Systems": [
+     "critical",
+     "rockets and spacecraft"
+    ],
+    "Satellite Connectivity & Imaging": [
+     "critical",
+     "satellites"
+    ]
+   },
+   "names": {
+    "LHX": [
+     "partial",
+     "space sensors and military satellites"
+    ]
+   }
+  },
+  {
+   "id": "robotaxi",
+   "name": "Robotaxis and self-driving",
+   "what": "Waymo, Tesla and others expanding, plus the chips and sensors inside the cars.",
+   "now": "AMD jumped 8.4% on Dec 1 on a Waymo self-driving deal.",
+   "date": "2026-12-01",
+   "src": "StockMarketWatch",
+   "url": "https://stockmarketwatch.com/digest/2026-12-01",
+   "subs": {
+    "Robotaxi & Self-Driving": [
+     "critical",
+     "self-driving technology"
+    ],
+    "Lidar & Vision": [
+     "major",
+     "sensors for self-driving"
+    ]
+   },
+   "names": {
+    "GOOGL": [
+     "partial",
+     "owns Waymo"
+    ],
+    "UBER": [
+     "major",
+     "robotaxi partner, or victim"
+    ],
+    "LYFT": [
+     "major",
+     "robotaxi partner, or victim"
+    ],
+    "AMD": [
+     "partial",
+     "Waymo chip deal"
+    ],
+    "APTV": [
+     "partial",
+     "driver-assist systems"
+    ],
+    "QCOM": [
+     "partial",
+     "car chips"
+    ]
+   }
+  },
+  {
+   "id": "robots",
+   "name": "Robots and automation",
+   "what": "Factory, warehouse, surgical and humanoid robots.",
+   "subs": {
+    "Industrial & Surgical Robots": [
+     "critical",
+     "makes robots"
+    ],
+    "Industrial Automation": [
+     "major",
+     "factory automation"
+    ]
+   },
+   "names": {
+    "TSLA": [
+     "major",
+     "Optimus humanoid robot"
+    ],
+    "ISRG": [
+     "major",
+     "surgical robots"
+    ],
+    "CGNX": [
+     "major",
+     "machine vision"
+    ],
+    "TER": [
+     "partial",
+     "owns a robot-arm maker"
+    ],
+    "OUST": [
+     "partial",
+     "lidar for robots"
+    ],
+    "PDYN": [
+     "partial",
+     "robot software"
+    ]
+   }
+  },
+  {
+   "id": "consumer",
+   "name": "Holiday shopping and the consumer",
+   "what": "Whether shoppers keep spending, and where: value stores or brands.",
+   "now": "The retail federation forecast holiday sales up 4.2% to about $1.01T; a record 219.7M people shopped Thanksgiving weekend.",
+   "date": "2026-12-01",
+   "src": "Retail TouchPoints (NRF)",
+   "url": "https://www.retailtouchpoints.com/news/nrf-record-219-7-million-consumers-shopped-thanksgiving-weekend/622307/",
+   "next": [
+    {
+     "date": "2026-12-16",
+     "name": "November retail sales"
+    }
+   ],
+   "subs": {
+    "Off-price Retail": [
+     "critical",
+     "value retailer"
+    ],
+    "Mass Merchants & Grocers": [
+     "major",
+     "big-box or grocery"
+    ],
+    "Apparel & Footwear Brands": [
+     "critical",
+     "apparel and shoes"
+    ],
+    "Home Improvement & Specialty Retail": [
+     "major",
+     "specialty retailer"
+    ],
+    "E-Commerce Marketplaces": [
+     "major",
+     "online shopping"
+    ],
+    "Restaurants": [
+     "partial",
+     "eating out"
+    ]
+   },
+   "names": {
+    "AMZN": [
+     "partial",
+     "largest online store"
+    ],
+    "ANF": [
+     "critical",
+     "teen and young adult clothes"
+    ],
+    "ELF": [
+     "major",
+     "low-price beauty"
+    ]
+   }
+  },
+  {
+   "id": "housing",
+   "name": "Housing activity",
+   "what": "Home sales, starts and repairs, set by mortgage rates and prices.",
+   "next": [
+    {
+     "date": "2026-12-17",
+     "name": "Housing starts"
+    }
+   ],
+   "subs": {
+    "Homebuilders": [
+     "critical",
+     "builds homes"
+    ],
+    "Building Products": [
+     "critical",
+     "sells what goes into homes"
+    ]
+   },
+   "names": {
+    "HD": [
+     "major",
+     "home repair"
+    ],
+    "LOW": [
+     "major",
+     "home repair"
+    ],
+    "RKT": [
+     "critical",
+     "mortgages"
+    ],
+    "UWMC": [
+     "critical",
+     "mortgages"
+    ],
+    "OPEN": [
+     "critical",
+     "buys and sells homes"
+    ],
+    "Z": [
+     "major",
+     "home listings"
+    ],
+    "SHW": [
+     "major",
+     "house paint"
+    ],
+    "WSM": [
+     "partial",
+     "furniture"
+    ],
+    "LII": [
+     "partial",
+     "home heating and cooling"
+    ],
+    "ARHS": [
+     "partial",
+     "furniture"
+    ]
+   }
+  },
+  {
+   "id": "travel",
+   "name": "Travel demand",
+   "what": "Flights, hotels and cruises: fares, bookings and fuel cost.",
+   "now": "IATA sees passenger traffic growth picking up from 0.3% in 2026 to 3.1% in 2027.",
+   "date": "2026-12-11",
+   "src": "Merlintrader (citing IATA)",
+   "url": "https://www.merlintrader.com/holiday-travel-test-airlines-cruises-dal-ual-rcl-ccl/",
+   "subs": {
+    "Airlines": [
+     "critical",
+     "airline"
+    ],
+    "Hotels & Cruise Lines": [
+     "critical",
+     "hotels or cruises"
+    ]
+   },
+   "names": {
+    "BKNG": [
+     "critical",
+     "travel booking"
+    ],
+    "EXPE": [
+     "critical",
+     "travel booking"
+    ],
+    "ABNB": [
+     "critical",
+     "home rentals"
+    ],
+    "AXP": [
+     "partial",
+     "cardholders who travel"
+    ]
+   }
+  },
+  {
+   "id": "private-credit",
+   "name": "Private credit and deal-making",
+   "what": "Withdrawals from private loan funds, plus takeovers and stock offerings for the banks.",
+   "now": "Withdrawal requests at Blackstone's flagship private credit fund dropped in Q4, though new sales stay weak.",
+   "date": "2026-12",
+   "src": "Gulf Times (Reuters)",
+   "url": "https://www.gulf-times.com/article/739551/business/blackstones-75bn-private-credit-fund-sees-redemption-requests-dip-new-sales-lag",
+   "subs": {
+    "Asset Managers & Alternatives": [
+     "critical",
+     "manages private funds"
+    ],
+    "Investment Banks & Brokers": [
+     "major",
+     "earns deal fees"
+    ]
+   },
+   "names": {
+    "OWL": [
+     "critical",
+     "private credit manager"
+    ],
+    "CG": [
+     "critical",
+     "private equity manager"
+    ],
+    "JPM": [
+     "partial",
+     "deal fees and loans to funds"
+    ]
+   }
+  },
+  {
+   "id": "volatility",
+   "name": "Choppy markets and trading volume",
+   "what": "Hedging and heavy trading fill the exchanges' order books.",
+   "story": "exchange-volume-boom",
+   "subs": {
+    "Exchanges & Financial Data": [
+     "critical",
+     "earns fees on trading or data"
+    ]
+   },
+   "names": {
+    "IBKR": [
+     "major",
+     "earns trading commissions"
+    ],
+    "HOOD": [
+     "major",
+     "earns trading fees"
+    ],
+    "VIRT": [
+     "critical",
+     "market maker"
+    ]
+   }
+  },
+  {
+   "id": "batteries",
+   "name": "Batteries and lithium",
+   "what": "Grid storage and EV demand against a lithium glut.",
+   "now": "Lithium in China is near RMB 86,800 a tonne, more than 50% below its 2026 peak.",
+   "date": "2026-12-02",
+   "src": "CMC Markets",
+   "url": "https://www.cmcmarkets.com/en-gb/opto/three-stocks-to-watch-after-the-lithium-reset",
+   "subs": {
+    "Lithium": [
+     "critical",
+     "mines lithium"
+    ],
+    "Batteries & Storage": [
+     "critical",
+     "makes batteries or storage"
+    ]
+   },
+   "names": {
+    "TSLA": [
+     "partial",
+     "EVs and grid batteries"
+    ],
+    "RIVN": [
+     "partial",
+     "EV maker"
+    ],
+    "LCID": [
+     "partial",
+     "EV maker"
+    ]
+   }
+  }
+ ]
+}

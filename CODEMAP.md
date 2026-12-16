@@ -1012,3 +1012,14 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   `thetrade._side_name` names each side by the sub-themes carrying its 20-day move (`SHORT` map for spoken names, e.g.
   "Cybersecurity + identity security over Solar"); sector totals still in `win_sectors`. story_guide / stories_guide / podcast rules:
   never a broad sector word alone.
+
+- `catmap.py` + `v3_catmap.js` **Catalyst map** (Dec 16, 2026; Adam: "this website music-map links similar artists ... top 30 catalysts in the
+  market and which stocks are most connected to each", then: "I don't want a catalyst triggering unless it's heavily in play ... less weight as
+  time goes on ... be very ruthless with the picks"). v3 Groups → Catalyst map, `DATA.themes.catmap`. Info only, layer `catalyst_map`.
+  `data/catalyst_map.json` = the WATCH POOL (36 forces; tie critical / major / partial + reason for whole sub-themes or single names, hurt_
+  lists, driver, story / brief ids for headlines, kw filter). An entry shows ONLY after a shock its stocks shared (rules and constants in the
+  module docstring): group, driver (IBIT, USO, UNG, GLD, CPER, NVDA, 10-yr), or a heavyweight whose look-alikes followed (`big_stocks`, ids
+  x-TICKER). Weight halves every 3 sessions while moving, 1.5 once quiet; under KEEP 1.25 it is off. Payload: rows (in play), watch (hidden
+  pool, for live firing), gone (dropped in the last 5 sessions), big (heavyweights' look-alikes for live), other (names outside our themes).
+  Browser `cmLive` repeats the 1-session rules on Google prices (adds weight only, no fading intraday): change a rule in both places.
+  `cmLayout` is deterministic; labels never overlap. Headlines are "around then", never claimed as the cause. Upkeep = edit the JSON.

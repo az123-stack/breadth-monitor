@@ -384,6 +384,11 @@ def recompute_and_publish(bars, splits, universe, state):
             theme_data["popwatch"] = popwatch.build(adjusted, theme_data)
         except Exception as e:  # optional panel; never block the page
             log.exception("pop watch failed: %s", e)
+        try:   # Catalyst map: what is heavily in play and the stocks tied to it (Adam, Dec 16 2026; v3 Groups; info only)
+            from . import catmap
+            theme_data["catmap"] = catmap.build(adjusted, theme_data, store.load_subthemes())
+        except Exception as e:  # optional panel; never block the page
+            log.exception("catalyst map failed: %s", e)
         # Since the bottom (emerge.py) retired Nov 24, 2026 (Adam: "not the bottom anymore"); module kept for reuse.
         try:   # Post-thrust board: leading groups x money flow x buyable stocks (Adam, Nov 23 2026; v3 Stocks -> Setups; info only)
             from . import thrustboard

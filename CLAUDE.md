@@ -135,6 +135,7 @@ One line per module. Before changing a module, read its entry in **CODEMAP.md** 
 - `emacross.py` **8 / 21 EMA cross** (Nov 29, 2026; Adam: "make sure our brief shouts out the 8ema and 21ema cross on the daily when it happens") → `DATA.themes.emacross`; story.py facts block → AM/PM chapter (+ podcast) shouts out fresh index crosses; info only, layer `ema_cross`. CODEMAP.md
 - Red light (Nov 25, 2026) `selector.redlight`: weak breadth + credit below 20-day avg = red (half size, no index longs) on Brief → What to trade; layer `red_light`. CODEMAP.md
 - `health.py` **Breadth data check** (Nov 20, 2026; Adam: "missing data in our breadth graphs, make sure it doesn't happen again"): skipped sessions, missing bar files, metrics blank after they started, latest row missing a core metric → `DATA.health` ⚠ banner on Breadth + red `daily.yml` step. Empty starts of 52-week charts are warm-up (a year of history needed; bars reach Nov 2024 → starts Oct 15, 2025), shaded + labelled by `warmup()`. Test `test_breadth_health`.
+- `catmap.py` + `v3_catmap.js` **Catalyst map** (Dec 16, 2026; Adam: music-map.com for catalysts, "only what is heavily in play, be very ruthless") v3 Groups → Catalyst map (`renderCatMap`); watch pool = data/catalyst_map.json; info only, layer `catalyst_map`. CODEMAP.md
 - `tools/` build_themes, build_subthemes, evaluate (v1 vs v2) · `tests/test_pipeline.py` (run directly)
 
 ## Definitions
