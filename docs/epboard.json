@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "asof": "2026-12-17T08:09",
+ "asof": "2026-12-17T08:20",
  "data_date": "2026-12-16",
  "longs": [
   {
@@ -14,15 +14,19 @@
      "peers": [
       {
        "t": "MRNA",
-       "gap": 0.2165
+       "gap": 0.2136
       },
       {
        "t": "NVAX",
-       "gap": 0.0638
+       "gap": 0.0625
+      },
+      {
+       "t": "VIR",
+       "gap": 0.0361
       },
       {
        "t": "SRPT",
-       "gap": 0.03
+       "gap": 0.0307
       },
       {
        "t": "CYTK",
@@ -37,12 +41,8 @@
        "gap": 0.0142
       },
       {
-       "t": "VIR",
-       "gap": 0.0115
-      },
-      {
-       "t": "EXEL",
-       "gap": 0.0113
+       "t": "PCVX",
+       "gap": 0.0135
       }
      ]
     },
@@ -56,15 +56,15 @@
    "extra": false,
    "name": "Moderna, Inc.",
    "sub": "Mid-cap Biotech",
-   "gap": 0.2165,
-   "gap_adr": 3.11,
+   "gap": 0.2136,
+   "gap_adr": 3.06,
    "rs": 99.0,
    "off_hi": -0.2136,
    "adr": 6.97,
    "dv": 2863,
    "score": 9,
    "why": [
-    "EP-size gap +22%",
+    "EP-size gap +21%",
     "3.1 ADRs",
     "headline mover: a $3B/day name 3.1 ADRs out of range always has news",
     "catalyst agent: strong news",
@@ -87,11 +87,11 @@
     {
      "kind": "group",
      "label": "IT Services & Consulting moving together",
-     "detail": "group gapping +2.4%, #10 on Strength",
+     "detail": "group gapping +2.3%, #10 on Strength",
      "peers": [
       {
        "t": "ACN",
-       "gap": 0.0507
+       "gap": 0.0457
       },
       {
        "t": "CTSH",
@@ -116,18 +116,18 @@
    "extra": false,
    "name": "Accenture PLC",
    "sub": "IT Services & Consulting",
-   "gap": 0.0507,
-   "gap_adr": 1.13,
+   "gap": 0.0457,
+   "gap_adr": 1.02,
    "rs": 76.0,
    "off_hi": -0.2411,
    "adr": 4.49,
    "dv": 1248,
    "score": 4,
    "why": [
-    "gap +5.1%",
+    "gap +4.6%",
     "earnings since the last close",
     "#10 group (IT Services & Consulting)",
-    "second catalyst: IT Services & Consulting gapping +2.4%"
+    "second catalyst: IT Services & Consulting gapping +2.3%"
    ],
    "warn": [],
    "earn": "since the last close",
@@ -140,23 +140,23 @@
     {
      "kind": "group",
      "label": "Genomics & Diagnostics moving together",
-     "detail": "group gapping +3.1%, #16 on Strength",
+     "detail": "group gapping +3.0%, #16 on Strength",
      "peers": [
       {
        "t": "TEM",
-       "gap": 0.093
+       "gap": 0.0825
+      },
+      {
+       "t": "PACB",
+       "gap": 0.0677
       },
       {
        "t": "TWST",
        "gap": 0.0675
       },
       {
-       "t": "PACB",
-       "gap": 0.0644
-      },
-      {
        "t": "TXG",
-       "gap": 0.0465
+       "gap": 0.0479
       },
       {
        "t": "CAI",
@@ -168,7 +168,7 @@
       },
       {
        "t": "CDNA",
-       "gap": 0.0339
+       "gap": 0.0344
       },
       {
        "t": "NTRA",
@@ -181,71 +181,22 @@
    "extra": false,
    "name": "Tempus AI, Inc.",
    "sub": "Genomics & Diagnostics",
-   "gap": 0.093,
-   "gap_adr": 1.29,
+   "gap": 0.0825,
+   "gap_adr": 1.14,
    "rs": 46.0,
    "off_hi": -0.3448,
    "adr": 7.22,
    "dv": 343,
    "score": 2,
    "why": [
-    "EP-size gap +9%",
-    "second catalyst: Genomics & Diagnostics gapping +3.1%"
+    "EP-size gap +8%",
+    "second catalyst: Genomics & Diagnostics gapping +3.0%"
    ],
    "warn": [
     "-34% off its high"
    ],
    "earn": null,
    "news": "Rose about 7% on Dec 16 although Bank of America cut its target to $63 and kept Neutral; no fresh company news found beyond the recent Personalis purchase."
-  },
-  {
-   "t": "BMNR",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Ethereum Treasury Companies moving together",
-     "detail": "group gapping +7.6%, #149 on Strength",
-     "peers": [
-      {
-       "t": "BTCS",
-       "gap": 0.0895
-      },
-      {
-       "t": "BMNR",
-       "gap": 0.0807
-      },
-      {
-       "t": "SBET",
-       "gap": 0.0775
-      },
-      {
-       "t": "PURR",
-       "gap": 0.0565
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "BitMine Immersion Technologies, Inc.",
-   "sub": "Ethereum Treasury Companies",
-   "gap": 0.0807,
-   "gap_adr": 1.08,
-   "rs": 3.0,
-   "off_hi": -0.69,
-   "adr": 7.48,
-   "dv": 372,
-   "score": 2,
-   "why": [
-    "EP-size gap +8%",
-    "second catalyst: Ethereum Treasury Companies gapping +7.6%"
-   ],
-   "warn": [
-    "-69% off its high"
-   ],
-   "earn": null,
-   "news": null
   },
   {
    "t": "KMX",
@@ -261,15 +212,15 @@
    "extra": true,
    "name": "CarMax Inc.",
    "sub": null,
-   "gap": 0.0745,
-   "gap_adr": 1.84,
+   "gap": 0.0775,
+   "gap_adr": 1.92,
    "rs": 62.0,
    "off_hi": -0.2305,
    "adr": 4.04,
    "dv": 122,
    "score": 2,
    "why": [
-    "gap +7.4%",
+    "gap +7.7%",
     "earnings since the last close"
    ],
    "warn": [],
@@ -284,86 +235,20 @@
    "extra": true,
    "name": "Brand Engagement Network Inc. Common Stock",
    "sub": null,
-   "gap": 0.0904,
-   "gap_adr": 0.25,
+   "gap": 0.1001,
+   "gap_adr": 0.27,
    "rs": 99.0,
    "off_hi": -0.77,
    "adr": 36.72,
    "dv": 36,
    "score": 1,
    "why": [
-    "EP-size gap +9%",
+    "EP-size gap +10%",
     "RS 99"
    ],
    "warn": [
     "ADR 37%: spiky",
     "-77% off its high"
-   ],
-   "earn": null,
-   "news": null
-  },
-  {
-   "t": "APLD",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Neoclouds & GPU Hosting moving together",
-     "detail": "group gapping +6.1%, #147 on Strength",
-     "peers": [
-      {
-       "t": "APLD",
-       "gap": 0.0818
-      },
-      {
-       "t": "IREN",
-       "gap": 0.0773
-      },
-      {
-       "t": "GLXY",
-       "gap": 0.0698
-      },
-      {
-       "t": "CRWV",
-       "gap": 0.0615
-      },
-      {
-       "t": "WULF",
-       "gap": 0.0586
-      },
-      {
-       "t": "CIFR",
-       "gap": 0.0546
-      },
-      {
-       "t": "DOCN",
-       "gap": 0.0546
-      },
-      {
-       "t": "NBIS",
-       "gap": 0.053
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Applied Digital Corporation",
-   "sub": "Neoclouds & GPU Hosting",
-   "gap": 0.0818,
-   "gap_adr": 0.78,
-   "rs": 1.0,
-   "off_hi": -0.7831,
-   "adr": 10.54,
-   "dv": 320,
-   "score": 0,
-   "why": [
-    "EP-size gap +8%",
-    "second catalyst: Neoclouds & GPU Hosting gapping +6.1%"
-   ],
-   "warn": [
-    "ADR 11%: spiky",
-    "-78% off its high"
    ],
    "earn": null,
    "news": null
@@ -410,16 +295,16 @@
      "tie": "major",
      "beta": 1.16,
      "rank": 1,
-     "of": 5,
-     "driver_gap": -0.0335,
+     "of": 6,
+     "driver_gap": -0.0299,
      "proxy": "TLT",
-     "proxy_gap": -0.0089,
+     "proxy_gap": -0.008,
      "peers": [
       {
        "t": "LEN",
        "tie": "major",
        "beta": 1.16,
-       "gap": -0.0762
+       "gap": -0.0736
       },
       {
        "t": "KBH",
@@ -444,6 +329,12 @@
        "tie": "major",
        "beta": 0.89,
        "gap": -0.0224
+      },
+      {
+       "t": "NVR",
+       "tie": "major",
+       "beta": 0.89,
+       "gap": -0.0143
       }
      ]
     }
@@ -452,15 +343,15 @@
    "extra": false,
    "name": "Lennar Corporation Class A",
    "sub": "Homebuilders",
-   "gap": -0.0762,
-   "gap_adr": -2.09,
+   "gap": -0.0736,
+   "gap_adr": -2.02,
    "rs": 20.0,
    "off_hi": -0.4368,
    "adr": 3.65,
    "dv": 288,
    "score": 9,
    "why": [
-    "big gap -7.6% (-2.1 ADR)",
+    "big gap -7.4% (-2.0 ADR)",
     "tied to Rates (falling yields) (major tie: homebuilder)",
     "earnings since the last close",
     "RS 20",
@@ -477,15 +368,13 @@
  ],
  "need_why": [
   "TEM",
-  "BMNR",
-  "BNAI",
-  "APLD"
+  "BNAI"
  ],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.0555,
+   "gap": 0.0547,
    "same": 1.0,
    "n": 8,
    "fires": true,
@@ -496,7 +385,7 @@
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.0656,
+     "gap": 0.0629,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.56
@@ -510,42 +399,42 @@
     },
     {
      "t": "HUT",
-     "gap": 0.0577,
+     "gap": 0.0551,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.16
     },
     {
      "t": "CLSK",
-     "gap": 0.0426,
+     "gap": 0.0493,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.12
     },
     {
      "t": "RIOT",
-     "gap": 0.0537,
+     "gap": 0.052,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.92
     },
     {
      "t": "GLXY",
-     "gap": 0.0698,
+     "gap": 0.0643,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.24
     },
     {
      "t": "COIN",
-     "gap": 0.0499,
+     "gap": 0.0497,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": 0.0519,
+     "gap": 0.0514,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.95
@@ -555,60 +444,60 @@
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": 0.0444,
+   "gap": 0.0408,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0444,
+   "drive": 0.0408,
    "names": [
     {
      "t": "CRWV",
-     "gap": 0.0615,
+     "gap": 0.0495,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.55
     },
     {
      "t": "ORCL",
-     "gap": 0.0344,
+     "gap": 0.0334,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.86
     },
     {
      "t": "AMD",
-     "gap": 0.0389,
+     "gap": 0.0364,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": 0.0205,
+     "gap": 0.0203,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.66
     },
     {
      "t": "NBIS",
-     "gap": 0.053,
+     "gap": 0.0465,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.6
     },
     {
      "t": "ARM",
-     "gap": 0.0817,
+     "gap": 0.0764,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.18
     },
     {
      "t": "NVDA",
-     "gap": 0.048,
+     "gap": 0.0469,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.88
@@ -625,14 +514,14 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0379,
+   "gap": 0.0378,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "URA",
-   "proxy_gap": 0.0244,
-   "drive": 0.0244,
+   "proxy_gap": 0.0237,
+   "drive": 0.0237,
    "names": [
     {
      "t": "UEC",
@@ -671,21 +560,21 @@
     },
     {
      "t": "UUUU",
-     "gap": 0.0447,
+     "gap": 0.0506,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.4
     },
     {
      "t": "OKLO",
-     "gap": 0.0478,
+     "gap": 0.0409,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.62
     },
     {
      "t": "SMR",
-     "gap": 0.0415,
+     "gap": 0.0414,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.51
@@ -695,18 +584,18 @@
   {
    "name": "Rates (falling yields)",
    "why": "lower long-term rates lift housing demand; higher rates hurt it",
-   "gap": -0.0335,
+   "gap": -0.0299,
    "same": 1.0,
-   "n": 5,
+   "n": 6,
    "fires": true,
    "dir": "down",
    "proxy": "TLT",
-   "proxy_gap": -0.0089,
-   "drive": -0.0335,
+   "proxy_gap": -0.008,
+   "drive": -0.0299,
    "names": [
     {
      "t": "LEN",
-     "gap": -0.0762,
+     "gap": -0.0736,
      "how": "homebuilder",
      "tie": "major",
      "beta": 1.16
@@ -738,20 +627,97 @@
      "how": "luxury homebuilder",
      "tie": "major",
      "beta": 0.89
+    },
+    {
+     "t": "NVR",
+     "gap": -0.0143,
+     "how": "homebuilder",
+     "tie": "major",
+     "beta": 0.89
+    }
+   ]
+  },
+  {
+   "name": "Gold",
+   "why": "the gold price drives miners' margins",
+   "gap": 0.0207,
+   "same": 1.0,
+   "n": 8,
+   "fires": true,
+   "dir": "up",
+   "proxy": "GLD",
+   "proxy_gap": 0.0062,
+   "drive": 0.0207,
+   "names": [
+    {
+     "t": "GFI",
+     "gap": 0.0268,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.95
+    },
+    {
+     "t": "AU",
+     "gap": 0.029,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.86
+    },
+    {
+     "t": "AEM",
+     "gap": 0.02,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.84
+    },
+    {
+     "t": "KGC",
+     "gap": 0.0216,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.66
+    },
+    {
+     "t": "NEM",
+     "gap": 0.0209,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.61
+    },
+    {
+     "t": "WPM",
+     "gap": 0.0195,
+     "how": "precious-metals streamer",
+     "tie": "major",
+     "beta": 1.84
+    },
+    {
+     "t": "RGLD",
+     "gap": 0.0136,
+     "how": "royalty and streaming",
+     "tie": "major",
+     "beta": 1.4
+    },
+    {
+     "t": "FNV",
+     "gap": 0.0141,
+     "how": "royalty and streaming",
+     "tie": "major",
+     "beta": 1.29
     }
    ]
   },
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": 0.0156,
+   "gap": 0.0159,
    "same": 1.0,
    "n": 9,
    "fires": true,
    "dir": "up",
    "proxy": "USO",
-   "proxy_gap": 0.0256,
-   "drive": 0.0256,
+   "proxy_gap": 0.0245,
+   "drive": 0.0245,
    "names": [
     {
      "t": "APA",
@@ -769,7 +735,7 @@
     },
     {
      "t": "OXY",
-     "gap": 0.018,
+     "gap": 0.0172,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.56
@@ -783,21 +749,21 @@
     },
     {
      "t": "COP",
-     "gap": 0.0134,
+     "gap": 0.0151,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.53
     },
     {
      "t": "XOM",
-     "gap": 0.014,
+     "gap": 0.0139,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.44
     },
     {
      "t": "CVX",
-     "gap": 0.0108,
+     "gap": 0.013,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.44
