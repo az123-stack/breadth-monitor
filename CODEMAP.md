@@ -545,6 +545,14 @@ Read the entry for the module you're working on (grep for its file name). Add ne
   Setups tab = ~16k elements / 46k px: layout was ~250–300 ms of every click (more on a laptop) → `.panel > .card { content-visibility:
   auto; contain-intrinsic-size: auto 600px }`; the jump bar adds `.cvall` (lay everything out once, sizes remembered), jumps, re-aims.
   Measured headless: Setups tab click 490–620 → 220–380 ms wall, layout 230–300 → 30–60 ms.
+- **Click speed, second pass** (Dec 17, 2026; Adam: "slow again, fix the delay when I click on a tab or something"). Cause: every 2–3 minute
+  refresh threw away all kept tabs and re-drew ~11 in the background. Now `bumpView` only marks panes old; a person's click shows the kept pane at
+  once and `freshen` redraws it after the paint ("Loading…" if never drawn; clicks by code still draw straight away). Side files redraw only when
+  they changed (`newFile`). Warm-up: once per load, one tab at a time, never during input, not Theme Dash (TradingView iframe). `chips` /
+  `chipsMulti` show the press first (`afterPaint`). Themes table: 40 rows, more on scroll (`THEME_ROWS`). Intl formatters are cached (`nfmt`,
+  `nyParts`, `memo`): never build one per row. Old story chapters render when opened. Fixed on the way: a failed futures.json load redrew Intraday forever (oilCard asked again on every draw) → `fetchFut` redraws only on new data. Measured with 4× slower CPU + live feed, click to paint: worst
+  tab 552 → 80 ms, Themes filters ~650 → ~90 ms. To measure again: serve docs/ locally, fake the Google price CSV AND the positions CSV separately
+  (they share a host; answering both with prices draws 3,000 fake positions), real mouse clicks, Event Timing durations.
 - `.github/workflows/rebuild.yml` (Oct 24): page-only rebuild (`--rebuild-only`, no Massive calls, queue `agent-rebuild`) so code changes
   reach the live page without waiting behind a data job in the `breadth-update` queue. Dispatch it after pushing page code:
   `gh api -X POST repos/az123-stack/breadth-monitor/actions/workflows/rebuild.yml/dispatches -f ref=main`.

@@ -217,7 +217,7 @@ function renderCatMap(app) {
   head.querySelector(".cmtv").addEventListener("click", () => tsDownload("catalyst-map", rows.map(r => ({ name: r.name, ticks: [...(r.t ? [r.t] : []), ...r.links.filter(l => l[1] >= 45).slice(0, 25).map(l => l[0])] }))));
   const nav = (e) => { const b = e.target.closest(".cmrow, .cmgo"); if (b) { e.preventDefault(); pickIt(b.dataset.id); if (b.closest(".cmfoot") || window.matchMedia("(max-width: 900px)").matches) box.scrollIntoView({ behavior: "smooth", block: "start" }); } else if (e.target.closest(".cmback")) pickIt(null); };
   side.addEventListener("click", nav); foot.addEventListener("click", nav);
-  requestAnimationFrame(paint);
+  if (box.clientWidth) paint(); else requestAnimationFrame(paint);
   let w0 = 0; new ResizeObserver(() => { const w = box.clientWidth; if (w && w0 && Math.abs(w - w0) > 24) draw(); w0 = w || w0; }).observe(box);
   CM_PAINT = () => { if (!document.body.contains(box)) return false; paint(); return true; };
 }

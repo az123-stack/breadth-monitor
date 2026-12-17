@@ -1109,10 +1109,10 @@ function newsWhen(c) { return `${longDate(c.date)} · ${NEWS_SLOT[c.slot] || c.s
 let PODJ = null, POD_ERR = null, POD_BUSY = false;
 const POD_FEED = "https://az123-stack.github.io/breadth-monitor/podcast/feed.xml";
 async function fetchPod() {
-  if (POD_BUSY) return; POD_BUSY = true;
-  try { const r = await fetch("../podcast/episodes.json?cb=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error("HTTP " + r.status); PODJ = await r.json(); POD_ERR = null; }
+  if (POD_BUSY) return; POD_BUSY = true; let ch = true;
+  try { const r = await fetch("../podcast/episodes.json?cb=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error("HTTP " + r.status); const x = await r.text(); ch = newFile("pod", x) || !!POD_ERR; if (ch) PODJ = JSON.parse(x); POD_ERR = null; }
   catch (e) { POD_ERR = String(e.message || e); }
-  POD_BUSY = false; bumpView(); if (TAB === "bfront") rerenderPanel();
+  POD_BUSY = false; if (!ch) return; bumpView(); if (TAB === "bfront") rerenderPanel();
 }
 setInterval(() => { if (document.visibilityState === "visible" && TAB === "bfront") fetchPod(); }, 10 * 60 * 1000);
 function podWhen(iso) {

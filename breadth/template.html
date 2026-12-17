@@ -645,10 +645,14 @@ table.grid.hvetab td.pcell { min-width: 170px; } table.grid.hvetab td.pcell smal
 const DATA = /*__DATA__*/null;
 
 const $ = (h) => { const t = document.createElement("template"); t.innerHTML = h.trim(); return t.content.firstElementChild; };
-const fmt = (v, d = 0) => v == null ? "–" : Number(v).toLocaleString(undefined, { minimumFractionDigits: d, maximumFractionDigits: d });
+// Formatters are built once and reused (Dec 17, 2026): making a new Intl object per call was a big part of every tab's draw time.
+const NF = {}, memo = (f) => { const M = new Map(); return (k) => { let v = M.get(k); if (v === undefined) { v = f(k); M.set(k, v); } return v; }; };
+const nfmt = (v, d, loc) => (NF[(loc || "") + d] ||= new Intl.NumberFormat(loc, { minimumFractionDigits: d, maximumFractionDigits: d })).format(Number(v));
+const NYF = {}, nyParts = (k, opt) => Object.fromEntries((NYF[k] ||= new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", ...opt })).formatToParts(new Date()).map(x => [x.type, x.value]));
+const fmt = (v, d = 0) => v == null ? "–" : nfmt(v, d);
 const ord = (n) => n == null ? "" : n + (["th","st","nd","rd"][(n % 100 - 20) % 10] || ["th","st","nd","rd"][n % 100] || "th");
-const shortDate = (s) => { const d = new Date(s + "T12:00:00"); return d.toLocaleDateString(undefined, { month: "short", day: "numeric" }); };
-const longDate = (s) => { const d = new Date(s + "T12:00:00"); return d.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric", year: "numeric" }); };
+const shortDate = memo((s) => new Date(s + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric" }));
+const longDate = memo((s) => new Date(s + "T12:00:00").toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric", year: "numeric" }));
 
 const TONES = {
   bull:    { color: "var(--good)",     icon: '<path d="M4 14l5-5 4 4 7-7M14 6h6v6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>' },
@@ -719,14 +723,14 @@ function render() {
   app.append(tabs);
   const panel = $('<div class="panel"></div>');
   app.append(panel);
-  const show = () => {
+  const show = (byHand) => {
     tabs.querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === TAB));
-    showTabPane(panel);
+    showTabPane(panel, byHand);
   };
-  tabs.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+  tabs.querySelectorAll("button").forEach(b => b.addEventListener("click", (e) => {
     TAB = b.dataset.tab;
     try { history.replaceState(null, "", "#" + TAB); } catch (e) {}
-    show(); window.scrollTo(0, 0);
+    show(e.isTrusted || NAV_BY_HAND); window.scrollTo(0, 0);
   }));
   show();
 }
@@ -2692,7 +2696,7 @@ let ANCH = null, ANCH_BUSY = false;
 async function fetchAnchors() {
   if (ANCH_BUSY) return; ANCH_BUSY = true;
   try { const r = await fetch("anchors.json?cb=" + Date.now(), { cache: "no-store" }); if (r.ok) ANCH = await r.json(); } catch (e) { /* optional backup */ }
-  ANCH_BUSY = false; bumpView();
+  ANCH_BUSY = false;
 }
 function resolveAnchors(L, B) {
   if (!L) return L;
@@ -2895,8 +2899,12 @@ function liveBar() {
 /* Tab panes kept alive (Nov 7, 2026; Adam: "when I click a tab it takes a couple seconds"). Each tab renders into its own
    <div class="pane"> inside .panel. Leaving a tab only hides its pane with content-visibility: hidden, which keeps the browser's
    rendering work, so coming back is just a style flip (no rebuild, no re-layout). A pane is reused only while nothing changed:
-   VIEW_VER bumps on every rerenderPanel (chip clicks, live refreshes) and whenever new live / pre-market / side data arrives, and
-   a bump drops every hidden pane at once, so document-wide lookups right after a re-render only ever see the visible pane.
+   VIEW_VER bumps on every rerenderPanel (chip clicks, live refreshes) and whenever new live / pre-market / side data arrives.
+   Dec 17, 2026 (Adam: "slow again, the delay when I click on a tab"): a bump used to throw every hidden pane away, so each 2-3 minute
+   refresh made every tab cold again and re-drew ~11 of them in the background. Now hidden panes are kept and only marked old (ver <
+   VIEW_VER). A click by a person shows the old pane at once and re-draws it right after the screen has updated (`freshen`); a tab
+   never drawn shows "Loading" first. Clicks made by code (links between tabs) still draw straight away, as the code after them expects.
+   Side files that come back unchanged (`newFile`) don't bump at all.
    Clicks inside a pane look things up with PQ (the visible pane), never the whole document. */
 let VIEW_VER = 0;
 const PANES = {};
@@ -2904,13 +2912,25 @@ function activePane() { return document.querySelector(".panel > .pane.on"); }
 const PQ = (sel) => (activePane() || document).querySelector(sel);
 function bumpView() {
   VIEW_VER++;
-  Object.keys(PANES).forEach(k => { const P = PANES[k]; if (!P.el.classList.contains("on")) { P.el.remove(); delete PANES[k]; } });
+}
+const RAWF = {};
+function newFile(k, txt) { if (RAWF[k] === txt) return false; RAWF[k] = txt; return true; }   // did this side file change since the last fetch?
+let NAV_BY_HAND = false, LAST_INPUT = 0;
+["pointerdown", "pointermove", "keydown", "wheel", "touchmove"].forEach(e => document.addEventListener(e, () => { LAST_INPUT = performance.now(); }, { passive: true, capture: true }));
+const paneRepaint = () => false;   // v3: tabs that can update in place (Theme Dash, Catalyst map)
+function freshen(t, wait) {
+  requestAnimationFrame(() => setTimeout(() => {
+    const P = PANES[t]; if (TAB !== t || !P || P.ver === VIEW_VER || !P.el.classList.contains("on")) return;
+    if (paneRepaint()) return;
+    const y = window.scrollY; P.el.innerHTML = ""; P.ver = VIEW_VER;
+    renderTab(P.el); reapplySorts(P.el); window.scrollTo(0, y); warmTabs();
+  }, wait));
 }
 /* Warm-up (v3 only): when the page is idle, render the tabs Adam is most likely to click next (the other sub-tabs of the current
    section + the remembered sub-tab of each other section) into hidden panes, so a first click is instant too. Skipped: tabs that
-   fetch side files when drawn (Pre-market, Intraday, Read-out; warm panes are laid out off screen at full width, so charts size right); any data
-   change (bumpView) drops the warm panes and the warm-up runs again once the page is idle. */
-const WARM_SKIP = new Set(["premarket", "intraday", "readout"]);
+   fetch side files when drawn (Pre-market, Intraday, Read-out; warm panes are laid out off screen at full width, so charts size right); a tab is
+   warmed once per page load, one at a time, and never while the mouse, keyboard or finger is active. */
+const WARM_SKIP = new Set(["premarket", "intraday", "readout", "themedash"]);   // Theme Dash: its TradingView chart is heavy to load unseen
 let WARM_T = null;
 function warmTabs() {
   if (typeof V3_NAV === "undefined" || WARM_T) return;
@@ -2920,28 +2940,32 @@ function warmTabs() {
     const panel = document.querySelector(".panel"); if (!panel) return;
     const P = parentOf(TAB), want = [];
     V3_NAV.forEach(([k, , subs]) => { if (k === P) subs.forEach(s => want.push(s[0])); else want.push(lsGet("v3sub-" + k, subs[0][0])); });
-    const todo = want.filter(t => t !== TAB && !WARM_SKIP.has(t) && !PANES[t]), ver = VIEW_VER;
+    const todo = want.filter(t => t !== TAB && !WARM_SKIP.has(t) && !PANES[t]);
     const step = () => {
-      if (!todo.length || ver !== VIEW_VER || document.visibilityState !== "visible") return;
+      if (!todo.length || document.visibilityState !== "visible") return;
+      if (performance.now() - LAST_INPUT < 700) { setTimeout(() => ric(step), 400); return; }
       const t = todo.shift(), keep = TAB;
       if (!PANES[t] && t !== keep) {
         const el = document.createElement("div"); el.className = "pane warming"; el.dataset.tab = t; panel.append(el);
-        TAB = t;
-        try { renderTab(el); reapplySorts(el); void el.offsetHeight; PANES[t] = { el, ver: VIEW_VER }; }   // lay it out once, off screen
+        TAB = t; const ver = VIEW_VER;
+        try { renderTab(el); reapplySorts(el); void el.offsetHeight; PANES[t] = { el, ver }; }   // lay it out once, off screen
         catch (e) { el.remove(); console.error("warm-up", t, e); }
         finally { TAB = keep; el.classList.remove("warming"); }
-        if (ver !== VIEW_VER) { const W = PANES[t]; if (W && !W.el.classList.contains("on")) { W.el.remove(); delete PANES[t]; } }
       }
-      ric(step);
+      setTimeout(() => ric(step), 120);
     };
     ric(step);
   }, 1500);
 }
-function showTabPane(panel) {
+function showTabPane(panel, byHand) {
   const cur = activePane(); if (cur) cur.classList.remove("on");
   let P = PANES[TAB];
-  if (P && (P.ver !== VIEW_VER || !P.el.isConnected)) { P.el.remove(); P = null; delete PANES[TAB]; }
-  if (P) { P.el.classList.add("on"); warmTabs(); return; }
+  if (P && (!P.el.isConnected || (P.ver !== VIEW_VER && !byHand))) { P.el.remove(); P = null; delete PANES[TAB]; }
+  if (P) { P.el.classList.add("on"); if (P.ver !== VIEW_VER) freshen(TAB, 80); else warmTabs(); return; }
+  if (byHand) {
+    const el = $('<div class="pane on"><div class="card empty">Loading…</div></div>'); el.dataset.tab = TAB; panel.append(el);
+    PANES[TAB] = { el, ver: -1 }; freshen(TAB, 0); return;
+  }
   const el = document.createElement("div"); el.className = "pane on"; el.dataset.tab = TAB; panel.append(el);
   renderTab(el); reapplySorts(el);
   PANES[TAB] = { el, ver: VIEW_VER };
@@ -3233,22 +3257,24 @@ function reapplySorts(root) {
 // A small segmented control bound to a key on a state object.
 /* Multi-select chips: click several to combine them (a row passes if it matches ANY picked chip); "all" clears the rest.
    state[key] holds a comma list, e.g. "lead_active,lead_own". */
+// A person's click shows the button pressed first and does the redraw right after the screen updated; clicks made by code run straight through.
+const afterPaint = (e, f) => { if (e && e.isTrusted) requestAnimationFrame(() => setTimeout(f, 0)); else f(); };
 function chipsMulti(label, options, state, key, onChange) {
   const on = () => new Set(String(state[key] || "all").split(","));
   const el = $(`<div class="chips" role="group" aria-label="${label}" title="Click several to combine them">${options.map(([v, t]) => `<button data-v="${v}" aria-pressed="${on().has(v)}">${t}</button>`).join("")}</div>`);
-  el.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+  el.querySelectorAll("button").forEach(b => b.addEventListener("click", (e) => {
     const v = b.dataset.v, cur = on();
     if (v === "all") { cur.clear(); cur.add("all"); }
     else { cur.delete("all"); cur.has(v) ? cur.delete(v) : cur.add(v); if (!cur.size) cur.add("all"); }
     state[key] = [...cur].join(",");
-    el.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", cur.has(o.dataset.v))); onChange();
+    el.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", cur.has(o.dataset.v))); afterPaint(e, onChange);
   }));
   return el;
 }
 function chips(label, options, state, key, onChange) {
   const el = $(`<div class="chips" role="group" aria-label="${label}">${options.map(([v, t]) => `<button data-v="${v}" aria-pressed="${state[key] === v}">${t}</button>`).join("")}</div>`);
-  el.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
-    state[key] = b.dataset.v; el.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", o === b)); onChange();
+  el.querySelectorAll("button").forEach(b => b.addEventListener("click", (e) => {
+    state[key] = b.dataset.v; el.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", o === b)); afterPaint(e, onChange);
   }));
   return el;
 }
@@ -3327,6 +3353,7 @@ const strengthBar = (v) => v == null ? '<span class="meta">–</span>'
   : `<span class="sbar" title="Strength ${v}"><i style="width:${Math.max(2, v)}%;background:${v >= 70 ? "var(--pos)" : v >= 40 ? "var(--text-muted)" : "var(--neg)"}"></i></span><span class="num sval">${Math.round(v)}</span>`;
 
 /* ---------- Themes tab ---------- */
+const THEME_ROWS = 40;
 function renderThemes(app) {
   if (!DATA.themes) { app.append($('<div class="card empty">Theme data isn\'t available yet. It appears after the next data run.</div>')); return; }
   const T = getT(), U = UI.themes, sub = U.view === "sub", byS = U.by !== "score";
@@ -3378,8 +3405,21 @@ function renderThemes(app) {
   const nameHit = (r) => r.theme.toLowerCase().includes(U.q) || (r.group || "").toLowerCase().includes(U.q);
   const tickHits = (r) => !U.q ? [] : (r.members || []).filter(t => t.toLowerCase() === U.q || (U.q.length >= 3 && ((SMq[t] || {}).name || "").toLowerCase().includes(U.q)));
   const filtered = () => rowsAll.filter(r => (U.cls === "All" || r.class === U.cls) && stairPass(sub ? "sub" : "theme", r.theme, U.stair) && (!U.q || nameHit(r) || tickHits(r).length));
+  // Dec 17, 2026 (filter clicks took ~0.6 s on a slow laptop): draw the rows on screen first, the rest 40 at a time as you scroll to them.
+  // A refresh while scrolled down redraws as many rows as were showing, so the page doesn't jump.
+  let left = [], eye = null;
   const draw = (rows) => {
-    body.innerHTML = "";
+    const n = window.scrollY > 500 ? Math.max(THEME_ROWS, U.shown || 0) : THEME_ROWS;
+    body.innerHTML = ""; left = rows.slice(); U.shown = 0; add(n);
+  };
+  const add = (n) => {
+    if (eye) { eye.disconnect(); eye = null; }
+    U.shown += Math.min(n, left.length); addRows(left.splice(0, n));
+    if (!left.length) return;
+    eye = new IntersectionObserver((es) => { if (es.some(e => e.isIntersecting)) add(THEME_ROWS); }, { rootMargin: "1500px 0px" });
+    eye.observe(body.lastElementChild);
+  };
+  const addRows = (rows) => {
     rows.forEach(r => {
       const hits = U.q && !nameHit(r) ? tickHits(r) : [];
       const small = (sub ? `${esc(r.group)} · ${r.n} stocks` : `${r.etf ? r.etf + " · " : ""}${r.n} stocks`) + (hits.length ? ` · <b>has ${hits.slice(0, 4).map(esc).join(", ")}</b>` : "");
@@ -3712,8 +3752,7 @@ function renderSetups(app) {
 
 /* =================== Intraday tab (breadth/intraday.py) =================== */
 function nyClock() {
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false })
-    .formatToParts(new Date()).map(x => [x.type, x.value]));
+  const p = nyParts("clock", { weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false });
   const mins = (+p.hour % 24) * 60 + (+p.minute) - 570, wk = !["Sat", "Sun"].includes(p.weekday);
   return { mins, open: wk && mins >= 0 && mins < 390, label: `${p.hour}:${p.minute} ET` };
 }
@@ -3794,7 +3833,7 @@ function thrustWatchCard(W, clk) {
 /* ---------- Second-half movers (Intraday): what's catching a bid since 10:00 / 11:00 ET ----------
    Anchor prices come from the live sheet's at10 / at11 columns (frozen at the first recalc after that time). */
 function etToday() {
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date()).map(x => [x.type, x.value]));
+  const p = nyParts("day", { year: "numeric", month: "2-digit", day: "2-digit" });
   return `${p.year}-${p.month}-${p.day}`;
 }
 function lateMovers(at, withR2K) {
@@ -3899,8 +3938,7 @@ function lateMoversCard(clk, pace) {
    Every card ends with the leaderboard: strongest sub-themes, best stocks and what changed. */
 const UIRO = { open: {}, phase: null };
 function roPhase() {
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false })
-    .formatToParts(new Date()).map(x => [x.type, x.value]));
+  const p = nyParts("clock", { weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false });
   const m = (+p.hour % 24) * 60 + +p.minute, wk = !["Sat", "Sun"].includes(p.weekday);
   return wk && m >= 240 && m < 570 ? "pre" : wk && m >= 570 && m < 960 ? "live" : "post";
 }
@@ -4101,10 +4139,10 @@ function roBoard(live) {
    when the Decision Cards it used to sit in were retired (Adam: "I think it's important"). ---------- */
 let MBJ = null, MB_ERR = null, MB_BUSY = false;
 async function fetchMacroBrief() {
-  if (MB_BUSY) return; MB_BUSY = true;
-  try { const r = await fetch("agent/macro_brief.json?cb=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error("HTTP " + r.status); MBJ = await r.json(); MB_ERR = null; }
+  if (MB_BUSY) return; MB_BUSY = true; let ch = true;
+  try { const r = await fetch("agent/macro_brief.json?cb=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error("HTTP " + r.status); const x = await r.text(); ch = newFile("mb", x) || !!MB_ERR; if (ch) MBJ = JSON.parse(x); MB_ERR = null; }
   catch (e) { MB_ERR = String(e.message || e); }
-  MB_BUSY = false; bumpView(); if (TAB === "readout") rerenderPanel();
+  MB_BUSY = false; if (!ch) return; bumpView(); if (TAB === "readout") rerenderPanel();
 }
 setInterval(() => { if (document.visibilityState === "visible" && TAB === "readout") fetchMacroBrief(); }, 15 * 60 * 1000);
 function macroBriefCard() {
@@ -4125,11 +4163,13 @@ function macroBriefCard() {
   return d;
 }
 let STORYJ = null, STORY_ERR = null, STORY_BUSY = false;
+document.addEventListener("toggle", (e) => { const d = e.target; if (!d.open || !d.classList || !d.classList.contains("oldch") || d.dataset.in) return;
+  const c = ((STORYJ || {}).chapters || []).find(c => c.date === d.dataset.d && c.slot === d.dataset.s); if (c) { d.dataset.in = "1"; d.insertAdjacentHTML("beforeend", mdLite(c.md)); } }, true);
 async function fetchStory() {
-  if (STORY_BUSY) return; STORY_BUSY = true;
-  try { const r = await fetch("story.json?cb=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error(r.status === 404 ? "no chapters yet" : "HTTP " + r.status); STORYJ = await r.json(); STORY_ERR = null; }
+  if (STORY_BUSY) return; STORY_BUSY = true; let ch = true;
+  try { const r = await fetch("story.json?cb=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error(r.status === 404 ? "no chapters yet" : "HTTP " + r.status); const x = await r.text(); ch = newFile("story", x) || !!STORY_ERR; if (ch) STORYJ = JSON.parse(x); STORY_ERR = null; }
   catch (e) { STORY_ERR = String(e.message || e); }
-  STORY_BUSY = false; bumpView(); if (TAB === "readout") rerenderPanel();
+  STORY_BUSY = false; if (!ch) return; bumpView(); if (TAB === "readout") rerenderPanel();
 }
 setInterval(() => { if (document.visibilityState === "visible" && TAB === "readout") fetchStory(); }, 10 * 60 * 1000);
 const SR = { leave: 60, come: 40, streak5: 55, lookback: 10, basket: 0.2 };
@@ -4163,10 +4203,10 @@ function mdLite(md) {
 // ---------------------------------------------------------------- Trade Stories tab (Oct 22): docs/stories.json, written after the close
 let STORIESJ = null, STORIES_ERR = null, STORIES_BUSY = false;
 async function fetchStories() {
-  STORIES_BUSY = true;
-  try { const r = await fetch("stories.json?cb=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error(r.status === 404 ? "no stories yet" : "HTTP " + r.status); STORIESJ = await r.json(); STORIES_ERR = null; }
+  STORIES_BUSY = true; let ch = true;
+  try { const r = await fetch("stories.json?cb=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error(r.status === 404 ? "no stories yet" : "HTTP " + r.status); const x = await r.text(); ch = newFile("stories", x) || !!STORIES_ERR; if (ch) STORIESJ = JSON.parse(x); STORIES_ERR = null; }
   catch (e) { STORIES_ERR = String(e.message || e); }
-  STORIES_BUSY = false; bumpView(); if (TAB === "stories") rerenderPanel();
+  STORIES_BUSY = false; if (!ch) return; bumpView(); if (TAB === "stories") rerenderPanel();
 }
 setInterval(() => { if (document.visibilityState === "visible" && TAB === "stories") fetchStories(); }, 15 * 60 * 1000);
 // mirrors stories.price_check / scorecard (rotation.mhist: per sub-theme [net $, $ vol, return bp], spy bp)
@@ -4392,7 +4432,7 @@ function storyCard() {
   const ch = ((STORYJ && STORYJ.chapters) || []).filter(c => c.slot !== "data"), cur = ch[ch.length - 1];
   const chap = cur ? `<div class="stchap"><div class="kicker" style="margin:0">Latest chapter · ${longDate(cur.date)} ${cur.slot === "am" ? "morning" : "after the close"}${cur.written ? ` · written ${cur.written.slice(11, 16)} ET` : ""}</div>
       <h3 style="margin:4px 0 6px">${esc(cur.title)}</h3>${mdLite(cur.md)}
-      ${ch.length > 1 ? `<details class="kqsec"><summary><b>Earlier chapters</b> <span class="meta">${ch.length - 1}</span></summary>${ch.slice(0, -1).reverse().map(c => `<details class="kqsec" style="margin-left:8px"><summary>${longDate(c.date)} ${c.slot === "am" ? "AM" : "PM"} · ${esc(c.title)} <span class="meta">branch ${esc(c.branch || "")}</span></summary>${mdLite(c.md)}</details>`).join("")}</details>` : ""}</div>`
+      ${ch.length > 1 ? `<details class="kqsec"><summary><b>Earlier chapters</b> <span class="meta">${ch.length - 1}</span></summary>${ch.slice(0, -1).reverse().map(c => `<details class="kqsec oldch" data-d="${esc(c.date)}" data-s="${esc(c.slot)}" style="margin-left:8px"><summary>${longDate(c.date)} ${c.slot === "am" ? "AM" : "PM"} · ${esc(c.title)} <span class="meta">branch ${esc(c.branch || "")}</span></summary></details>`).join("")}</details>` : ""}</div>`
     : `<p class="meta">${STORY_ERR && STORY_ERR !== "no chapters yet" ? `Couldn't load the chapters (${esc(STORY_ERR)}).` : "The first chapter arrives with the next scheduled write-up (about 8:00 AM and 5:00 PM ET on trading days)."}</p>`;
   return $(`<section class="card stcard"><div class="kicker">The story · money in or out of the market</div>
     <div class="dfwrap"><div><div class="mtv ${sc.branch === "A" ? "dn" : sc.branch === "B" ? "up" : ""}">${sc.branch === "A" ? "A · " : sc.branch === "B" ? "B · " : ""}${esc(sc.label)}</div>
@@ -4455,7 +4495,7 @@ const RO_SCHED = [
   [445, "~5:00 PM", "After-the-close story chapter (written 4:50)"],
 ];
 function roSchedule() {
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short" }).formatToParts(new Date()).map(x => [x.type, x.value]));
+  const p = nyParts("wk", { weekday: "short" });
   const wk = !["Sat", "Sun"].includes(p.weekday), m = nyClock().mins;
   let nxt = wk ? RO_SCHED.find(e => e[0] > m) : null;
   const when = nxt ? nxt[1] : p.weekday === "Fri" || !wk ? "Monday ~6:00 AM" : "tomorrow ~12:15 AM";
@@ -4564,9 +4604,9 @@ function crackRead(K) {
 }
 let FUT = null, FUT_BUSY = false;
 async function fetchFut() {
-  if (FUT_BUSY) return; FUT_BUSY = true;
-  try { const r = await fetch("futures.json?cb=" + Date.now(), { cache: "no-store" }); if (r.ok) FUT = await r.json(); } catch (e) { /* optional */ }
-  FUT_BUSY = false; bumpView();
+  if (FUT_BUSY) return; FUT_BUSY = true; let ch = false;   // a failed load must not redraw: oilCard would ask again, forever
+  try { const r = await fetch("futures.json?cb=" + Date.now(), { cache: "no-store" }); if (r.ok) { const x = await r.text(); ch = newFile("fut", x); if (ch) FUT = JSON.parse(x); } } catch (e) { /* optional */ }
+  FUT_BUSY = false; if (!ch) return; bumpView();
   if (TAB === "intraday") rerenderPanel();
 }
 setInterval(() => { if (document.visibilityState === "visible" && TAB === "intraday") fetchFut(); }, 3 * 60 * 1000);
@@ -4585,17 +4625,17 @@ function oilCard() {
 /* =================== Pre-market tab (breadth/premarket.py -> docs/premarket.json) =================== */
 let PM = null, PM_ERR = null, PM_BUSY = false, EPB = null;
 async function fetchPM() {
-  if (PM_BUSY) return; PM_BUSY = true;
+  if (PM_BUSY) return; PM_BUSY = true; let ch = true;
   try {
     const r = await fetch("premarket.json?cb=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error(r.status === 404 ? "no pre-market file yet" : "HTTP " + r.status);
-    PM = { ...(await r.json()), fetched: new Date() }; PM_ERR = null; bumpView();
+    const x = await r.text(); ch = newFile("pm", x) || !!PM_ERR; PM = ch ? { ...JSON.parse(x), fetched: new Date() } : { ...PM, fetched: new Date() }; PM_ERR = null;
   } catch (e) { PM_ERR = String(e.message || e); }
   try {   // EP board (breadth/epboard.py, Dec 5 2026): best EP longs and shorts + driver baskets
     const r = await fetch("epboard.json?cb=" + Date.now(), { cache: "no-store" });
-    EPB = r.ok ? await r.json() : null;
+    const x = r.ok ? await r.text() : ""; if (newFile("epb", x)) { ch = true; EPB = x ? JSON.parse(x) : null; }
   } catch (e) { EPB = null; }
-  PM_BUSY = false;
+  PM_BUSY = false; if (!ch) return; bumpView();
   if (TAB === "premarket" || TAB === "readout" || TAB === "oracle" || TAB === "bbase" || TAB === "gcat") rerenderPanel();
 }
 setInterval(() => { if (document.visibilityState === "visible" && (TAB === "premarket" || (TAB === "readout" && roPhase() === "pre") || (TAB === "oracle" && nyClock().mins < 0) || (TAB === "gcat" && nyClock().mins < 0))) fetchPM(); }, 2 * 60 * 1000);
@@ -6394,7 +6434,7 @@ function openKQ() {
    Rules from Adam's style: stop = low of the entry day; sell 1/3–1/2 after 3–5 days; trail the 10 EMA (part) and 20 EMA (rest), on the close.
    Nothing about the positions is stored in the repo: the page reads the published tab (DATA.pos_url). EOD references: DATA.themes.posrefs. */
 let POS = null, POS_ERR = null, POS_BUSY = false;
-const $f = (x) => x == null || !isFinite(x) ? "–" : Number(x).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const $f = (x) => x == null || !isFinite(x) ? "–" : nfmt(x, 2, "en-US");
 const $p = (x, d = 1) => x == null || !isFinite(x) ? "–" : (x > 0 ? "+" : "") + Number(x).toFixed(d) + "%";
 function posDate(v) { if (!v) return null; let m = String(v).match(/^(\d{4})-(\d{1,2})-(\d{1,2})/); if (m) return `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}`;
   m = String(v).match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})/); if (m) return `${m[3].length === 2 ? "20" + m[3] : m[3]}-${m[1].padStart(2, "0")}-${m[2].padStart(2, "0")}`; return null; }
@@ -6409,12 +6449,12 @@ function parsePos(text) {
   return out;
 }
 async function fetchPos() {
-  if (!DATA.pos_url || POS_BUSY) return; POS_BUSY = true;
+  if (!DATA.pos_url || POS_BUSY) return; POS_BUSY = true; let ch = true;
   try { const r = await fetch(DATA.pos_url + "&cb=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error("HTTP " + r.status);
     const txt = await r.text(); if (/^\s*</.test(txt)) throw new Error("the Positions tab isn't published");
-    POS = parsePos(txt); POS_ERR = null; }
+    ch = newFile("pos", txt) || !!POS_ERR; if (ch) POS = parsePos(txt); POS_ERR = null; }
   catch (e) { POS_ERR = String(e.message || e); }
-  POS_BUSY = false; bumpView();
+  POS_BUSY = false; if (!ch) return; bumpView();
   if (TAB === "readout" || TAB === "intraday") rerenderPanel();
 }
 setInterval(() => { if (document.visibilityState === "visible" && (TAB === "readout" || TAB === "intraday")) fetchPos(); }, 2 * 60 * 1000);
@@ -6516,7 +6556,7 @@ function openTicker(t) {
   d.querySelector("#drX").addEventListener("click", closeDrawer);
   d.querySelectorAll(".dr-g").forEach(a => a.addEventListener("click", (e) => { e.preventDefault();
     UI.themes.view = a.dataset.kind === "sub" ? "sub" : "theme"; UI.themes.q = a.dataset.grp; UI.tmode = "table"; closeDrawer();
-    const b = document.querySelector('nav.tabs button[data-tab="themes"]'); if (b) b.click(); }));
+    const b = document.querySelector('nav.tabs button[data-tab="themes"]'); if (b) { bumpView(); b.click(); } }));
 }
 function closeDrawer() { document.body.classList.remove("dr-open"); }
 function searchHits(v) {
@@ -6535,7 +6575,7 @@ function wireSearch(app) {
   const go = (h) => { box.hidden = true; q.value = ""; q.blur();
     if (h[0] === "t") return openTicker(h[1]);
     UI.themes.view = h[0] === "sub" ? "sub" : "theme"; UI.themes.q = h[1]; UI.tmode = "table";
-    const b = document.querySelector('nav.tabs button[data-tab="themes"]'); if (b) b.click(); };
+    const b = document.querySelector('nav.tabs button[data-tab="themes"]'); if (b) { bumpView(); b.click(); } };
   q.addEventListener("input", () => { hits = searchHits(q.value);
     box.innerHTML = hits.map((h, i) => `<button data-i="${i}"><b>${esc(h[1])}</b><span class="meta">${esc(h[2] || "")}</span></button>`).join("") || (q.value.trim() ? '<div class="meta" style="padding:8px 10px">No match</div>' : "");
     box.hidden = !q.value.trim(); });

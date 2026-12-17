@@ -40,10 +40,10 @@ NAV_RENDER = r"""  const ptabs = $(`<nav class="ptabs" role="tablist" aria-label
   app.append(ptabs);
   const tabs = $(`<nav class="tabs" role="tablist">${TABS.map(([k, l]) => `<button role="tab" data-tab="${k}">${l}</button>`).join("")}</nav>`);
   app.append(tabs);
-  ptabs.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+  ptabs.querySelectorAll("button").forEach(b => b.addEventListener("click", (e) => {
     const P = V3_NAV.find(p => p[0] === b.dataset.p); const want = lsGet("v3sub-" + P[0], P[2][0][0]);
     const s = P[2].some(x => x[0] === want) ? want : P[2][0][0];
-    tabs.querySelector(`button[data-tab="${s}"]`).click(); }));"""
+    NAV_BY_HAND = e.isTrusted; try { tabs.querySelector(`button[data-tab="${s}"]`).click(); } finally { NAV_BY_HAND = false; } }));"""
 
 NAV_SHOW = """    tabs.querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === TAB));
     const P = parentOf(TAB); lsSet("v3sub-" + P, TAB); lsSet("v3tab", TAB);
@@ -283,8 +283,10 @@ SWAPS = [
     # Oct 31: on Theme Dash, live refreshes repaint the groups in place so the TradingView chart isn't reloaded
     ('function rerenderPanel() {\n  const panel = document.querySelector(".panel"); if (!panel) return;\n',
      'function rerenderPanel() {\n  const panel = document.querySelector(".panel"); if (!panel) return;\n'
-     '  if (TAB === "themedash" && TD_PAINT && TD_PAINT()) return;\n  if (TAB === "gcat" && CM_PAINT && CM_PAINT()) return;\n',
+     '  if (paneRepaint()) return;\n',
      "Theme Dash repaints in place on live refresh"),
+    ('const paneRepaint = () => false;', 'const paneRepaint = () => { const f = TAB === "themedash" ? TD_PAINT : TAB === "gcat" ? CM_PAINT : null; if (!f || !f()) return false;\n'
+     '  VIEW_VER++; if (PANES[TAB]) PANES[TAB].ver = VIEW_VER; return true; };', "Theme Dash and the Catalyst map update in place"),
     ('const TABS = [["readout", "Read-out"], ["breadth", "Breadth"], ["premarket", "Pre-market"], ["intraday", "Intraday"], ["themes", "Themes"],\n'
      '  ["rotation", "Rotation"], ["biotech", "Biotech"], ["setups", "Setups"], ["stocks", "Stocks"], ["stories", "Trade Stories"]];\n'
      'const TAB_ALIAS = { best: "setups", trades: "setups", launch: "setups", browse: "themes" };\n'
