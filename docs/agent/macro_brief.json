@@ -1,50 +1,50 @@
 {
- "for_date": "2026-12-15",
- "written": "2026-12-16T12:04Z",
- "headline": "The AI-led tech selloff (Nvidia down again Tuesday) meets a Fed still leaning to hikes, with retail sales today and Micron earnings Thursday as the next tests.",
+ "for_date": "2026-12-16",
+ "written": "2026-12-17T12:04Z",
+ "headline": "Fresh tanker attacks around Hormuz and Iraq are pushing oil and Treasury yields higher a week after the Fed's hike, with Micron reporting after today's close.",
  "risk": "high",
- "rates": "Markets lean to another hike in January (about 85% odds on CME FedWatch in the latest report found), with the 10-year yield last quoted near 4.87% (stamped Dec 11).",
- "fed": "The Fed raised rates 25bp to 4.00%-4.25% on Dec 9 in a 12-0 vote, and its median projection shows further hikes in 2027.",
- "oil": "Brent is near $84 and WTI near $77, bouncing from four-month lows on a surprise US crude stock draw and tanker attacks, while 2027 surplus forecasts cap gains.",
- "geo": "The Iran war is stalled with no ceasefire: tankers are being hit around the Strait of Hormuz and the US has rejected Iran's conditions for reopening it.",
+ "rates": "The 10-year Treasury yield traded about 4.93% on Thursday after a 6 bp rise on Wednesday, and futures price about an 80% chance of another quarter-point hike in January.",
+ "fed": "After the unanimous Dec 9 hike to 4.00-4.25%, Williams said further tightening next year is likely appropriate while Bowman said falling energy prices could bring inflation back to goal and policy is not on a preset course.",
+ "oil": "Brent was about $87.75 and WTI $79.85 early Thursday (up about 2%) after Iran's Revolutionary Guards claimed tankers burning in Hormuz (unverified) and drones hit tankers near Basra.",
+ "geo": "The Iran conflict and Strait of Hormuz shipping attacks are the active shock, and the ECB and Bank of England decide today with the Bank of Japan on Friday.",
  "events": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
+   "time": "after close",
+   "name": "Micron (MU) earnings",
+   "impact": "high"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "after close",
+   "name": "Nike (NKE) earnings",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-23",
    "time": "8:30 AM ET",
-   "name": "Retail sales (November)",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "9:45 AM ET",
-   "name": "S&P Global flash PMIs (December)",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "8:15 AM ET",
-   "name": "ECB rate decision (Bank of England at 7:00 AM)",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "4:30 PM ET",
-   "name": "Micron earnings (results after close, call 4:30 PM)",
+   "name": "PCE inflation / Personal Income (November)",
    "impact": "high"
   },
   {
    "date": "2026-12-23",
    "time": "8:30 AM ET",
-   "name": "PCE inflation (November) and Q3 GDP third estimate",
-   "impact": "high"
+   "name": "Q3 GDP (third estimate)",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "8:30 AM ET",
+   "name": "Durable goods orders (November)",
+   "impact": "medium"
   }
  ],
  "sources": [
-  "https://bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street",
+  "https://www.globalbankingandfinance.com/dollar-steady-near-21-month-peak-ahead-ecb-boe-decisions-20261217/",
+  "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370/",
   "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
-  "https://kalkine.com/news/general-news/10-year-treasury-yield-edges-up-after-hotter-core-producer-price-data",
-  "https://www.ibtimes.com.au/oil-prices-rebound-us-stockpile-drop-middle-east-attacks-1880618",
-  "https://newslantern.com/news/24061/2026-12-15/us-and-iran-trade-claims-over-tanker-hit-in-strait-of-hormuz-as",
-  "https://vanderbiltreport.com/week-ahead-december-14-20-2026/"
+  "https://axios.com/2026/12/16/fed-labor-market-bowman-williams",
+  "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/",
+  "https://www.investing.com/news/stock-market-news/micron-accenture-nike-and-more-set-to-report-earnings-thursday-93CH-5090741"
  ]
 }
