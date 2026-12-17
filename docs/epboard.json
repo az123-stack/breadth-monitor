@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "asof": "2026-12-17T06:11",
+ "asof": "2026-12-17T06:22",
  "data_date": "2026-12-16",
  "longs": [
   {
@@ -15,23 +15,15 @@
     {
      "kind": "group",
      "label": "On-site Power & Fuel Cells moving together",
-     "detail": "group gapping +4.0%, #137 on Strength",
+     "detail": "group gapping +3.7%, #137 on Strength",
      "peers": [
       {
        "t": "FCEL",
-       "gap": 0.0835
+       "gap": 0.0848
       },
       {
        "t": "BE",
-       "gap": 0.0568
-      },
-      {
-       "t": "BLDP",
-       "gap": 0.037
-      },
-      {
-       "t": "CAT",
-       "gap": 0.0301
+       "gap": 0.0538
       },
       {
        "t": "BW",
@@ -42,8 +34,16 @@
        "gap": 0.0254
       },
       {
+       "t": "CAT",
+       "gap": 0.0245
+      },
+      {
        "t": "PLUG",
-       "gap": 0.0231
+       "gap": 0.0228
+      },
+      {
+       "t": "BLDP",
+       "gap": 0.0187
       }
      ]
     }
@@ -52,8 +52,8 @@
    "extra": false,
    "name": "FuelCell Energy Inc  NEW (DE)",
    "sub": "On-site Power & Fuel Cells",
-   "gap": 0.0835,
-   "gap_adr": 0.81,
+   "gap": 0.0848,
+   "gap_adr": 0.82,
    "rs": 13.0,
    "off_hi": -0.7883,
    "adr": 10.35,
@@ -62,7 +62,7 @@
    "why": [
     "EP-size gap +8%",
     "earnings since the last close",
-    "second catalyst: On-site Power & Fuel Cells gapping +4.0%"
+    "second catalyst: On-site Power & Fuel Cells gapping +3.7%"
    ],
    "warn": [
     "ADR 10%: spiky",
@@ -114,16 +114,22 @@
      "tie": "major",
      "beta": 1.16,
      "rank": 1,
-     "of": 2,
-     "driver_gap": -0.0386,
+     "of": 3,
+     "driver_gap": -0.0298,
      "proxy": "TLT",
-     "proxy_gap": -0.0076,
+     "proxy_gap": -0.0082,
      "peers": [
       {
        "t": "LEN",
        "tie": "major",
        "beta": 1.16,
-       "gap": -0.0684
+       "gap": -0.0705
+      },
+      {
+       "t": "DHI",
+       "tie": "major",
+       "beta": 1.01,
+       "gap": -0.0101
       },
       {
        "t": "TOL",
@@ -138,15 +144,15 @@
    "extra": false,
    "name": "Lennar Corporation Class A",
    "sub": "Homebuilders",
-   "gap": -0.0684,
-   "gap_adr": -1.87,
+   "gap": -0.0705,
+   "gap_adr": -1.93,
    "rs": 20.0,
    "off_hi": -0.4368,
    "adr": 3.65,
    "dv": 288,
    "score": 8,
    "why": [
-    "gap -6.8%",
+    "gap -7.0%",
     "tied to Rates (falling yields) (major tie: homebuilder)",
     "earnings since the last close",
     "RS 20",
@@ -167,7 +173,7 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.0493,
+   "gap": 0.0505,
    "same": 1.0,
    "n": 8,
    "fires": true,
@@ -178,21 +184,21 @@
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.074,
+     "gap": 0.0722,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.56
     },
     {
      "t": "MARA",
-     "gap": 0.046,
+     "gap": 0.0508,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.39
     },
     {
      "t": "HUT",
-     "gap": 0.0383,
+     "gap": 0.049,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.16
@@ -206,28 +212,28 @@
     },
     {
      "t": "RIOT",
-     "gap": 0.0418,
+     "gap": 0.04,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.92
     },
     {
      "t": "GLXY",
-     "gap": 0.0421,
+     "gap": 0.0443,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.24
     },
     {
      "t": "COIN",
-     "gap": 0.0568,
+     "gap": 0.0549,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": 0.0534,
+     "gap": 0.0511,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.95
@@ -237,60 +243,60 @@
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": 0.0401,
+   "gap": 0.038,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0401,
+   "drive": 0.038,
    "names": [
     {
      "t": "CRWV",
-     "gap": 0.0473,
+     "gap": 0.0418,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.55
     },
     {
      "t": "ORCL",
-     "gap": 0.0281,
+     "gap": 0.0257,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.86
     },
     {
      "t": "AMD",
-     "gap": 0.0391,
+     "gap": 0.0359,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": 0.021,
+     "gap": 0.0199,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.66
     },
     {
      "t": "NBIS",
-     "gap": 0.0493,
+     "gap": 0.0428,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.6
     },
     {
      "t": "ARM",
-     "gap": 0.0625,
+     "gap": 0.0601,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.18
     },
     {
      "t": "NVDA",
-     "gap": 0.0536,
+     "gap": 0.0578,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.88
@@ -305,37 +311,9 @@
    ]
   },
   {
-   "name": "Rates (falling yields)",
-   "why": "lower long-term rates lift housing demand; higher rates hurt it",
-   "gap": -0.0386,
-   "same": 1.0,
-   "n": 2,
-   "fires": true,
-   "dir": "down",
-   "proxy": "TLT",
-   "proxy_gap": -0.0076,
-   "drive": -0.0386,
-   "names": [
-    {
-     "t": "LEN",
-     "gap": -0.0684,
-     "how": "homebuilder",
-     "tie": "major",
-     "beta": 1.16
-    },
-    {
-     "t": "TOL",
-     "gap": -0.0089,
-     "how": "luxury homebuilder",
-     "tie": "major",
-     "beta": 0.89
-    }
-   ]
-  },
-  {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0309,
+   "gap": 0.0303,
    "same": 1.0,
    "n": 8,
    "fires": true,
@@ -360,7 +338,7 @@
     },
     {
      "t": "CCJ",
-     "gap": 0.0263,
+     "gap": 0.0305,
      "how": "uranium miner and fuel",
      "tie": "critical",
      "beta": 1.01
@@ -381,21 +359,21 @@
     },
     {
      "t": "UUUU",
-     "gap": 0.0428,
+     "gap": 0.0409,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.4
     },
     {
      "t": "OKLO",
-     "gap": 0.0446,
+     "gap": 0.0419,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.62
     },
     {
      "t": "SMR",
-     "gap": 0.0378,
+     "gap": 0.034,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.51
@@ -403,16 +381,51 @@
    ]
   },
   {
+   "name": "Rates (falling yields)",
+   "why": "lower long-term rates lift housing demand; higher rates hurt it",
+   "gap": -0.0298,
+   "same": 1.0,
+   "n": 3,
+   "fires": true,
+   "dir": "down",
+   "proxy": "TLT",
+   "proxy_gap": -0.0082,
+   "drive": -0.0298,
+   "names": [
+    {
+     "t": "LEN",
+     "gap": -0.0705,
+     "how": "homebuilder",
+     "tie": "major",
+     "beta": 1.16
+    },
+    {
+     "t": "DHI",
+     "gap": -0.0101,
+     "how": "homebuilder",
+     "tie": "major",
+     "beta": 1.01
+    },
+    {
+     "t": "TOL",
+     "gap": -0.0089,
+     "how": "luxury homebuilder",
+     "tie": "major",
+     "beta": 0.89
+    }
+   ]
+  },
+  {
    "name": "Anthropic",
    "why": "Anthropic's growth drives cloud and chip demand at its investors",
-   "gap": 0.0205,
+   "gap": 0.0208,
    "same": 1.0,
    "n": 2,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0205,
+   "drive": 0.0208,
    "names": [
     {
      "t": "GOOGL",
@@ -423,7 +436,7 @@
     },
     {
      "t": "AMZN",
-     "gap": 0.016,
+     "gap": 0.0168,
      "how": "major investor, primary cloud and Trainium partner",
      "tie": "partial",
      "beta": 0.74
