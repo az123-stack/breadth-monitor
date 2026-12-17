@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-16T13:14:26Z",
+ "updated": "2026-12-17T13:14:39Z",
  "episodes": [
+  {
+   "id": "2026-12-17-am",
+   "date": "2026-12-17",
+   "slot": "am",
+   "format": "two_host",
+   "format_name": "Two-host show",
+   "title": "MRNA and chips gap up as money comes back",
+   "name": "2026-12-17-am-two_host-130903.mp3",
+   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-17-am-two_host-130903.mp3",
+   "bytes": 2802960,
+   "seconds": 467,
+   "words": 1289,
+   "summary": "Data today. 9:00 AM Commerce Secretary Lutnick testifies on Nvidia chips reaching China. Chips lead today's bounce, so tough export talk is the risk. Micron reports after the close. Where we are. B: money is coming back. Wednesday's official close confirms it: 32 percent of dollar volume in falling stocks (net plus 269 billion dollars), 282 stocks up 4 percent+ against 101 down. Still only 18 new highs against 304 lows, and T2108 (share above the 40-day average) is 26.5. It is not a thrust. Fut",
+   "published": "2026-12-17T13:14:39Z"
+  },
   {
    "id": "2026-12-16-am",
    "date": "2026-12-16",
@@ -195,21 +210,6 @@
    "words": 1205,
    "summary": "Where we are. Still B: money is coming back. Friday's official count (a half day): only 7 percent of dollar volume in falling stocks (net plus 323 billion dollars), 44 stocks up 4 percent+ against 5 down (light volume holds that count down), 66 new highs, 5 new lows, T2108 47.8. This morning S and P futures are plus 0.49 percent, Nasdaq-100 plus 0.94 percent, Russell plus 0.42 percent. The trade: Consumer over AI Infrastructure, day 36, now cooling, still a seesaw. 8/21 cross. no fresh index cro",
    "published": "2026-11-30T13:15:09Z"
-  },
-  {
-   "id": "2026-11-27-am",
-   "date": "2026-11-27",
-   "slot": "am",
-   "format": "huddle",
-   "format_name": "Desk huddle",
-   "title": "Futures jump; the sold-out AI names lead the gap",
-   "name": "2026-11-27-am-huddle-130946.mp3",
-   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-11-27-am-huddle-130946.mp3",
-   "bytes": 2469168,
-   "seconds": 412,
-   "words": 1079,
-   "summary": "Where we are. Still W: selling paused, no side picked, but the open leans toward B. Wednesday's official count: 48.7 percent of dollar volume in falling stocks (net plus 20 billion dollars), 183 stocks up 4 percent+ against 46 down, 50 new highs, 192 new lows, T2108 42.7. This morning (7:47 AM ET) S and P futures are plus 1.56 percent, Nasdaq-100 plus 2.14 percent, Russell plus 1.39 percent. Today closes at 1 PM; volume should be light. The trade: Consumer over AI Infrastructure, 35 sessions abo",
-   "published": "2026-11-27T13:11:29Z"
   }
  ]
 }
