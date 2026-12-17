@@ -7,8 +7,16 @@ const CM_FR = [["now", "Now"], ["1", "Today"], ["3", "3 days"], ["5", "5 days"],
 // rows carry only what changes; names, ties and links of pool catalysts sit once in X.cats
 const cmFull = (X, r) => typeof r === "string" ? { ...X.cats[r], w: 0, hist: [], cause: null, latest: null } : X.cats[r.id] ? { ...X.cats[r.id], ...r } : { ...r };
 const cmSign = (v) => v > 0 ? 1 : v < 0 ? -1 : 0;
-function cmLive(X) {
-  const rows = X.rows.map(r => cmFull(X, r)), C = X.cfg, spy = liveActive() ? liveRow("SPY") : null;
+/* Pre-market (Dec 17, 2026; Adam: MRNA's trial news lifted biotech but the map was empty before the open: "it needs to update so I have it for
+   the morning session"): before the session, the same 1-session rules run on Yahoo pre-market quotes (docs/premarket.json, refreshed every
+   10 min 4:00-9:31 ET) through ROWS_OVERRIDE. Quotes with fewer than CM_PRE_BARS active minutes count as no quote (thin pre-market prints).
+   Pre-market shocks are tentative: marked "Pre-market", never saved; once Google's live prices start they take over. */
+const CM_PRE_BARS = 3;
+const cmPre = () => !liveActive() && typeof PM !== "undefined" && !!PM && PM.date === etToday() && PM.date > ((DATA.themes || {}).date || "") && nyClock().mins < 0;
+function cmPMRows() { const R = pmRows(); Object.keys(R).forEach(t => { if (!t.startsWith("^") && (R[t].bars || 0) < CM_PRE_BARS) delete R[t]; }); return R; }
+function cmWithPM(fn) { const keep = ROWS_OVERRIDE; ROWS_OVERRIDE = cmPMRows(); try { return fn(); } finally { ROWS_OVERRIDE = keep; } }
+function cmLive(X, pre = false) {
+  const rows = X.rows.map(r => cmFull(X, r)), C = X.cfg, spy = pre || liveActive() ? liveRow("SPY") : null, day = pre ? PM.date : LIVE && LIVE.spyDate;
   if (!spy) return rows;
   const out = rows.slice(), fired = [];
   const test = (r) => {
@@ -24,15 +32,17 @@ function cmLive(X) {
   };
   [...rows, ...X.watch.map(r => cmFull(X, r))].forEach(r => { const h = test(r); if (!h) return;
     fired.push({ r, dir: cmSign(h.b) });
-    const shock = { date: LIVE.spyDate, ago: 0, k: 1, mv: h.b, tg: h.tg, drv: h.d, live: true };
+    const shock = { date: day, ago: 0, k: 1, mv: h.b, tg: h.tg, drv: h.d, live: true, pre };
     const old = out.find(x => x.id === r.id);
     if (old) { if (h.s > old.w) Object.assign(old, { w: h.s, shock, cause: null, latest: old.latest || old.cause }); else old.alsoLive = true; }
-    else out.push({ ...r, w: h.s, shock, next: [], cause: null, extra: [], hist: [], since: LIVE.spyDate, driver: r.drv }); });
+    else out.push({ ...r, w: h.s, shock, next: [], cause: null, extra: [], hist: [], since: day, driver: r.drv }); });
   const owned = (t, d) => fired.some(({ r, dir }) => r.drv === t || r.links.some(l => l[0] === t && l[2] !== "p" && dir * l[4] === d));
   const hits = Object.entries(X.big || {}).map(([t, [name, sd, peers]]) => { const L = liveRow(t); if (!L || !sd) return null;
     const e = L.chg - spy.chg, z = e / sd; if (Math.abs(z) < C.z || Math.abs(e) < C.s1 || owned(t, cmSign(e))) return null;
     const seen = peers.map(p => [...p, liveRow(p[0])]).filter(p => p[3]), got = seen.filter(p => cmSign(e) * (p[3].chg - spy.chg) >= Math.max(0.01, p[2] || 0));
-    if (got.length < C.follow_n || got.length / seen.length < C.follow) return null;
+    // pre-market: many look-alikes have no quote yet, so the count needed shrinks with the share quoted (never under 3)
+    const need = pre ? Math.max(3, Math.ceil(C.follow_n * seen.length / peers.length)) : C.follow_n;
+    if (got.length < need || got.length / seen.length < C.follow) return null;
     return { t, name, L, e, got, n: seen.length, s: Math.min(Math.abs(z), C.cap) * (0.5 + 0.5 * got.length / seen.length) }; }).filter(Boolean)
     .sort((a, b) => Math.abs(b.e) * (b.L.marketcap || 1) - Math.abs(a.e) * (a.L.marketcap || 1));
   const K = X.mkt, mem = [...new Set((((DATA.intraday || {}).members || {}).SPX || []).map(m => m[0]))], ms = mem.map(t => [t, liveRow(t)]).filter(m => m[1]);   // the whole market, live
@@ -40,14 +50,14 @@ function cmLive(X) {
     const z = spy.chg / K.sd, d = cmSign(spy.chg), tg = ms.filter(m => cmSign(m[1].chg) === d).length / ms.length, s = Math.min(Math.abs(z), C.cap) * tg;
     if (Math.abs(z) >= K.z && Math.abs(spy.chg) >= K.min && tg >= K.share && s >= C.keep) {
       const tot = ms.reduce((a, m) => a + (m[1].marketcap || 0), 0), con = ms.filter(m => m[1].marketcap).map(([t, L]) => [t, L.marketcap / tot * L.chg * 100 * d, L.chg]).filter(c => c[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, K.n);
-      const row = { id: "market", kind: "market", name: `Whole market ${d > 0 ? "rally" : "drop"}`, w: s, what: "Nearly everything is moving together, so this is bigger than any one group.", core: [], next: [], cause: null, latest: null, extra: [], hist: [], since: LIVE.spyDate,
-        shock: { date: LIVE.spyDate, ago: 0, k: 1, mv: spy.chg, tg, drv: null, live: true }, links: con.map(c => [c[0], Math.round(45 + 55 * c[1] / con[0][1]), "i", null, d, `${c[2] > 0 ? "up" : "down"} ${Math.abs(c[2] * 100).toFixed(1)}%, ${d > 0 ? "adding" : "costing"} the S&P about ${c[1].toFixed(2)}%`]) };
+      const row = { id: "market", kind: "market", name: `Whole market ${d > 0 ? "rally" : "drop"}`, w: s, what: "Nearly everything is moving together, so this is bigger than any one group.", core: [], next: [], cause: null, latest: null, extra: [], hist: [], since: day,
+        shock: { date: day, ago: 0, k: 1, mv: spy.chg, tg, drv: null, live: true, pre }, links: con.map(c => [c[0], Math.round(45 + 55 * c[1] / con[0][1]), "i", null, d, `${c[2] > 0 ? "up" : "down"} ${Math.abs(c[2] * 100).toFixed(1)}%, ${d > 0 ? "adding" : "costing"} the S&P about ${c[1].toFixed(2)}%`]) };
       const i = out.findIndex(x => x.id === "market"); if (i < 0) out.push(row); else if (cmSign(out[i].shock.mv) !== d || row.w > out[i].w) out[i] = row; } }
   const done = new Set();
   hits.forEach(h => { const dup = done.has(h.t); h.got.forEach(p => done.add(p[0])); if (dup || h.s < C.keep) return;
-    const row = { id: "x-" + h.t, kind: "stock", t: h.t, driver: h.t, name: `${h.name} ${h.L.chg > 0 ? "jump" : "drop"}`, w: h.s, next: [], cause: null, extra: [], hist: [], since: LIVE.spyDate,
+    const row = { id: "x-" + h.t, kind: "stock", t: h.t, driver: h.t, name: `${h.name} ${h.L.chg > 0 ? "jump" : "drop"}`, w: h.s, next: [], cause: null, extra: [], hist: [], since: day,
       what: `One heavyweight's own move. Shown because ${h.got.length} of its ${h.n} closest look-alikes are moving with it.`, core: h.got.map(p => p[0]),
-      shock: { date: LIVE.spyDate, ago: 0, k: 1, mv: h.L.chg, tg: h.got.length / h.n, drv: null, live: true },
+      shock: { date: day, ago: 0, k: 1, mv: h.L.chg, tg: h.got.length / h.n, drv: null, live: true, pre },
       links: h.got.map(p => [p[0], Math.round(Math.min(p[1] / C.full, 1) * 100), "f", p[1], cmSign(h.L.chg), `${p[3].chg > 0 ? "up" : "down"} ${Math.abs(p[3].chg * 100).toFixed(1)}% with it today`]).sort((a, b) => b[1] - a[1]) };
     const i = out.findIndex(x => x.id === row.id); if (i < 0) out.push(row); else if (row.w > out[i].w) out[i] = row; });
   return out.sort((a, b) => b.w - a.w).slice(0, C.max);
@@ -64,7 +74,7 @@ function cmShock(r) {
   if (cmDrv(r)) return `${CM_DRV[r.driver]} ${s.drv > 0 ? "rose" : "fell"} ${r.driver === "tnx" ? Math.abs(s.drv).toFixed(2) + " points" : p(s.drv)} ${when}; ${r.links.some(l => l[4] < 0) ? `winners and losers split by ${p(s.mv)} vs SPY, ${Math.round(s.tg * 100)}% of them the expected way` : grp}`;
   return `${r.links.some(l => l[4] < 0) ? `Winners and losers split by ${p(s.mv)} vs SPY` : grp[0].toUpperCase() + grp.slice(1)} ${when}`;
 }
-const cmAge = (r) => r.shock.win ? (r.kind === "group" && !cmDrv(r) && r.shock.pull == null ? `${pct(r.shock.mv)} vs SPY` : `${r.driver === "tnx" ? (r.shock.drv > 0 ? "+" : "") + r.shock.drv.toFixed(2) + " points" : pct(r.shock.drv != null ? r.shock.drv : r.shock.mv)}`) : r.shock.live ? "Firing now" : r.shock.ago === 0 ? "Last session" : r.shock.ago === 1 ? "1 session ago" : `${r.shock.ago} sessions ago`;
+const cmAge = (r) => r.shock.win ? (r.kind === "group" && !cmDrv(r) && r.shock.pull == null ? `${pct(r.shock.mv)} vs SPY` : `${r.driver === "tnx" ? (r.shock.drv > 0 ? "+" : "") + r.shock.drv.toFixed(2) + " points" : pct(r.shock.drv != null ? r.shock.drv : r.shock.mv)}`) : r.shock.live ? (r.shock.pre ? "Pre-market" : "Firing now") : r.shock.ago === 0 ? "Last session" : r.shock.ago === 1 ? "1 session ago" : `${r.shock.ago} sessions ago`;
 /* Deterministic force layout: same inputs → same map. Nodes {id, w, h, cat, x, y}; links [a, b, strength 0-100]. */
 function cmLayout(nodes, links, W, H, centre) {
   const ix = Object.fromEntries(nodes.map((n, i) => [n.id, i])), E = links.map(([a, b, s]) => [ix[a], ix[b], s]).filter(e => e[0] != null && e[1] != null);
@@ -113,11 +123,13 @@ function renderCatMap(app) {
   const head = $('<section class="card cmhead"></section>'), body = $('<section class="cmbody"><div class="card cmmap"></div><div class="card cmside"></div></section>'), foot = $('<div class="cmfoot"></div>');
   app.append(head); app.append(body); app.append(foot);
   const box = body.querySelector(".cmmap"), side = body.querySelector(".cmside");
-  let rows = [], S = {}, lastKey = "";
+  let rows = [], S = {}, lastKey = "", PMR = null;
+  const cmWithRows = (R, fn) => { const keep = ROWS_OVERRIDE; ROWS_OVERRIDE = R; try { return fn(); } finally { ROWS_OVERRIDE = keep; } };
+  if (typeof PM !== "undefined" && !PM && !PM_ERR && !PM_BUSY && nyClock().mins < 0 && nyClock().mins > -330) fetchPM();   // 4:00 ET on
   const winK = () => U.fr === "now" || U.fr === "1" ? 0 : +U.fr;   // 3+ sessions: colours and numbers show the whole window, at the close
   const col = (m) => winK() ? m.win : m.chg, lim = () => winK() ? 0.03 * Math.sqrt(winK()) : 0.03;
   const colName = () => winK() ? `${winK()} sessions` : liveActive() ? "Today" : "Last";
-  const meta = (t) => { const s = S[t], o = X.other[t], L = liveActive() ? liveRow(t) : null; return { name: s ? s.name : o ? o.name : "", rs: s ? s.rsr : null, d5: s ? s.d5 : o ? o.d5 : null, win: winK() ? (X.rets[t] || [])[X.ks.indexOf(winK())] ?? null : null, chg: L ? L.chg : s ? s.today : o ? o.today : null, sub: s ? s.sub : "" }; };
+  const meta = (t) => { const s = S[t], o = X.other[t], L = liveActive() ? liveRow(t) : PMR ? cmWithRows(PMR, () => liveRow(t)) : null; return { name: s ? s.name : o ? o.name : "", rs: s ? s.rsr : null, d5: s ? s.d5 : o ? o.d5 : null, win: winK() ? (X.rets[t] || [])[X.ks.indexOf(winK())] ?? null : null, chg: L ? L.chg : s ? s.today : o ? o.today : null, sub: s ? s.sub : "" }; };
   const conn = (t) => rows.flatMap(r => { const l = r.links.find(l => l[0] === t) || (r.t === t ? [t, 100, "f", null, 1, "the stock itself"] : null), e = (r.extra || []).find(e => e[0] === t);
     return l ? [{ r, l }] : e ? [{ r, l: [t, Math.round(Math.min(Math.abs(e[1]) / X.cfg.full, 1) * 50), "x", e[1], cmSign(e[1]), "trades like it; no business link on file"] }] : []; }).sort((a, b) => b.l[1] - a.l[1]);
   const multi = () => { const n = {}; rows.forEach(r => r.kind !== "market" && r.links.forEach(l => { if (l[1] >= 45) (n[l[0]] = n[l[0]] || []).push(l[1]); })); return Object.entries(n).filter(([, v]) => v.length > 1).sort((a, b) => b[1].length - a[1].length || b[1].reduce((x, y) => x + y) - a[1].reduce((x, y) => x + y)).map(x => x[0]); };
@@ -141,7 +153,7 @@ function renderCatMap(app) {
       <g class="cml">${links.map(([a, b, s, sg, tie]) => `<line data-a="${esc(a)}" data-b="${esc(b)}" class="${tie === "x" ? "x" : ""}${sg < 0 && P[a].cat.kind === "group" ? " opp" : ""}" x1="${P[a].x.toFixed(1)}" y1="${P[a].y.toFixed(1)}" x2="${P[b].x.toFixed(1)}" y2="${P[b].y.toFixed(1)}" stroke-width="${(0.7 + s / 100 * 2).toFixed(1)}"/>`).join("")}</g>
       ${nodes.map(n => n.cat ? `<g class="cmc${n.cat.shock.live ? " live" : ""}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.cat.name)}" transform="translate(${n.x.toFixed(1)},${n.y.toFixed(1)})"><rect x="${-n.w / 2}" y="${-n.h / 2}" width="${n.w}" height="${n.h}" rx="${Math.min(n.h / 2, 14)}"/><text font-size="${n.fs.toFixed(1)}">${n.ln.map((s, i) => `<tspan x="0" y="${((i - (n.ln.length - 1) / 2) * n.fs * 1.18 + n.fs * 0.35).toFixed(1)}">${i === 0 ? (cmDir(n.cat) > 0 ? "▲ " : "▼ ") : ""}${esc(s)}</tspan>`).join("")}</text></g>`
         : `<g class="cms ${tintOf(col(n.m))}${n.n > 1 ? " multi" : ""}${n.id === selT ? " sel" : ""}" data-id="$${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.id)}" transform="translate(${n.x.toFixed(1)},${n.y.toFixed(1)})"><title>${esc(n.id)} · ${esc(n.m.name)} · ${pct(col(n.m))} · RS ${n.m.rs ?? "–"}</title><rect x="${-n.w / 2}" y="${-n.h / 2}" width="${n.w}" height="${n.h}" rx="5"/><text font-size="${n.fs}" y="${(n.fs * 0.35).toFixed(1)}">${esc(n.id)}</text></g>`).join("")}</svg>
-      <div class="cmkey meta"><span><i class="k1"></i>moves with it</span><span><i class="k2"></i>loses when it gains</span>${selR || selT ? '<span><i class="k3"></i>trades like it, no known business link</span>' : ""}<span><b class="km">MU</b> tied to 2+</span>${rows.some(r => r.kind === "market") ? "<span>Whole market lines = the stocks that moved the index most</span>" : ""}<span>Thicker line = stronger link · colour = ${winK() ? `last ${winK()} sessions` : liveActive() ? "today, live" : "last session"}</span></div>`;
+      <div class="cmkey meta"><span><i class="k1"></i>moves with it</span><span><i class="k2"></i>loses when it gains</span>${selR || selT ? '<span><i class="k3"></i>trades like it, no known business link</span>' : ""}<span><b class="km">MU</b> tied to 2+</span>${rows.some(r => r.kind === "market") ? "<span>Whole market lines = the stocks that moved the index most</span>" : ""}<span>Thicker line = stronger link · colour = ${winK() ? `last ${winK()} sessions` : liveActive() ? "today, live" : PMR ? "pre-market" : "last session"}</span></div>`;
     const svg = box.querySelector("svg"), hot = (id) => { const k = id && id.replace(/^\$/, ""), near = new Set([k]); svg.classList.toggle("hot", !!id); svg.querySelectorAll("line").forEach(l => { const on = l.dataset.a === k || l.dataset.b === k; l.classList.toggle("on", on); if (on) { near.add(l.dataset.a); near.add(l.dataset.b); } });
       svg.querySelectorAll("g[data-id]").forEach(g => g.classList.toggle("on", near.has(g.dataset.id.replace(/^\$/, "")))); };
     svg.addEventListener("pointerover", (e) => { if (e.pointerType === "touch") return; const g = e.target.closest("g[data-id]"); hot(g ? g.dataset.id : null); });
@@ -182,10 +194,12 @@ function renderCatMap(app) {
   const paint = () => {
     const nlb = liveBar(); lb.replaceWith(nlb); lb = nlb;
     S = Object.fromEntries((getT().stocks || []).map(s => [s.t, s]));
-    rows = U.fr === "now" ? cmLive(X) : U.fr === "1" && liveActive() ? cmLive({ ...X, rows: [], watch: Object.keys(X.cats) }) : (X.frames[U.fr] || []).map(r => cmFull(X, r));
+    const pre = cmPre(); PMR = pre ? cmPMRows() : null;
+    const run = (Y) => pre ? cmWithRows(PMR, () => cmLive(Y, true)) : cmLive(Y);
+    rows = U.fr === "now" ? run(X) : U.fr === "1" && (liveActive() || pre) ? run({ ...X, rows: [], watch: Object.keys(X.cats) }) : (X.frames[U.fr] || []).map(r => cmFull(X, r));
     if (U.sel && !U.sel.startsWith("$") && !rows.some(r => r.id === U.sel)) U.sel = null;
     const fires = rows.filter(r => r.shock.live);
-    head.querySelector(".cmsum").innerHTML = `<b>${rows.length}</b> ${U.fr === "now" ? "" : rows.length === 1 ? "catalyst " : "catalysts "}${U.fr === "now" ? `in play ${liveActive() ? "right now" : "at the " + shortDate(X.date) + " close"}` : U.fr === "1" ? `moved stocks ${liveActive() ? "today so far" : "on " + shortDate(X.date)}` : `moved stocks over the last ${U.fr} sessions, to the ${shortDate(X.date)} close`}${fires.length ? ` · <span class="cmlv">${fires.length} firing today</span>` : ""}`;
+    head.querySelector(".cmsum").innerHTML = `<b>${rows.length}</b> ${U.fr === "now" ? "" : rows.length === 1 ? "catalyst " : "catalysts "}${U.fr === "now" ? `in play ${liveActive() ? "right now" : pre ? `pre-market (${(PM.asof || "").slice(11, 16)} ET quotes)` : "at the " + shortDate(X.date) + " close"}` : U.fr === "1" ? `moved stocks ${liveActive() ? "today so far" : pre ? "pre-market so far" : "on " + shortDate(X.date)}` : `moved stocks over the last ${U.fr} sessions, to the ${shortDate(X.date)} close`}${fires.length ? ` · <span class="cmlv">${fires.length} ${pre ? "firing pre-market (tentative until the open)" : "firing today"}</span>` : ""}`;
     const key = U.fr + U.sel + rows.map(r => r.id + r.w.toFixed(1)).join(); if (key !== lastKey || !box.querySelector("svg")) { lastKey = key; draw(); }
     else box.querySelectorAll(".cms").forEach(g => { const c = col(meta(g.dataset.id.slice(1))); g.classList.remove("u1", "u2", "d1", "d2", "n"); g.classList.add(c == null ? "n" : c >= lim() ? "u2" : c > 0 ? "u1" : c <= -lim() ? "d2" : c < 0 ? "d1" : "n"); });
     panel(); tables();

@@ -1027,4 +1027,8 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   impact alone). Payload: `cats` = full pool entries once, rows / frames[k] = only what changes (page joins them in `cmFull`), `rets` = returns per
   window, watch = ids. Frames of 3+ sessions stay at the close; Today is live during the session.
   Browser `cmLive` repeats the 1-session rules on Google prices (adds weight only, no fading intraday): change a rule in both places.
+  **Pre-market** (Dec 17, 2026; Adam: MRNA's trial news missing before the open, "it needs to update so I have it for the morning session"):
+  before 9:30 ET with today's docs/premarket.json, `cmPre()` runs `cmLive(X, true)` on Yahoo quotes via ROWS_OVERRIDE (`cmPMRows`, quotes with < 3
+  active minutes dropped); look-alikes needed scale with the share quoted (min 3); rows marked "Pre-market" (tentative, never saved); map
+  re-fetches quotes every 2 min; live Google prices take over at the open.
   `cmLayout` is deterministic; labels never overlap. Headlines are "around then", never claimed as the cause. Upkeep = edit the JSON.
