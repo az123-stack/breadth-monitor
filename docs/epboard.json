@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "asof": "2026-12-17T08:52",
+ "asof": "2026-12-17T09:03",
  "data_date": "2026-12-16",
  "longs": [
   {
@@ -10,11 +10,15 @@
     {
      "kind": "group",
      "label": "Mid-cap Biotech moving together",
-     "detail": "group gapping +3.4%, #24 on Strength",
+     "detail": "group gapping +3.8%, #24 on Strength",
      "peers": [
       {
        "t": "MRNA",
-       "gap": 0.2227
+       "gap": 0.2255
+      },
+      {
+       "t": "KOD",
+       "gap": 0.0623
       },
       {
        "t": "NVAX",
@@ -39,10 +43,6 @@
       {
        "t": "XERS",
        "gap": 0.022
-      },
-      {
-       "t": "CYTK",
-       "gap": 0.0186
       }
      ]
     },
@@ -56,20 +56,20 @@
    "extra": false,
    "name": "Moderna, Inc.",
    "sub": "Mid-cap Biotech",
-   "gap": 0.2227,
-   "gap_adr": 3.19,
+   "gap": 0.2255,
+   "gap_adr": 3.24,
    "rs": 99.0,
    "off_hi": -0.2136,
    "adr": 6.97,
    "dv": 2863,
    "score": 9,
    "why": [
-    "EP-size gap +22%",
+    "EP-size gap +23%",
     "3.2 ADRs",
     "headline mover: a $3B/day name 3.2 ADRs out of range always has news",
     "catalyst agent: strong news",
     "RS 99",
-    "second catalyst: Mid-cap Biotech gapping +3.4%"
+    "second catalyst: Mid-cap Biotech gapping +3.8%"
    ],
    "warn": [],
    "earn": null,
@@ -89,8 +89,8 @@
    "extra": false,
    "name": "Factset Research Systems",
    "sub": "Exchanges & Financial Data",
-   "gap": 0.0446,
-   "gap_adr": 1.39,
+   "gap": 0.0455,
+   "gap_adr": 1.42,
    "rs": 83.0,
    "off_hi": -0.1307,
    "adr": 3.2,
@@ -131,6 +131,71 @@
    "news": null
   },
   {
+   "t": "TEM",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Genomics & Diagnostics moving together",
+     "detail": "group gapping +3.1%, #16 on Strength",
+     "peers": [
+      {
+       "t": "TEM",
+       "gap": 0.0824
+      },
+      {
+       "t": "TWST",
+       "gap": 0.0755
+      },
+      {
+       "t": "PACB",
+       "gap": 0.0527
+      },
+      {
+       "t": "ILMN",
+       "gap": 0.0506
+      },
+      {
+       "t": "CDNA",
+       "gap": 0.0471
+      },
+      {
+       "t": "CAI",
+       "gap": 0.0449
+      },
+      {
+       "t": "TXG",
+       "gap": 0.0332
+      },
+      {
+       "t": "WGS",
+       "gap": 0.0277
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Tempus AI, Inc.",
+   "sub": "Genomics & Diagnostics",
+   "gap": 0.0824,
+   "gap_adr": 1.14,
+   "rs": 46.0,
+   "off_hi": -0.3448,
+   "adr": 7.22,
+   "dv": 343,
+   "score": 2,
+   "why": [
+    "EP-size gap +8%",
+    "second catalyst: Genomics & Diagnostics gapping +3.1%"
+   ],
+   "warn": [
+    "-34% off its high"
+   ],
+   "earn": null,
+   "news": "Rose about 7% on Dec 16 although Bank of America cut its target to $63 and kept Neutral; no fresh company news found beyond the recent Personalis purchase."
+  },
+  {
    "t": "KMX",
    "side": "long",
    "cats": [
@@ -144,19 +209,41 @@
    "extra": true,
    "name": "CarMax Inc.",
    "sub": null,
-   "gap": 0.0514,
-   "gap_adr": 1.27,
+   "gap": 0.0623,
+   "gap_adr": 1.54,
    "rs": 62.0,
    "off_hi": -0.2305,
    "adr": 4.04,
    "dv": 122,
    "score": 2,
    "why": [
-    "gap +5.1%",
+    "gap +6.2%",
     "earnings since the last close"
    ],
    "warn": [],
    "earn": "since the last close",
+   "news": null
+  },
+  {
+   "t": "SSNC",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "SS&C Technologies Inc",
+   "sub": null,
+   "gap": 0.0582,
+   "gap_adr": 2.36,
+   "rs": 53.0,
+   "off_hi": -0.1663,
+   "adr": 2.47,
+   "dv": 159,
+   "score": 0,
+   "why": [
+    "gap +5.8%"
+   ],
+   "warn": [],
+   "earn": null,
    "news": null
   },
   {
@@ -195,15 +282,15 @@
     {
      "kind": "group",
      "label": "On-site Power & Fuel Cells moving together",
-     "detail": "group gapping +3.2%, #137 on Strength",
+     "detail": "group gapping +3.3%, #137 on Strength",
      "peers": [
       {
        "t": "FCEL",
-       "gap": 0.0536
+       "gap": 0.0599
       },
       {
        "t": "BE",
-       "gap": 0.0495
+       "gap": 0.0494
       },
       {
        "t": "BW",
@@ -211,7 +298,7 @@
       },
       {
        "t": "PLUG",
-       "gap": 0.0331
+       "gap": 0.0329
       },
       {
        "t": "GNRC",
@@ -219,7 +306,7 @@
       },
       {
        "t": "CAT",
-       "gap": 0.0247
+       "gap": 0.0229
       },
       {
        "t": "BLDP",
@@ -236,17 +323,17 @@
    "extra": false,
    "name": "FuelCell Energy Inc  NEW (DE)",
    "sub": "On-site Power & Fuel Cells",
-   "gap": 0.0536,
-   "gap_adr": 0.52,
+   "gap": 0.0599,
+   "gap_adr": 0.58,
    "rs": 13.0,
    "off_hi": -0.7883,
    "adr": 10.35,
    "dv": 50,
    "score": -2,
    "why": [
-    "gap +5.4%",
+    "gap +6.0%",
     "earnings 2026-12-17",
-    "second catalyst: On-site Power & Fuel Cells gapping +3.2%"
+    "second catalyst: On-site Power & Fuel Cells gapping +3.3%"
    ],
    "warn": [
     "ADR 10%: spiky",
@@ -275,15 +362,15 @@
      "beta": 1.16,
      "rank": 1,
      "of": 6,
-     "driver_gap": -0.0293,
+     "driver_gap": -0.0295,
      "proxy": "TLT",
-     "proxy_gap": -0.0072,
+     "proxy_gap": -0.0076,
      "peers": [
       {
        "t": "LEN",
        "tie": "major",
        "beta": 1.16,
-       "gap": -0.0716
+       "gap": -0.0736
       },
       {
        "t": "KBH",
@@ -295,7 +382,7 @@
        "t": "DHI",
        "tie": "major",
        "beta": 1.01,
-       "gap": -0.0213
+       "gap": -0.0206
       },
       {
        "t": "PHM",
@@ -322,15 +409,15 @@
    "extra": false,
    "name": "Lennar Corporation Class A",
    "sub": "Homebuilders",
-   "gap": -0.0716,
-   "gap_adr": -1.96,
+   "gap": -0.0736,
+   "gap_adr": -2.02,
    "rs": 20.0,
    "off_hi": -0.4368,
    "adr": 3.65,
    "dv": 288,
-   "score": 8,
+   "score": 9,
    "why": [
-    "gap -7.2%",
+    "big gap -7.4% (-2.0 ADR)",
     "tied to Rates (falling yields) (major tie: homebuilder)",
     "earnings since the last close",
     "RS 20",
@@ -345,23 +432,25 @@
   "MRNA",
   "LEN"
  ],
- "need_why": [],
+ "need_why": [
+  "TEM"
+ ],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.0518,
+   "gap": 0.0558,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "IBIT",
-   "proxy_gap": 0.038,
-   "drive": 0.038,
+   "proxy_gap": 0.0364,
+   "drive": 0.0364,
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.0572,
+     "gap": 0.0563,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.56
@@ -375,42 +464,42 @@
     },
     {
      "t": "HUT",
-     "gap": 0.0565,
+     "gap": 0.0647,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.16
     },
     {
      "t": "CLSK",
-     "gap": 0.0511,
+     "gap": 0.0583,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.12
     },
     {
      "t": "RIOT",
-     "gap": 0.0445,
+     "gap": 0.0494,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.92
     },
     {
      "t": "GLXY",
-     "gap": 0.0696,
+     "gap": 0.0754,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.24
     },
     {
      "t": "COIN",
-     "gap": 0.0424,
+     "gap": 0.0454,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": 0.0449,
+     "gap": 0.0489,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.95
@@ -420,67 +509,67 @@
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": 0.0367,
+   "gap": 0.0394,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0367,
+   "drive": 0.0394,
    "names": [
     {
      "t": "CRWV",
-     "gap": 0.0426,
+     "gap": 0.0454,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.55
     },
     {
      "t": "ORCL",
-     "gap": 0.028,
+     "gap": 0.0305,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.86
     },
     {
      "t": "AMD",
-     "gap": 0.0309,
+     "gap": 0.033,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": 0.0164,
+     "gap": 0.0189,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.66
     },
     {
      "t": "NBIS",
-     "gap": 0.0398,
+     "gap": 0.0439,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.6
     },
     {
      "t": "ARM",
-     "gap": 0.073,
+     "gap": 0.0779,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.18
     },
     {
      "t": "NVDA",
-     "gap": 0.0484,
+     "gap": 0.051,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "MSFT",
-     "gap": 0.0146,
+     "gap": 0.0143,
      "how": "largest outside shareholder, Azure partner; diversified",
      "tie": "partial",
      "beta": 0.14
@@ -490,7 +579,7 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0357,
+   "gap": 0.0346,
    "same": 1.0,
    "n": 8,
    "fires": true,
@@ -501,7 +590,7 @@
    "names": [
     {
      "t": "UEC",
-     "gap": 0.032,
+     "gap": 0.0272,
      "how": "uranium miner",
      "tie": "critical",
      "beta": 1.53
@@ -515,7 +604,7 @@
     },
     {
      "t": "CCJ",
-     "gap": 0.0257,
+     "gap": 0.0258,
      "how": "uranium miner and fuel",
      "tie": "critical",
      "beta": 1.01
@@ -529,28 +618,28 @@
     },
     {
      "t": "LEU",
-     "gap": 0.0376,
+     "gap": 0.039,
      "how": "enriched uranium supplier",
      "tie": "major",
      "beta": 1.56
     },
     {
      "t": "UUUU",
-     "gap": 0.0467,
+     "gap": 0.0448,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.4
     },
     {
      "t": "OKLO",
-     "gap": 0.0398,
+     "gap": 0.0403,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.62
     },
     {
      "t": "SMR",
-     "gap": 0.034,
+     "gap": 0.0302,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.51
@@ -560,18 +649,18 @@
   {
    "name": "Rates (falling yields)",
    "why": "lower long-term rates lift housing demand; higher rates hurt it",
-   "gap": -0.0293,
+   "gap": -0.0295,
    "same": 1.0,
    "n": 6,
    "fires": true,
    "dir": "down",
    "proxy": "TLT",
-   "proxy_gap": -0.0072,
-   "drive": -0.0293,
+   "proxy_gap": -0.0076,
+   "drive": -0.0295,
    "names": [
     {
      "t": "LEN",
-     "gap": -0.0716,
+     "gap": -0.0736,
      "how": "homebuilder",
      "tie": "major",
      "beta": 1.16
@@ -585,7 +674,7 @@
     },
     {
      "t": "DHI",
-     "gap": -0.0213,
+     "gap": -0.0206,
      "how": "homebuilder",
      "tie": "major",
      "beta": 1.01
@@ -616,14 +705,14 @@
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": 0.015,
+   "gap": 0.0148,
    "same": 1.0,
    "n": 10,
    "fires": true,
    "dir": "up",
    "proxy": "USO",
-   "proxy_gap": 0.0257,
-   "drive": 0.0257,
+   "proxy_gap": 0.0274,
+   "drive": 0.0274,
    "names": [
     {
      "t": "APA",
@@ -634,7 +723,7 @@
     },
     {
      "t": "DVN",
-     "gap": 0.0124,
+     "gap": 0.0109,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.6
@@ -669,7 +758,7 @@
     },
     {
      "t": "XOM",
-     "gap": 0.0106,
+     "gap": 0.0109,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.44
@@ -717,6 +806,7 @@
   "MRNA",
   "PGNY",
   "SLS",
+  "SSNC",
   "TEM"
  ],
  "reported": [
