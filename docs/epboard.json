@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "asof": "2026-12-18T06:00",
+ "asof": "2026-12-18T06:11",
  "data_date": "2026-12-17",
  "longs": [],
  "shorts": [],
@@ -10,7 +10,7 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0325,
+   "gap": -0.0318,
    "same": 1.0,
    "n": 7,
    "fires": true,
@@ -21,14 +21,14 @@
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0476,
+     "gap": -0.0481,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.57
     },
     {
      "t": "MARA",
-     "gap": -0.0426,
+     "gap": -0.0404,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.41
@@ -56,14 +56,14 @@
     },
     {
      "t": "COIN",
-     "gap": -0.0333,
+     "gap": -0.0322,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.2
     },
     {
      "t": "HOOD",
-     "gap": -0.0301,
+     "gap": -0.028,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 1.04
