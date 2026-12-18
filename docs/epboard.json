@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "asof": "2026-12-18T05:49",
+ "asof": "2026-12-18T06:00",
  "data_date": "2026-12-17",
  "longs": [],
  "shorts": [],
@@ -10,25 +10,25 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.033,
+   "gap": -0.0325,
    "same": 1.0,
    "n": 7,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0322,
-   "drive": -0.0322,
+   "proxy_gap": -0.0311,
+   "drive": -0.0311,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.05,
+     "gap": -0.0476,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.57
     },
     {
      "t": "MARA",
-     "gap": -0.0404,
+     "gap": -0.0426,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.41
@@ -42,7 +42,7 @@
     },
     {
      "t": "HUT",
-     "gap": -0.0243,
+     "gap": -0.019,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.14
@@ -56,80 +56,17 @@
     },
     {
      "t": "COIN",
-     "gap": -0.0317,
+     "gap": -0.0333,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.2
     },
     {
      "t": "HOOD",
-     "gap": -0.0297,
+     "gap": -0.0301,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 1.04
-    }
-   ]
-  },
-  {
-   "name": "Gold",
-   "why": "the gold price drives miners' margins",
-   "gap": -0.0201,
-   "same": 1.0,
-   "n": 7,
-   "fires": true,
-   "dir": "down",
-   "proxy": "GLD",
-   "proxy_gap": -0.015,
-   "drive": -0.015,
-   "names": [
-    {
-     "t": "GFI",
-     "gap": -0.0206,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.93
-    },
-    {
-     "t": "AU",
-     "gap": -0.0217,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.85
-    },
-    {
-     "t": "AEM",
-     "gap": -0.0216,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.82
-    },
-    {
-     "t": "KGC",
-     "gap": -0.0211,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.66
-    },
-    {
-     "t": "NEM",
-     "gap": -0.0202,
-     "how": "gold miner",
-     "tie": "critical",
-     "beta": 1.61
-    },
-    {
-     "t": "WPM",
-     "gap": -0.0188,
-     "how": "precious-metals streamer",
-     "tie": "major",
-     "beta": 1.81
-    },
-    {
-     "t": "RGLD",
-     "gap": -0.017,
-     "how": "royalty and streaming",
-     "tie": "major",
-     "beta": 1.39
     }
    ]
   }
