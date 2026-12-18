@@ -1,282 +1,195 @@
 {
- "for_date": "2026-12-16",
- "written": "2026-12-17T12:15Z",
+ "for_date": "2026-12-17",
+ "written": "2026-12-18T12:15Z",
  "stocks": {
-  "MRNA": {
-   "why": "Merck and Moderna said today (Dec 17) their cancer vaccine plus Keytruda showed early signs of delaying recurrence in a mid-stage bladder cancer trial; premarket reports showed a sharp jump.",
-   "direction": "positive",
-   "quality": "strong",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "no formal statistical test at this interim look",
-    "huge run this year (600%+), very volatile",
-    "Deutsche Bank downgrade to sell Dec 3",
-    "large insider sale by president (reported Dec 5)"
-   ],
-   "sources": [
-    "https://mlq.ai/news/moderna-surges-40-premarket-as-individualized-merck-cancer-vaccine-shows-early-bladder-cancer-signal/",
-    "https://www.merck.com/investor-relations/",
-    "https://unusualwhales.com/news/moderna-stock-jumps-premarket-2026-12-17"
-   ]
-  },
-  "MRK": {
-   "why": "A run of news: cancer vaccine bladder trial signal with Moderna (Dec 17), a positive Phase 3 cholesterol pill combination study and an EU RSV approval (Dec 16).",
-   "direction": "positive",
-   "quality": "strong",
-   "depth": "full",
-   "earnings_date": "2027-02-02",
-   "red_flags": [],
-   "sources": [
-    "https://www.merck.com/investor-relations/",
-    "https://mlq.ai/news/moderna-surges-40-premarket-as-individualized-merck-cancer-vaccine-shows-early-bladder-cancer-signal/"
-   ]
-  },
-  "FCEL": {
-   "why": "Fiscal Q4 results are due before the open today (Dec 17); the stock has been swinging ahead of them, partly in sympathy with fuel-cell peers.",
-   "direction": "mixed",
-   "quality": "weak",
-   "depth": "full",
-   "earnings_date": "2026-12-17",
-   "red_flags": [
-    "earnings Dec 17 (today)",
-    "July 2026 share offering (12.3M shares at $21), stock far below it"
-   ],
-   "sources": [
-    "https://kalkine.com/news/energy/fuelcell-energy-nasdaqfcel-climbs-16-today-with-fourth-quarter-and-fiscal-2026-results-set-for-december-17",
-    "https://www.marketbeat.com/instant-alerts/price-fuelcell-energy-nasdaq-fcel-stock-falls-75-heres-why-2026-12-14/"
-   ]
-  },
-  "ICHR": {
-   "why": "Oppenheimer upgraded it to Outperform on Dec 16, saying the roughly 30% one-month drop went too far; the stock jumped about 11%.",
-   "direction": "positive",
+  "NKE": {
+   "why": "Reported fiscal Q2 2027 results after the close Dec 17 and is gapping about 3.6% lower; I could not retrieve the details of the print. Going in, management guided full-year revenue down high single digits with China and Sportswear resets still under way.",
+   "direction": "negative",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "price target cut with the upgrade",
-    "insider selling over past 12 months",
-    "supply-chain problems persist"
+    "fiscal 2027 revenue guided down high single digits",
+    "China weakness / turnaround still ongoing"
    ],
    "sources": [
-    "https://www.gurufocus.com/news/9259819/ichor-holdings-ichr-jumps-11-after-oppenheimer-upgrades-to-outperform"
-   ]
-  },
-  "TEM": {
-   "why": "Rose about 7% on Dec 16 although Bank of America cut its target to $63 and kept Neutral; no fresh company news found beyond the recent Personalis purchase.",
-   "direction": "mixed",
-   "quality": "weak",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "BofA price target cut $90 to $63",
-    "still loss-making"
-   ],
-   "sources": [
-    "https://www.timothysykes.com/news/tempus-ai-inc-tem-news-2026-12-16/",
-    "https://www.timothysykes.com/news/tempus-ai-inc-tem-news-2026-12-01/"
-   ]
-  },
-  "ASST": {
-   "why": "Bitcoin-treasury stock that has been repricing lower; latest news is a higher dividend on its SATA preferred stock, plus more common shares sold.",
-   "direction": "negative",
-   "quality": "weak",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "dilution: sold 1.09M common shares week to Dec 11",
-    "analyst target cuts",
-    "insider sales in October (tax withholding)"
-   ],
-   "sources": [
-    "https://en.cryptonomist.ch/2026/12/16/strive-dividend-increase/",
-    "https://www.marketbeat.com/instant-alerts/price-strive-nasdaq-asst-stock-price-down-65-heres-why-2026-12-16/"
-   ]
-  },
-  "LEN": {
-   "why": "Big fiscal Q4 miss (EPS $0.79 vs $1.43 expected, revenue down 14%) and weak Q1 margin and delivery guidance; shares fell about 9% after hours.",
-   "direction": "negative",
-   "quality": "strong",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "earnings miss",
-    "weak guidance",
-    "inventory impairments"
-   ],
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/lennar-stock-drops-9-q4-222350449.html"
+    "https://www.webull.com/news/16042720121324544"
    ]
   },
   "NCLH": {
-   "why": "Early-December jump came on strong holiday cruise booking demand, record Regent launch sales and a cost-saving plan; no fresh company news found for the recent pullback.",
+   "why": "No clear fresh catalyst found; only a Dec 1 'Travel Tuesday' pop and older earnings/guidance news turned up.",
+   "direction": "none",
+   "quality": "weak",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://unusualwhales.com/news/norwegian-cruise-line-stock-rises-travel-tuesday-2026-12-01"
+   ]
+  },
+  "TREX": {
+   "why": "Dec 8: Trex put $25M (up to $75M total) into building-materials maker Modern Mill via a secured credit facility with warrants and a buy option; not expected to move 2026 results. Back-to-back record quarters reported with Q3.",
+   "direction": "positive",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finviz.com/news/431214/trex-advances-growth-strategy-through-strategic-investment-and-technology-alliance-with-modern-mill",
+    "https://finviz.com/news/415172/trex-company-reports-strong-third-quarter-2026-results-delivering-back-to-back-record-quarters"
+   ]
+  },
+  "TYL": {
+   "why": "No clear fresh catalyst found; only soft news (Nebraska contract renewal, Gartner leader ranking, awards). Older: Wells Fargo upgrade to Overweight, $400 target, on Oct 12.",
+   "direction": "positive",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finviz.com/news/433767/state-of-nebraska-renews-contract-for-tyler-technologies-digital-government-and-payments-solutions",
+    "https://www.quiverquant.com/news/Tyler+Technologies+rises+as+analyst+upgrade+spotlights+valuation+and+AI+resilience"
+   ]
+  },
+  "OSPN": {
+   "why": "No fresh catalyst found; last hard news was the Oct 29 Q3 beat: revenue +12% to $63.9M with FY26 guidance raised, though a slower ARR exit rate tempers it.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "recent pullback below 200-day average",
-    "CFO change in January"
+    "slower ARR exit rate"
    ],
    "sources": [
-    "https://api.finexus.net/api/news/earnings/139005/html",
-    "https://www.defenseworld.net/2026/12/16/norwegian-cruise-line-nysenclh-shares-cross-below-200-day-moving-average-time-to-sell.html"
+    "https://finviz.com/news/412062/onespan-reports-third-quarter-2026-financial-results",
+    "https://finviz.com/news/412323/onespan-beats-big-and-raises-again-but-timing-help-and-a-slower-arr-exit-rate-temper-the-acceleration"
    ]
   },
-  "CMG": {
-   "why": "Fell hard on Dec 14 as online backlash spread over non-stick release sheets used on its new grills, after a run on upbeat analyst notes.",
-   "direction": "negative",
+  "NTSK": {
+   "why": "Dec 2 fiscal Q3 beat and raise: revenue +26.7% to $233M, record net new ARR, FY revenue guide raised to $899-901M. Stock is far above its 200-day average and growth is decelerating; CFO handoff announced.",
+   "direction": "positive",
    "quality": "real",
    "depth": "full",
-   "earnings_date": "2027-02-02",
-   "red_flags": [
-    "grill-sheet consumer backlash",
-    "slow same-store sales growth"
-   ],
-   "sources": [
-    "https://www.gurufocus.com/news/9255420/chipotle-cmg-stock-falls-as-plancha-grill-concerns-spread-online",
-    "https://www.trefis.com/stock/cmg/articles/635020/what-moved-chipotle-stock-on-monday/2026-12-15",
-    "https://finviz.com/news/432513/chipotle-mexican-grill-to-announce-fourth-quarter-and-full-year-2026-results-on-february-2-2027"
-   ]
-  },
-  "TREX": {
-   "why": "Moves with housing stocks and interest rates (up on falling yields earlier in December); no company news found for the recent drop.",
-   "direction": "mixed",
-   "quality": "weak",
-   "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "DA Davidson downgrade (Nov 10)",
-    "Lennar miss may weigh on housing names"
+    "CFO transition",
+    "revenue growth decelerating (29% to 27%)",
+    "stock extended about 94% above 200-day average"
    ],
    "sources": [
-    "https://www.gurufocus.com/news/9252835/trex-trex-stock-is-up-61-today-as-yields-fall-housing-stocks-rise",
-    "https://www.gurufocus.com/news/9256045/a-look-at-trex-co-inc-trex-after-44-decline-gf-value-7038-vs-price-5101"
-   ]
-  },
-  "OSPN": {
-   "why": "Rode the early-December cybersecurity rally on an encryption warning; no fresh company-specific news found.",
-   "direction": "mixed",
-   "quality": "weak",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "CEO sold 52,320 shares on Dec 10"
-   ],
-   "sources": [
-    "https://www.gurufocus.com/news/9238119/why-onespan-ospn-stock-is-up-today-cybersecurity-rally-on-encryption-warning",
-    "https://kalkine.com/news/announcements/onespan-ceo-limongelli-sells-52320-shares-on-dec-10"
+    "https://finviz.com/news/429480/netskope-matches-the-whisper-and-raises-again-but-a-stock-up-78-now-has-to-outrun-decelerating-revenue-growth",
+    "https://unusualwhales.com/news/netskope-8-k-cfo-transition-third-quarter-fiscal-2027-results-2026-12-02"
    ]
   },
   "ORKA": {
-   "why": "Strong psoriasis Phase 2a data sent it to new highs, followed by an upsized $800M stock sale priced at $100 and higher analyst targets.",
+   "why": "Positive week-52 EVERLAST-A data (Dec 14-15): 89% of fully cleared psoriasis patients stayed clear a year with no further dosing; Phase 3 start pulled forward to Q1 2027. Stock rallied about 16% to multi-year highs, up about 210% YTD.",
    "direction": "positive",
    "quality": "strong",
    "depth": "full",
    "earnings_date": null,
-   "red_flags": [
-    "$800M share offering (dilution), closing about Dec 17"
-   ],
+   "red_flags": [],
    "sources": [
-    "https://www.benzinga.com/trading-ideas/movers/26/12/64219825/oruka-therapeutics-stock-surges-whats-going-on",
-    "https://www.gurufocus.com/news/9255091/oruka-therapeutics-orka-stock-jumps-23-on-psoriasis-phase-2a-data"
+    "https://journalarta.com/en/2026/12/16/oruka-shares-rally-16-3-after-psoriasis-data-accelerate-phase-iii-plans/",
+    "https://finviz.com/news/433013/oruka-therapeutics-announces-positive-week-52-results-from-everlast-a-supporting-yearly-dosing-of-orka-001-in-psoriasis-and-phase-3-acceleration"
    ]
   },
-  "NTSK": {
-   "why": "Jumped to a record on Dec 3 on a Q3 revenue and EPS beat plus an NSA encryption warning that lifted cybersecurity stocks.",
+  "ERAS": {
+   "why": "Priced an upsized public offering Dec 14-15: 24.2M shares at $16.50 (about $400M), closed about Dec 16 (reported as about $460M with the overallotment). Follows positive ERAS-0015 Phase 1 updates.",
+   "direction": "mixed",
+   "quality": "strong",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [
+    "share offering / dilution (about $400M at $16.50)"
+   ],
+   "sources": [
+    "https://www.biopharmawatch.com/news/ERAS/erasca-announces-pricing-upsized-public-offering-common-stock-20261215",
+    "https://www.quiverquant.com/news/Erasca+Closes+Upsized+%24460+Million+Public+Offering+of+Common+Stock"
+   ]
+  },
+  "REPL": {
+   "why": "Zacks reports the stock up about 80% in a month on the launch of Tudriqev (RP1, melanoma, FDA-approved after earlier rejections) and pipeline progress. I could not read the article for exact dates.",
+   "direction": "positive",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://zacks.com/stock/news/3028784/repl-stock-up-80-in-a-month-on-tudriqev-launch-pipeline-progress",
+    "https://finviz.com/news/397982/replimune-announces-tudriqev-now-available-in-the-us-for-advanced-melanoma"
+   ]
+  },
+  "XNCR": {
+   "why": "Headlines show a sharp rally (reported 24-31% moves) on Phase 1 bispecific data in kidney cancer; exact dates not confirmed from snippets.",
+   "direction": "positive",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.rttnews.com/3702976/xencor-stock-surges-24.aspx?type=alleco",
+    "https://www.tikr.com/blog/xencor-soars-31-on-kidney-cancer-trial-data-showing-impressive-antitumor-activity"
+   ]
+  },
+  "RPD": {
+   "why": "No clear catalyst found; only a 2027 cybersecurity-predictions PR and older activist (Jana) coverage turned up.",
+   "direction": "none",
+   "quality": "none",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finviz.com/news/432356/rapid7-predicts-ai-accountability-and-exposure-intelligence-will-shape-cybersecurity-in-2027"
+   ]
+  },
+  "RSKD": {
+   "why": "No fresh catalyst found; last hard news was the Q3 print: revenue +41% to about $115M and full-year guidance raised a third time, with gross margin the trade-off.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "holder Lightspeed sold a small block Dec 7",
-    "CFO retiring"
+    "gross margin pressure"
    ],
    "sources": [
-    "https://finance.yahoo.com/technology/article/netskope-stock-soars-to-new-record-on-ai-cybersecurity-fears-solid-earnings-201915106.html",
-    "https://www.defenseworld.net/2026/12/10/netskope-nasdaqntsk-shares-gap-down-following-insider-selling.html"
+    "https://247wallst.com/cards/riskified-q3-2026-earnings-rskd-01m77y8f2nj2c64f9gf2frr2y1",
+    "https://finviz.com/news/421073/riskifieds-growth-breakout-raises-guidance-again-but-gross-margin-is-paying-the-price"
    ]
   },
-  "KNSA": {
-   "why": "Underlying driver is strong ARCALYST growth (Q3 beat, revenue up 58%, raised analyst targets), but it dropped about 9% on Dec 10 amid insider selling.",
+  "TENB": {
+   "why": "No clear catalyst found; searches showed only older move write-ups and conference notices.",
+   "direction": "none",
+   "quality": "none",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.trefis.com/articles/626893/what-is-behind-the-move-in-tenable-stock/2026-11-19"
+   ]
+  },
+  "SYRE": {
+   "why": "No clear catalyst found; only an inducement-award grant PR in December.",
+   "direction": "none",
+   "quality": "none",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finviz.com/news/430334/spyre-therapeutics-announces-grants-of-inducement-awards"
+   ]
+  },
+  "OKTA": {
+   "why": "Fell about 7.9% after the Dec 1-2 fiscal Q3 print (record deals but a cautious outlook), then reportedly jumped about 11% on SailPoint's results as an identity-security read-through.",
    "direction": "mixed",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "insider selling (CFO and another insider)"
+    "cautious outlook after Q3"
    ],
    "sources": [
-    "https://www.marketbeat.com/instant-alerts/insider-insider-selling-kiniksa-pharmaceuticals-international-nasdaq-knsa-cfo-sells-4500-shares-of-stock-2026-12-10/"
-   ]
-  },
-  "RPD": {
-   "why": "Riding the cybersecurity group rally, with older buyout speculation in the background; no company news explained the Dec 14 jump.",
-   "direction": "positive",
-   "quality": "weak",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "buyout talk is unconfirmed"
-   ],
-   "sources": [
-    "https://www.gurufocus.com/news/9255136/rapid7-rpd-stock-jumps-118-today",
-    "https://koalagains.com/daily-top-movers/top-gainers/details/544f3db5-6194-4e8f-9ce5-0487097eaf70"
-   ]
-  },
-  "RSKD": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://quartr.com/events/riskified-ltd-rskd-q3-2026_3PjLm592"
-   ]
-  },
-  "TENB": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.earningswhispers.com/stocks/TENB"
-   ]
-  },
-  "SYRE": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.digrin.com/stocks/detail/SYRE/earnings"
-   ]
-  },
-  "PANW": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://finviz.com/news/414245/palo-alto-networks-to-announce-fiscal-first-quarter-2027-financial-results-on-wednesday-november-18-2026"
-   ]
-  },
-  "OKTA": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.tipranks.com/stocks/OKTA/earnings"
+    "https://journalarta.com/en/2026/12/02/okta-falls-7-9-after-earnings-as-identity-product-bookings-grow/",
+    "https://www.tikr.com/blog/okta-soars-11-as-sailpoint-results-show-identity-security-is-a-key-pillar-of-ai-security"
    ]
   },
   "S": {
@@ -290,7 +203,7 @@
     "https://www.earningswhispers.com/stocks/S"
    ]
   },
-  "FIGS": {
+  "PANW": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -298,10 +211,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://unusualwhales.com/stock/FIGS/earnings"
+    "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-announce-fiscal-second-quarter-2026-financial"
    ]
   },
-  "SN": {
+  "KNSA": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -309,10 +222,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.nextearningsdate.com/sharkninja.html"
+    "https://www.nextearningsdate.com/kiniksa-pharmaceuticals.html"
    ]
   },
-  "KYMR": {
+  "IBTA": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -320,7 +233,29 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.tipranks.com/stocks/KYMR/earnings"
+    "https://stocktwits.com/symbol/IBTA/earnings"
+   ]
+  },
+  "MGNI": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.nextearningsdate.com/magnite.html"
+   ]
+  },
+  "RLAY": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://seekingalpha.com/symbol/RLAY/earnings"
    ]
   },
   "QLYS": {
@@ -331,10 +266,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://walnutinvest.com/stocks/qlys/earnings"
+    "https://www.tipranks.com/stocks/qlys/earnings"
    ]
   },
-  "ANF": {
+  "KYMR": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -342,10 +277,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.benzinga.com/quote/ANF/earnings"
+    "https://www.nextearningsdate.com/kymera-therapeutics.html"
    ]
   },
-  "TGTX": {
+  "ZETA": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -353,10 +288,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.tipranks.com/stocks/TGTX/earnings"
+    "https://www.earningswhispers.com/article/ZETA/2610260024"
    ]
   },
-  "ZS": {
+  "LFTO": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -364,18 +299,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.tipranks.com/stocks/ZS/earnings"
-   ]
-  },
-  "BIIB": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://unusualwhales.com/stock/BIIB/earnings"
+    "https://www.nextearningsdate.com/lfto.html"
    ]
   },
   "SAIL": {
@@ -386,7 +310,62 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.sailpoint.com/press-releases/sailpoint-fiscal-q3-2027-earnings-call"
+    "https://www.tipranks.com/stocks/sail/earnings"
+   ]
+  },
+  "RBRK": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-to-Report-Fourth-Quarter-and-Fiscal-Year-2026-Financial-Results-on-March-12-2026/default.aspx"
+   ]
+  },
+  "ZS": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.benzinga.com/quote/zs/earnings"
+   ]
+  },
+  "TGTX": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://unusualwhales.com/stock/TGTX/earnings"
+   ]
+  },
+  "TNGX": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://unusualwhales.com/stock/TNGX/earnings"
+   ]
+  },
+  "BIIB": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://seekingalpha.com/symbol/BIIB/earnings"
    ]
   },
   "NET": {
@@ -397,10 +376,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.earningswhispers.com/stocks/NET"
+    "https://unusualwhales.com/stock/NET/earnings"
    ]
   },
-  "ELF": {
+  "DNTH": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -408,7 +387,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://walnutinvest.com/stocks/elf/earnings"
+    "https://www.nextearningsdate.com/dianthus-therapeutics.html"
    ]
   },
   "REGN": {
@@ -419,10 +398,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://walnutinvest.com/stocks/regn/earnings"
+    "https://seekingalpha.com/symbol/REGN/earnings"
    ]
   },
-  "HAS": {
+  "PTGX": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -430,7 +409,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.tipranks.com/stocks/has/earnings"
+    "https://www.nextearningsdate.com/protagonist-therapeutics.html"
    ]
   },
   "BAH": {
@@ -441,18 +420,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://walnutinvest.com/stocks/bah/earnings"
-   ]
-  },
-  "SAIC": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://investors.saic.com/node/15606/html"
+    "https://www.tipranks.com/stocks/BAH/earnings"
    ]
   },
   "INSM": {
@@ -463,10 +431,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://coincodex.com/stock/INSM/earnings"
+    "https://seekingalpha.com/symbol/INSM/earnings"
    ]
   },
-  "LYV": {
+  "SAIC": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -474,7 +442,18 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.tipranks.com/stocks/lyv/earnings"
+    "https://finviz.com/news/429600/saic-announces-third-quarter-of-fiscal-year-2027-results"
+   ]
+  },
+  "MSI": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://seekingalpha.com/symbol/MSI/earnings"
    ]
   },
   "CACI": {
@@ -485,7 +464,29 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.earningswhispers.com/stocks/CACI"
+    "https://earningswhispers.com/epsdetails/CACI"
+   ]
+  },
+  "GEN": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.earningswhispers.com/article/GEN/2610282777"
+   ]
+  },
+  "LYV": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finance.yahoo.com/quote/LYV"
    ]
   },
   "WTRG": {
@@ -496,7 +497,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.chartmill.com/stock/quote/WTRG/estimates"
+    "https://seekingalpha.com/symbol/WTRG/earnings"
    ]
   },
   "CHKP": {
@@ -507,7 +508,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://uk.marketscreener.com/quote/stock/CHECK-POINT-SOFTWARE-TECH-4858/calendar/"
+    "https://www.checkpoint.com/press-releases/check-point-software-to-announce-2025-fourth-quarter-and-full-year-financial-results-on-february-12-2026/"
    ]
   },
   "AWK": {
@@ -518,40 +519,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.earningswhispers.com/article/AWK/2610065178"
-   ]
-  },
-  "FOXA": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.tipranks.com/stocks/FOXA/earnings"
-   ]
-  },
-  "TKO": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://uk.marketscreener.com/quote/stock/TKO-GROUP-HOLDINGS-INC-159194874/calendar/"
-   ]
-  },
-  "PSN": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://unusualwhales.com/stock/PSN/earnings"
+    "https://seekingalpha.com/symbol/AWK/earnings"
    ]
   }
  }
