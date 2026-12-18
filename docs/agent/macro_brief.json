@@ -1,50 +1,43 @@
 {
- "for_date": "2026-12-16",
- "written": "2026-12-17T12:04Z",
- "headline": "Fresh tanker attacks around Hormuz and Iraq are pushing oil and Treasury yields higher a week after the Fed's hike, with Micron reporting after today's close.",
- "risk": "high",
- "rates": "The 10-year Treasury yield traded about 4.93% on Thursday after a 6 bp rise on Wednesday, and futures price about an 80% chance of another quarter-point hike in January.",
- "fed": "After the unanimous Dec 9 hike to 4.00-4.25%, Williams said further tightening next year is likely appropriate while Bowman said falling energy prices could bring inflation back to goal and policy is not on a preset course.",
- "oil": "Brent was about $87.75 and WTI $79.85 early Thursday (up about 2%) after Iran's Revolutionary Guards claimed tankers burning in Hormuz (unverified) and drones hit tankers near Basra.",
- "geo": "The Iran conflict and Strait of Hormuz shipping attacks are the active shock, and the ECB and Bank of England decide today with the Bank of Japan on Friday.",
+ "for_date": "2026-12-17",
+ "written": "2026-12-18T12:04Z",
+ "headline": "Hiking Fed, 10-year near 4.9% and Gulf tanker risks keep stocks choppy into triple witching, with PCE and Q3 GDP due Dec 23.",
+ "risk": "medium",
+ "rates": "The 10-year Treasury yield rose to about 4.89% on Dec 17, up from 4.84% but below the 5.08% peak earlier in December.",
+ "fed": "The Fed raised rates 25bp to 4.00%-4.25% on Dec 9 (unanimous, Chair Warsh) and its projections show two more hikes in 2027; no further FOMC meeting this week.",
+ "oil": "Brent jumped 3.7% to about $86.22 on Dec 17 after a four-month low the day before, as tanker attacks near Hormuz and in Saudi Arabia offset supply-glut and IEA surplus worries.",
+ "geo": "Attacks on Gulf tankers and shipping are the active risk, alongside tariff worries and reports the US may allow more chip exports to China.",
  "events": [
   {
-   "date": "2026-12-17",
-   "time": "after close",
-   "name": "Micron (MU) earnings",
-   "impact": "high"
+   "date": "2026-12-18",
+   "time": "10:00 AM ET",
+   "name": "UMich final consumer sentiment",
+   "impact": "medium"
   },
   {
-   "date": "2026-12-17",
-   "time": "after close",
-   "name": "Nike (NKE) earnings",
+   "date": "2026-12-18",
+   "time": "4:00 PM ET",
+   "name": "Triple witching options/futures expiration",
    "impact": "medium"
   },
   {
    "date": "2026-12-23",
    "time": "8:30 AM ET",
-   "name": "PCE inflation / Personal Income (November)",
+   "name": "PCE inflation and Q3 GDP",
    "impact": "high"
   },
   {
-   "date": "2026-12-23",
-   "time": "8:30 AM ET",
-   "name": "Q3 GDP (third estimate)",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "8:30 AM ET",
-   "name": "Durable goods orders (November)",
+   "date": "2026-12-24",
+   "time": "1:00 PM ET",
+   "name": "US stock market early close (Christmas Eve)",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://www.globalbankingandfinance.com/dollar-steady-near-21-month-peak-ahead-ecb-boe-decisions-20261217/",
-  "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370/",
-  "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
-  "https://axios.com/2026/12/16/fed-labor-market-bowman-williams",
-  "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/",
-  "https://www.investing.com/news/stock-market-news/micron-accenture-nike-and-more-set-to-report-earnings-thursday-93CH-5090741"
+  "https://koreatimes.co.kr/video/20261217/wall-street-wobbles-in-mixed-trading-a-day-after-dow-lost-all-of-its-gain-for-2026",
+  "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/",
+  "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+  "https://thriveinmarkets.com/calendar/2026-12-21/",
+  "https://www.nst.com.my/amp/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and"
  ]
 }
