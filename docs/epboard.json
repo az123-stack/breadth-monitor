@@ -1,55 +1,26 @@
 {
  "date": "2026-12-18",
- "asof": "2026-12-18T08:48",
+ "asof": "2026-12-18T08:59",
  "data_date": "2026-12-17",
  "longs": [
   {
    "t": "DRI",
    "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Restaurants moving together",
-     "detail": "group gapping +1.5%, #44 on Strength",
-     "peers": [
-      {
-       "t": "DRI",
-       "gap": 0.0721
-      },
-      {
-       "t": "SG",
-       "gap": 0.0081
-      },
-      {
-       "t": "MCD",
-       "gap": 0.0004
-      },
-      {
-       "t": "SBUX",
-       "gap": -0.0002
-      },
-      {
-       "t": "CMG",
-       "gap": -0.0069
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
+   "cats": [],
+   "ncat": 0,
    "extra": false,
    "name": "Darden Restaurants, Inc.",
    "sub": "Restaurants",
-   "gap": 0.0721,
-   "gap_adr": 2.85,
+   "gap": 0.0598,
+   "gap_adr": 2.36,
    "rs": 74.0,
    "off_hi": -0.0621,
    "adr": 2.53,
    "dv": 233,
-   "score": 2,
+   "score": 1,
    "why": [
-    "gap +7.2%",
-    "near its high",
-    "second catalyst: Restaurants gapping +1.5%"
+    "gap +6.0%",
+    "near its high"
    ],
    "warn": [],
    "earn": null,
@@ -69,57 +40,57 @@
      "beta": 1.57,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.0345,
+     "driver_gap": -0.0363,
      "proxy": "IBIT",
-     "proxy_gap": -0.0441,
+     "proxy_gap": -0.0438,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.57,
-       "gap": -0.0611
+       "gap": -0.0616
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.41,
-       "gap": -0.0443
+       "gap": -0.0426
       },
       {
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.22,
-       "gap": -0.0384
+       "gap": -0.0396
       },
       {
        "t": "HUT",
        "tie": "critical",
        "beta": 1.14,
-       "gap": -0.0128
+       "gap": -0.0202
       },
       {
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.92,
-       "gap": -0.0143
+       "gap": -0.0221
       },
       {
        "t": "GLXY",
        "tie": "major",
        "beta": 1.35,
-       "gap": -0.0314
+       "gap": -0.0267
       },
       {
        "t": "COIN",
        "tie": "major",
        "beta": 1.2,
-       "gap": -0.0404
+       "gap": -0.0422
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 1.04,
-       "gap": -0.0337
+       "gap": -0.0353
       }
      ]
     }
@@ -128,15 +99,15 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": -0.0611,
-   "gap_adr": -0.79,
+   "gap": -0.0616,
+   "gap_adr": -0.8,
    "rs": 1.0,
    "off_hi": -0.7015,
    "adr": 7.69,
    "dv": 1523,
    "score": 9,
    "why": [
-    "gap -6.1%",
+    "gap -6.2%",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 1",
@@ -146,79 +117,209 @@
    "warn": [],
    "earn": null,
    "news": null
+  },
+  {
+   "t": "GLXY",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "driver",
+     "label": "Bitcoin",
+     "detail": "crypto financial services",
+     "tie": "major",
+     "beta": 1.35,
+     "rank": 6,
+     "of": 8,
+     "driver_gap": -0.0363,
+     "proxy": "IBIT",
+     "proxy_gap": -0.0438,
+     "peers": [
+      {
+       "t": "MSTR",
+       "tie": "critical",
+       "beta": 1.57,
+       "gap": -0.0616
+      },
+      {
+       "t": "MARA",
+       "tie": "critical",
+       "beta": 1.41,
+       "gap": -0.0426
+      },
+      {
+       "t": "CLSK",
+       "tie": "critical",
+       "beta": 1.22,
+       "gap": -0.0396
+      },
+      {
+       "t": "HUT",
+       "tie": "critical",
+       "beta": 1.14,
+       "gap": -0.0202
+      },
+      {
+       "t": "RIOT",
+       "tie": "critical",
+       "beta": 0.92,
+       "gap": -0.0221
+      },
+      {
+       "t": "GLXY",
+       "tie": "major",
+       "beta": 1.35,
+       "gap": -0.0267
+      },
+      {
+       "t": "COIN",
+       "tie": "major",
+       "beta": 1.2,
+       "gap": -0.0422
+      },
+      {
+       "t": "HOOD",
+       "tie": "partial",
+       "beta": 1.04,
+       "gap": -0.0353
+      }
+     ]
+    },
+    {
+     "kind": "group",
+     "label": "Neoclouds & GPU Hosting moving together",
+     "detail": "group gapping -1.6%, #145 on Strength",
+     "peers": [
+      {
+       "t": "APLD",
+       "gap": -0.0302
+      },
+      {
+       "t": "GLXY",
+       "gap": -0.0267
+      },
+      {
+       "t": "WULF",
+       "gap": -0.0266
+      },
+      {
+       "t": "NBIS",
+       "gap": -0.0263
+      },
+      {
+       "t": "CRWV",
+       "gap": -0.0259
+      },
+      {
+       "t": "IREN",
+       "gap": -0.0243
+      },
+      {
+       "t": "CIFR",
+       "gap": -0.0242
+      },
+      {
+       "t": "CORZ",
+       "gap": 0.0045
+      }
+     ]
+    }
+   ],
+   "ncat": 2,
+   "extra": false,
+   "name": "Galaxy Digital Inc.",
+   "sub": "Neoclouds & GPU Hosting",
+   "gap": -0.0267,
+   "gap_adr": -0.26,
+   "rs": 1.0,
+   "off_hi": -0.7097,
+   "adr": 10.16,
+   "dv": 98,
+   "score": 6,
+   "why": [
+    "lagging the Bitcoin drop: 1.4x beta \u2192 ~-5.9% expected, only -2.7% so far (catch-down risk)",
+    "tied to Bitcoin (major tie: crypto financial services)",
+    "RS 1",
+    "downtrend, -71% off high",
+    "Neoclouds & GPU Hosting gapping -1.6%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
   }
  ],
  "top": [
-  "MSTR"
+  "MSTR",
+  "GLXY"
  ],
  "need_why": [
-  "MSTR"
+  "MSTR",
+  "GLXY"
  ],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0345,
+   "gap": -0.0363,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0441,
-   "drive": -0.0441,
+   "proxy_gap": -0.0438,
+   "drive": -0.0438,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0611,
+     "gap": -0.0616,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.57
     },
     {
      "t": "MARA",
-     "gap": -0.0443,
+     "gap": -0.0426,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.41
     },
     {
      "t": "CLSK",
-     "gap": -0.0384,
+     "gap": -0.0396,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.22
     },
     {
      "t": "HUT",
-     "gap": -0.0128,
+     "gap": -0.0202,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.14
     },
     {
      "t": "RIOT",
-     "gap": -0.0143,
+     "gap": -0.0221,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.92
     },
     {
      "t": "GLXY",
-     "gap": -0.0314,
+     "gap": -0.0267,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.35
     },
     {
      "t": "COIN",
-     "gap": -0.0404,
+     "gap": -0.0422,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.2
     },
     {
      "t": "HOOD",
-     "gap": -0.0337,
+     "gap": -0.0353,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 1.04
@@ -228,39 +329,39 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": -0.0229,
+   "gap": -0.0245,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "GLD",
-   "proxy_gap": -0.0151,
-   "drive": -0.0151,
+   "proxy_gap": -0.0165,
+   "drive": -0.0165,
    "names": [
     {
      "t": "GFI",
-     "gap": -0.02,
+     "gap": -0.0233,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.93
     },
     {
      "t": "AU",
-     "gap": -0.0244,
+     "gap": -0.0283,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.85
     },
     {
      "t": "AEM",
-     "gap": -0.0265,
+     "gap": -0.0274,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.82
     },
     {
      "t": "KGC",
-     "gap": -0.027,
+     "gap": -0.0265,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.66
@@ -274,7 +375,7 @@
     },
     {
      "t": "WPM",
-     "gap": -0.0188,
+     "gap": -0.0221,
      "how": "precious-metals streamer",
      "tie": "major",
      "beta": 1.81
@@ -288,7 +389,7 @@
     },
     {
      "t": "FNV",
-     "gap": -0.0222,
+     "gap": -0.0244,
      "how": "royalty and streaming",
      "tie": "major",
      "beta": 1.27
