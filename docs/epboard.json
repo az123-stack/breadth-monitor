@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "asof": "2026-12-18T07:29",
+ "asof": "2026-12-18T07:41",
  "data_date": "2026-12-17",
  "longs": [],
  "shorts": [],
@@ -10,46 +10,46 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.024,
+   "gap": -0.0281,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.033,
-   "drive": -0.033,
+   "proxy_gap": -0.0349,
+   "drive": -0.0349,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0491,
+     "gap": -0.0507,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.57
     },
     {
      "t": "MARA",
-     "gap": -0.0319,
+     "gap": -0.034,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.41
     },
     {
      "t": "CLSK",
-     "gap": -0.0176,
+     "gap": -0.0148,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.22
     },
     {
      "t": "HUT",
-     "gap": -0.0008,
+     "gap": -0.0253,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.14
     },
     {
      "t": "RIOT",
-     "gap": -0.0103,
+     "gap": -0.0154,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.92
@@ -63,14 +63,14 @@
     },
     {
      "t": "COIN",
-     "gap": -0.032,
+     "gap": -0.0346,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.2
     },
     {
      "t": "HOOD",
-     "gap": -0.0264,
+     "gap": -0.0262,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 1.04
