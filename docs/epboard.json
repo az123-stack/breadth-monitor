@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "asof": "2026-12-18T08:59",
+ "asof": "2026-12-18T09:10",
  "data_date": "2026-12-17",
  "longs": [
   {
@@ -11,15 +11,15 @@
    "extra": false,
    "name": "Darden Restaurants, Inc.",
    "sub": "Restaurants",
-   "gap": 0.0598,
-   "gap_adr": 2.36,
+   "gap": 0.041,
+   "gap_adr": 1.62,
    "rs": 74.0,
    "off_hi": -0.0621,
    "adr": 2.53,
    "dv": 233,
    "score": 1,
    "why": [
-    "gap +6.0%",
+    "gap +4.1%",
     "near its high"
    ],
    "warn": [],
@@ -40,57 +40,57 @@
      "beta": 1.57,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.0363,
+     "driver_gap": -0.0354,
      "proxy": "IBIT",
-     "proxy_gap": -0.0438,
+     "proxy_gap": -0.0449,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.57,
-       "gap": -0.0616
+       "gap": -0.0612
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.41,
-       "gap": -0.0426
+       "gap": -0.0386
       },
       {
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.22,
-       "gap": -0.0396
+       "gap": -0.0335
       },
       {
        "t": "HUT",
        "tie": "critical",
        "beta": 1.14,
-       "gap": -0.0202
+       "gap": -0.0256
       },
       {
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.92,
-       "gap": -0.0221
+       "gap": -0.0223
       },
       {
        "t": "GLXY",
        "tie": "major",
        "beta": 1.35,
-       "gap": -0.0267
+       "gap": -0.0344
       },
       {
        "t": "COIN",
        "tie": "major",
        "beta": 1.2,
-       "gap": -0.0422
+       "gap": -0.0406
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 1.04,
-       "gap": -0.0353
+       "gap": -0.0273
       }
      ]
     }
@@ -99,7 +99,7 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": -0.0616,
+   "gap": -0.0612,
    "gap_adr": -0.8,
    "rs": 1.0,
    "off_hi": -0.7015,
@@ -107,7 +107,7 @@
    "dv": 1523,
    "score": 9,
    "why": [
-    "gap -6.2%",
+    "gap -6.1%",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 1",
@@ -117,209 +117,79 @@
    "warn": [],
    "earn": null,
    "news": null
-  },
-  {
-   "t": "GLXY",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "driver",
-     "label": "Bitcoin",
-     "detail": "crypto financial services",
-     "tie": "major",
-     "beta": 1.35,
-     "rank": 6,
-     "of": 8,
-     "driver_gap": -0.0363,
-     "proxy": "IBIT",
-     "proxy_gap": -0.0438,
-     "peers": [
-      {
-       "t": "MSTR",
-       "tie": "critical",
-       "beta": 1.57,
-       "gap": -0.0616
-      },
-      {
-       "t": "MARA",
-       "tie": "critical",
-       "beta": 1.41,
-       "gap": -0.0426
-      },
-      {
-       "t": "CLSK",
-       "tie": "critical",
-       "beta": 1.22,
-       "gap": -0.0396
-      },
-      {
-       "t": "HUT",
-       "tie": "critical",
-       "beta": 1.14,
-       "gap": -0.0202
-      },
-      {
-       "t": "RIOT",
-       "tie": "critical",
-       "beta": 0.92,
-       "gap": -0.0221
-      },
-      {
-       "t": "GLXY",
-       "tie": "major",
-       "beta": 1.35,
-       "gap": -0.0267
-      },
-      {
-       "t": "COIN",
-       "tie": "major",
-       "beta": 1.2,
-       "gap": -0.0422
-      },
-      {
-       "t": "HOOD",
-       "tie": "partial",
-       "beta": 1.04,
-       "gap": -0.0353
-      }
-     ]
-    },
-    {
-     "kind": "group",
-     "label": "Neoclouds & GPU Hosting moving together",
-     "detail": "group gapping -1.6%, #145 on Strength",
-     "peers": [
-      {
-       "t": "APLD",
-       "gap": -0.0302
-      },
-      {
-       "t": "GLXY",
-       "gap": -0.0267
-      },
-      {
-       "t": "WULF",
-       "gap": -0.0266
-      },
-      {
-       "t": "NBIS",
-       "gap": -0.0263
-      },
-      {
-       "t": "CRWV",
-       "gap": -0.0259
-      },
-      {
-       "t": "IREN",
-       "gap": -0.0243
-      },
-      {
-       "t": "CIFR",
-       "gap": -0.0242
-      },
-      {
-       "t": "CORZ",
-       "gap": 0.0045
-      }
-     ]
-    }
-   ],
-   "ncat": 2,
-   "extra": false,
-   "name": "Galaxy Digital Inc.",
-   "sub": "Neoclouds & GPU Hosting",
-   "gap": -0.0267,
-   "gap_adr": -0.26,
-   "rs": 1.0,
-   "off_hi": -0.7097,
-   "adr": 10.16,
-   "dv": 98,
-   "score": 6,
-   "why": [
-    "lagging the Bitcoin drop: 1.4x beta \u2192 ~-5.9% expected, only -2.7% so far (catch-down risk)",
-    "tied to Bitcoin (major tie: crypto financial services)",
-    "RS 1",
-    "downtrend, -71% off high",
-    "Neoclouds & GPU Hosting gapping -1.6%"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
   }
  ],
  "top": [
-  "MSTR",
-  "GLXY"
+  "MSTR"
  ],
  "need_why": [
-  "MSTR",
-  "GLXY"
+  "MSTR"
  ],
  "drivers": [
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0363,
+   "gap": -0.0354,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0438,
-   "drive": -0.0438,
+   "proxy_gap": -0.0449,
+   "drive": -0.0449,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0616,
+     "gap": -0.0612,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.57
     },
     {
      "t": "MARA",
-     "gap": -0.0426,
+     "gap": -0.0386,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.41
     },
     {
      "t": "CLSK",
-     "gap": -0.0396,
+     "gap": -0.0335,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.22
     },
     {
      "t": "HUT",
-     "gap": -0.0202,
+     "gap": -0.0256,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.14
     },
     {
      "t": "RIOT",
-     "gap": -0.0221,
+     "gap": -0.0223,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.92
     },
     {
      "t": "GLXY",
-     "gap": -0.0267,
+     "gap": -0.0344,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.35
     },
     {
      "t": "COIN",
-     "gap": -0.0422,
+     "gap": -0.0406,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.2
     },
     {
      "t": "HOOD",
-     "gap": -0.0353,
+     "gap": -0.0273,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 1.04
@@ -329,18 +199,18 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": -0.0245,
+   "gap": -0.0253,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "GLD",
-   "proxy_gap": -0.0165,
-   "drive": -0.0165,
+   "proxy_gap": -0.018,
+   "drive": -0.018,
    "names": [
     {
      "t": "GFI",
-     "gap": -0.0233,
+     "gap": -0.0271,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.93
@@ -361,7 +231,7 @@
     },
     {
      "t": "KGC",
-     "gap": -0.0265,
+     "gap": -0.0286,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.66
