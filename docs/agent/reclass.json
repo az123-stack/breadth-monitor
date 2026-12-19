@@ -1,7 +1,7 @@
 {
- "for_date": "2026-12-11",
- "written": "2026-12-12T13:39Z",
- "summary": "Checked 72 tickers. Most important: remove 5 that no longer trade because they were bought (ITGR, PSNL, ROKU, TECH, VAL), and move AYI, APP and TMDX to better-fitting groups. The rest are new additions. Last week's proposals have not been applied, so the ones still relevant are repeated here (numbers have changed).",
+ "for_date": "2026-12-18",
+ "written": "2026-12-19T13:40Z",
+ "summary": "Checked 6 stale, 30 poor-fit and 14 unclassified tickers (the other unclassified names ran out of time). All 6 stale tickers were acquired and should be removed (ITGR, OGN, PSNL, ROKU, TECH, VAL). Five poor-fit names look misfiled (TMDX, IRTC, QGEN, AYI, APP), and 13 unclassified stocks have a clear home.",
  "moves": [
   {
    "t": "ITGR",
@@ -10,11 +10,24 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "KKR completed its acquisition of Integer (about $5.7B) on Nov 17, 2026. Also remove from theme BIOTECH - Medical Devices.",
+   "why": "Integer Holdings was acquired by KKR; the deal has closed and the stock no longer trades.",
    "sources": [
     "https://finviz.com/news/424040/integer-announces-completion-of-acquisition-by-kkr"
    ],
    "id": 1
+  },
+  {
+   "t": "OGN",
+   "action": "remove",
+   "from": "Large-cap Pharma",
+   "to": null,
+   "theme_add": null,
+   "confidence": "high",
+   "why": "Organon was taken over by Sun Pharma ($14/share cash); the deal is complete.",
+   "sources": [
+    "https://macaubusiness.com/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company/"
+   ],
+   "id": 2
   },
   {
    "t": "PSNL",
@@ -23,11 +36,11 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "Tempus AI completed its acquisition of Personalis. Also remove from theme BIOTECH - Genomics.",
+   "why": "Personalis agreed to be bought by Tempus AI (about $1.5B) and stopped trading Nov 30.",
    "sources": [
-    "https://www.tempus.com/news/pr/tempus-completes-acquisition-of-personalis/"
+    "https://oncodaily.com/technology/personalis-548302"
    ],
-   "id": 2
+   "id": 3
   },
   {
    "t": "ROKU",
@@ -36,11 +49,11 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "Fox completed its acquisition of Roku on Nov 6, 2026. Also remove from theme TECH - Internet.",
+   "why": "Fox Corporation completed its roughly $22B acquisition of Roku; Roku left Nasdaq.",
    "sources": [
-    "https://www.morningstar.com/news/pr-newswire/20261106ny91199/fox-corporation-completes-acquisition-of-roku"
+    "https://www.panabee.com/news/fox-completes-acquisition-of-roku-ending-standalone-operations"
    ],
-   "id": 3
+   "id": 4
   },
   {
    "t": "TECH",
@@ -49,11 +62,11 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "Merck KGaA completed its $73-a-share cash purchase of Bio-Techne in early December 2026.",
+   "why": "Merck KGaA closed its $11.3B purchase of Bio-Techne Dec 2 with a delisting.",
    "sources": [
-    "https://stockanalysis.com/news/merck-kgaa-completes-bio-techne-acquisition/"
+    "https://unusualwhales.com/news/bio-techne-8-k-merck-kgaa-acquisition-closes-change-in-control-delisting-2026-12-02"
    ],
-   "id": 4
+   "id": 5
   },
   {
    "t": "VAL",
@@ -62,23 +75,9 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "Transocean completed its acquisition of Valaris around Dec 1, 2026. Also remove from theme ENERGY - Oil Services.",
+   "why": "Transocean closed its $5.8B all-stock acquisition of Valaris on Dec 1.",
    "sources": [
     "https://worldoil.com/news/2026/12/1/transocean-closes-valaris-acquisition-bringing-fleet-to-68-drilling-units/"
-   ],
-   "id": 5
-  },
-  {
-   "t": "APP",
-   "action": "move",
-   "from": "AI Applications & Platforms",
-   "to": "Social & Ad Platforms",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "AppLovin's business is its mobile advertising platform, so it belongs with ad platforms.",
-   "sources": [
-    "https://stockanalysis.com/stocks/app/company/",
-    "https://applovin.com/en/blog/applovin-business-model"
    ],
    "id": 6
   },
@@ -89,11 +88,50 @@
    "to": "Medical Devices",
    "theme_add": null,
    "confidence": "medium",
-   "why": "TransMedics makes organ-transplant preservation systems, not diabetes or heart-monitoring devices.",
+   "why": "TransMedics makes the OCS organ-preservation system and runs transplant logistics; a transplant medtech, not a diabetes/cardio device peer.",
    "sources": [
-    "https://investors.transmedics.com/"
+    "https://stockanalysis.com/stocks/tmdx/company"
    ],
    "id": 7
+  },
+  {
+   "t": "QGEN",
+   "action": "move",
+   "from": "Genomics & Diagnostics",
+   "to": "Life Science Tools",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "QIAGEN sells sample-prep kits and instruments to labs (plus some diagnostics), closer to tools peers, and correlation agrees.",
+   "sources": [
+    "https://www.qiagen.com/gb/about-us"
+   ],
+   "id": 8
+  },
+  {
+   "t": "APP",
+   "action": "move",
+   "from": "AI Applications & Platforms",
+   "to": "Social & Ad Platforms",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "AppLovin earns its money from mobile ad tech (AXON engine); it trades with ad platforms.",
+   "sources": [
+    "https://stockanalysis.com/stocks/app/company/"
+   ],
+   "id": 9
+  },
+  {
+   "t": "IRTC",
+   "action": "move",
+   "from": "Diabetes & Cardio Devices",
+   "to": "Medical Devices",
+   "theme_add": null,
+   "confidence": "low",
+   "why": "iRhythm sells the Zio wearable heart monitor with a diagnostic service; broad medtech fits as well as the current home.",
+   "sources": [
+    "https://irhythmtech.com/company/about-us"
+   ],
+   "id": 10
   },
   {
    "t": "AYI",
@@ -101,12 +139,12 @@
    "from": "Gas Turbines & Grid Equipment",
    "to": "Building Products",
    "theme_add": null,
-   "confidence": "medium",
-   "why": "Acuity makes lighting and building-control systems, not turbines or grid equipment.",
+   "confidence": "low",
+   "why": "Acuity makes lighting and building-management products for buildings, not grid or turbine equipment; correlation favors Building Products.",
    "sources": [
-    "https://finviz.com/news/397473/acuity-reports-fiscal-2026-fourth-quarter-and-full-year-results"
+    "https://stockanalysis.com/stocks/ayi/company"
    ],
-   "id": 8
+   "id": 11
   },
   {
    "t": "SGRY",
@@ -115,37 +153,11 @@
    "to": "Healthcare Providers",
    "theme_add": null,
    "confidence": "high",
-   "why": "Runs surgical hospitals and surgery centers.",
+   "why": "Surgery Partners operates ambulatory surgery centers and surgical hospitals.",
    "sources": [
-    "https://stockanalysis.com/stocks/sgry/company/"
+    "https://stockanalysis.com/stocks/sgry/company"
    ],
-   "id": 9
-  },
-  {
-   "t": "TRAX",
-   "action": "add",
-   "from": null,
-   "to": "Immunology & Inflammation",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "AnaptysBio spin-off developing autoimmune therapies.",
-   "sources": [
-    "https://www.nasdaq.com/press-release/first-tracks-biotherapeutics-debuts-nasdaq-advance-therapies-autoimmune-diseases-2026"
-   ],
-   "id": 10
-  },
-  {
-   "t": "VRDN",
-   "action": "add",
-   "from": null,
-   "to": "Mid-cap Biotech",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Drug developer focused on thyroid eye disease.",
-   "sources": [
-    "https://stockanalysis.com/stocks/vrdn/company/"
-   ],
-   "id": 11
+   "id": 12
   },
   {
    "t": "ARDT",
@@ -154,284 +166,11 @@
    "to": "Healthcare Providers",
    "theme_add": null,
    "confidence": "high",
-   "why": "Hospital operator.",
+   "why": "Ardent Health operates hospitals and outpatient care in several US states.",
    "sources": [
     "https://stockanalysis.com/stocks/ardt/company/"
    ],
-   "id": 12
-  },
-  {
-   "t": "AXGN",
-   "action": "add",
-   "from": null,
-   "to": "Medical Devices",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Nerve repair products.",
-   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0000805928/000080592826000104/ex991axgnpressreleasedated.htm"
-   ],
    "id": 13
-  },
-  {
-   "t": "GCT",
-   "action": "add",
-   "from": null,
-   "to": "E-Commerce Marketplaces",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "B2B online marketplace for large goods such as furniture.",
-   "sources": [
-    "https://stockanalysis.com/stocks/gct/company/"
-   ],
-   "id": 14
-  },
-  {
-   "t": "FLYW",
-   "action": "add",
-   "from": null,
-   "to": "Payments & Networks",
-   "theme_add": "TECH - Fintech",
-   "confidence": "high",
-   "why": "Cross-border payments for education, healthcare and travel.",
-   "sources": [
-    "https://www.flywire.com/about-us"
-   ],
-   "id": 15
-  },
-  {
-   "t": "CGON",
-   "action": "add",
-   "from": null,
-   "to": "Oncology Biotech",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Bladder cancer drug developer.",
-   "sources": [
-    "https://cgoncology.com/about/"
-   ],
-   "id": 16
-  },
-  {
-   "t": "VOR",
-   "action": "add",
-   "from": null,
-   "to": "Immunology & Inflammation",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Developing telitacicept for autoimmune diseases.",
-   "sources": [
-    "https://www.barchart.com/story/news/1903049/vor-bio-reports-first-quarter-2026-financial-results-and-provides-corporate-update"
-   ],
-   "id": 17
-  },
-  {
-   "t": "SMMT",
-   "action": "add",
-   "from": null,
-   "to": "Oncology Biotech",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Develops ivonescimab, a cancer antibody in lung and colorectal cancer trials.",
-   "sources": [
-    "https://stockanalysis.com/stocks/smmt/company/"
-   ],
-   "id": 18
-  },
-  {
-   "t": "DCTH",
-   "action": "add",
-   "from": null,
-   "to": "Oncology Biotech",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Sells HEPZATO, a treatment for cancers in the liver.",
-   "sources": [
-    "https://stockanalysis.com/stocks/dcth/company/"
-   ],
-   "id": 19
-  },
-  {
-   "t": "RDWR",
-   "action": "add",
-   "from": null,
-   "to": "Cybersecurity Platforms",
-   "theme_add": "TECH - Cybersecurity",
-   "confidence": "high",
-   "why": "Application and API security and DDoS protection.",
-   "sources": [
-    "https://www.radware.com/newsevents/pressreleases/2026/radware-acquires-pynt/"
-   ],
-   "id": 20
-  },
-  {
-   "t": "CVLT",
-   "action": "add",
-   "from": null,
-   "to": "Cybersecurity Platforms",
-   "theme_add": "TECH - Cybersecurity",
-   "confidence": "high",
-   "why": "Cyber-resilience, backup and ransomware recovery software; peer Rubrik sits here.",
-   "sources": [
-    "https://stockanalysis.com/stocks/cvlt/company/"
-   ],
-   "id": 21
-  },
-  {
-   "t": "PEB",
-   "action": "add",
-   "from": null,
-   "to": "REITs",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Hotel REIT that owns urban and resort hotels.",
-   "sources": [
-    "https://stockanalysis.com/stocks/peb/company/"
-   ],
-   "id": 22
-  },
-  {
-   "t": "MLAB",
-   "action": "add",
-   "from": null,
-   "to": "Life Science Tools",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Makes instruments and consumables for sterilization control, biopharma development and genomic testing.",
-   "sources": [
-    "https://stockanalysis.com/stocks/mlab/company/"
-   ],
-   "id": 23
-  },
-  {
-   "t": "VCTR",
-   "action": "add",
-   "from": null,
-   "to": "Asset Managers & Alternatives",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Investment management firm.",
-   "sources": [
-    "https://investor.vcm.com/about-victory"
-   ],
-   "id": 24
-  },
-  {
-   "t": "APLE",
-   "action": "add",
-   "from": null,
-   "to": "REITs",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "REIT that owns select-service hotels.",
-   "sources": [
-    "https://finance.yahoo.com/quote/APLE/profile"
-   ],
-   "id": 25
-  },
-  {
-   "t": "PCTY",
-   "action": "add",
-   "from": null,
-   "to": "Enterprise SaaS",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Cloud payroll and HR software.",
-   "sources": [
-    "https://stockanalysis.com/stocks/pcty/company/"
-   ],
-   "id": 26
-  },
-  {
-   "t": "PCOR",
-   "action": "add",
-   "from": null,
-   "to": "Enterprise SaaS",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Construction management software.",
-   "sources": [
-    "https://finance.yahoo.com/quote/PCOR/profile/"
-   ],
-   "id": 27
-  },
-  {
-   "t": "ICLR",
-   "action": "add",
-   "from": null,
-   "to": "CROs",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Contract research organization that runs clinical trials for drug makers.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/ICON_plc"
-   ],
-   "id": 28
-  },
-  {
-   "t": "RYTM",
-   "action": "add",
-   "from": null,
-   "to": "Obesity & Metabolic",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Sells and develops drugs for rare genetic forms of obesity.",
-   "sources": [
-    "https://ir.rhythmtx.com/corporate-profile"
-   ],
-   "id": 29
-  },
-  {
-   "t": "EAT",
-   "action": "add",
-   "from": null,
-   "to": "Restaurants",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Owns Chili's and Maggiano's.",
-   "sources": [
-    "https://finance.yahoo.com/quote/EAT/profile"
-   ],
-   "id": 30
-  },
-  {
-   "t": "VIK",
-   "action": "add",
-   "from": null,
-   "to": "Hotels & Cruise Lines",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "River, ocean and expedition cruise line.",
-   "sources": [
-    "https://ir.viking.com/company"
-   ],
-   "id": 31
-  },
-  {
-   "t": "EVC",
-   "action": "add",
-   "from": null,
-   "to": "Media, Live Events & Advertising",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "TV and radio broadcaster plus the Smadex ad-tech business.",
-   "sources": [
-    "https://stockanalysis.com/stocks/evc/company/"
-   ],
-   "id": 32
-  },
-  {
-   "t": "VCEL",
-   "action": "add",
-   "from": null,
-   "to": "Medical Devices",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "Cell therapies for cartilage repair and burn care.",
-   "sources": [
-    "https://stockanalysis.com/stocks/vcel/company/"
-   ],
-   "id": 33
   },
   {
    "t": "LIFE",
@@ -440,24 +179,50 @@
    "to": "Insurance Brokers",
    "theme_add": null,
    "confidence": "medium",
-   "why": "Online life insurance sales platform earning commissions.",
+   "why": "Ethos sells life insurance online as a broker/distributor.",
    "sources": [
-    "https://techcrunch.com/2026/01/29/how-sequoia-backed-ethos-reached-the-public-market-while-rivals-fell-short/"
+    "https://pitchbook.com/profiles/company/182923-30"
    ],
-   "id": 34
+   "id": 14
   },
   {
-   "t": "PGNY",
+   "t": "BNAI",
    "action": "add",
    "from": null,
-   "to": "Managed Care",
+   "to": "AI Applications & Platforms",
    "theme_add": null,
    "confidence": "medium",
-   "why": "Employer fertility benefits manager.",
+   "why": "Brand Engagement Network sells conversational AI agents and platforms to businesses.",
    "sources": [
-    "https://stockanalysis.com/stocks/pgny/company/"
+    "https://stockanalysis.com/stocks/dhca"
    ],
-   "id": 35
+   "id": 15
+  },
+  {
+   "t": "RCEL",
+   "action": "add",
+   "from": null,
+   "to": "Medical Devices",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Avita Medical sells the RECELL skin-regeneration system for burns and wounds.",
+   "sources": [
+    "https://stockanalysis.com/stocks/rcel/company"
+   ],
+   "id": 16
+  },
+  {
+   "t": "TLS",
+   "action": "add",
+   "from": null,
+   "to": "Identity & Security Tools",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Telos sells security, identity and compliance software and services mainly to government.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tls/company"
+   ],
+   "id": 17
   },
   {
    "t": "MBX",
@@ -466,102 +231,11 @@
    "to": "Mid-cap Biotech",
    "theme_add": null,
    "confidence": "medium",
-   "why": "Clinical-stage peptide drugs for endocrine and metabolic disease.",
+   "why": "MBX Biosciences is a clinical-stage biotech; mid-cap biotech is the closest fit (correlation is also close to Immunology and Obesity).",
    "sources": [
-    "https://stockanalysis.com/stocks/mbx/company/"
+    "https://stockanalysis.com/stocks/mbx/company"
    ],
-   "id": 36
-  },
-  {
-   "t": "ATEN",
-   "action": "add",
-   "from": null,
-   "to": "Cybersecurity Platforms",
-   "theme_add": "TECH - Cybersecurity",
-   "confidence": "medium",
-   "why": "Sells DDoS and web application security plus application delivery gear.",
-   "sources": [
-    "https://www.a10networks.com/company/"
-   ],
-   "id": 37
-  },
-  {
-   "t": "AVPT",
-   "action": "add",
-   "from": null,
-   "to": "Identity & Security Tools",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "Software for data governance, access control and Microsoft 365 backup.",
-   "sources": [
-    "https://avepoint.com/about"
-   ],
-   "id": 38
-  },
-  {
-   "t": "SLGL",
-   "action": "add",
-   "from": null,
-   "to": "Mid-cap Biotech",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "Develops and sells prescription skin drugs.",
-   "sources": [
-    "https://stockanalysis.com/stocks/slgl/company/"
-   ],
-   "id": 39
-  },
-  {
-   "t": "IRWD",
-   "action": "add",
-   "from": null,
-   "to": "Mid-cap Biotech",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "Drug company built on LINZESS for constipation and bowel syndrome.",
-   "sources": [
-    "https://stockanalysis.com/stocks/irwd/company"
-   ],
-   "id": 40
-  },
-  {
-   "t": "SRZN",
-   "action": "add",
-   "from": null,
-   "to": "Mid-cap Biotech",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "Develops antibody drugs, mainly for retinal disease.",
-   "sources": [
-    "https://stockanalysis.com/stocks/srzn/company"
-   ],
-   "id": 41
-  },
-  {
-   "t": "SILC",
-   "action": "add",
-   "from": null,
-   "to": "Data Center Networking",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "Makes network adapters, edge devices and other connectivity hardware for servers.",
-   "sources": [
-    "https://stockanalysis.com/stocks/silc/company/"
-   ],
-   "id": 42
-  },
-  {
-   "t": "VAC",
-   "action": "add",
-   "from": null,
-   "to": "Hotels & Cruise Lines",
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "Sells and manages vacation timeshare resorts.",
-   "sources": [
-    "https://finance.yahoo.com/quote/VAC/profile/"
-   ],
-   "id": 43
+   "id": 18
   },
   {
    "t": "ALKS",
@@ -570,300 +244,89 @@
    "to": "Mid-cap Biotech",
    "theme_add": null,
    "confidence": "medium",
-   "why": "Drug company focused on neuroscience medicines.",
+   "why": "Alkermes is a commercial neuroscience drug company, a mid-cap biotech.",
    "sources": [
-    "https://investor.alkermes.com/"
+    "https://stockanalysis.com/stocks/alks/company"
    ],
-   "id": 44
+   "id": 19
   },
   {
-   "t": "EXTR",
+   "t": "SILC",
    "action": "add",
    "from": null,
    "to": "Data Center Networking",
    "theme_add": null,
    "confidence": "medium",
-   "why": "Sells network switching, Wi-Fi and cloud network management to businesses.",
+   "why": "Silicom makes server network adapters and connectivity gear for data centers and telecom.",
    "sources": [
-    "https://stockanalysis.com/stocks/extr/company/"
+    "https://stockanalysis.com/stocks/silc/company/"
    ],
-   "id": 45
+   "id": 20
   },
   {
-   "t": "KSS",
+   "t": "CRCT",
    "action": "add",
    "from": null,
-   "to": "Home Improvement & Specialty Retail",
+   "to": "Consumer Hardware",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Cricut makes cutting machines and craft supplies for consumers.",
+   "sources": [
+    "https://stockanalysis.com/stocks/crct/company"
+   ],
+   "id": 21
+  },
+  {
+   "t": "FOSL",
+   "action": "add",
+   "from": null,
+   "to": "Apparel & Footwear Brands",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Fossil sells watches and fashion accessories under owned and licensed brands.",
+   "sources": [
+    "https://stockanalysis.com/stocks/fosl/company"
+   ],
+   "id": 22
+  },
+  {
+   "t": "ATEN",
+   "action": "add",
+   "from": null,
+   "to": "Cybersecurity Platforms",
    "theme_add": null,
    "confidence": "low",
-   "why": "Department store chain; closest retail group.",
+   "why": "A10 Networks sells application delivery and network security products.",
    "sources": [
-    "https://stockanalysis.com/stocks/kss/company/"
+    "https://stockanalysis.com/stocks/aten/company/"
    ],
-   "id": 46
+   "id": 23
+  },
+  {
+   "t": "EVC",
+   "action": "add",
+   "from": null,
+   "to": "Social & Ad Platforms",
+   "theme_add": null,
+   "confidence": "low",
+   "why": "Entravision's growth is Smadex ad tech plus Spanish-language media; ad platforms fit best.",
+   "sources": [
+    "https://stockanalysis.com/stocks/evc/company"
+   ],
+   "id": 24
   },
   {
    "t": "UPBD",
    "action": "add",
    "from": null,
-   "to": "Home Improvement & Specialty Retail",
+   "to": "Digital Banks & Lenders",
    "theme_add": null,
    "confidence": "low",
-   "why": "Rent-A-Center and Acima lease-to-own of household goods.",
+   "why": "Upbound runs Rent-A-Center and Acima lease-to-own credit; consumer finance is the closest home.",
    "sources": [
-    "https://investor.upbound.com/"
+    "https://investor.upbound.com/financial-tear-sheet"
    ],
-   "id": 47
-  },
-  {
-   "t": "LTH",
-   "action": "add",
-   "from": null,
-   "to": "Consumer Brands",
-   "theme_add": null,
-   "confidence": "low",
-   "why": "Runs fitness and wellness clubs; closest consumer group.",
-   "sources": [
-    "https://stockanalysis.com/stocks/lth/company"
-   ],
-   "id": 48
-  },
-  {
-   "t": "GEO",
-   "action": "add",
-   "from": null,
-   "to": "Waste & Facility Services",
-   "theme_add": null,
-   "confidence": "low",
-   "why": "Operates detention centers and prisons for governments; facility services is the closest group.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/GEO_Group"
-   ],
-   "id": 49
-  },
-  {
-   "t": "BHC",
-   "action": "add",
-   "from": null,
-   "to": "Large-cap Pharma",
-   "theme_add": null,
-   "confidence": "low",
-   "why": "Drug company (gastrointestinal, dermatology and other medicines) that also controls Bausch + Lomb eye care.",
-   "sources": [
-    "https://stockanalysis.com/stocks/bhc/company/"
-   ],
-   "id": 50
-  },
-  {
-   "t": "BNAI",
-   "action": "add",
-   "from": null,
-   "to": "AI Applications & Platforms",
-   "theme_add": null,
-   "confidence": "low",
-   "why": "Tiny company selling conversational AI assistants; it also bought Cataneo, a media-advertising software business.",
-   "sources": [
-    "https://www.nasdaq.com/articles/brand-engagement-network-q2-earnings-call-highlights"
-   ],
-   "id": 51
-  },
-  {
-   "t": "JCI",
-   "action": "keep",
-   "from": "HVAC & Building Systems",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Building systems and HVAC, including data-center chillers.",
-   "sources": [],
-   "id": 52
-  },
-  {
-   "t": "ITRI",
-   "action": "keep",
-   "from": "Gas Turbines & Grid Equipment",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Smart meters and utility grid networks.",
-   "sources": [],
-   "id": 53
-  },
-  {
-   "t": "GSAT",
-   "action": "keep",
-   "from": "Satellite Connectivity & Imaging",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Satellite operator; Amazon agreed to buy it, so it now trades on the deal. Remove once the deal closes.",
-   "sources": [],
-   "id": 54
-  },
-  {
-   "t": "DGX",
-   "action": "keep",
-   "from": "Genomics & Diagnostics",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Clinical diagnostic labs.",
-   "sources": [],
-   "id": 55
-  },
-  {
-   "t": "LH",
-   "action": "keep",
-   "from": "Genomics & Diagnostics",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Clinical diagnostic labs.",
-   "sources": [],
-   "id": 56
-  },
-  {
-   "t": "LIN",
-   "action": "keep",
-   "from": "Industrial Gases & Hydrogen",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Industrial gas producer.",
-   "sources": [],
-   "id": 57
-  },
-  {
-   "t": "AXON",
-   "action": "keep",
-   "from": "Defense Tech & Electronics",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Public-safety technology (TASER, body cameras, software).",
-   "sources": [],
-   "id": 58
-  },
-  {
-   "t": "NTNX",
-   "action": "keep",
-   "from": "Enterprise AI Infrastructure (Servers, Storage, HCI)",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Hyperconverged infrastructure software, which the sub-theme names.",
-   "sources": [],
-   "id": 59
-  },
-  {
-   "t": "ORCL",
-   "action": "keep",
-   "from": "Hyperscalers",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Large cloud infrastructure builder.",
-   "sources": [],
-   "id": 60
-  },
-  {
-   "t": "DUOL",
-   "action": "keep",
-   "from": "Consumer Apps",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Language-learning app.",
-   "sources": [],
-   "id": 61
-  },
-  {
-   "t": "HIMS",
-   "action": "keep",
-   "from": "Consumer Apps",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Direct-to-consumer telehealth app.",
-   "sources": [],
-   "id": 62
-  },
-  {
-   "t": "HALO",
-   "action": "keep",
-   "from": "Mid-cap Biotech",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Drug-delivery technology royalties.",
-   "sources": [],
-   "id": 63
-  },
-  {
-   "t": "ERIC",
-   "action": "keep",
-   "from": "Telecom Equipment & Test",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Mobile network equipment.",
-   "sources": [],
-   "id": 64
-  },
-  {
-   "t": "IRTC",
-   "action": "keep",
-   "from": "Diabetes & Cardio Devices",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Zio heart-rhythm monitors.",
-   "sources": [],
-   "id": 65
-  },
-  {
-   "t": "MRNA",
-   "action": "keep",
-   "from": "Mid-cap Biotech",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "mRNA drug and vaccine developer.",
-   "sources": [],
-   "id": 66
-  },
-  {
-   "t": "NRIX",
-   "action": "keep",
-   "from": "Oncology Biotech",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Clinical-stage drug developer with a cancer lead program.",
-   "sources": [],
-   "id": 67
-  },
-  {
-   "t": "HDB",
-   "action": "keep",
-   "from": "Global & EM Banks",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "India's large private bank.",
-   "sources": [],
-   "id": 68
-  },
-  {
-   "t": "HONA",
-   "action": "keep",
-   "from": "Commercial Aerospace",
-   "to": null,
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Honeywell's aerospace spin-off.",
-   "sources": [],
-   "id": 69
+   "id": 25
   },
   {
    "t": "MSI",
@@ -872,20 +335,207 @@
    "to": null,
    "theme_add": null,
    "confidence": "medium",
-   "why": "Public-safety radios, video security and dispatch software; communications equipment is still a fair home.",
+   "why": "public-safety radios and video; fine",
    "sources": [],
-   "id": 70
+   "id": 26
   },
   {
-   "t": "IBM",
+   "t": "JCI",
    "action": "keep",
-   "from": "Data & Observability",
+   "from": "HVAC & Building Systems",
    "to": null,
    "theme_add": null,
    "confidence": "medium",
-   "why": "Software is a core IBM segment next to consulting and mainframes; no clearly better single home.",
+   "why": "building systems maker, right home",
    "sources": [],
-   "id": 71
+   "id": 27
+  },
+  {
+   "t": "GSAT",
+   "action": "keep",
+   "from": "Satellite Connectivity & Imaging",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "satellite operator, right home",
+   "sources": [],
+   "id": 28
+  },
+  {
+   "t": "ITRI",
+   "action": "keep",
+   "from": "Gas Turbines & Grid Equipment",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "smart-meter and grid tech, right group",
+   "sources": [],
+   "id": 29
+  },
+  {
+   "t": "LIN",
+   "action": "keep",
+   "from": "Industrial Gases & Hydrogen",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "industrial gas maker, right home",
+   "sources": [],
+   "id": 30
+  },
+  {
+   "t": "APD",
+   "action": "keep",
+   "from": "Industrial Gases & Hydrogen",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "industrial gas maker, right home",
+   "sources": [],
+   "id": 31
+  },
+  {
+   "t": "DGX",
+   "action": "keep",
+   "from": "Genomics & Diagnostics",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "lab testing, right home",
+   "sources": [],
+   "id": 32
+  },
+  {
+   "t": "LH",
+   "action": "keep",
+   "from": "Genomics & Diagnostics",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "lab testing, right home",
+   "sources": [],
+   "id": 33
+  },
+  {
+   "t": "ORCL",
+   "action": "keep",
+   "from": "Hyperscalers",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "cloud/AI capacity buildout, deliberate",
+   "sources": [],
+   "id": 34
+  },
+  {
+   "t": "AXON",
+   "action": "keep",
+   "from": "Defense Tech & Electronics",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "public-safety tech, acceptable",
+   "sources": [],
+   "id": 35
+  },
+  {
+   "t": "ERIC",
+   "action": "keep",
+   "from": "Telecom Equipment & Test",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "telecom gear, right home",
+   "sources": [],
+   "id": 36
+  },
+  {
+   "t": "HIMS",
+   "action": "keep",
+   "from": "Consumer Apps",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "telehealth platform, acceptable",
+   "sources": [],
+   "id": 37
+  },
+  {
+   "t": "HALO",
+   "action": "keep",
+   "from": "Mid-cap Biotech",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "drug-delivery biotech, right home",
+   "sources": [],
+   "id": 38
+  },
+  {
+   "t": "SCHW",
+   "action": "keep",
+   "from": "Investment Banks & Brokers",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "broker, right home",
+   "sources": [],
+   "id": 39
+  },
+  {
+   "t": "DUOL",
+   "action": "keep",
+   "from": "Consumer Apps",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "consumer app, right home",
+   "sources": [],
+   "id": 40
+  },
+  {
+   "t": "NTNX",
+   "action": "keep",
+   "from": "Enterprise AI Infrastructure (Servers, Storage, HCI)",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "HCI software, right home",
+   "sources": [],
+   "id": 41
+  },
+  {
+   "t": "GWW",
+   "action": "keep",
+   "from": "Industrial Distribution & Rental",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "industrial distributor, right home",
+   "sources": [],
+   "id": 42
+  },
+  {
+   "t": "HDB",
+   "action": "keep",
+   "from": "Global & EM Banks",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Indian bank, right home",
+   "sources": [],
+   "id": 43
+  },
+  {
+   "t": "URI",
+   "action": "keep",
+   "from": "Industrial Distribution & Rental",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "equipment rental, right home",
+   "sources": [],
+   "id": 44
   },
   {
    "t": "META",
@@ -894,10 +544,65 @@
    "to": null,
    "theme_add": null,
    "confidence": "medium",
-   "why": "Ad-funded, but one of the biggest AI compute builders; current home is a fair choice.",
+   "why": "AI capex spender, deliberate home",
    "sources": [],
-   "id": 72
+   "id": 45
+  },
+  {
+   "t": "MRNA",
+   "action": "keep",
+   "from": "Mid-cap Biotech",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "mRNA biotech, right home",
+   "sources": [],
+   "id": 46
+  },
+  {
+   "t": "NRIX",
+   "action": "keep",
+   "from": "Oncology Biotech",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "protein-degradation biotech, right home",
+   "sources": [],
+   "id": 47
+  },
+  {
+   "t": "HONA",
+   "action": "keep",
+   "from": "Commercial Aerospace",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "aerospace spin-off, right home",
+   "sources": [],
+   "id": 48
+  },
+  {
+   "t": "GRMN",
+   "action": "keep",
+   "from": "Consumer Hardware",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "consumer devices, right home",
+   "sources": [],
+   "id": 49
+  },
+  {
+   "t": "IBM",
+   "action": "keep",
+   "from": "Data & Observability",
+   "to": null,
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "hybrid cloud/software/consulting mix; no clear better home",
+   "sources": [],
+   "id": 50
   }
  ],
- "checked": 72
+ "checked": 50
 }
