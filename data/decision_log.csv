@@ -944,26 +944,26 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-12-17,QLYS,watch,kq,thrust,Breadth thrust,Focus,0.15,96.0,Identity & Security Tools,98.8,steady,,-1.0,2.27,+10bp 10-yr yield → -2.4%,,,PCE inflation and Q3 GDP 2026-12-23,earnings date check only,earnings_only,none,unknown,,medium,3,0,,,,,pending
 2026-12-17,REGN,watch,vcp,thrust,Breadth thrust,Focus,0.183,92.0,Large-cap Biotech,81.0,steady,,-0.36,0.82,+10bp 10-yr yield → -0.9%,,,PCE inflation and Q3 GDP 2026-12-23,earnings date check only,earnings_only,none,unknown,,medium,3,0,,,,,pending
 2026-12-17,VRSN,watch,vcp,thrust,Breadth thrust,Focus,0.183,82.0,Internet Infrastructure,58.9,,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,1,0,,,,,pending
-2026-12-18,AMPL,cand,rotation,thrust,Choppy / mixed,Focus,0.272,98.0,Data & Observability,76.0,new,warming,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
+2026-12-18,AMPL,cand,rotation,thrust,Choppy / mixed,Focus,0.275,98.0,Data & Observability,76.0,new,warming,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
 2026-12-18,ANF,cand,pullback,thrust,Choppy / mixed,Focus,0.171,95.0,Consumer Brands,76.8,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
-2026-12-18,BJRI,cand,vcp,thrust,Choppy / mixed,Focus,0.194,89.0,Restaurants,72.2,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,1,0,,,,,pending
-2026-12-18,CART,cand,vcp,thrust,Choppy / mixed,Focus,0.194,86.0,E-Commerce Marketplaces,62.2,confirmed,,-1.08,0.82,+10bp 10-yr yield → -1.1%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
-2026-12-18,CRL,cand,rotation,thrust,Choppy / mixed,Focus,0.272,95.0,CROs,92.0,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
+2026-12-18,BJRI,cand,vcp,thrust,Choppy / mixed,Focus,0.181,89.0,Restaurants,72.2,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,1,0,,,,,pending
+2026-12-18,CART,cand,vcp,thrust,Choppy / mixed,Focus,0.181,86.0,E-Commerce Marketplaces,62.2,confirmed,,-1.08,0.82,+10bp 10-yr yield → -1.1%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
+2026-12-18,CRL,cand,rotation,thrust,Choppy / mixed,Focus,0.275,95.0,CROs,92.0,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
 2026-12-18,CYRX,cand,round,thrust,Choppy / mixed,Focus,0.21,94.0,Life Science Tools,88.1,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
-2026-12-18,EWTX,cand,vcp,thrust,Choppy / mixed,Focus,0.194,88.0,Mid-cap Biotech,71.8,steady,,-1.55,1.18,+10bp 10-yr yield → -1.6%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
+2026-12-18,EWTX,cand,vcp,thrust,Choppy / mixed,Focus,0.181,88.0,Mid-cap Biotech,71.8,steady,,-1.55,1.18,+10bp 10-yr yield → -1.6%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
 2026-12-18,FTNT,cand,round,thrust,Choppy / mixed,Focus,0.21,95.0,Cybersecurity Platforms,97.9,confirmed,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,3,0,,,,,pending
-2026-12-18,GKOS,cand,vcp,thrust,Choppy / mixed,Focus,0.194,98.0,Medical Devices,72.7,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
-2026-12-18,IQV,cand,rotation,thrust,Choppy / mixed,Focus,0.272,85.0,CROs,92.0,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,1,0,,,,,pending
+2026-12-18,GKOS,cand,vcp,thrust,Choppy / mixed,Focus,0.181,98.0,Medical Devices,72.7,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
+2026-12-18,IQV,cand,rotation,thrust,Choppy / mixed,Focus,0.275,85.0,CROs,92.0,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,1,0,,,,,pending
 2026-12-18,KNSA,cand,pullback,thrust,Choppy / mixed,Focus,0.171,97.0,Immunology & Inflammation,93.2,steady,,-3.58,-4.49,+10bp 10-yr yield → -1.8%; +1% dollar → -2.5%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,3,0,,,,,pending
 2026-12-18,LSCC,cand,round,thrust,Choppy / mixed,Focus,0.21,96.0,Post-Quantum Security,78.9,confirmed,,1.75,4.46,+10bp 10-yr yield → +1.7%; +1% oil → -0.3%; +1% dollar → +2.3%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,3,0,,,,,pending
 2026-12-18,NET,cand,round,thrust,Choppy / mixed,Focus,0.21,93.0,Cybersecurity Platforms,97.9,confirmed,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,3,0,,,,,pending
-2026-12-18,PACS,cand,vcp,thrust,Choppy / mixed,Focus,0.194,88.0,Healthcare Providers,88.5,new,warming,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
+2026-12-18,PACS,cand,vcp,thrust,Choppy / mixed,Focus,0.181,88.0,Healthcare Providers,88.5,new,warming,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
 2026-12-18,PRCH,cand,round,thrust,Choppy / mixed,Focus,0.21,98.0,P&C Insurers,48.6,fading,,-1.29,0.42,+1% oil → -0.2%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
 2026-12-18,PRCT,cand,round,thrust,Choppy / mixed,Focus,0.21,87.0,Medical Devices,72.7,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,1,0,,,,,pending
 2026-12-18,QLYS,cand,round,thrust,Choppy / mixed,Focus,0.21,97.0,Identity & Security Tools,98.5,confirmed,,-2.38,1.81,+10bp 10-yr yield → -2.5%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,3,0,,,,,pending
-2026-12-18,RVTY,cand,rotation,thrust,Choppy / mixed,Focus,0.272,92.0,Life Science Tools,88.1,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
+2026-12-18,RVTY,cand,rotation,thrust,Choppy / mixed,Focus,0.275,92.0,Life Science Tools,88.1,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
 2026-12-18,SAIL,cand,round,thrust,Choppy / mixed,Focus,0.21,95.0,Identity & Security Tools,98.5,confirmed,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,3,0,,,,,pending
-2026-12-18,TRGP,cand,rotation,thrust,Choppy / mixed,Focus,0.272,83.0,LNG & Midstream,69.9,confirmed,,2.28,-1.3,+10bp 10-yr yield → +1.3%; +1% oil → +0.2%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
+2026-12-18,TRGP,cand,rotation,thrust,Choppy / mixed,Focus,0.275,83.0,LNG & Midstream,69.9,confirmed,,2.28,-1.3,+10bp 10-yr yield → +1.3%; +1% oil → +0.2%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
 2026-12-18,WAT,cand,round,thrust,Choppy / mixed,Focus,0.21,87.0,Life Science Tools,88.1,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,1,0,,,,,pending
 2026-12-18,ZS,pick1,kq,thrust,Choppy / mixed,Focus,0.153,95.0,Cybersecurity Platforms,97.9,confirmed,,1.85,5.71,+1% dollar → +2.5%,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,3,0,,,,,pending
 2026-12-18,REPL,pick2,pullback,thrust,Choppy / mixed,Focus,0.171,99.0,Oncology Biotech,83.6,steady,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,3,0,,,,,pending
