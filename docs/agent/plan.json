@@ -1,95 +1,10 @@
 {
- "for_date": "2026-12-12",
- "written": "2026-12-12T15:09Z",
- "summary": "Nothing from last week's plan was built (the week went to the EP board, Market Health Score and new themes), and two decisions are now overdue. The Lined-up buys verdict date has arrived: the Nov 9-15 entries are finished at -0.45R over 30 trades, and all 72 fills are -0.62R marked with only 15% winners, so half of the kill rule is already met. The catalyst agent's kill rule hit last week, yet it now does more news work while the ideas its test needs get almost none. Best next step: build #1 (replay the Lined-up signals and decide) and #2 (cut the catalyst agent back), both small.",
+ "for_date": "2026-12-19",
+ "written": "2026-12-19T15:12Z",
+ "summary": "A new breadth thrust fired Dec 17 (495 stocks up 4%+) off a real washout (SPY 11.6% off its high, T2108 down to 24), and the playbook now says press. That makes this the first fresh, out-of-sample test of our 'is this thrust real' tells, but only if we write the check down before day 10 (Dec 31). Nothing from last week's plan was built again; Lined-up buys are now 80 fills at -0.70R, so that verdict is overdue. Best next step: build #1 (freeze the thrust check today, small) and then #2 (decide Lined-up buys).",
  "items": [
   {
-   "title": "Lined-up buys: run the replay and decide now (live half of the kill rule is met)",
-   "verdict": "test_first",
-   "cards": [
-    "R-2026-10-27-theme-lifecycle"
-   ],
-   "where": "lifecycle layer: Lined-up buys list (Best Setups / Brief), lifecycle.tracker, data/lineup_ledger.csv",
-   "how": "The Nov 9-15 cohort is finished: 30 fills, -0.45R, 23 stopped; the 7 that worked were defensives (PG, CB, CHD, DLTR, RSG, EG). All 72 fills: -0.62R marked, 15% winners, no entry week above 0. Replay the same signals through the backtest code (same fill, stop, 20-session hold) and, while there, fix the card to show results by entry week with open trades marked to today.",
-   "test": "Replay of the live Oct 26-Dec 11 signals: average R and win rate vs the live ledger. Also the lifecycle backtest split by breadth state for Nov 2026 only, to see if this was a weak-tape stretch the BUY rule should have filtered.",
-   "kill": "Replay also below 0R: retire the buy list (keep the theme stages as info). If the replay wins where live loses: the live code is wrong, fix it before judging.",
-   "effort": "S",
-   "priority": 1
-  },
-  {
-   "title": "Catalyst agent: cut it back (repeat, kill rule hit Dec 5)",
-   "verdict": "build",
-   "cards": [
-    "R-2026-11-25-ep-by-market",
-    "R-2026-12-05-ep-board",
-    "R-2026-10-11-setups-by-breadth"
-   ],
-   "where": "catalyst agent (7:12 AM scheduled task) + catalyst / calendar layers in decision.py",
-   "how": "No news layer reached t 1 over 778 ideas (catalyst -0.34, red flags 0.52, earnings -0.35, halves flip in all). Since then the agent took on EP board sweeps, and only 7 logged ideas got full research in 10 days, so the swing test is starved anyway. Keep: earnings date for every carded name, and a catalyst quality tag on each EP board name. Drop full research on swing candidates. Catalyst layer goes to info.",
-   "test": "Already decided by the pre-set rule. What stays testable: EP board names tagged real catalyst vs price-only, next open to 5 and 20 sessions vs SPY, after 50+ settled, t 2+ and same sign in both halves.",
-   "kill": "Tagged EPs no better than untagged after 50 settled: drop the tags and pull earnings dates from a free calendar in code; retire the agent.",
-   "effort": "S",
-   "priority": 2
-  },
-  {
-   "title": "Swing setups re-run by state, plus a Market Health Score split",
-   "verdict": "test_first",
-   "cards": [
-    "R-2026-10-14-trade-setups",
-    "R-2026-10-11-setups-by-breadth",
-    "R-2026-12-05-market-health-score"
-   ],
-   "where": "playbook_state (Focus / Selective / Avoid), trade_setups, review.py flag; mhealth as a possible size gate",
-   "how": "The setup review flag is 62 days old and getting worse: ATH Magnet -0.35R (123 signals), Leader Pullback -0.35R (163), Q-Flag now -0.18R. Re-run the state backtest with data through November. In the same run, split every setup by Market Health Score (6+ vs under 4), the question the score's own card says is worth asking.",
-   "test": "Existing backtest (buy close, stop 1 ADR, 5 sessions), per state and per health bucket, both halves. A setup moves to Avoid only if below 0R in both halves; health score counts only if it separates setups beyond the breadth regime already in use (both halves, t 2+).",
-   "kill": "Same verdicts as October: noise, clear the flag. Health score adds nothing beyond breadth regime: keep it as a gauge only.",
-   "effort": "S",
-   "priority": 3
-  },
-  {
-   "title": "EP board replay on daily bars",
-   "verdict": "test_first",
-   "cards": [
-    "R-2026-12-05-ep-board",
-    "R-2026-11-25-ep-by-market"
-   ],
-   "where": "ep_board (Pre-market tab, story writer)",
-   "how": "Built Dec 5-7 without a test, and price-only EPs already failed (ep-by-market). The code score can be replayed: open gap vs prior close as the pre-market gap, earnings from the volume proxy, and the same points for RS, group, near-high. Shorts by driver-basket membership.",
-   "test": "2025-26 daily bars: score buckets, open to close day 1 and next open to 10/20 sessions vs SPY, clustered by date, both halves, t 2+. High-score longs vs low-score gaps of the same size.",
-   "kill": "High-score longs no better than low-score gaps: keep the board as a news list only, no ranking claim.",
-   "effort": "M",
-   "priority": 4
-  },
-  {
-   "title": "4-week RS as a tiebreak inside leading groups (carried over)",
-   "verdict": "test_first",
-   "cards": [
-    "R-2026-11-24-rs-periods",
-    "R-2026-11-24-rs-fire-pullback"
-   ],
-   "where": "rs2w layer; tiebreak in launch.select, thrust_board, rs_fire",
-   "how": "Top 10% by 4-week RS beat their group by +4.3% over 20 sessions (t 3.5, both halves) while the 1-year RS was about 0 lately, but overlapping windows inflate the t. Tiebreak only if it holds.",
-   "test": "Non-overlapping 20-session windows, date-clustered, both halves; then the decade warehouse.",
-   "kill": "Edge under +1 pt or t under 2 on non-overlapping windows.",
-   "effort": "S",
-   "priority": 5
-  },
-  {
-   "title": "Lid breakouts: former-leader tag + breakout climate on the decade data (carried over)",
-   "verdict": "test_first",
-   "cards": [
-    "R-2026-11-28-lid-breakouts",
-    "R-2026-11-29-breakout-climate"
-   ],
-   "where": "basewatch (Base watch on the Brief): former-leader tag and climate line, info only",
-   "how": "Plain lid breakouts are flat; former leaders (+5.2% avg, 37% win, n 327) and quiet weeks (37% vs 21% win) separated them in both halves, but two years is about one cycle.",
-   "test": "11-year warehouse, weekly-close entry, clustered by week, t 2+ and same sign before and after 2020.",
-   "kill": "Former-leader lift under +2 pts or no surge gap on the decade data.",
-   "effort": "M",
-   "priority": 6
-  },
-  {
-   "title": "Thrust-quality score at day 10 (carried over)",
+   "title": "Dec 17 thrust: write down the day-10 check now, before we know the answer",
    "verdict": "test_first",
    "cards": [
     "R-2026-11-25-green-light-history",
@@ -97,22 +12,107 @@
     "R-2026-10-16-connector-beta",
     "R-2026-11-23-credit-confirm"
    ],
-   "where": "playbook_state post-thrust, setup_selector, thrust_board",
-   "how": "Four cards agree on a few events: real green lights followed deep washouts, had the 10-day ratio at 2+ by day 10, were led by high-beta groups, and credit held. One frozen day-10 score; info line until it passes.",
-   "test": "Pre-registered checks on the decade warehouse, every thrust, setup R days 11-30, next-open entry, clustered by thrust, same sign before and from 2024.",
-   "kill": "No separation before 2024: keep one post-thrust state.",
+   "where": "thrust_board (Post-thrust board) + playbook_state post-thrust; info line only, no size change",
+   "how": "Add a 'how this thrust is going' line: day N of 25, ratio10 vs the tell (2+ = real, 1 or less = failing), share of the real-recovery groups (AI hardware, copper, bitcoin miners, fintech) vs defensives in the top 20 sub-themes, credit vs its 20-day average, and high-beta RS 80+ vs plain RS 80+ since Dec 17. Freeze the four readings on day 10 (Dec 31) into a file so the result can't be fitted afterwards.",
+   "test": "Pre-registered forward test on this thrust (event 11): at day 10, call it real (ratio10 2+, AI/beta leading, credit holding) or failing; score it by SPY and the median $10+ stock at day 25 and 40, and whether high-beta RS 80+ beat plain RS 80+ (the washout card's claim). Add each later thrust the same way; the decade-warehouse version stays as the bigger test.",
+   "kill": "If the day-10 call is wrong on this thrust and the next one, drop the tell and keep one post-thrust state.",
+   "effort": "S",
+   "priority": 1
+  },
+  {
+   "title": "Lined-up buys: run the replay and decide (third week, now -0.70R)",
+   "verdict": "test_first",
+   "cards": [
+    "R-2026-10-27-theme-lifecycle"
+   ],
+   "where": "lifecycle layer: Lined-up buys list, lifecycle.tracker, data/lineup_ledger.csv",
+   "how": "80 fills, 74 closed at -0.70R average; every entry month is negative (Oct -1.0R, Nov -0.62R, Dec -0.47R). The 4 open Dec 16-18 fills are up because the thrust lifted everything, so decide before a tape tailwind makes the list look fixed. Replay the same Oct 26-Dec 18 signals through the backtest code and show results by entry week on the card.",
+   "test": "Replay vs live ledger: same fill, stop and 20-session hold. Split the backtest by breadth state to see whether the 'breadth not weak' gate should have kept it off in November.",
+   "kill": "Replay also below 0R: retire the buy list, keep the theme stages as info. Replay wins where live loses: the live code is wrong; fix before judging.",
+   "effort": "S",
+   "priority": 2
+  },
+  {
+   "title": "Re-check which setups to press in post-thrust (verdicts are 69 days old)",
+   "verdict": "test_first",
+   "cards": [
+    "R-2026-10-14-trade-setups",
+    "R-2026-10-11-setups-by-breadth",
+    "R-2026-12-05-market-health-score"
+   ],
+   "where": "playbook_state Focus / Selective / Avoid; review.py flag; mhealth as a possible size gate",
+   "how": "The playbook is saying 'press, size up' from verdicts set in October, and the review flag shows ATH Magnet -0.31R and Leader Pullback -0.24R lately. Re-run the per-state backtest with data through December, and in the same run split each setup by Market Health Score (6+ vs under 4).",
+   "test": "Existing backtest (buy close, stop 1 ADR, 5 sessions) per state, both halves. A setup changes verdict only if both halves agree; health score counts only if it separates setups beyond the breadth regime (t 2+, both halves).",
+   "kill": "Same verdicts as October: clear the flag. Health score adds nothing beyond breadth: gauge only.",
+   "effort": "S",
+   "priority": 3
+  },
+  {
+   "title": "Catalyst agent: cut it back (third week, kill rule hit Dec 5)",
+   "verdict": "build",
+   "cards": [
+    "R-2026-11-25-ep-by-market",
+    "R-2026-12-05-ep-board",
+    "R-2026-10-11-setups-by-breadth"
+   ],
+   "where": "catalyst agent (7:12 AM task) + catalyst / calendar layers in decision.py",
+   "how": "Over 884 settled ideas no news layer reaches t 1 and the halves flip on all of them (catalyst t -0.34, red flags 0.21, earnings -0.35). Keep earnings dates for every carded name and a real-catalyst tag on EP board names; drop full research on swing candidates. Saves Claude usage every weekday.",
+   "test": "Already decided by the pre-set rule. Still testable: EP board names tagged real catalyst vs price-only, next open to 5 / 20 sessions vs SPY, 50+ settled, t 2+, both halves.",
+   "kill": "Tagged EPs no better than untagged after 50: pull earnings dates from a free calendar in code and retire the agent.",
+   "effort": "S",
+   "priority": 4
+  },
+  {
+   "title": "EP board replay on daily bars (carried over)",
+   "verdict": "test_first",
+   "cards": [
+    "R-2026-12-05-ep-board",
+    "R-2026-11-25-ep-by-market"
+   ],
+   "where": "ep_board (Pre-market tab, story writer)",
+   "how": "Built without a test while price-only EPs already failed. Replay the score on 2025-26 daily bars: open gap as the pre-market gap, volume proxy for earnings, same points for RS, group and near-high; shorts by driver basket.",
+   "test": "Score buckets, open to close day 1 and next open to 10 / 20 sessions vs SPY, clustered by date, both halves, t 2+; high-score longs vs low-score gaps of the same size.",
+   "kill": "High-score longs no better than low-score gaps: keep it as a news list, no ranking claim.",
+   "effort": "M",
+   "priority": 5
+  },
+  {
+   "title": "4-week RS as a tiebreak inside leading groups (carried over)",
+   "verdict": "test_first",
+   "cards": [
+    "R-2026-11-24-rs-periods",
+    "R-2026-11-24-rs-fire-pullback",
+    "R-2026-12-17-ride5-pullback-speed"
+   ],
+   "where": "rs2w layer; tiebreak in launch.select, thrust_board, rs_fire",
+   "how": "Top 10% by 4-week RS beat their group by +4.3% over 20 sessions (t 3.5, both halves), but overlapping windows inflate the t. This week's 5 EMA card agrees the group does the work (+2.9% vs -0.3%, t 5.3) and the pullback adds nothing, so a stock-level tiebreak inside the group is the open question.",
+   "test": "Non-overlapping 20-session windows, date-clustered, both halves; then the decade warehouse.",
+   "kill": "Edge under +1 pt or t under 2 on non-overlapping windows.",
+   "effort": "S",
+   "priority": 6
+  },
+  {
+   "title": "Catalyst map: do the tied stocks that haven't moved yet catch up?",
+   "verdict": "test_first",
+   "cards": [
+    "R-2026-12-16-catalyst-map"
+   ],
+   "where": "catalyst_map (v3 Groups), info only",
+   "how": "New this week and untested. The card's own claim is that when a catalyst fires, its strongest-linked stocks that have not moved yet catch up. That can be replayed in code over the 280 sessions already mapped.",
+   "test": "Fire day, linked laggards (bottom half of the group's move that day) from next open to 1 / 5 sessions vs the same stocks on non-fire days and vs the group, by date, both halves, t 2+. Caveat: thresholds were tuned on the same year.",
+   "kill": "Laggards no better than the group or their own normal days: keep it as a 'what's in play' list only.",
    "effort": "M",
    "priority": 7
   },
   {
-   "title": "Launch picks: one-per-group cap (replay only)",
+   "title": "Launch picks: keep watching, replay a one-per-group cap",
    "verdict": "watch",
    "cards": [
     "R-2026-10-25-what-made-them-go",
     "R-2026-10-16-three-month-picks"
    ],
-   "where": "launch.select / launch.replay",
-   "how": "21 filled picks: -4.2% avg, +0.4 pts vs SPY, 43% up; 5 stopped averaging -17%. Five of the 21 are IT Services & Consulting, so the book is concentrated. Too early to judge the 13-week holds; replay with and without a cap.",
+   "where": "launch.select / launch.replay (the approved headline picks)",
+   "how": "24 filled picks average about -0.8 pts vs SPY, 6 stopped, none has finished its 13 weeks yet; the book still leans on IT Services. Too early to judge; replay with and without a cap.",
    "test": "launch.replay both ways on every past week: 13-week return vs SPY, worst open-book drawdown, both halves.",
    "kill": "Cap costs more than 1 pt or flips a half negative: keep the current rule.",
    "effort": "S",
@@ -123,26 +123,26 @@
  "retire": [
   {
    "target": "catalyst agent (full news research on swing candidates)",
-   "why": "Kill rule hit Dec 5, repeated: no news layer at |t| 1+ over 778 ideas; keep earnings dates + EP tags (#2)."
+   "why": "Third week: no news layer at |t| 1+ over 884 settled ideas, halves flip; keep earnings dates and EP tags (#4)."
   },
   {
    "target": "who_won_close",
-   "why": "Ninth week: IC about 0 in both halves."
+   "why": "Tenth week: IC about 0 in both halves."
   },
   {
    "target": "market_health",
-   "why": "Repeat: no forward edge, halves disagree; the new Market Health Score gauge covers the description."
+   "why": "No forward edge, halves disagree; the Market Health Score gauge covers it."
   },
   {
    "target": "dips",
-   "why": "Repeat: reclaim entries no better than the plain touch; rs_fire covers 21 EMA entries in leading groups."
+   "why": "Reclaim entries no better than the plain touch; rs_fire covers 21 EMA entries in leading groups."
   }
  ],
  "registry_updates": [
   {
    "layer": "catalyst",
    "to": "info",
-   "why": "Forward test failed its pre-set bar; halves flip on every news measure."
+   "why": "Forward test failed its pre-set bar; t -0.34, halves +0.9% / -2.2%."
   },
   {
    "layer": "who_won_close",
@@ -155,36 +155,21 @@
    "why": "No forward edge, halves disagree."
   },
   {
-   "layer": "position_exits",
-   "to": "live",
-   "why": "Weekly close under the 50-week EMA exit is part of the approved Launch picks."
+   "layer": "dips",
+   "to": "retired",
+   "why": "No edge over any uptrend day (t 0.0 to 0.5)."
   }
  ],
  "card_updates": [
   {
-   "card": "R-2026-11-28-lid-catalyst",
+   "card": "R-2026-12-17-ride5-pullback-speed",
    "integrated": "rejected",
-   "why": "Repeat: a recent beat did not help lid breakouts."
+   "why": "Pullback speed adds nothing (t 0.04) and the pullback adds nothing over any leading-group stock (t -0.2); the group filter it confirms is already in theme_strength / rs_fire. Re-test 'fast drop inside a leading group' in ~6 months."
   },
   {
-   "card": "R-2026-11-25-ep-by-market",
+   "card": "R-2026-10-17-close-location",
    "integrated": "rejected",
-   "why": "Repeat: price-only EPs have no edge; only the tagged forward test and the EP board replay remain."
-  },
-  {
-   "card": "R-2026-11-25-failed-pop-shorts",
-   "integrated": "rejected",
-   "why": "Repeat: all the edge came from one pullback week."
-  },
-  {
-   "card": "R-2026-11-26-intraday-pivot",
-   "integrated": "rejected",
-   "why": "Repeat: pivot entries net the same as the daily touch."
-  },
-  {
-   "card": "R-2026-11-26-rs-dots-breakouts",
-   "integrated": "rejected",
-   "why": "Repeat: no edge as a breakout filter or exit."
+   "why": "Duplicate of who-won-the-close; IC about 0."
   }
  ]
 }
