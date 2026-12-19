@@ -59,7 +59,7 @@ function oracleLine(vals, w, h, lo, hi) {
 function renderOracleBody(app, S) {
   const O = (DATA.themes || {}).oracle;
   if (!O) { app.append($('<div class="card empty">Oracle data appears after the next data run.</div>')); return; }
-  UI.or = UI.or || { side: lsGet("orSide", "strong"), coh: lsGet("orCoh", "d5"), view: lsGet("orView", "stocks"), hl: null, log: lsGet("orLog", "0") === "1", sub: lsGet("orSub", ""), pg: 0, flt: lsGet("orFlt", "all"), bk: lsGet("orBk", "") };
+  UI.or = UI.or || { side: lsGet("orSide", "strong"), coh: lsGet("orCoh", "d5"), view: lsGet("orView", "stocks"), hl: null, log: lsGet("orLog", "0") === "1", sub: lsGet("orSub", ""), subPin: lsGet("orSubPin", "0") === "1", pg: 0, flt: lsGet("orFlt", "all"), bk: lsGet("orBk", "") };
   const U = UI.or, live = !!S, subs = U.view === "subs" && O.subs;
   app.append(orSessionBar(S));
   const weakSide = U.side === "weak" && O.wcohorts;   // strongest (best return first) or weakest (worst return first)
@@ -143,7 +143,7 @@ function renderOracleBody(app, S) {
     bkBar.append(box); });
   const qi = $(`<input type="search" class="orq" placeholder="${subs ? "Find a sub-theme (or a ticker it holds)" : "Find a ticker or company"}" aria-label="Find">`); qi.value = U.q || "";
   let qt = null;
-  qi.addEventListener("input", () => { clearTimeout(qt); qt = setTimeout(() => { U.q = qi.value; U.pg = 0; U.hl = null; U.sub = "";
+  qi.addEventListener("input", () => { clearTimeout(qt); qt = setTimeout(() => { U.q = qi.value; U.pg = 0; U.hl = null; U.sub = ""; U.subPin = false; lsSet("orSubPin", "0");
     rerenderPanel(); const n = PQ(".orq"); if (n) { n.focus(); n.setSelectionRange(n.value.length, n.value.length); } }, 250); });
   f.append(qi);
   f.after(bkBar);
@@ -242,7 +242,10 @@ function renderOracleBody(app, S) {
   // ---- a picked sub-theme's stocks (Adam, Oct 30: "select a sub-theme and have its stocks show below") ----
   if (subs) {
     const allSubs = Object.keys(O.subs).sort();
-    if (!U.sub || !O.subs[U.sub]) U.sub = list[0];
+    // Dec 19, 2026 (Adam: Post-Quantum Security showed in the table while the charts below were still a sub-theme picked earlier):
+    // the stocks panel follows the table — a saved pick that isn't in the visible list falls back to its first row, unless it was
+    // chosen from the dropdown (U.subPin), which can name any sub-theme
+    if (!U.sub || !O.subs[U.sub] || (list.length && !list.includes(U.sub) && !U.subPin)) U.sub = list[0];
     const g = O.subs[U.sub], mem = (g ? g.members : []).filter(t => O.rows[t]);
     const stockSeries = (t) => { const c = O.rows[t].c.slice(); if (live) { const L = liveRow(t); if (L && L.price) c.push(L.price); } return c; };
     const sec = $(`<section class="card orpick"><div class="head"><h2>Stocks in <span class="orpickname"></span> <span class="meta">· ${mem.length} stocks, best 180D first · pick another sub-theme from the list or click one in the table above</span></h2>
@@ -258,9 +261,11 @@ function renderOracleBody(app, S) {
             <td class="num">${r.rsr ?? "–"}</td>${adrCell(r)}${retCells(r.r)}${todayCell(todayOf(t, false))}${orAccCell(r.ac)}</tr>`; }).join("")}
         </tbody></table></div></section>`));
     }
-    sec.querySelector("select").addEventListener("change", (e) => { U.sub = e.target.value; lsSet("orSub", U.sub); U.hl = null; rerenderPanel(); });
+    sec.querySelector("select").addEventListener("change", (e) => { U.sub = e.target.value; U.subPin = true; lsSet("orSub", U.sub); lsSet("orSubPin", "1"); U.hl = null; rerenderPanel(); });
     sec.querySelector(".orpicktv").addEventListener("click", () => tsDownload("oracle-" + (U.sub || "").replace(/[^a-z0-9]+/gi, "-").toLowerCase(), [{ name: "Oracle - " + U.sub, ticks: mem }]));
-    tbl.querySelectorAll("tr[data-t]").forEach(tr => tr.addEventListener("click", (ev) => { if (ev.target.closest("a.tkl")) return; U.sub = tr.dataset.t; lsSet("orSub", U.sub); U.hl = null; rerenderPanel();
+    // a ticker clicked inside a sub-theme row also picks that sub-theme (its details still open) and highlights the ticker in the charts
+    tbl.querySelectorAll("tr[data-t]").forEach(tr => tr.addEventListener("click", (ev) => { const a = ev.target.closest("a.tkl");
+      U.sub = tr.dataset.t; U.subPin = false; lsSet("orSub", U.sub); lsSet("orSubPin", "0"); U.hl = a ? a.dataset.t : null; rerenderPanel();
       setTimeout(() => { const c = PQ(".orpick"); if (c) c.scrollIntoView({ behavior: "smooth", block: "start" }); }, 60); }));
   }
   app.querySelectorAll(".orbkp").forEach(b => b.addEventListener("click", (ev) => { ev.stopPropagation(); orToggleBucket(b.dataset.b, b.dataset.g); rerenderPanel(); }));

@@ -720,6 +720,9 @@ Read the entry for the module you're working on (grep for its file name). Add ne
   side is now ONE list = top 20 by dollars ∪ top 20 by share (~35–40 rows); Rank by only sets the order (chip click clears AUTOSORT for the
   card); rows need 20+ sessions of history before the window (new listing AIOK showed 7,141× normal volume); table scrolls with a sticky header.
   Stocks → **Leadership** sub-tab (Oct 31, Adam; `sleaders`, `renderLeadership`) = v1 Market health card (`healthCard`, `DATA.themes.leadership`).
+  Dec 19, 2026 (Adam: Post-Quantum Security in the table, charts still showing an older pick): the stocks panel follows the visible
+  sub-theme list (a saved pick not in it falls back to row 1 unless chosen from the dropdown, `U.subPin` / ls orSubPin); clicking a ticker
+  inside a sub-theme row picks that row and highlights the ticker.
 - **Tab speed (Nov 7, 2026; Adam: "v3 is pretty slow, a couple seconds per tab click")** (template.html, v1 + v3): each tab renders into
   its own `.pane` inside `.panel`; leaving a tab only hides it (`.panel > .pane:not(.on) { content-visibility: hidden }`, which keeps the
   browser's layout), so returning is a style flip. `PANES[tab] = {el, ver}` is reused only while `ver === VIEW_VER`; `bumpView()` (every
