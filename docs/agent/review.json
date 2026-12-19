@@ -1,21 +1,21 @@
 {
- "for_date": "2026-12-11",
- "written": "2026-12-12T14:15Z",
- "summary": "No layer passed its test this week, so nothing should change in the ranking. The forward log grew to 778 settled ideas over 35 dates (115 new), but the news tests barely moved because the news research now goes mostly to Launch and Lined-up names, which this log does not track. The last five days of swing picks did badly and the setup review flag is still on.",
+ "for_date": "2026-12-18",
+ "written": "2026-12-19T14:15Z",
+ "summary": "No layer passed its test this week, so nothing should change the rankings. The macro-fit layer (rates, oil, dollar) still shows no edge: stocks with a tailwind did about the same as stocks with a headwind over 7,011 past signals. The forward log now has 884 settled ideas over 40 dates, enough to read but every layer's result flips sign between the first and second half, which is what noise looks like. The Top 2 scoreboard is flat to slightly negative (78 closed picks, avg -0.2%).",
  "findings": [
-  "Macro fit (backtest, 6,983 signals): tailwind +0.67% (n 1,066) vs headwind +0.69% (n 855), t 0.04, halves -0.79 / +0.84 pts (signs differ). 20-day version: t -0.94, both halves slightly negative. Not proven.",
-  "Forward log vs SPY, 5 days, 778 ideas / 35 dates: candidates -1.24% (n 579), watch +2.28% (n 129), pick1 +1.05% and pick2 +0.08% (n 35 each). Holds overlap, one market stretch.",
-  "Newest 115 (cards Nov 27-Dec 3): +0.77% vs SPY overall, but pick1 -4.5% and pick2 -4.4% (5 each). Far too few to judge.",
-  "Catalyst positive +0.49% (n 65) vs negative/none -1.44% (n 57), t -0.34, halves flip, 12 dates (same as last week). Red flags: clean -1.03% (n 89) vs flagged -0.23% (n 61), t 0.52, halves flip, 17 dates. Not proven.",
-  "Earnings in hold: outside +0.93% (n 34) vs inside -0.19% (n 25), t -0.35, halves flip, 6 dates, no new data. 4+ supports +0.45% (n 28) vs 2 or fewer -0.10% (n 392), t 0.62, 14 dates. Not proven.",
-  "Macro tailwind (forward): -1.19% (n 192) vs headwind +0.10% (n 140), t 1.06, halves flip, 19 dates. Brief risk: still no low-risk days, untestable. No warnings vs 2+: no usable paired dates.",
-  "News coverage gap: on the 10 card dates Nov 30-Dec 11, only 7 logged ideas got full news research (three days had none checked at all). Launch, Lined-up, theme and EP names take the 15 full slots and are not in decision_log.",
-  "Top 2 scoreboard: 70 closed, avg +0.25%, 40% winners, +2.1 pts vs candidate average. The 7 newly closed averaged -4.5% (candidates -2.3%). Round Number +2.2% (n 29), ATH Magnet -2.1% (13), Rotation -1.6% (11).",
-  "Launch picks (13-week holds, too early to judge): 21 filled, avg -4.2%, +0.4 pts vs SPY; 5 stopped out, averaging -17%. Setup review flag on: ATH Magnet -0.35R (123 signals), Leader Pullback -0.35R (163), Q-Flag -0.18R (17)."
+  "macro_fit (backtest, 7,011 signals): tailwind +0.50% vs headwind +0.63%, t -0.23, halves -1.3% / +0.9% - NOT PASSED, info only.",
+  "catalyst_positive (forward, n 68 vs 58): +0.5% vs -1.4%, t -0.34, halves +0.9% / -2.2% - not passed (sign flips).",
+  "red_flags (forward, n 90 vs 66): flagged names -0.0% vs unflagged -1.0%, t 0.21, halves flip - not passed; flags did not warn of weaker results.",
+  "earnings_in_hold (n 34 vs 25): +0.9% vs -0.2%, t -0.35, halves +3.2% / -5.1% - not passed, sample small.",
+  "macro_tailwind (forward, n 211 vs 159): -1.2% vs -0.1%, t 0.71, halves +3.0% / -0.9% - not passed (agrees with the backtest: no edge).",
+  "more_support (n 28 vs 462): +0.5% vs -0.05%, t 0.62 - not passed; only 28 ideas had 4+ supporting layers. no_warnings and brief_low_risk have too few rows for a t-test.",
+  "By role (settled 5-day results): pick1 +0.56% (n 40), pick2 +0.04% (n 40), watch +2.8% (n 149), other candidates -1.1% (n 655). Differences are not tested here; treat as descriptive.",
+  "Top 2 scoreboard: 78 closed picks, avg -0.2% (rank 1 +0.29%, rank 2 -0.74%); 12 had no fill. Setup review flag is ON: thrust on 12-17, ATH Magnet -0.31R and Leader Pullback -0.24R slumps, leadership rotated, setups last reviewed 69 days ago."
  ],
  "proposals": [
-  "No ranking changes: no layer PASSED. All stay information-only.",
-  "Your call: keep the news tests alive by reserving a few of the 15 full-research slots for the logged swing ideas, or by logging Launch and Lined-up names too. At the current rate these tests will take many months to reach a verdict.",
-  "Worth a manual setup review (your call): ATH Magnet and Leader Pullback slumps have deepened since last week (about -0.23R to -0.35R), Q-Flag is now flagged too, and it has been 62 days."
+  "No changes yet: no layer has PASSED (t = 2 over 20+ dates with the same sign in both halves), so no layer should move any ranking.",
+  "Keep macro_fit, catalyst, red flags and the macro brief as information only; do not use them to filter or re-rank picks.",
+  "For Adam to consider: the setup review flag has been on a long time (69 days since review). ATH Magnet and Leader Pullback are slumping while the post-thrust playbook favours Rotation Rookie, Round Number Magnet and VCP. A setup review is worth scheduling; this needs your approval.",
+  "Keep logging; re-check when high-support ideas reach roughly 60+ settled rows."
  ]
 }
