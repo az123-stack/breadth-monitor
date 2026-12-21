@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "asof": "2026-12-21T06:45",
+ "asof": "2026-12-21T06:56",
  "data_date": "2026-12-18",
  "longs": [
   {
@@ -14,7 +14,7 @@
      "peers": [
       {
        "t": "TWST",
-       "gap": 0.0822
+       "gap": 0.0872
       },
       {
        "t": "TXG",
@@ -22,7 +22,7 @@
       },
       {
        "t": "ADPT",
-       "gap": 0.0471
+       "gap": 0.0456
       },
       {
        "t": "TEM",
@@ -51,15 +51,15 @@
    "extra": false,
    "name": "Twist Bioscience Corporation",
    "sub": "Genomics & Diagnostics",
-   "gap": 0.0822,
-   "gap_adr": 1.04,
+   "gap": 0.0872,
+   "gap_adr": 1.11,
    "rs": 98.0,
    "off_hi": -0.4066,
    "adr": 7.88,
    "dv": 315,
    "score": 4,
    "why": [
-    "EP-size gap +8%",
+    "EP-size gap +9%",
     "RS 98",
     "second catalyst: Genomics & Diagnostics gapping +2.7%"
    ],
@@ -77,8 +77,8 @@
    "extra": true,
    "name": "Mineralys Therapeutics, Inc. Common Stock",
    "sub": null,
-   "gap": 0.2017,
-   "gap_adr": 3.29,
+   "gap": 0.2025,
+   "gap_adr": 3.3,
    "rs": 2.0,
    "off_hi": -0.6635,
    "adr": 6.14,
@@ -102,8 +102,8 @@
    "extra": true,
    "name": "X-Energy, Inc. Class A Common Stock",
    "sub": null,
-   "gap": 0.1388,
-   "gap_adr": 1.61,
+   "gap": 0.142,
+   "gap_adr": 1.64,
    "rs": 4.0,
    "off_hi": -0.7357,
    "adr": 8.63,
@@ -189,14 +189,14 @@
    "names": [
     {
      "t": "GOOGL",
-     "gap": 0.041,
+     "gap": 0.0405,
      "how": "investor, TPU and cloud partner",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "AMZN",
-     "gap": 0.0152,
+     "gap": 0.0156,
      "how": "major investor, primary cloud and Trainium partner",
      "tie": "partial",
      "beta": 0.72
@@ -206,32 +206,32 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0245,
+   "gap": 0.0264,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "URA",
-   "proxy_gap": 0.0152,
-   "drive": 0.0152,
+   "proxy_gap": 0.0158,
+   "drive": 0.0158,
    "names": [
     {
      "t": "UEC",
-     "gap": 0.0368,
+     "gap": 0.0351,
      "how": "uranium miner",
      "tie": "critical",
      "beta": 1.55
     },
     {
      "t": "DNN",
-     "gap": 0.0049,
+     "gap": 0.0243,
      "how": "uranium developer",
      "tie": "critical",
      "beta": 1.22
     },
     {
      "t": "CCJ",
-     "gap": 0.0143,
+     "gap": 0.0136,
      "how": "uranium miner and fuel",
      "tie": "critical",
      "beta": 1.01
@@ -252,21 +252,21 @@
     },
     {
      "t": "UUUU",
-     "gap": 0.0508,
+     "gap": 0.0511,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.45
     },
     {
      "t": "OKLO",
-     "gap": 0.0297,
+     "gap": 0.027,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.67
     },
     {
      "t": "SMR",
-     "gap": 0.0129,
+     "gap": 0.013,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.53
