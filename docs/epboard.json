@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "asof": "2026-12-21T06:23",
+ "asof": "2026-12-21T06:34",
  "data_date": "2026-12-18",
  "longs": [
   {
@@ -14,7 +14,7 @@
      "peers": [
       {
        "t": "TWST",
-       "gap": 0.0828
+       "gap": 0.0822
       },
       {
        "t": "TXG",
@@ -22,11 +22,11 @@
       },
       {
        "t": "ADPT",
-       "gap": 0.0468
+       "gap": 0.0471
       },
       {
        "t": "TEM",
-       "gap": 0.036
+       "gap": 0.0368
       },
       {
        "t": "HTFL",
@@ -51,8 +51,8 @@
    "extra": false,
    "name": "Twist Bioscience Corporation",
    "sub": "Genomics & Diagnostics",
-   "gap": 0.0828,
-   "gap_adr": 1.05,
+   "gap": 0.0822,
+   "gap_adr": 1.04,
    "rs": 98.0,
    "off_hi": -0.4066,
    "adr": 7.88,
@@ -149,19 +149,42 @@
    "extra": true,
    "name": "X-Energy, Inc. Class A Common Stock",
    "sub": null,
-   "gap": 0.1257,
-   "gap_adr": 1.46,
+   "gap": 0.1209,
+   "gap_adr": 1.4,
    "rs": 4.0,
    "off_hi": -0.7357,
    "adr": 8.63,
    "dv": 67,
    "score": 1,
    "why": [
-    "EP-size gap +13%"
+    "EP-size gap +12%"
    ],
    "warn": [
     "-74% off its high"
    ],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "APG",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "APi Group Corporation",
+   "sub": null,
+   "gap": 0.0706,
+   "gap_adr": 2.16,
+   "rs": 77.0,
+   "off_hi": -0.0798,
+   "adr": 3.27,
+   "dv": 147,
+   "score": 1,
+   "why": [
+    "gap +7.1%",
+    "near its high"
+   ],
+   "warn": [],
    "earn": null,
    "news": null
   }
@@ -202,25 +225,25 @@
   {
    "name": "Anthropic",
    "why": "Anthropic's growth drives cloud and chip demand at its investors",
-   "gap": 0.026,
+   "gap": 0.0266,
    "same": 1.0,
    "n": 2,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.026,
+   "drive": 0.0266,
    "names": [
     {
      "t": "GOOGL",
-     "gap": 0.0383,
+     "gap": 0.039,
      "how": "investor, TPU and cloud partner",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "AMZN",
-     "gap": 0.0137,
+     "gap": 0.0141,
      "how": "major investor, primary cloud and Trainium partner",
      "tie": "partial",
      "beta": 0.72
@@ -230,7 +253,7 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0202,
+   "gap": 0.0229,
    "same": 1.0,
    "n": 8,
    "fires": true,
@@ -241,7 +264,7 @@
    "names": [
     {
      "t": "UEC",
-     "gap": 0.0261,
+     "gap": 0.0298,
      "how": "uranium miner",
      "tie": "critical",
      "beta": 1.55
@@ -255,7 +278,7 @@
     },
     {
      "t": "CCJ",
-     "gap": 0.0131,
+     "gap": 0.0134,
      "how": "uranium miner and fuel",
      "tie": "critical",
      "beta": 1.01
@@ -276,21 +299,21 @@
     },
     {
      "t": "UUUU",
-     "gap": 0.0372,
+     "gap": 0.0518,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.45
     },
     {
      "t": "OKLO",
-     "gap": 0.0224,
+     "gap": 0.0259,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.67
     },
     {
      "t": "SMR",
-     "gap": 0.0064,
+     "gap": 0.0065,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.53
