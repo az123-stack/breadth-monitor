@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "asof": "2026-12-21T06:34",
+ "asof": "2026-12-21T06:45",
  "data_date": "2026-12-18",
  "longs": [
   {
@@ -77,8 +77,8 @@
    "extra": true,
    "name": "Mineralys Therapeutics, Inc. Common Stock",
    "sub": null,
-   "gap": 0.2025,
-   "gap_adr": 3.3,
+   "gap": 0.2017,
+   "gap_adr": 3.29,
    "rs": 2.0,
    "off_hi": -0.6635,
    "adr": 6.14,
@@ -95,53 +95,6 @@
    "news": null
   },
   {
-   "t": "VST",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Independent Power Producers moving together",
-     "detail": "group gapping +2.3%, #29 on Strength",
-     "peers": [
-      {
-       "t": "VST",
-       "gap": 0.0625
-      },
-      {
-       "t": "CEG",
-       "gap": 0.0113
-      },
-      {
-       "t": "NRG",
-       "gap": 0.0113
-      },
-      {
-       "t": "TLN",
-       "gap": 0.0084
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Vistra Corp.",
-   "sub": "Independent Power Producers",
-   "gap": 0.0625,
-   "gap_adr": 1.51,
-   "rs": 40.0,
-   "off_hi": -0.2339,
-   "adr": 4.13,
-   "dv": 816,
-   "score": 1,
-   "why": [
-    "gap +6.2%",
-    "second catalyst: Independent Power Producers gapping +2.3%"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
-  },
-  {
    "t": "XE",
    "side": "long",
    "cats": [],
@@ -149,15 +102,15 @@
    "extra": true,
    "name": "X-Energy, Inc. Class A Common Stock",
    "sub": null,
-   "gap": 0.1209,
-   "gap_adr": 1.4,
+   "gap": 0.1388,
+   "gap_adr": 1.61,
    "rs": 4.0,
    "off_hi": -0.7357,
    "adr": 8.63,
    "dv": 67,
    "score": 1,
    "why": [
-    "EP-size gap +12%"
+    "EP-size gap +14%"
    ],
    "warn": [
     "-74% off its high"
@@ -198,15 +151,15 @@
    "extra": false,
    "name": "Teck Resources Limited",
    "sub": "Copper Miners",
-   "gap": -0.0322,
-   "gap_adr": -1.01,
+   "gap": -0.0351,
+   "gap_adr": -1.1,
    "rs": 44.0,
    "off_hi": -0.2732,
    "adr": 3.19,
    "dv": 154,
    "score": 2,
    "why": [
-    "gap -3.2%",
+    "gap -3.5%",
     "downtrend, -27% off high",
     "Copper Miners weak (#154)"
    ],
@@ -225,25 +178,25 @@
   {
    "name": "Anthropic",
    "why": "Anthropic's growth drives cloud and chip demand at its investors",
-   "gap": 0.0266,
+   "gap": 0.0281,
    "same": 1.0,
    "n": 2,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0266,
+   "drive": 0.0281,
    "names": [
     {
      "t": "GOOGL",
-     "gap": 0.039,
+     "gap": 0.041,
      "how": "investor, TPU and cloud partner",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "AMZN",
-     "gap": 0.0141,
+     "gap": 0.0152,
      "how": "major investor, primary cloud and Trainium partner",
      "tie": "partial",
      "beta": 0.72
@@ -253,7 +206,7 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0229,
+   "gap": 0.0245,
    "same": 1.0,
    "n": 8,
    "fires": true,
@@ -264,7 +217,7 @@
    "names": [
     {
      "t": "UEC",
-     "gap": 0.0298,
+     "gap": 0.0368,
      "how": "uranium miner",
      "tie": "critical",
      "beta": 1.55
@@ -278,42 +231,42 @@
     },
     {
      "t": "CCJ",
-     "gap": 0.0134,
+     "gap": 0.0143,
      "how": "uranium miner and fuel",
      "tie": "critical",
      "beta": 1.01
     },
     {
      "t": "NXE",
-     "gap": 0.0303,
+     "gap": 0.0224,
      "how": "uranium developer",
      "tie": "critical",
      "beta": 0.96
     },
     {
      "t": "LEU",
-     "gap": 0.0208,
+     "gap": 0.0245,
      "how": "enriched uranium supplier",
      "tie": "major",
      "beta": 1.6
     },
     {
      "t": "UUUU",
-     "gap": 0.0518,
+     "gap": 0.0508,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.45
     },
     {
      "t": "OKLO",
-     "gap": 0.0259,
+     "gap": 0.0297,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.67
     },
     {
      "t": "SMR",
-     "gap": 0.0065,
+     "gap": 0.0129,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.53
