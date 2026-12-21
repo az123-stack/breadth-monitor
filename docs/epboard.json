@@ -1,118 +1,63 @@
 {
  "date": "2026-12-21",
- "asof": "2026-12-21T07:08",
+ "asof": "2026-12-21T07:19",
  "data_date": "2026-12-18",
  "longs": [
   {
-   "t": "TWST",
+   "t": "FFIN",
    "side": "long",
    "cats": [
     {
      "kind": "group",
-     "label": "Genomics & Diagnostics moving together",
-     "detail": "group gapping +2.9%, #13 on Strength",
+     "label": "Regional & Community Banks moving together",
+     "detail": "group gapping +1.8%, #139 on Strength",
      "peers": [
       {
-       "t": "TWST",
-       "gap": 0.0853
+       "t": "FFIN",
+       "gap": 0.1058
       },
       {
-       "t": "TXG",
-       "gap": 0.0513
+       "t": "CATY",
+       "gap": 0.0011
       },
       {
-       "t": "ADPT",
-       "gap": 0.0456
+       "t": "BANC",
+       "gap": 0.0
       },
       {
-       "t": "TEM",
-       "gap": 0.0326
+       "t": "BANR",
+       "gap": 0.0
       },
       {
-       "t": "ILMN",
-       "gap": 0.0279
+       "t": "IBCP",
+       "gap": 0.0
       },
       {
-       "t": "HTFL",
-       "gap": 0.0238
-      },
-      {
-       "t": "CDNA",
-       "gap": 0.0237
-      },
-      {
-       "t": "NTRA",
-       "gap": 0.0126
+       "t": "TOWN",
+       "gap": 0.0
       }
      ]
     }
    ],
    "ncat": 1,
    "extra": false,
-   "name": "Twist Bioscience Corporation",
-   "sub": "Genomics & Diagnostics",
-   "gap": 0.0853,
-   "gap_adr": 1.08,
-   "rs": 98.0,
-   "off_hi": -0.4066,
-   "adr": 7.88,
-   "dv": 315,
+   "name": "First Financial Bankshares Inc",
+   "sub": "Regional & Community Banks",
+   "gap": 0.1058,
+   "gap_adr": 5.21,
+   "rs": 19.0,
+   "off_hi": -0.3091,
+   "adr": 2.03,
+   "dv": 31,
    "score": 4,
    "why": [
-    "EP-size gap +9%",
-    "RS 98",
-    "second catalyst: Genomics & Diagnostics gapping +2.9%"
+    "EP-size gap +11%",
+    "5.2 ADRs (an extreme move: news or a deal)",
+    "second catalyst: Regional & Community Banks gapping +1.8%"
    ],
    "warn": [
-    "-41% off its high"
+    "-31% off its high"
    ],
-   "earn": null,
-   "news": null
-  },
-  {
-   "t": "VST",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Independent Power Producers moving together",
-     "detail": "group gapping +2.4%, #29 on Strength",
-     "peers": [
-      {
-       "t": "VST",
-       "gap": 0.064
-      },
-      {
-       "t": "CEG",
-       "gap": 0.014
-      },
-      {
-       "t": "NRG",
-       "gap": 0.0113
-      },
-      {
-       "t": "TLN",
-       "gap": 0.0084
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Vistra Corp.",
-   "sub": "Independent Power Producers",
-   "gap": 0.064,
-   "gap_adr": 1.55,
-   "rs": 40.0,
-   "off_hi": -0.2339,
-   "adr": 4.13,
-   "dv": 816,
-   "score": 1,
-   "why": [
-    "gap +6.4%",
-    "second catalyst: Independent Power Producers gapping +2.4%"
-   ],
-   "warn": [],
    "earn": null,
    "news": null
   },
@@ -124,15 +69,15 @@
    "extra": true,
    "name": "X-Energy, Inc. Class A Common Stock",
    "sub": null,
-   "gap": 0.1409,
-   "gap_adr": 1.63,
+   "gap": 0.1251,
+   "gap_adr": 1.45,
    "rs": 4.0,
    "off_hi": -0.7357,
    "adr": 8.63,
    "dv": 67,
    "score": 1,
    "why": [
-    "EP-size gap +14%"
+    "EP-size gap +13%"
    ],
    "warn": [
     "-74% off its high"
@@ -148,15 +93,15 @@
    "extra": true,
    "name": "Mineralys Therapeutics, Inc. Common Stock",
    "sub": null,
-   "gap": 0.0847,
-   "gap_adr": 1.38,
+   "gap": 0.1092,
+   "gap_adr": 1.78,
    "rs": 2.0,
    "off_hi": -0.6635,
    "adr": 6.14,
    "dv": 22,
    "score": 1,
    "why": [
-    "EP-size gap +8%"
+    "EP-size gap +11%"
    ],
    "warn": [
     "-66% off its high"
@@ -197,15 +142,15 @@
    "extra": false,
    "name": "Teck Resources Limited",
    "sub": "Copper Miners",
-   "gap": -0.0392,
-   "gap_adr": -1.23,
+   "gap": -0.0411,
+   "gap_adr": -1.29,
    "rs": 44.0,
    "off_hi": -0.2732,
    "adr": 3.19,
    "dv": 154,
-   "score": 2,
+   "score": 3,
    "why": [
-    "gap -3.9%",
+    "gap -4.1%",
     "downtrend, -27% off high",
     "Copper Miners weak (#154)"
    ],
@@ -216,7 +161,7 @@
  ],
  "top": [],
  "need_why": [
-  "TWST",
+  "FFIN",
   "XE",
   "MLYS"
  ],
@@ -224,25 +169,25 @@
   {
    "name": "Anthropic",
    "why": "Anthropic's growth drives cloud and chip demand at its investors",
-   "gap": 0.0279,
+   "gap": 0.0266,
    "same": 1.0,
    "n": 2,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0279,
+   "drive": 0.0266,
    "names": [
     {
      "t": "GOOGL",
-     "gap": 0.0383,
+     "gap": 0.0372,
      "how": "investor, TPU and cloud partner",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "AMZN",
-     "gap": 0.0176,
+     "gap": 0.016,
      "how": "major investor, primary cloud and Trainium partner",
      "tie": "partial",
      "beta": 0.72
@@ -252,32 +197,32 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0236,
-   "same": 1.0,
+   "gap": 0.0218,
+   "same": 0.88,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "URA",
-   "proxy_gap": 0.0162,
-   "drive": 0.0162,
+   "proxy_gap": 0.0168,
+   "drive": 0.0168,
    "names": [
     {
      "t": "UEC",
-     "gap": 0.0351,
+     "gap": 0.0333,
      "how": "uranium miner",
      "tie": "critical",
      "beta": 1.55
     },
     {
      "t": "DNN",
-     "gap": 0.0097,
+     "gap": 0.0146,
      "how": "uranium developer",
      "tie": "critical",
      "beta": 1.22
     },
     {
      "t": "CCJ",
-     "gap": 0.0159,
+     "gap": 0.0108,
      "how": "uranium miner and fuel",
      "tie": "critical",
      "beta": 1.01
@@ -291,28 +236,28 @@
     },
     {
      "t": "LEU",
-     "gap": 0.0252,
+     "gap": 0.0247,
      "how": "enriched uranium supplier",
      "tie": "major",
      "beta": 1.6
     },
     {
      "t": "UUUU",
-     "gap": 0.0496,
+     "gap": 0.0502,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.45
     },
     {
      "t": "OKLO",
-     "gap": 0.0215,
+     "gap": 0.0183,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.67
     },
     {
      "t": "SMR",
-     "gap": 0.0097,
+     "gap": 0.0,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.53
@@ -322,6 +267,7 @@
  ],
  "seen": [
   "APG",
+  "FFIN",
   "MLYS",
   "TECK",
   "TWST",
