@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "asof": "2026-12-21T08:38",
+ "asof": "2026-12-21T08:49",
  "data_date": "2026-12-18",
  "longs": [
   {
@@ -10,11 +10,11 @@
     {
      "kind": "group",
      "label": "Genomics & Diagnostics moving together",
-     "detail": "group gapping +2.9%, #13 on Strength",
+     "detail": "group gapping +2.8%, #13 on Strength",
      "peers": [
       {
        "t": "TWST",
-       "gap": 0.0838
+       "gap": 0.0834
       },
       {
        "t": "TXG",
@@ -25,24 +25,24 @@
        "gap": 0.0478
       },
       {
+       "t": "ILMN",
+       "gap": 0.0353
+      },
+      {
        "t": "ADPT",
-       "gap": 0.0456
+       "gap": 0.0314
       },
       {
        "t": "TEM",
-       "gap": 0.0377
+       "gap": 0.0289
       },
       {
        "t": "CDNA",
        "gap": 0.0266
       },
       {
-       "t": "ILMN",
-       "gap": 0.0236
-      },
-      {
-       "t": "HTFL",
-       "gap": 0.0197
+       "t": "NTRA",
+       "gap": 0.0205
       }
      ]
     }
@@ -51,7 +51,7 @@
    "extra": false,
    "name": "Twist Bioscience Corporation",
    "sub": "Genomics & Diagnostics",
-   "gap": 0.0838,
+   "gap": 0.0834,
    "gap_adr": 1.06,
    "rs": 98.0,
    "off_hi": -0.4066,
@@ -61,7 +61,7 @@
    "why": [
     "EP-size gap +8%",
     "RS 98",
-    "second catalyst: Genomics & Diagnostics gapping +2.9%"
+    "second catalyst: Genomics & Diagnostics gapping +2.8%"
    ],
    "warn": [
     "-41% off its high"
@@ -76,27 +76,27 @@
     {
      "kind": "group",
      "label": "Military Drones & Counter-UAS moving together",
-     "detail": "group gapping +4.6%, #140 on Strength",
+     "detail": "group gapping +4.2%, #140 on Strength",
      "peers": [
       {
        "t": "RCAT",
-       "gap": 0.0996
+       "gap": 0.0837
       },
       {
        "t": "ONDS",
-       "gap": 0.0919
+       "gap": 0.0832
       },
       {
        "t": "UMAC",
-       "gap": 0.0493
-      },
-      {
-       "t": "PDYN",
-       "gap": 0.0374
+       "gap": 0.038
       },
       {
        "t": "DPRO",
-       "gap": 0.0207
+       "gap": 0.0373
+      },
+      {
+       "t": "PDYN",
+       "gap": 0.0282
       },
       {
        "t": "AVAV",
@@ -104,7 +104,7 @@
       },
       {
        "t": "AIRO",
-       "gap": 0.0101
+       "gap": 0.0085
       }
      ]
     }
@@ -113,16 +113,16 @@
    "extra": false,
    "name": "Ondas Inc.",
    "sub": "Military Drones & Counter-UAS",
-   "gap": 0.0919,
-   "gap_adr": 1.16,
+   "gap": 0.0832,
+   "gap_adr": 1.05,
    "rs": 5.0,
    "off_hi": -0.6937,
    "adr": 7.93,
    "dv": 204,
    "score": 2,
    "why": [
-    "EP-size gap +9%",
-    "second catalyst: Military Drones & Counter-UAS gapping +4.6%"
+    "EP-size gap +8%",
+    "second catalyst: Military Drones & Counter-UAS gapping +4.2%"
    ],
    "warn": [
     "-69% off its high"
@@ -138,15 +138,15 @@
    "extra": true,
    "name": "X-Energy, Inc. Class A Common Stock",
    "sub": null,
-   "gap": 0.1767,
-   "gap_adr": 2.05,
+   "gap": 0.166,
+   "gap_adr": 1.92,
    "rs": 4.0,
    "off_hi": -0.7357,
    "adr": 8.63,
    "dv": 67,
    "score": 1,
    "why": [
-    "EP-size gap +18%"
+    "EP-size gap +17%"
    ],
    "warn": [
     "-74% off its high"
@@ -162,15 +162,15 @@
    "extra": true,
    "name": "Mineralys Therapeutics, Inc. Common Stock",
    "sub": null,
-   "gap": 0.106,
-   "gap_adr": 1.73,
+   "gap": 0.0997,
+   "gap_adr": 1.62,
    "rs": 2.0,
    "off_hi": -0.6635,
    "adr": 6.14,
    "dv": 22,
    "score": 1,
    "why": [
-    "EP-size gap +11%"
+    "EP-size gap +10%"
    ],
    "warn": [
     "-66% off its high"
@@ -212,15 +212,15 @@
    "extra": false,
    "name": "Viking Therapeutics, Inc",
    "sub": "Obesity & Metabolic",
-   "gap": -0.1731,
-   "gap_adr": -2.35,
+   "gap": -0.1779,
+   "gap_adr": -2.42,
    "rs": 81.0,
    "off_hi": -0.1002,
    "adr": 7.36,
    "dv": 180,
    "score": 2,
    "why": [
-    "big gap -17.3% (-2.4 ADR)"
+    "big gap -17.8% (-2.4 ADR)"
    ],
    "warn": [],
    "earn": null,
@@ -239,14 +239,14 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0264,
+   "gap": 0.0315,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "URA",
-   "proxy_gap": 0.0166,
-   "drive": 0.0166,
+   "proxy_gap": 0.0191,
+   "drive": 0.0191,
    "names": [
     {
      "t": "UEC",
@@ -257,49 +257,49 @@
     },
     {
      "t": "DNN",
-     "gap": 0.0101,
+     "gap": 0.0097,
      "how": "uranium developer",
      "tie": "critical",
      "beta": 1.22
     },
     {
      "t": "CCJ",
-     "gap": 0.0103,
+     "gap": 0.01,
      "how": "uranium miner and fuel",
      "tie": "critical",
      "beta": 1.01
     },
     {
      "t": "NXE",
-     "gap": 0.0119,
+     "gap": 0.0092,
      "how": "uranium developer",
      "tie": "critical",
      "beta": 0.96
     },
     {
      "t": "LEU",
-     "gap": 0.0355,
+     "gap": 0.0363,
      "how": "enriched uranium supplier",
      "tie": "major",
      "beta": 1.6
     },
     {
      "t": "UUUU",
-     "gap": 0.0455,
+     "gap": 0.0558,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.45
     },
     {
      "t": "OKLO",
-     "gap": 0.0416,
+     "gap": 0.0644,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.67
     },
     {
      "t": "SMR",
-     "gap": 0.0355,
+     "gap": 0.0452,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.53
@@ -309,25 +309,25 @@
   {
    "name": "Anthropic",
    "why": "Anthropic's growth drives cloud and chip demand at its investors",
-   "gap": 0.0259,
+   "gap": 0.0247,
    "same": 1.0,
    "n": 2,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0259,
+   "drive": 0.0247,
    "names": [
     {
      "t": "GOOGL",
-     "gap": 0.037,
+     "gap": 0.0358,
      "how": "investor, TPU and cloud partner",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "AMZN",
-     "gap": 0.0148,
+     "gap": 0.0137,
      "how": "major investor, primary cloud and Trainium partner",
      "tie": "partial",
      "beta": 0.72
