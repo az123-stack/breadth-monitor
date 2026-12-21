@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "asof": "2026-12-21T07:19",
+ "asof": "2026-12-21T07:30",
  "data_date": "2026-12-18",
  "longs": [
   {
@@ -69,21 +69,21 @@
    "extra": true,
    "name": "X-Energy, Inc. Class A Common Stock",
    "sub": null,
-   "gap": 0.1251,
-   "gap_adr": 1.45,
+   "gap": 0.1051,
+   "gap_adr": 1.22,
    "rs": 4.0,
    "off_hi": -0.7357,
    "adr": 8.63,
    "dv": 67,
    "score": 1,
    "why": [
-    "EP-size gap +13%"
+    "EP-size gap +11%"
    ],
    "warn": [
     "-74% off its high"
    ],
    "earn": null,
-   "news": null
+   "news": "Bounce after a steep slide, with no clear new company catalyst; the CEO sold 350,000 shares on Dec 16 and a law firm opened a disclosure investigation over fuel-plant costs and delays."
   },
   {
    "t": "MLYS",
@@ -93,21 +93,21 @@
    "extra": true,
    "name": "Mineralys Therapeutics, Inc. Common Stock",
    "sub": null,
-   "gap": 0.1092,
-   "gap_adr": 1.78,
+   "gap": 0.0997,
+   "gap_adr": 1.62,
    "rs": 2.0,
    "off_hi": -0.6635,
    "adr": 6.14,
    "dv": 22,
    "score": 1,
    "why": [
-    "EP-size gap +11%"
+    "EP-size gap +10%"
    ],
    "warn": [
     "-66% off its high"
    ],
    "earn": null,
-   "news": null
+   "news": "FDA decision on blood-pressure drug lorundrostat is due Dec 22 (tomorrow): a binary event that can gap the stock either way; it recently made 52-week lows."
   },
   {
    "t": "APG",
@@ -142,15 +142,15 @@
    "extra": false,
    "name": "Teck Resources Limited",
    "sub": "Copper Miners",
-   "gap": -0.0411,
-   "gap_adr": -1.29,
+   "gap": -0.04,
+   "gap_adr": -1.25,
    "rs": 44.0,
    "off_hi": -0.2732,
    "adr": 3.19,
    "dv": 154,
    "score": 3,
    "why": [
-    "gap -4.1%",
+    "gap -4.0%",
     "downtrend, -27% off high",
     "Copper Miners weak (#154)"
    ],
@@ -169,25 +169,25 @@
   {
    "name": "Anthropic",
    "why": "Anthropic's growth drives cloud and chip demand at its investors",
-   "gap": 0.0266,
+   "gap": 0.026,
    "same": 1.0,
    "n": 2,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0266,
+   "drive": 0.026,
    "names": [
     {
      "t": "GOOGL",
-     "gap": 0.0372,
+     "gap": 0.0376,
      "how": "investor, TPU and cloud partner",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "AMZN",
-     "gap": 0.016,
+     "gap": 0.0144,
      "how": "major investor, primary cloud and Trainium partner",
      "tie": "partial",
      "beta": 0.72
@@ -197,8 +197,8 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.0218,
-   "same": 0.88,
+   "gap": 0.0221,
+   "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
@@ -222,7 +222,7 @@
     },
     {
      "t": "CCJ",
-     "gap": 0.0108,
+     "gap": 0.0103,
      "how": "uranium miner and fuel",
      "tie": "critical",
      "beta": 1.01
@@ -236,28 +236,28 @@
     },
     {
      "t": "LEU",
-     "gap": 0.0247,
+     "gap": 0.0274,
      "how": "enriched uranium supplier",
      "tie": "major",
      "beta": 1.6
     },
     {
      "t": "UUUU",
-     "gap": 0.0502,
+     "gap": 0.0423,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.45
     },
     {
      "t": "OKLO",
-     "gap": 0.0183,
+     "gap": 0.0164,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.67
     },
     {
      "t": "SMR",
-     "gap": 0.0,
+     "gap": 0.0097,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.53
