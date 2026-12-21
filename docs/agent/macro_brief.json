@@ -1,43 +1,44 @@
 {
- "for_date": "2026-12-17",
- "written": "2026-12-18T12:04Z",
- "headline": "Hiking Fed, 10-year near 4.9% and Gulf tanker risks keep stocks choppy into triple witching, with PCE and Q3 GDP due Dec 23.",
- "risk": "medium",
- "rates": "The 10-year Treasury yield rose to about 4.89% on Dec 17, up from 4.84% but below the 5.08% peak earlier in December.",
- "fed": "The Fed raised rates 25bp to 4.00%-4.25% on Dec 9 (unanimous, Chair Warsh) and its projections show two more hikes in 2027; no further FOMC meeting this week.",
- "oil": "Brent jumped 3.7% to about $86.22 on Dec 17 after a four-month low the day before, as tanker attacks near Hormuz and in Saudi Arabia offset supply-glut and IEA surplus worries.",
- "geo": "Attacks on Gulf tankers and shipping are the active risk, alongside tariff worries and reports the US may allow more chip exports to China.",
+ "for_date": "2026-12-18",
+ "written": "2026-12-21T12:03Z",
+ "headline": "A holiday-shortened week opens with Brent above $90 on Iran's tanker attacks and the 10-year yield near 5%, ahead of Wednesday's PCE inflation report.",
+ "risk": "high",
+ "rates": "Yields are little changed (10-year about 4.98%, 2-year about 4.81%) near the top of the recent range, with traders pricing about an 83% chance of another quarter-point hike in January.",
+ "fed": "After the Dec 9 quarter-point hike to 4.00%-4.25% and a projection of two more hikes in 2027, no decision is due this week and Wednesday's PCE is the main test of Fed pricing.",
+ "oil": "Brent is about $90.50 after a 6.2% weekly gain as Iran widens attacks on tankers, Houthis hit near Saudi Arabia's Jazan refinery and the US blockade of Iranian ports continues.",
+ "geo": "The US-Iran war is escalating at sea, and the Senate has passed tighter limits on advanced AI chip exports that the House is expected to take up.",
  "events": [
   {
-   "date": "2026-12-18",
+   "date": "2026-12-22",
    "time": "10:00 AM ET",
-   "name": "UMich final consumer sentiment",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "4:00 PM ET",
-   "name": "Triple witching options/futures expiration",
+   "name": "Consumer Confidence (Dec)",
    "impact": "medium"
   },
   {
    "date": "2026-12-23",
    "time": "8:30 AM ET",
-   "name": "PCE inflation and Q3 GDP",
+   "name": "PCE inflation and personal income/spending (Nov)",
    "impact": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "8:30 AM ET",
+   "name": "Q3 GDP (final) and durable goods orders",
+   "impact": "medium"
   },
   {
    "date": "2026-12-24",
    "time": "1:00 PM ET",
-   "name": "US stock market early close (Christmas Eve)",
+   "name": "Stock market early close (closed Dec 25)",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://koreatimes.co.kr/video/20261217/wall-street-wobbles-in-mixed-trading-a-day-after-dow-lost-all-of-its-gain-for-2026",
-  "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/",
-  "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
-  "https://thriveinmarkets.com/calendar/2026-12-21/",
-  "https://www.nst.com.my/amp/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and"
+  "https://morningbeat.net/article/finance/4815800/treasury-yields-hold-steady-as-holiday-shortened-week-begins",
+  "https://finance.yahoo.com/economy/policy/articles/december-fed-meeting-live-updates-215311811.html",
+  "https://www.nationthailand.com/news/world/40074861",
+  "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority",
+  "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/",
+  "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
  ]
 }
