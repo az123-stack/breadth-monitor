@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "asof": "2026-12-21T07:41",
+ "asof": "2026-12-21T07:53",
  "data_date": "2026-12-18",
  "longs": [
   {
@@ -62,6 +62,72 @@
    "news": null
   },
   {
+   "t": "TWST",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Genomics & Diagnostics moving together",
+     "detail": "group gapping +3.2%, #13 on Strength",
+     "peers": [
+      {
+       "t": "TWST",
+       "gap": 0.0888
+      },
+      {
+       "t": "TXG",
+       "gap": 0.0655
+      },
+      {
+       "t": "ADPT",
+       "gap": 0.0456
+      },
+      {
+       "t": "TEM",
+       "gap": 0.034
+      },
+      {
+       "t": "WGS",
+       "gap": 0.0265
+      },
+      {
+       "t": "ILMN",
+       "gap": 0.0241
+      },
+      {
+       "t": "HTFL",
+       "gap": 0.0238
+      },
+      {
+       "t": "CDNA",
+       "gap": 0.0237
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Twist Bioscience Corporation",
+   "sub": "Genomics & Diagnostics",
+   "gap": 0.0888,
+   "gap_adr": 1.13,
+   "rs": 98.0,
+   "off_hi": -0.4066,
+   "adr": 7.88,
+   "dv": 315,
+   "score": 4,
+   "why": [
+    "EP-size gap +9%",
+    "RS 98",
+    "second catalyst: Genomics & Diagnostics gapping +3.2%"
+   ],
+   "warn": [
+    "-41% off its high"
+   ],
+   "earn": null,
+   "news": "No fresh company news found; the stock has been running with a momentum/AI-demand story and its Dec 16 jump had no stated catalyst."
+  },
+  {
    "t": "XE",
    "side": "long",
    "cats": [],
@@ -69,15 +135,15 @@
    "extra": true,
    "name": "X-Energy, Inc. Class A Common Stock",
    "sub": null,
-   "gap": 0.1283,
-   "gap_adr": 1.49,
+   "gap": 0.1546,
+   "gap_adr": 1.79,
    "rs": 4.0,
    "off_hi": -0.7357,
    "adr": 8.63,
    "dv": 67,
    "score": 1,
    "why": [
-    "EP-size gap +13%"
+    "EP-size gap +15%"
    ],
    "warn": [
     "-74% off its high"
@@ -93,15 +159,15 @@
    "extra": true,
    "name": "Mineralys Therapeutics, Inc. Common Stock",
    "sub": null,
-   "gap": 0.1076,
-   "gap_adr": 1.75,
+   "gap": 0.0926,
+   "gap_adr": 1.51,
    "rs": 2.0,
    "off_hi": -0.6635,
    "adr": 6.14,
    "dv": 22,
    "score": 1,
    "why": [
-    "EP-size gap +11%"
+    "EP-size gap +9%"
    ],
    "warn": [
     "-66% off its high"
@@ -114,22 +180,54 @@
   {
    "t": "TECK",
    "side": "short",
-   "cats": [],
-   "ncat": 0,
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Copper Miners moving together",
+     "detail": "group gapping -1.4%, #154 on Strength",
+     "peers": [
+      {
+       "t": "TECK",
+       "gap": -0.052
+      },
+      {
+       "t": "ERO",
+       "gap": -0.0334
+      },
+      {
+       "t": "FCX",
+       "gap": -0.005
+      },
+      {
+       "t": "HBM",
+       "gap": -0.0027
+      },
+      {
+       "t": "SCCO",
+       "gap": -0.0005
+      },
+      {
+       "t": "IE",
+       "gap": 0.0106
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
    "extra": false,
    "name": "Teck Resources Limited",
    "sub": "Copper Miners",
-   "gap": -0.0415,
-   "gap_adr": -1.3,
+   "gap": -0.052,
+   "gap_adr": -1.63,
    "rs": 44.0,
    "off_hi": -0.2732,
    "adr": 3.19,
    "dv": 154,
    "score": 3,
    "why": [
-    "gap -4.2%",
+    "gap -5.2%",
     "downtrend, -27% off high",
-    "Copper Miners weak (#154)"
+    "Copper Miners gapping -1.4%"
    ],
    "warn": [],
    "earn": null,
@@ -143,15 +241,15 @@
    "extra": false,
    "name": "Viking Therapeutics, Inc",
    "sub": "Obesity & Metabolic",
-   "gap": -0.1821,
-   "gap_adr": -2.47,
+   "gap": -0.2034,
+   "gap_adr": -2.76,
    "rs": 81.0,
    "off_hi": -0.1002,
    "adr": 7.36,
    "dv": 180,
    "score": 2,
    "why": [
-    "big gap -18.2% (-2.5 ADR)"
+    "big gap -20.3% (-2.8 ADR)"
    ],
    "warn": [],
    "earn": null,
@@ -161,6 +259,7 @@
  "top": [],
  "need_why": [
   "FFIN",
+  "TWST",
   "XE",
   "MLYS",
   "VKTX"
@@ -169,25 +268,25 @@
   {
    "name": "Anthropic",
    "why": "Anthropic's growth drives cloud and chip demand at its investors",
-   "gap": 0.0255,
+   "gap": 0.0239,
    "same": 1.0,
    "n": 2,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0255,
+   "drive": 0.0239,
    "names": [
     {
      "t": "GOOGL",
-     "gap": 0.0366,
+     "gap": 0.0351,
      "how": "investor, TPU and cloud partner",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "AMZN",
-     "gap": 0.0144,
+     "gap": 0.0127,
      "how": "major investor, primary cloud and Trainium partner",
      "tie": "partial",
      "beta": 0.72
@@ -197,25 +296,25 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": 0.022,
+   "gap": 0.0223,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "URA",
-   "proxy_gap": 0.0168,
-   "drive": 0.0168,
+   "proxy_gap": 0.0142,
+   "drive": 0.0142,
    "names": [
     {
      "t": "UEC",
-     "gap": 0.0228,
+     "gap": 0.0193,
      "how": "uranium miner",
      "tie": "critical",
      "beta": 1.55
     },
     {
      "t": "DNN",
-     "gap": 0.0146,
+     "gap": 0.0194,
      "how": "uranium developer",
      "tie": "critical",
      "beta": 1.22
@@ -229,35 +328,35 @@
     },
     {
      "t": "NXE",
-     "gap": 0.0224,
+     "gap": 0.0172,
      "how": "uranium developer",
      "tie": "critical",
      "beta": 0.96
     },
     {
      "t": "LEU",
-     "gap": 0.0226,
+     "gap": 0.0196,
      "how": "enriched uranium supplier",
      "tie": "major",
      "beta": 1.6
     },
     {
      "t": "UUUU",
-     "gap": 0.0508,
+     "gap": 0.0641,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.45
     },
     {
      "t": "OKLO",
-     "gap": 0.0187,
+     "gap": 0.0178,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.67
     },
     {
      "t": "SMR",
-     "gap": 0.0128,
+     "gap": 0.0097,
      "how": "small modular reactors",
      "tie": "partial",
      "beta": 1.53
