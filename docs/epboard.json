@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "asof": "2026-12-21T06:12",
+ "asof": "2026-12-21T06:23",
  "data_date": "2026-12-18",
  "longs": [
   {
@@ -21,8 +21,12 @@
        "gap": 0.0513
       },
       {
+       "t": "ADPT",
+       "gap": 0.0468
+      },
+      {
        "t": "TEM",
-       "gap": 0.0368
+       "gap": 0.036
       },
       {
        "t": "HTFL",
@@ -31,10 +35,6 @@
       {
        "t": "CDNA",
        "gap": 0.0227
-      },
-      {
-       "t": "ADPT",
-       "gap": 0.0222
       },
       {
        "t": "NTRA",
@@ -77,20 +77,67 @@
    "extra": true,
    "name": "Mineralys Therapeutics, Inc. Common Stock",
    "sub": null,
-   "gap": 0.1886,
-   "gap_adr": 3.07,
+   "gap": 0.2025,
+   "gap_adr": 3.3,
    "rs": 2.0,
    "off_hi": -0.6635,
    "adr": 6.14,
    "dv": 22,
    "score": 2,
    "why": [
-    "EP-size gap +19%",
-    "3.1 ADRs"
+    "EP-size gap +20%",
+    "3.3 ADRs"
    ],
    "warn": [
     "-66% off its high"
    ],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "VST",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Independent Power Producers moving together",
+     "detail": "group gapping +2.3%, #29 on Strength",
+     "peers": [
+      {
+       "t": "VST",
+       "gap": 0.0625
+      },
+      {
+       "t": "CEG",
+       "gap": 0.0113
+      },
+      {
+       "t": "NRG",
+       "gap": 0.0113
+      },
+      {
+       "t": "TLN",
+       "gap": 0.0084
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Vistra Corp.",
+   "sub": "Independent Power Producers",
+   "gap": 0.0625,
+   "gap_adr": 1.51,
+   "rs": 40.0,
+   "off_hi": -0.2339,
+   "adr": 4.13,
+   "dv": 816,
+   "score": 1,
+   "why": [
+    "gap +6.2%",
+    "second catalyst: Independent Power Producers gapping +2.3%"
+   ],
+   "warn": [],
    "earn": null,
    "news": null
   },
@@ -102,42 +149,19 @@
    "extra": true,
    "name": "X-Energy, Inc. Class A Common Stock",
    "sub": null,
-   "gap": 0.1125,
-   "gap_adr": 1.3,
+   "gap": 0.1257,
+   "gap_adr": 1.46,
    "rs": 4.0,
    "off_hi": -0.7357,
    "adr": 8.63,
    "dv": 67,
    "score": 1,
    "why": [
-    "EP-size gap +11%"
+    "EP-size gap +13%"
    ],
    "warn": [
     "-74% off its high"
    ],
-   "earn": null,
-   "news": null
-  },
-  {
-   "t": "APG",
-   "side": "long",
-   "cats": [],
-   "ncat": 0,
-   "extra": true,
-   "name": "APi Group Corporation",
-   "sub": null,
-   "gap": 0.0706,
-   "gap_adr": 2.16,
-   "rs": 77.0,
-   "off_hi": -0.0798,
-   "adr": 3.27,
-   "dv": 147,
-   "score": 1,
-   "why": [
-    "gap +7.1%",
-    "near its high"
-   ],
-   "warn": [],
    "earn": null,
    "news": null
   }
@@ -178,28 +202,98 @@
   {
    "name": "Anthropic",
    "why": "Anthropic's growth drives cloud and chip demand at its investors",
-   "gap": 0.0269,
+   "gap": 0.026,
    "same": 1.0,
    "n": 2,
    "fires": true,
    "dir": "up",
    "proxy": null,
    "proxy_gap": null,
-   "drive": 0.0269,
+   "drive": 0.026,
    "names": [
     {
      "t": "GOOGL",
-     "gap": 0.0389,
+     "gap": 0.0383,
      "how": "investor, TPU and cloud partner",
      "tie": "partial",
      "beta": 0.88
     },
     {
      "t": "AMZN",
-     "gap": 0.0148,
+     "gap": 0.0137,
      "how": "major investor, primary cloud and Trainium partner",
      "tie": "partial",
      "beta": 0.72
+    }
+   ]
+  },
+  {
+   "name": "Uranium",
+   "why": "uranium prices and nuclear policy drive miners and fuel names",
+   "gap": 0.0202,
+   "same": 1.0,
+   "n": 8,
+   "fires": true,
+   "dir": "up",
+   "proxy": "URA",
+   "proxy_gap": 0.0152,
+   "drive": 0.0152,
+   "names": [
+    {
+     "t": "UEC",
+     "gap": 0.0261,
+     "how": "uranium miner",
+     "tie": "critical",
+     "beta": 1.55
+    },
+    {
+     "t": "DNN",
+     "gap": 0.0049,
+     "how": "uranium developer",
+     "tie": "critical",
+     "beta": 1.22
+    },
+    {
+     "t": "CCJ",
+     "gap": 0.0131,
+     "how": "uranium miner and fuel",
+     "tie": "critical",
+     "beta": 1.01
+    },
+    {
+     "t": "NXE",
+     "gap": 0.0303,
+     "how": "uranium developer",
+     "tie": "critical",
+     "beta": 0.96
+    },
+    {
+     "t": "LEU",
+     "gap": 0.0208,
+     "how": "enriched uranium supplier",
+     "tie": "major",
+     "beta": 1.6
+    },
+    {
+     "t": "UUUU",
+     "gap": 0.0372,
+     "how": "uranium and rare earths",
+     "tie": "major",
+     "beta": 1.45
+    },
+    {
+     "t": "OKLO",
+     "gap": 0.0224,
+     "how": "advanced reactor developer",
+     "tie": "partial",
+     "beta": 1.67
+    },
+    {
+     "t": "SMR",
+     "gap": 0.0064,
+     "how": "small modular reactors",
+     "tie": "partial",
+     "beta": 1.53
     }
    ]
   }
@@ -209,6 +303,7 @@
   "MLYS",
   "TECK",
   "TWST",
+  "VST",
   "XE"
  ],
  "reported": null,
