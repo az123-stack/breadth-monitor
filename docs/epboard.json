@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "asof": "2026-12-22T08:47",
+ "asof": "2026-12-22T08:58",
  "data_date": "2026-12-21",
  "longs": [
   {
@@ -11,15 +11,15 @@
    "extra": true,
    "name": "Amrize Ltd",
    "sub": null,
-   "gap": 0.0498,
-   "gap_adr": 1.81,
+   "gap": 0.0468,
+   "gap_adr": 1.7,
    "rs": 39.0,
    "off_hi": -0.3419,
    "adr": 2.76,
    "dv": 185,
    "score": -1,
    "why": [
-    "gap +5.0%"
+    "gap +4.7%"
    ],
    "warn": [
     "-34% off its high"
@@ -31,7 +31,7 @@
  "shorts": [
   {
    "t": "MSTR",
-   "side": "long",
+   "side": "short",
    "cats": [
     {
      "kind": "driver",
@@ -41,27 +41,27 @@
      "beta": 1.57,
      "rank": 1,
      "of": 8,
-     "driver_gap": -0.0218,
+     "driver_gap": -0.0208,
      "proxy": "IBIT",
-     "proxy_gap": 0.0095,
+     "proxy_gap": 0.0087,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.57,
-       "gap": 0.0002
+       "gap": -0.0031
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.43,
-       "gap": -0.0153
+       "gap": -0.0175
       },
       {
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.23,
-       "gap": -0.0274
+       "gap": -0.0294
       },
       {
        "t": "HUT",
@@ -73,25 +73,25 @@
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.94,
-       "gap": -0.0313
+       "gap": -0.0308
       },
       {
        "t": "GLXY",
        "tie": "major",
        "beta": 1.36,
-       "gap": -0.0528
+       "gap": -0.0394
       },
       {
        "t": "COIN",
        "tie": "major",
        "beta": 1.19,
-       "gap": -0.0075
+       "gap": -0.0056
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 1.03,
-       "gap": -0.0094
+       "gap": -0.0101
       }
      ]
     }
@@ -100,15 +100,15 @@
    "extra": false,
    "name": "Strategy Inc",
    "sub": "Bitcoin Treasury Companies",
-   "gap": 0.0002,
-   "gap_adr": 0.0,
+   "gap": -0.0031,
+   "gap_adr": -0.04,
    "rs": 1.0,
    "off_hi": -0.7057,
    "adr": 7.19,
    "dv": 1534,
    "score": 8,
    "why": [
-    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.4% expected, only +0.0% so far (catch-down risk)",
+    "lagging the Bitcoin drop: 1.6x beta \u2192 ~-3.3% expected, only -0.3% so far (catch-down risk)",
     "tied to Bitcoin (critical tie: bitcoin treasury company: its value is mostly bitcoin)",
     "high beta: moves 1.6x the driver",
     "RS 1",
@@ -126,11 +126,11 @@
     {
      "kind": "group",
      "label": "Semicap Equipment moving together",
-     "detail": "group gapping -6.6%, #131 on Strength",
+     "detail": "group gapping -6.8%, #131 on Strength",
      "peers": [
       {
        "t": "AEHR",
-       "gap": -0.0854
+       "gap": -0.0794
       },
       {
        "t": "COHU",
@@ -142,7 +142,7 @@
       },
       {
        "t": "LRCX",
-       "gap": -0.0735
+       "gap": -0.0746
       },
       {
        "t": "FORM",
@@ -150,15 +150,15 @@
       },
       {
        "t": "AMAT",
-       "gap": -0.0692
+       "gap": -0.0697
+      },
+      {
+       "t": "Q",
+       "gap": -0.0676
       },
       {
        "t": "KLAC",
-       "gap": -0.0674
-      },
-      {
-       "t": "TER",
-       "gap": -0.0671
+       "gap": -0.0676
       }
      ]
     }
@@ -167,18 +167,18 @@
    "extra": false,
    "name": "Lam Research Corp",
    "sub": "Semicap Equipment",
-   "gap": -0.0735,
-   "gap_adr": -1.39,
+   "gap": -0.0746,
+   "gap_adr": -1.41,
    "rs": 15.0,
    "off_hi": -0.5641,
    "adr": 5.28,
    "dv": 2537,
    "score": 6,
    "why": [
-    "gap -7.3%",
+    "gap -7.5%",
     "RS 15",
     "downtrend, -56% off high",
-    "Semicap Equipment gapping -6.6%",
+    "Semicap Equipment gapping -6.8%",
     "$2.5B/day"
    ],
    "warn": [],
@@ -192,11 +192,11 @@
     {
      "kind": "group",
      "label": "Semicap Equipment moving together",
-     "detail": "group gapping -6.6%, #131 on Strength",
+     "detail": "group gapping -6.8%, #131 on Strength",
      "peers": [
       {
        "t": "AEHR",
-       "gap": -0.0854
+       "gap": -0.0794
       },
       {
        "t": "COHU",
@@ -208,7 +208,7 @@
       },
       {
        "t": "LRCX",
-       "gap": -0.0735
+       "gap": -0.0746
       },
       {
        "t": "FORM",
@@ -216,15 +216,15 @@
       },
       {
        "t": "AMAT",
-       "gap": -0.0692
+       "gap": -0.0697
+      },
+      {
+       "t": "Q",
+       "gap": -0.0676
       },
       {
        "t": "KLAC",
-       "gap": -0.0674
-      },
-      {
-       "t": "TER",
-       "gap": -0.0671
+       "gap": -0.0676
       }
      ]
     }
@@ -233,8 +233,8 @@
    "extra": false,
    "name": "Teradyne, Inc.",
    "sub": "Semicap Equipment",
-   "gap": -0.0671,
-   "gap_adr": -1.09,
+   "gap": -0.0675,
+   "gap_adr": -1.1,
    "rs": 18.0,
    "off_hi": -0.4993,
    "adr": 6.16,
@@ -244,7 +244,7 @@
     "gap -6.7%",
     "RS 18",
     "downtrend, -50% off high",
-    "Semicap Equipment gapping -6.6%",
+    "Semicap Equipment gapping -6.8%",
     "$0.9B/day"
    ],
    "warn": [],
@@ -263,7 +263,7 @@
      "beta": 0.91,
      "rank": 7,
      "of": 8,
-     "driver_gap": -0.0386,
+     "driver_gap": -0.0393,
      "proxy": null,
      "proxy_gap": null,
      "peers": [
@@ -271,7 +271,7 @@
        "t": "CRWV",
        "tie": "critical",
        "beta": 1.52,
-       "gap": -0.0392
+       "gap": -0.0406
       },
       {
        "t": "ORCL",
@@ -283,31 +283,31 @@
        "t": "AMD",
        "tie": "major",
        "beta": 1.13,
-       "gap": -0.0573
+       "gap": -0.0566
       },
       {
        "t": "AVGO",
        "tie": "major",
        "beta": 0.67,
-       "gap": -0.0383
+       "gap": -0.0396
       },
       {
        "t": "NBIS",
        "tie": "partial",
        "beta": 1.56,
-       "gap": -0.04
+       "gap": -0.0406
       },
       {
        "t": "ARM",
        "tie": "partial",
        "beta": 1.2,
-       "gap": -0.0615
+       "gap": -0.0649
       },
       {
        "t": "NVDA",
        "tie": "partial",
        "beta": 0.91,
-       "gap": -0.0524
+       "gap": -0.0516
       },
       {
        "t": "MSFT",
@@ -322,8 +322,8 @@
    "extra": false,
    "name": "Nvidia Corp",
    "sub": "AI Accelerators & GPUs",
-   "gap": -0.0524,
-   "gap_adr": -1.08,
+   "gap": -0.0516,
+   "gap_adr": -1.07,
    "rs": 13.0,
    "off_hi": -0.4188,
    "adr": 4.83,
@@ -341,89 +341,61 @@
    "news": "December weakness tied to OpenAI funding fears and AI-bubble anxiety; no fresh hard company news found for the latest drop."
   },
   {
-   "t": "UUUU",
-   "side": "long",
+   "t": "ALAB",
+   "side": "short",
    "cats": [
     {
-     "kind": "driver",
-     "label": "Uranium",
-     "detail": "uranium and rare earths",
-     "tie": "major",
-     "beta": 1.45,
-     "rank": 6,
-     "of": 8,
-     "driver_gap": -0.0235,
-     "proxy": "URA",
-     "proxy_gap": -0.0169,
+     "kind": "group",
+     "label": "Custom Silicon & Networking Chips moving together",
+     "detail": "group gapping -7.0%, #58 on Strength",
      "peers": [
       {
-       "t": "UEC",
-       "tie": "critical",
-       "beta": 1.55,
-       "gap": -0.021
+       "t": "ALAB",
+       "gap": -0.0894
       },
       {
-       "t": "DNN",
-       "tie": "critical",
-       "beta": 1.22,
-       "gap": -0.0152
+       "t": "MXL",
+       "gap": -0.0821
       },
       {
-       "t": "CCJ",
-       "tie": "critical",
-       "beta": 1.01,
-       "gap": -0.0264
+       "t": "SMTC",
+       "gap": -0.0745
       },
       {
-       "t": "NXE",
-       "tie": "critical",
-       "beta": 0.96,
-       "gap": -0.0174
+       "t": "CRDO",
+       "gap": -0.073
       },
       {
-       "t": "LEU",
-       "tie": "major",
-       "beta": 1.6,
-       "gap": -0.0381
+       "t": "SITM",
+       "gap": -0.0687
       },
       {
-       "t": "UUUU",
-       "tie": "major",
-       "beta": 1.45,
-       "gap": 0.0103
+       "t": "MRVL",
+       "gap": -0.0658
       },
       {
-       "t": "OKLO",
-       "tie": "partial",
-       "beta": 1.67,
-       "gap": -0.0416
-      },
-      {
-       "t": "SMR",
-       "tie": "partial",
-       "beta": 1.53,
-       "gap": -0.0391
+       "t": "AVGO",
+       "gap": -0.0396
       }
      ]
     }
    ],
    "ncat": 1,
    "extra": false,
-   "name": "Energy Fuels Inc.",
-   "sub": "Uranium Miners",
-   "gap": 0.0103,
-   "gap_adr": 0.13,
-   "rs": 2.0,
-   "off_hi": -0.7914,
-   "adr": 7.7,
-   "dv": 59,
-   "score": 6,
+   "name": "Astera Labs, Inc.",
+   "sub": "Custom Silicon & Networking Chips",
+   "gap": -0.0894,
+   "gap_adr": -1.02,
+   "rs": 58.0,
+   "off_hi": -0.5505,
+   "adr": 8.76,
+   "dv": 1113,
+   "score": 5,
    "why": [
-    "lagging the Uranium drop: 1.4x beta \u2192 ~-2.5% expected, only +1.0% so far (catch-down risk)",
-    "tied to Uranium (major tie: uranium and rare earths)",
-    "RS 2",
-    "downtrend, -79% off high",
-    "Uranium Miners weak (#147)"
+    "big gap -8.9% (-1.0 ADR)",
+    "downtrend, -55% off high",
+    "Custom Silicon & Networking Chips gapping -7.0%",
+    "$1.1B/day"
    ],
    "warn": [],
    "earn": null,
@@ -436,39 +408,39 @@
     {
      "kind": "group",
      "label": "Optical Components & Transceivers moving together",
-     "detail": "group gapping -6.7%, #117 on Strength",
+     "detail": "group gapping -6.8%, #117 on Strength",
      "peers": [
       {
-       "t": "AXTI",
-       "gap": -0.0862
+       "t": "COHR",
+       "gap": -0.0869
       },
       {
-       "t": "COHR",
-       "gap": -0.0845
+       "t": "AXTI",
+       "gap": -0.0848
       },
       {
        "t": "AAOI",
-       "gap": -0.0712
+       "gap": -0.0703
       },
       {
        "t": "LITE",
-       "gap": -0.0691
+       "gap": -0.0694
       },
       {
        "t": "POET",
-       "gap": -0.0611
-      },
-      {
-       "t": "GLW",
-       "gap": -0.059
+       "gap": -0.0613
       },
       {
        "t": "MTSI",
-       "gap": -0.0572
+       "gap": -0.0591
+      },
+      {
+       "t": "GLW",
+       "gap": -0.0578
       },
       {
        "t": "FN",
-       "gap": -0.0498
+       "gap": -0.0533
       }
      ]
     }
@@ -477,17 +449,17 @@
    "extra": false,
    "name": "Coherent Corp.",
    "sub": "Optical Components & Transceivers",
-   "gap": -0.0845,
-   "gap_adr": -1.03,
+   "gap": -0.0869,
+   "gap_adr": -1.06,
    "rs": 63.0,
    "off_hi": -0.3533,
    "adr": 8.21,
    "dv": 2495,
    "score": 5,
    "why": [
-    "big gap -8.4% (-1.0 ADR)",
+    "big gap -8.7% (-1.1 ADR)",
     "downtrend, -35% off high",
-    "Optical Components & Transceivers gapping -6.7%",
+    "Optical Components & Transceivers gapping -6.8%",
     "$2.5B/day"
    ],
    "warn": [],
@@ -501,11 +473,11 @@
     {
      "kind": "group",
      "label": "Semicap Equipment moving together",
-     "detail": "group gapping -6.6%, #131 on Strength",
+     "detail": "group gapping -6.8%, #131 on Strength",
      "peers": [
       {
        "t": "AEHR",
-       "gap": -0.0854
+       "gap": -0.0794
       },
       {
        "t": "COHU",
@@ -517,7 +489,7 @@
       },
       {
        "t": "LRCX",
-       "gap": -0.0735
+       "gap": -0.0746
       },
       {
        "t": "FORM",
@@ -525,15 +497,15 @@
       },
       {
        "t": "AMAT",
-       "gap": -0.0692
+       "gap": -0.0697
+      },
+      {
+       "t": "Q",
+       "gap": -0.0676
       },
       {
        "t": "KLAC",
-       "gap": -0.0674
-      },
-      {
-       "t": "TER",
-       "gap": -0.0671
+       "gap": -0.0676
       }
      ]
     }
@@ -542,18 +514,18 @@
    "extra": false,
    "name": "Applied Materials Inc",
    "sub": "Semicap Equipment",
-   "gap": -0.0692,
-   "gap_adr": -1.36,
+   "gap": -0.0697,
+   "gap_adr": -1.37,
    "rs": 21.0,
    "off_hi": -0.5704,
    "adr": 5.08,
    "dv": 2650,
    "score": 5,
    "why": [
-    "gap -6.9%",
+    "gap -7.0%",
     "RS 21",
     "downtrend, -57% off high",
-    "Semicap Equipment gapping -6.6%",
+    "Semicap Equipment gapping -6.8%",
     "$2.7B/day"
    ],
    "warn": [],
@@ -567,11 +539,11 @@
     {
      "kind": "group",
      "label": "Semicap Equipment moving together",
-     "detail": "group gapping -6.6%, #131 on Strength",
+     "detail": "group gapping -6.8%, #131 on Strength",
      "peers": [
       {
        "t": "AEHR",
-       "gap": -0.0854
+       "gap": -0.0794
       },
       {
        "t": "COHU",
@@ -583,7 +555,7 @@
       },
       {
        "t": "LRCX",
-       "gap": -0.0735
+       "gap": -0.0746
       },
       {
        "t": "FORM",
@@ -591,15 +563,15 @@
       },
       {
        "t": "AMAT",
-       "gap": -0.0692
+       "gap": -0.0697
+      },
+      {
+       "t": "Q",
+       "gap": -0.0676
       },
       {
        "t": "KLAC",
-       "gap": -0.0674
-      },
-      {
-       "t": "TER",
-       "gap": -0.0671
+       "gap": -0.0676
       }
      ]
     }
@@ -608,7 +580,7 @@
    "extra": false,
    "name": "KLA Corporation",
    "sub": "Semicap Equipment",
-   "gap": -0.0674,
+   "gap": -0.0676,
    "gap_adr": -1.25,
    "rs": 29.0,
    "off_hi": -0.5216,
@@ -616,10 +588,10 @@
    "dv": 1971,
    "score": 5,
    "why": [
-    "gap -6.7%",
+    "gap -6.8%",
     "RS 29",
     "downtrend, -52% off high",
-    "Semicap Equipment gapping -6.6%",
+    "Semicap Equipment gapping -6.8%",
     "$2.0B/day"
    ],
    "warn": [],
@@ -632,14 +604,14 @@
   "LRCX",
   "TER",
   "NVDA",
-  "UUUU"
+  "ALAB"
  ],
  "need_why": [
   "MSTR",
   "LRCX",
   "TER",
   "NVDA",
-  "UUUU",
+  "ALAB",
   "COHR",
   "AMAT",
   "KLAC"
@@ -648,18 +620,18 @@
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": -0.0386,
+   "gap": -0.0393,
    "same": 0.88,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": null,
    "proxy_gap": null,
-   "drive": -0.0386,
+   "drive": -0.0393,
    "names": [
     {
      "t": "CRWV",
-     "gap": -0.0392,
+     "gap": -0.0406,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.52
@@ -673,35 +645,35 @@
     },
     {
      "t": "AMD",
-     "gap": -0.0573,
+     "gap": -0.0566,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": -0.0383,
+     "gap": -0.0396,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.67
     },
     {
      "t": "NBIS",
-     "gap": -0.04,
+     "gap": -0.0406,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.56
     },
     {
      "t": "ARM",
-     "gap": -0.0615,
+     "gap": -0.0649,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.2
     },
     {
      "t": "NVDA",
-     "gap": -0.0524,
+     "gap": -0.0516,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.91
@@ -716,104 +688,34 @@
    ]
   },
   {
-   "name": "Uranium",
-   "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": -0.0235,
-   "same": 0.88,
-   "n": 8,
-   "fires": true,
-   "dir": "down",
-   "proxy": "URA",
-   "proxy_gap": -0.0169,
-   "drive": -0.0169,
-   "names": [
-    {
-     "t": "UEC",
-     "gap": -0.021,
-     "how": "uranium miner",
-     "tie": "critical",
-     "beta": 1.55
-    },
-    {
-     "t": "DNN",
-     "gap": -0.0152,
-     "how": "uranium developer",
-     "tie": "critical",
-     "beta": 1.22
-    },
-    {
-     "t": "CCJ",
-     "gap": -0.0264,
-     "how": "uranium miner and fuel",
-     "tie": "critical",
-     "beta": 1.01
-    },
-    {
-     "t": "NXE",
-     "gap": -0.0174,
-     "how": "uranium developer",
-     "tie": "critical",
-     "beta": 0.96
-    },
-    {
-     "t": "LEU",
-     "gap": -0.0381,
-     "how": "enriched uranium supplier",
-     "tie": "major",
-     "beta": 1.6
-    },
-    {
-     "t": "UUUU",
-     "gap": 0.0103,
-     "how": "uranium and rare earths",
-     "tie": "major",
-     "beta": 1.45
-    },
-    {
-     "t": "OKLO",
-     "gap": -0.0416,
-     "how": "advanced reactor developer",
-     "tie": "partial",
-     "beta": 1.67
-    },
-    {
-     "t": "SMR",
-     "gap": -0.0391,
-     "how": "small modular reactors",
-     "tie": "partial",
-     "beta": 1.53
-    }
-   ]
-  },
-  {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0218,
-   "same": 0.88,
+   "gap": -0.0208,
+   "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": 0.0095,
-   "drive": -0.0218,
+   "proxy_gap": 0.0087,
+   "drive": -0.0208,
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.0002,
+     "gap": -0.0031,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.57
     },
     {
      "t": "MARA",
-     "gap": -0.0153,
+     "gap": -0.0175,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.43
     },
     {
      "t": "CLSK",
-     "gap": -0.0274,
+     "gap": -0.0294,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.23
@@ -827,28 +729,28 @@
     },
     {
      "t": "RIOT",
-     "gap": -0.0313,
+     "gap": -0.0308,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.94
     },
     {
      "t": "GLXY",
-     "gap": -0.0528,
+     "gap": -0.0394,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.36
     },
     {
      "t": "COIN",
-     "gap": -0.0075,
+     "gap": -0.0056,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.19
     },
     {
      "t": "HOOD",
-     "gap": -0.0094,
+     "gap": -0.0101,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 1.03
@@ -858,14 +760,14 @@
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": 0.0194,
+   "gap": 0.0187,
    "same": 1.0,
    "n": 9,
    "fires": true,
    "dir": "up",
    "proxy": "USO",
-   "proxy_gap": 0.0382,
-   "drive": 0.0382,
+   "proxy_gap": 0.0399,
+   "drive": 0.0399,
    "names": [
     {
      "t": "APA",
@@ -876,7 +778,7 @@
     },
     {
      "t": "DVN",
-     "gap": 0.021,
+     "gap": 0.02,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.59
@@ -897,21 +799,21 @@
     },
     {
      "t": "COP",
-     "gap": 0.0259,
+     "gap": 0.0215,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.54
     },
     {
      "t": "XOM",
-     "gap": 0.0194,
+     "gap": 0.0193,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
     },
     {
      "t": "CVX",
-     "gap": 0.0187,
+     "gap": 0.0182,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
