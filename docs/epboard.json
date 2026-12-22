@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "asof": "2026-12-22T06:11",
+ "asof": "2026-12-22T06:22",
  "data_date": "2026-12-21",
  "longs": [
   {
@@ -11,15 +11,15 @@
    "extra": true,
    "name": "Amrize Ltd",
    "sub": null,
-   "gap": 0.0565,
-   "gap_adr": 2.05,
+   "gap": 0.0579,
+   "gap_adr": 2.1,
    "rs": 39.0,
    "off_hi": -0.3419,
    "adr": 2.76,
    "dv": 185,
    "score": -1,
    "why": [
-    "gap +5.7%"
+    "gap +5.8%"
    ],
    "warn": [
     "-34% off its high"
@@ -29,6 +29,72 @@
   }
  ],
  "shorts": [
+  {
+   "t": "LRCX",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Semicap Equipment moving together",
+     "detail": "group gapping -5.4%, #131 on Strength",
+     "peers": [
+      {
+       "t": "UCTT",
+       "gap": -0.0804
+      },
+      {
+       "t": "AEHR",
+       "gap": -0.0747
+      },
+      {
+       "t": "LRCX",
+       "gap": -0.0565
+      },
+      {
+       "t": "TER",
+       "gap": -0.0563
+      },
+      {
+       "t": "ENTG",
+       "gap": -0.0513
+      },
+      {
+       "t": "AMAT",
+       "gap": -0.0505
+      },
+      {
+       "t": "KLAC",
+       "gap": -0.0496
+      },
+      {
+       "t": "ONTO",
+       "gap": -0.0459
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Lam Research Corp",
+   "sub": "Semicap Equipment",
+   "gap": -0.0565,
+   "gap_adr": -1.07,
+   "rs": 15.0,
+   "off_hi": -0.5641,
+   "adr": 5.28,
+   "dv": 2537,
+   "score": 6,
+   "why": [
+    "gap -5.7%",
+    "RS 15",
+    "downtrend, -56% off high",
+    "Semicap Equipment gapping -5.4%",
+    "$2.5B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
   {
    "t": "NVDA",
    "side": "short",
@@ -41,7 +107,7 @@
      "beta": 0.91,
      "rank": 7,
      "of": 8,
-     "driver_gap": -0.0356,
+     "driver_gap": -0.0392,
      "proxy": null,
      "proxy_gap": null,
      "peers": [
@@ -49,43 +115,43 @@
        "t": "CRWV",
        "tie": "critical",
        "beta": 1.52,
-       "gap": -0.0441
+       "gap": -0.0507
       },
       {
        "t": "ORCL",
        "tie": "critical",
        "beta": 0.84,
-       "gap": -0.0254
+       "gap": -0.0258
       },
       {
        "t": "AMD",
        "tie": "major",
        "beta": 1.13,
-       "gap": -0.0473
+       "gap": -0.0524
       },
       {
        "t": "AVGO",
        "tie": "major",
        "beta": 0.67,
-       "gap": -0.0388
+       "gap": -0.0421
       },
       {
        "t": "NBIS",
        "tie": "partial",
        "beta": 1.56,
-       "gap": -0.0337
+       "gap": -0.0409
       },
       {
        "t": "ARM",
        "tie": "partial",
        "beta": 1.2,
-       "gap": -0.0521
+       "gap": -0.0529
       },
       {
        "t": "NVDA",
        "tie": "partial",
        "beta": 0.91,
-       "gap": -0.0491
+       "gap": -0.0544
       },
       {
        "t": "MSFT",
@@ -100,15 +166,15 @@
    "extra": false,
    "name": "Nvidia Corp",
    "sub": "AI Accelerators & GPUs",
-   "gap": -0.0491,
-   "gap_adr": -1.02,
+   "gap": -0.0544,
+   "gap_adr": -1.13,
    "rs": 13.0,
    "off_hi": -0.4188,
    "adr": 4.83,
    "dv": 36838,
    "score": 6,
    "why": [
-    "gap -4.9%",
+    "gap -5.4%",
     "tied to OpenAI (partial tie: supply and investment partnership; many other buyers)",
     "RS 13",
     "downtrend, -42% off high",
@@ -130,7 +196,7 @@
      "beta": 0.67,
      "rank": 4,
      "of": 8,
-     "driver_gap": -0.0356,
+     "driver_gap": -0.0392,
      "proxy": null,
      "proxy_gap": null,
      "peers": [
@@ -138,43 +204,43 @@
        "t": "CRWV",
        "tie": "critical",
        "beta": 1.52,
-       "gap": -0.0441
+       "gap": -0.0507
       },
       {
        "t": "ORCL",
        "tie": "critical",
        "beta": 0.84,
-       "gap": -0.0254
+       "gap": -0.0258
       },
       {
        "t": "AMD",
        "tie": "major",
        "beta": 1.13,
-       "gap": -0.0473
+       "gap": -0.0524
       },
       {
        "t": "AVGO",
        "tie": "major",
        "beta": 0.67,
-       "gap": -0.0388
+       "gap": -0.0421
       },
       {
        "t": "NBIS",
        "tie": "partial",
        "beta": 1.56,
-       "gap": -0.0337
+       "gap": -0.0409
       },
       {
        "t": "ARM",
        "tie": "partial",
        "beta": 1.2,
-       "gap": -0.0521
+       "gap": -0.0529
       },
       {
        "t": "NVDA",
        "tie": "partial",
        "beta": 0.91,
-       "gap": -0.0491
+       "gap": -0.0544
       },
       {
        "t": "MSFT",
@@ -187,27 +253,27 @@
     {
      "kind": "group",
      "label": "Custom Silicon & Networking Chips moving together",
-     "detail": "group gapping -6.1%, #58 on Strength",
+     "detail": "group gapping -6.5%, #58 on Strength",
      "peers": [
+      {
+       "t": "MXL",
+       "gap": -0.0708
+      },
       {
        "t": "SMTC",
        "gap": -0.0687
       },
       {
+       "t": "ALAB",
+       "gap": -0.0678
+      },
+      {
        "t": "MRVL",
-       "gap": -0.0623
+       "gap": -0.0663
       },
       {
        "t": "CRDO",
-       "gap": -0.0601
-      },
-      {
-       "t": "ALAB",
-       "gap": -0.0601
-      },
-      {
-       "t": "MXL",
-       "gap": -0.0594
+       "gap": -0.0586
       },
       {
        "t": "SITM",
@@ -215,7 +281,7 @@
       },
       {
        "t": "AVGO",
-       "gap": -0.0388
+       "gap": -0.0421
       }
      ]
     }
@@ -224,18 +290,231 @@
    "extra": false,
    "name": "Broadcom Inc.",
    "sub": "Custom Silicon & Networking Chips",
-   "gap": -0.0388,
-   "gap_adr": -0.86,
+   "gap": -0.0421,
+   "gap_adr": -0.93,
    "rs": 73.0,
    "off_hi": -0.1923,
    "adr": 4.51,
    "dv": 12367,
+   "score": 5,
+   "why": [
+    "gap -4.2%",
+    "tied to OpenAI (major tie: custom AI chip partnership)",
+    "Custom Silicon & Networking Chips gapping -6.5%",
+    "$12.4B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "LITE",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Optical Components & Transceivers moving together",
+     "detail": "group gapping -5.8%, #117 on Strength",
+     "peers": [
+      {
+       "t": "AXTI",
+       "gap": -0.0813
+      },
+      {
+       "t": "COHR",
+       "gap": -0.0738
+      },
+      {
+       "t": "LITE",
+       "gap": -0.0674
+      },
+      {
+       "t": "AAOI",
+       "gap": -0.0661
+      },
+      {
+       "t": "FN",
+       "gap": -0.048
+      },
+      {
+       "t": "MTSI",
+       "gap": -0.0457
+      },
+      {
+       "t": "GLW",
+       "gap": -0.0427
+      },
+      {
+       "t": "POET",
+       "gap": -0.0417
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Lumentum Holdings Inc.",
+   "sub": "Optical Components & Transceivers",
+   "gap": -0.0674,
+   "gap_adr": -1.02,
+   "rs": 62.0,
+   "off_hi": -0.3974,
+   "adr": 6.62,
+   "dv": 3620,
    "score": 4,
    "why": [
-    "gap -3.9%",
-    "tied to OpenAI (major tie: custom AI chip partnership)",
-    "Custom Silicon & Networking Chips gapping -6.1%",
-    "$12.4B/day"
+    "gap -6.7%",
+    "downtrend, -40% off high",
+    "Optical Components & Transceivers gapping -5.8%",
+    "$3.6B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "MRVL",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Custom Silicon & Networking Chips moving together",
+     "detail": "group gapping -6.2%, #58 on Strength",
+     "peers": [
+      {
+       "t": "MXL",
+       "gap": -0.0708
+      },
+      {
+       "t": "SMTC",
+       "gap": -0.0687
+      },
+      {
+       "t": "ALAB",
+       "gap": -0.0678
+      },
+      {
+       "t": "MRVL",
+       "gap": -0.0663
+      },
+      {
+       "t": "CRDO",
+       "gap": -0.0586
+      },
+      {
+       "t": "SITM",
+       "gap": -0.0565
+      },
+      {
+       "t": "AVGO",
+       "gap": -0.0421
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Marvell Technology, Inc.",
+   "sub": "Custom Silicon & Networking Chips",
+   "gap": -0.0663,
+   "gap_adr": -1.02,
+   "rs": 79.0,
+   "off_hi": -0.4698,
+   "adr": 6.5,
+   "dv": 4962,
+   "score": 4,
+   "why": [
+    "gap -6.6%",
+    "downtrend, -47% off high",
+    "Custom Silicon & Networking Chips gapping -6.2%",
+    "$5.0B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "AMD",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "driver",
+     "label": "OpenAI",
+     "detail": "multi-year GPU supply deal with share warrants",
+     "tie": "major",
+     "beta": 1.13,
+     "rank": 3,
+     "of": 8,
+     "driver_gap": -0.0392,
+     "proxy": null,
+     "proxy_gap": null,
+     "peers": [
+      {
+       "t": "CRWV",
+       "tie": "critical",
+       "beta": 1.52,
+       "gap": -0.0507
+      },
+      {
+       "t": "ORCL",
+       "tie": "critical",
+       "beta": 0.84,
+       "gap": -0.0258
+      },
+      {
+       "t": "AMD",
+       "tie": "major",
+       "beta": 1.13,
+       "gap": -0.0524
+      },
+      {
+       "t": "AVGO",
+       "tie": "major",
+       "beta": 0.67,
+       "gap": -0.0421
+      },
+      {
+       "t": "NBIS",
+       "tie": "partial",
+       "beta": 1.56,
+       "gap": -0.0409
+      },
+      {
+       "t": "ARM",
+       "tie": "partial",
+       "beta": 1.2,
+       "gap": -0.0529
+      },
+      {
+       "t": "NVDA",
+       "tie": "partial",
+       "beta": 0.91,
+       "gap": -0.0544
+      },
+      {
+       "t": "MSFT",
+       "tie": "partial",
+       "beta": 0.17,
+       "gap": 0.0056
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Advanced Micro Devices",
+   "sub": "AI Accelerators & GPUs",
+   "gap": -0.0524,
+   "gap_adr": -0.81,
+   "rs": 93.0,
+   "off_hi": -0.2332,
+   "adr": 6.43,
+   "dv": 16656,
+   "score": 4,
+   "why": [
+    "gap -5.2%",
+    "tied to OpenAI (major tie: multi-year GPU supply deal with share warrants)",
+    "$16.7B/day"
    ],
    "warn": [],
    "earn": null,
@@ -248,15 +527,15 @@
     {
      "kind": "group",
      "label": "Gas Turbines & Grid Equipment moving together",
-     "detail": "group gapping -1.9%, #90 on Strength",
+     "detail": "group gapping -2.1%, #90 on Strength",
      "peers": [
       {
        "t": "GEV",
-       "gap": -0.0366
+       "gap": -0.039
       },
       {
        "t": "ETN",
-       "gap": -0.033
+       "gap": -0.0342
       },
       {
        "t": "AMSC",
@@ -272,7 +551,7 @@
       },
       {
        "t": "POWL",
-       "gap": 0.0098
+       "gap": 0.0017
       }
      ]
     }
@@ -281,18 +560,18 @@
    "extra": false,
    "name": "Eaton Corporation, plc",
    "sub": "Gas Turbines & Grid Equipment",
-   "gap": -0.033,
-   "gap_adr": -1.02,
+   "gap": -0.0342,
+   "gap_adr": -1.06,
    "rs": 30.0,
    "off_hi": -0.2949,
    "adr": 3.23,
    "dv": 1039,
    "score": 4,
    "why": [
-    "gap -3.3%",
+    "gap -3.4%",
     "RS 30",
     "downtrend, -29% off high",
-    "Gas Turbines & Grid Equipment gapping -1.9%",
+    "Gas Turbines & Grid Equipment gapping -2.1%",
     "$1.0B/day"
    ],
    "warn": [],
@@ -301,69 +580,73 @@
   }
  ],
  "top": [
-  "NVDA"
+  "LRCX",
+  "NVDA",
+  "AVGO"
  ],
  "need_why": [
-  "NVDA"
+  "LRCX",
+  "NVDA",
+  "AVGO"
  ],
  "drivers": [
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": -0.0356,
+   "gap": -0.0392,
    "same": 0.88,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": null,
    "proxy_gap": null,
-   "drive": -0.0356,
+   "drive": -0.0392,
    "names": [
     {
      "t": "CRWV",
-     "gap": -0.0441,
+     "gap": -0.0507,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.52
     },
     {
      "t": "ORCL",
-     "gap": -0.0254,
+     "gap": -0.0258,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.84
     },
     {
      "t": "AMD",
-     "gap": -0.0473,
+     "gap": -0.0524,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": -0.0388,
+     "gap": -0.0421,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.67
     },
     {
      "t": "NBIS",
-     "gap": -0.0337,
+     "gap": -0.0409,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.56
     },
     {
      "t": "ARM",
-     "gap": -0.0521,
+     "gap": -0.0529,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.2
     },
     {
      "t": "NVDA",
-     "gap": -0.0491,
+     "gap": -0.0544,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.91
@@ -380,7 +663,7 @@
   {
    "name": "Uranium",
    "why": "uranium prices and nuclear policy drive miners and fuel names",
-   "gap": -0.0217,
+   "gap": -0.0206,
    "same": 0.88,
    "n": 8,
    "fires": true,
@@ -426,14 +709,14 @@
     },
     {
      "t": "UUUU",
-     "gap": -0.0152,
+     "gap": -0.0086,
      "how": "uranium and rare earths",
      "tie": "major",
      "beta": 1.45
     },
     {
      "t": "OKLO",
-     "gap": -0.0395,
+     "gap": -0.0379,
      "how": "advanced reactor developer",
      "tie": "partial",
      "beta": 1.67
@@ -454,6 +737,7 @@
   "AVGO",
   "CAT",
   "ETN",
+  "LITE",
   "LRCX",
   "MRVL",
   "NVDA",
