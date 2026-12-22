@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-21T13:13:44Z",
+ "updated": "2026-12-22T13:17:01Z",
  "episodes": [
+  {
+   "id": "2026-12-22-am",
+   "date": "2026-12-22",
+   "slot": "am",
+   "format": "two_host",
+   "format_name": "Two-host show",
+   "title": "Chip export bill hits chips; security holds up",
+   "name": "2026-12-22-am-two_host-130926.mp3",
+   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-22-am-two_host-130926.mp3",
+   "bytes": 2823552,
+   "seconds": 471,
+   "words": 1341,
+   "summary": "Where we are. W: selling paused, waiting for the market to pick a side. Monday's official close had 42.0 percent of dollar volume in falling stocks (net plus 104 billion dollars), 73 stocks up 4 percent+ against 37 down, and 60 new highs against 43 lows. A quiet day after last week's thrust, so no second day of proof yet. Futures lean down: S and P minus 0.35 percent, Nasdaq one hundred minus 1.26 percent, Russell minus 0.27 percent, Dow plus 0.21 percent, so this is a chip-led gap, not a broad",
+   "published": "2026-12-22T13:17:01Z"
+  },
   {
    "id": "2026-12-21-am",
    "date": "2026-12-21",
@@ -195,21 +210,6 @@
    "words": 1222,
    "summary": "Data today. 10:00 AM I S M services (54.6 expected) and Nvidia's CEO before Senate Banking. Written before both. With a Dec 9 rate hike widely expected, hot data would press growth. Where we are. The story sat in W: selling paused; this morning a shock hits it. Yesterday: 48.4 percent of dollar volume in falling stocks (net plus 21 billion dollars), 179 up 4 percent+ versus 78 down, 78 new highs, 24 lows. Pre-market: S and P futures minus 1.16 percent, Nasdaq one hundred minus 1.23 percent, gol",
    "published": "2026-12-03T13:13:07Z"
-  },
-  {
-   "id": "2026-12-02-am",
-   "date": "2026-12-02",
-   "slot": "am",
-   "format": "two_host",
-   "format_name": "Two-host show",
-   "title": "Biotech and GitLab gap up; chips and MongoDB sell",
-   "name": "2026-12-02-am-two_host-130920.mp3",
-   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-02-am-two_host-130920.mp3",
-   "bytes": 2817648,
-   "seconds": 470,
-   "words": 1219,
-   "summary": "Data today. 8:15 AM A D P private payrolls. Yesterday's strong I S M and J O L T S pushed the 10-year to about 5.07 percent with a December hike nearly priced, so a hot print would press growth and small caps. After the close: Salesforce and Snowflake report. Where we are. Still B: money is coming back, now a fourth count. Yesterday's official count: 32.5 percent of dollar volume in falling stocks (net plus 259 billion dollars), 251 stocks up 4 percent+ against 65 down, 51 new highs, 24 lows, T",
-   "published": "2026-12-02T13:14:50Z"
   }
  ]
 }
