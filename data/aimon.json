@@ -248,7 +248,7 @@
    "date": "2026-12-02",
    "day": 0.0847,
    "hold3": 0.0742,
-   "since": -0.0068,
+   "since": -0.0092,
    "pending": false
   },
   "MSFT": {
@@ -261,12 +261,7 @@
   },
   "ORCL": {
    "in": false,
-   "why": "2026-09-11: gap +7.5%, day -1.7%, 3 sessions later -6.4%",
-   "date": "2026-09-11",
-   "day": -0.0174,
-   "hold3": -0.0639,
-   "since": -0.2124,
-   "pending": false
+   "why": "no big reaction lately"
   },
   "IBM": {
    "in": true,
@@ -274,7 +269,7 @@
    "date": "2026-12-03",
    "day": 0.0871,
    "hold3": 0.1327,
-   "since": 0.0947,
+   "since": 0.1139,
    "pending": false
   },
   "CRM": {
@@ -283,7 +278,7 @@
    "date": "2026-12-03",
    "day": -0.0493,
    "hold3": -0.0467,
-   "since": -0.1804,
+   "since": -0.1924,
    "pending": false
   },
   "WDAY": {
@@ -296,7 +291,7 @@
    "date": "2026-12-10",
    "day": -0.0196,
    "hold3": -0.048,
-   "since": -0.0145,
+   "since": -0.0264,
    "pending": false
   },
   "PLTR": {
@@ -309,7 +304,7 @@
    "date": "2026-11-05",
    "day": 0.3104,
    "hold3": 0.4554,
-   "since": 0.8094,
+   "since": 0.8258,
    "pending": false
   },
   "ZS": {
@@ -318,7 +313,7 @@
    "date": "2026-11-23",
    "day": 0.1767,
    "hold3": 0.2293,
-   "since": 0.4601,
+   "since": 0.469,
    "pending": false
   },
   "EPAM": {
@@ -327,7 +322,7 @@
    "date": "2026-11-05",
    "day": 0.2063,
    "hold3": 0.195,
-   "since": 0.1184,
+   "since": 0.1362,
    "pending": false
   },
   "FICO": {
@@ -336,7 +331,7 @@
    "date": "2026-10-26",
    "day": -0.1315,
    "hold3": -0.1302,
-   "since": -0.2234,
+   "since": -0.2469,
    "pending": false
   },
   "AXON": {
@@ -345,7 +340,7 @@
    "date": "2026-11-06",
    "day": -0.1818,
    "hold3": -0.1755,
-   "since": 0.1523,
+   "since": 0.1652,
    "pending": false
   },
   "IOT": {
@@ -366,7 +361,7 @@
    "date": "2026-10-30",
    "day": -0.0141,
    "hold3": 0.0912,
-   "since": 0.0845,
+   "since": 0.106,
    "pending": false
   },
   "TEAM": {
@@ -387,7 +382,7 @@
    "date": "2026-10-01",
    "day": 0.1578,
    "hold3": 0.0547,
-   "since": 0.2115,
+   "since": 0.1927,
    "pending": false
   },
   "TEM": {
@@ -426,7 +421,7 @@
    "why": "Oct 29 report: −16% after hours; Q4 organic growth guided down to 11–12% (from 16%), margins squeezed; voice AI only ~1% of voice minutes"
   }
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "not_ai": {
   "CACI": "Aug 2026 jump = defense tech / EW contracts, not AI",
   "PTC": "takeover",
