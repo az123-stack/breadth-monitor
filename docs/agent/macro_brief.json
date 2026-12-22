@@ -1,44 +1,48 @@
 {
- "for_date": "2026-12-18",
- "written": "2026-12-21T12:03Z",
- "headline": "A holiday-shortened week opens with Brent above $90 on Iran's tanker attacks and the 10-year yield near 5%, ahead of Wednesday's PCE inflation report.",
+ "for_date": "2026-12-21",
+ "written": "2026-12-22T12:04Z",
+ "headline": "Holiday-shortened week: Wednesday's November PCE and final Q3 GDP are the key test for the Fed's 2027 hike path, with the 10-year near 5% and the Iran war still live.",
  "risk": "high",
- "rates": "Yields are little changed (10-year about 4.98%, 2-year about 4.81%) near the top of the recent range, with traders pricing about an 83% chance of another quarter-point hike in January.",
- "fed": "After the Dec 9 quarter-point hike to 4.00%-4.25% and a projection of two more hikes in 2027, no decision is due this week and Wednesday's PCE is the main test of Fed pricing.",
- "oil": "Brent is about $90.50 after a 6.2% weekly gain as Iran widens attacks on tankers, Houthis hit near Saudi Arabia's Jazan refinery and the US blockade of Iranian ports continues.",
- "geo": "The US-Iran war is escalating at sea, and the Senate has passed tighter limits on advanced AI chip exports that the House is expected to take up.",
+ "rates": "The 10-year Treasury yield closed at 4.98% on Dec 18, up from 4.88% the week before, as inflation stays high.",
+ "fed": "The Fed raised rates to 4.00%-4.25% on Dec 9 and officials project more hikes in 2027; there is no FOMC meeting this week and minutes come Dec 30.",
+ "oil": "WTI settled just over $76 on Dec 15, a four-month low, as oversupply worries outweighed Hormuz tanker attacks.",
+ "geo": "The US-Iran war is ongoing, and an escalation could lift oil again; trade-war risk is also a concern.",
  "events": [
   {
    "date": "2026-12-22",
    "time": "10:00 AM ET",
-   "name": "Consumer Confidence (Dec)",
+   "name": "Conference Board consumer confidence",
    "impact": "medium"
   },
   {
    "date": "2026-12-23",
    "time": "8:30 AM ET",
-   "name": "PCE inflation and personal income/spending (Nov)",
+   "name": "November PCE inflation + final Q3 GDP + durable goods",
    "impact": "high"
   },
   {
    "date": "2026-12-23",
-   "time": "8:30 AM ET",
-   "name": "Q3 GDP (final) and durable goods orders",
+   "time": "10:00 AM ET",
+   "name": "New home sales",
    "impact": "medium"
   },
   {
    "date": "2026-12-24",
-   "time": "1:00 PM ET",
-   "name": "Stock market early close (closed Dec 25)",
+   "time": "8:30 AM ET",
+   "name": "Initial jobless claims (stocks close 1:00 PM, bonds 2:00 PM)",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2:00 PM ET",
+   "name": "FOMC minutes",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://morningbeat.net/article/finance/4815800/treasury-yields-hold-steady-as-holiday-shortened-week-begins",
-  "https://finance.yahoo.com/economy/policy/articles/december-fed-meeting-live-updates-215311811.html",
-  "https://www.nationthailand.com/news/world/40074861",
-  "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority",
-  "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/",
-  "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+  "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026",
+  "https://www.bostonglobe.com/2026/12/19/business/inflation-economy-focus-this-week/",
+  "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks",
+  "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
  ]
 }
