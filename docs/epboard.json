@@ -1,83 +1,12 @@
 {
  "date": "2026-12-23",
- "asof": "2026-12-23T05:49",
+ "asof": "2026-12-23T06:00",
  "data_date": "2026-12-22",
  "longs": [],
  "shorts": [],
  "top": [],
  "need_why": [],
- "drivers": [
-  {
-   "name": "Oil",
-   "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0083,
-   "same": 0.88,
-   "n": 8,
-   "fires": true,
-   "dir": "down",
-   "proxy": "USO",
-   "proxy_gap": -0.0306,
-   "drive": -0.0306,
-   "names": [
-    {
-     "t": "APA",
-     "gap": -0.0109,
-     "how": "oil and gas producer",
-     "tie": "critical",
-     "beta": 0.74
-    },
-    {
-     "t": "OXY",
-     "gap": -0.0166,
-     "how": "oil producer",
-     "tie": "critical",
-     "beta": 0.58
-    },
-    {
-     "t": "COP",
-     "gap": -0.0098,
-     "how": "oil and gas producer",
-     "tie": "critical",
-     "beta": 0.55
-    },
-    {
-     "t": "EOG",
-     "gap": -0.0089,
-     "how": "oil and gas producer",
-     "tie": "critical",
-     "beta": 0.48
-    },
-    {
-     "t": "XOM",
-     "gap": -0.0109,
-     "how": "integrated major; refining offsets",
-     "tie": "major",
-     "beta": 0.46
-    },
-    {
-     "t": "CVX",
-     "gap": -0.0108,
-     "how": "integrated major; refining offsets",
-     "tie": "major",
-     "beta": 0.46
-    },
-    {
-     "t": "HAL",
-     "gap": 0.0056,
-     "how": "oilfield services: drilling activity follows oil",
-     "tie": "major",
-     "beta": 0.45
-    },
-    {
-     "t": "SLB",
-     "gap": -0.0039,
-     "how": "oilfield services",
-     "tie": "major",
-     "beta": 0.33
-    }
-   ]
-  }
- ],
+ "drivers": [],
  "seen": [],
  "reported": null,
  "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first."
