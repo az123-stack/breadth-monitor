@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "asof": "2026-12-23T07:55",
+ "asof": "2026-12-23T08:06",
  "data_date": "2026-12-22",
  "longs": [
   {
@@ -11,8 +11,8 @@
    "extra": true,
    "name": "Seabridge Gold, Inc.",
    "sub": null,
-   "gap": 0.0909,
-   "gap_adr": 1.64,
+   "gap": 0.0874,
+   "gap_adr": 1.58,
    "rs": 17.0,
    "off_hi": -0.4531,
    "adr": 5.54,
@@ -26,25 +26,51 @@
    ],
    "earn": null,
    "news": null
+  },
+  {
+   "t": "NUAI",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "New Era Energy & Digital, Inc. Common Stock",
+   "sub": null,
+   "gap": 0.2055,
+   "gap_adr": 1.5,
+   "rs": 44.0,
+   "off_hi": -0.366,
+   "adr": 13.71,
+   "dv": 63,
+   "score": -1,
+   "why": [
+    "EP-size gap +21%"
+   ],
+   "warn": [
+    "ADR 14%: spiky",
+    "-37% off its high"
+   ],
+   "earn": null,
+   "news": null
   }
  ],
  "shorts": [],
  "top": [],
  "need_why": [
-  "SA"
+  "SA",
+  "NUAI"
  ],
  "drivers": [
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0113,
-   "same": 1.0,
+   "gap": -0.0105,
+   "same": 0.9,
    "n": 10,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0278,
-   "drive": -0.0278,
+   "proxy_gap": -0.0297,
+   "drive": -0.0297,
    "names": [
     {
      "t": "APA",
@@ -55,14 +81,14 @@
     },
     {
      "t": "DVN",
-     "gap": -0.0147,
+     "gap": -0.0122,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.59
     },
     {
      "t": "OXY",
-     "gap": -0.0122,
+     "gap": -0.011,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.58
@@ -104,14 +130,14 @@
     },
     {
      "t": "HAL",
-     "gap": -0.0059,
+     "gap": -0.0093,
      "how": "oilfield services: drilling activity follows oil",
      "tie": "major",
      "beta": 0.45
     },
     {
      "t": "SLB",
-     "gap": -0.0054,
+     "gap": 0.0022,
      "how": "oilfield services",
      "tie": "major",
      "beta": 0.33
@@ -121,6 +147,7 @@
  ],
  "seen": [
   "KBH",
+  "NUAI",
   "SA",
   "USAR"
  ],
