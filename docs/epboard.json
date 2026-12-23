@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "asof": "2026-12-23T07:43",
+ "asof": "2026-12-23T07:55",
  "data_date": "2026-12-22",
  "longs": [
   {
@@ -11,8 +11,8 @@
    "extra": true,
    "name": "Seabridge Gold, Inc.",
    "sub": null,
-   "gap": 0.092,
-   "gap_adr": 1.66,
+   "gap": 0.0909,
+   "gap_adr": 1.64,
    "rs": 17.0,
    "off_hi": -0.4531,
    "adr": 5.54,
@@ -26,80 +26,25 @@
    ],
    "earn": null,
    "news": null
-  },
-  {
-   "t": "USAR",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Rare Earths & Critical Minerals moving together",
-     "detail": "group gapping +6.1%, #132 on Strength",
-     "peers": [
-      {
-       "t": "NB",
-       "gap": 0.0984
-      },
-      {
-       "t": "USAR",
-       "gap": 0.086
-      },
-      {
-       "t": "MP",
-       "gap": 0.0651
-      },
-      {
-       "t": "TMC",
-       "gap": 0.0338
-      },
-      {
-       "t": "UAMY",
-       "gap": 0.0202
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "USA Rare Earth, Inc.",
-   "sub": "Rare Earths & Critical Minerals",
-   "gap": 0.086,
-   "gap_adr": 0.82,
-   "rs": 1.0,
-   "off_hi": -0.8299,
-   "adr": 10.44,
-   "dv": 112,
-   "score": 0,
-   "why": [
-    "EP-size gap +9%",
-    "second catalyst: Rare Earths & Critical Minerals gapping +6.1%"
-   ],
-   "warn": [
-    "ADR 10%: spiky",
-    "-83% off its high"
-   ],
-   "earn": null,
-   "news": null
   }
  ],
  "shorts": [],
  "top": [],
  "need_why": [
-  "SA",
-  "USAR"
+  "SA"
  ],
  "drivers": [
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0115,
+   "gap": -0.0113,
    "same": 1.0,
-   "n": 9,
+   "n": 10,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.029,
-   "drive": -0.029,
+   "proxy_gap": -0.0278,
+   "drive": -0.0278,
    "names": [
     {
      "t": "APA",
@@ -117,10 +62,17 @@
     },
     {
      "t": "OXY",
-     "gap": -0.0111,
+     "gap": -0.0122,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.58
+    },
+    {
+     "t": "FANG",
+     "gap": -0.0121,
+     "how": "Permian oil producer",
+     "tie": "critical",
+     "beta": 0.57
     },
     {
      "t": "COP",
@@ -138,7 +90,7 @@
     },
     {
      "t": "XOM",
-     "gap": -0.0105,
+     "gap": -0.0069,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
