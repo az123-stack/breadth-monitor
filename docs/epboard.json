@@ -1,8 +1,66 @@
 {
  "date": "2026-12-23",
- "asof": "2026-12-23T08:50",
+ "asof": "2026-12-23T09:01",
  "data_date": "2026-12-22",
  "longs": [
+  {
+   "t": "USAR",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Rare Earths & Critical Minerals moving together",
+     "detail": "group gapping +4.9%, #132 on Strength",
+     "peers": [
+      {
+       "t": "NB",
+       "gap": 0.1024
+      },
+      {
+       "t": "USAR",
+       "gap": 0.0806
+      },
+      {
+       "t": "MP",
+       "gap": 0.0649
+      },
+      {
+       "t": "TMC",
+       "gap": 0.0243
+      },
+      {
+       "t": "UAMY",
+       "gap": 0.0128
+      },
+      {
+       "t": "MTRN",
+       "gap": 0.0071
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "USA Rare Earth, Inc.",
+   "sub": "Rare Earths & Critical Minerals",
+   "gap": 0.0806,
+   "gap_adr": 0.77,
+   "rs": 1.0,
+   "off_hi": -0.8299,
+   "adr": 10.44,
+   "dv": 112,
+   "score": 0,
+   "why": [
+    "EP-size gap +8%",
+    "second catalyst: Rare Earths & Critical Minerals gapping +4.9%"
+   ],
+   "warn": [
+    "ADR 10%: spiky",
+    "-83% off its high"
+   ],
+   "earn": null,
+   "news": null
+  },
   {
    "t": "NUAI",
    "side": "long",
@@ -11,15 +69,15 @@
    "extra": true,
    "name": "New Era Energy & Digital, Inc. Common Stock",
    "sub": null,
-   "gap": 0.1703,
-   "gap_adr": 1.24,
+   "gap": 0.1921,
+   "gap_adr": 1.4,
    "rs": 44.0,
    "off_hi": -0.366,
    "adr": 13.71,
    "dv": 63,
    "score": -1,
    "why": [
-    "EP-size gap +17%"
+    "EP-size gap +19%"
    ],
    "warn": [
     "ADR 14%: spiky",
@@ -32,20 +90,21 @@
  "shorts": [],
  "top": [],
  "need_why": [
+  "USAR",
   "NUAI"
  ],
  "drivers": [
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0106,
+   "gap": -0.0104,
    "same": 1.0,
    "n": 10,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0287,
-   "drive": -0.0287,
+   "proxy_gap": -0.0317,
+   "drive": -0.0317,
    "names": [
     {
      "t": "APA",
@@ -56,14 +115,14 @@
     },
     {
      "t": "DVN",
-     "gap": -0.0115,
+     "gap": -0.0108,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.59
     },
     {
      "t": "OXY",
-     "gap": -0.0113,
+     "gap": -0.0124,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.58
@@ -77,7 +136,7 @@
     },
     {
      "t": "COP",
-     "gap": -0.0108,
+     "gap": -0.0089,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.55
@@ -98,7 +157,7 @@
     },
     {
      "t": "CVX",
-     "gap": -0.0097,
+     "gap": -0.0093,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
