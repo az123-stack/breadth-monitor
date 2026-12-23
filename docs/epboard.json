@@ -1,32 +1,8 @@
 {
  "date": "2026-12-23",
- "asof": "2026-12-23T08:39",
+ "asof": "2026-12-23T08:50",
  "data_date": "2026-12-22",
  "longs": [
-  {
-   "t": "SA",
-   "side": "long",
-   "cats": [],
-   "ncat": 0,
-   "extra": true,
-   "name": "Seabridge Gold, Inc.",
-   "sub": null,
-   "gap": 0.0855,
-   "gap_adr": 1.54,
-   "rs": 17.0,
-   "off_hi": -0.4531,
-   "adr": 5.54,
-   "dv": 22,
-   "score": 1,
-   "why": [
-    "EP-size gap +9%"
-   ],
-   "warn": [
-    "-45% off its high"
-   ],
-   "earn": null,
-   "news": null
-  },
   {
    "t": "NUAI",
    "side": "long",
@@ -35,15 +11,15 @@
    "extra": true,
    "name": "New Era Energy & Digital, Inc. Common Stock",
    "sub": null,
-   "gap": 0.1627,
-   "gap_adr": 1.19,
+   "gap": 0.1703,
+   "gap_adr": 1.24,
    "rs": 44.0,
    "off_hi": -0.366,
    "adr": 13.71,
    "dv": 63,
    "score": -1,
    "why": [
-    "EP-size gap +16%"
+    "EP-size gap +17%"
    ],
    "warn": [
     "ADR 14%: spiky",
@@ -56,7 +32,6 @@
  "shorts": [],
  "top": [],
  "need_why": [
-  "SA",
   "NUAI"
  ],
  "drivers": [
@@ -69,12 +44,12 @@
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0302,
-   "drive": -0.0302,
+   "proxy_gap": -0.0287,
+   "drive": -0.0287,
    "names": [
     {
      "t": "APA",
-     "gap": -0.0123,
+     "gap": -0.0082,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.74
@@ -116,14 +91,14 @@
     },
     {
      "t": "XOM",
-     "gap": -0.0082,
+     "gap": -0.009,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
     },
     {
      "t": "CVX",
-     "gap": -0.0062,
+     "gap": -0.0097,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
