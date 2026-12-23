@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "asof": "2026-12-23T07:21",
+ "asof": "2026-12-23T07:32",
  "data_date": "2026-12-22",
  "longs": [
   {
@@ -11,70 +11,99 @@
    "extra": true,
    "name": "Seabridge Gold, Inc.",
    "sub": null,
-   "gap": 0.0804,
-   "gap_adr": 1.45,
+   "gap": 0.092,
+   "gap_adr": 1.66,
    "rs": 17.0,
    "off_hi": -0.4531,
    "adr": 5.54,
    "dv": 22,
    "score": 1,
    "why": [
-    "EP-size gap +8%"
+    "EP-size gap +9%"
    ],
    "warn": [
     "-45% off its high"
    ],
    "earn": null,
    "news": null
-  }
- ],
- "shorts": [
+  },
   {
-   "t": "KBH",
-   "side": "short",
-   "cats": [],
-   "ncat": 0,
-   "extra": false,
-   "name": "KB Home",
-   "sub": "Homebuilders",
-   "gap": -0.0393,
-   "gap_adr": -1.02,
-   "rs": 15.0,
-   "off_hi": -0.4273,
-   "adr": 3.86,
-   "dv": 51,
-   "score": 4,
-   "why": [
-    "gap -3.9%",
-    "RS 15",
-    "downtrend, -43% off high",
-    "Homebuilders weak (#144)"
+   "t": "USAR",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Rare Earths & Critical Minerals moving together",
+     "detail": "group gapping +6.0%, #132 on Strength",
+     "peers": [
+      {
+       "t": "NB",
+       "gap": 0.0945
+      },
+      {
+       "t": "USAR",
+       "gap": 0.0878
+      },
+      {
+       "t": "MP",
+       "gap": 0.0654
+      },
+      {
+       "t": "TMC",
+       "gap": 0.034
+      },
+      {
+       "t": "UAMY",
+       "gap": 0.0202
+      }
+     ]
+    }
    ],
-   "warn": [],
+   "ncat": 1,
+   "extra": false,
+   "name": "USA Rare Earth, Inc.",
+   "sub": "Rare Earths & Critical Minerals",
+   "gap": 0.0878,
+   "gap_adr": 0.84,
+   "rs": 1.0,
+   "off_hi": -0.8299,
+   "adr": 10.44,
+   "dv": 112,
+   "score": 0,
+   "why": [
+    "EP-size gap +9%",
+    "second catalyst: Rare Earths & Critical Minerals gapping +6.0%"
+   ],
+   "warn": [
+    "ADR 10%: spiky",
+    "-83% off its high"
+   ],
    "earn": null,
    "news": null
   }
  ],
+ "shorts": [],
  "top": [],
  "need_why": [
-  "SA"
+  "SA",
+  "USAR"
  ],
  "drivers": [
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0104,
+   "gap": -0.011,
    "same": 1.0,
    "n": 9,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0318,
-   "drive": -0.0318,
+   "proxy_gap": -0.0276,
+   "drive": -0.0276,
    "names": [
     {
      "t": "APA",
-     "gap": -0.0109,
+     "gap": -0.0198,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.74
@@ -88,7 +117,7 @@
     },
     {
      "t": "OXY",
-     "gap": -0.0139,
+     "gap": -0.0095,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.58
@@ -140,7 +169,8 @@
  ],
  "seen": [
   "KBH",
-  "SA"
+  "SA",
+  "USAR"
  ],
  "reported": null,
  "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first."
