@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "asof": "2026-12-23T06:37",
+ "asof": "2026-12-23T06:48",
  "data_date": "2026-12-22",
  "longs": [],
  "shorts": [],
@@ -10,14 +10,14 @@
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0112,
+   "gap": -0.0118,
    "same": 1.0,
    "n": 9,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0353,
-   "drive": -0.0353,
+   "proxy_gap": -0.0337,
+   "drive": -0.0337,
    "names": [
     {
      "t": "APA",
@@ -35,7 +35,7 @@
     },
     {
      "t": "OXY",
-     "gap": -0.0134,
+     "gap": -0.013,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.58
@@ -63,7 +63,7 @@
     },
     {
      "t": "CVX",
-     "gap": -0.0086,
+     "gap": -0.0087,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
@@ -77,7 +77,7 @@
     },
     {
      "t": "SLB",
-     "gap": -0.0048,
+     "gap": -0.0102,
      "how": "oilfield services",
      "tie": "major",
      "beta": 0.33
