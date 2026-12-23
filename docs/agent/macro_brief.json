@@ -1,48 +1,42 @@
 {
- "for_date": "2026-12-21",
- "written": "2026-12-22T12:04Z",
- "headline": "Holiday-shortened week: Wednesday's November PCE and final Q3 GDP are the key test for the Fed's 2027 hike path, with the 10-year near 5% and the Iran war still live.",
+ "for_date": "2026-12-22",
+ "written": "2026-12-23T12:04Z",
+ "headline": "Hot-inflation backdrop with the 10-year near 5%: November PCE at 8:30 AM ET today is the key risk in a thin pre-Christmas tape.",
  "risk": "high",
- "rates": "The 10-year Treasury yield closed at 4.98% on Dec 18, up from 4.88% the week before, as inflation stays high.",
- "fed": "The Fed raised rates to 4.00%-4.25% on Dec 9 and officials project more hikes in 2027; there is no FOMC meeting this week and minutes come Dec 30.",
- "oil": "WTI settled just over $76 on Dec 15, a four-month low, as oversupply worries outweighed Hormuz tanker attacks.",
- "geo": "The US-Iran war is ongoing, and an escalation could lift oil again; trade-war risk is also a concern.",
+ "rates": "The 10-year sits just under 5% (4.98% on Dec 18) with the 2-year near 4.81% and the 30-year about 5.38%.",
+ "fed": "The Fed hiked to 4.00%-4.25% on Dec 9 and CME FedWatch shows about an 83% chance of another quarter-point hike in January, with no Fed decision this week.",
+ "oil": "WTI settled just above $76 on Dec 15, a four-month low, on glut worries even as Hormuz tanker attacks continue.",
+ "geo": "Iran-war related tanker attacks around the Strait of Hormuz persist, though crude flows are holding up.",
  "events": [
-  {
-   "date": "2026-12-22",
-   "time": "10:00 AM ET",
-   "name": "Conference Board consumer confidence",
-   "impact": "medium"
-  },
   {
    "date": "2026-12-23",
    "time": "8:30 AM ET",
-   "name": "November PCE inflation + final Q3 GDP + durable goods",
+   "name": "November PCE inflation (with personal income and spending)",
    "impact": "high"
   },
   {
    "date": "2026-12-23",
-   "time": "10:00 AM ET",
-   "name": "New home sales",
+   "time": "8:30 AM ET",
+   "name": "Q3 GDP third estimate and durable goods",
    "impact": "medium"
   },
   {
    "date": "2026-12-24",
    "time": "8:30 AM ET",
-   "name": "Initial jobless claims (stocks close 1:00 PM, bonds 2:00 PM)",
+   "name": "Weekly jobless claims",
    "impact": "medium"
   },
   {
-   "date": "2026-12-30",
-   "time": "2:00 PM ET",
-   "name": "FOMC minutes",
+   "date": "2026-12-24",
+   "time": "1:00 PM ET",
+   "name": "Christmas Eve early close for stocks",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026",
-  "https://www.bostonglobe.com/2026/12/19/business/inflation-economy-focus-this-week/",
-  "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks",
-  "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+  "https://political.org/2026/12/20/treasury-yields-hold-steady-near-5-as-holiday-shortened-week-begins-with-key-inflation-report-ahead/",
+  "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week",
+  "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026",
+  "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks"
  ]
 }
