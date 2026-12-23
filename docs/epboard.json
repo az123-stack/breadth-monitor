@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "asof": "2026-12-23T06:48",
+ "asof": "2026-12-23T06:59",
  "data_date": "2026-12-22",
  "longs": [],
  "shorts": [],
@@ -16,8 +16,8 @@
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0337,
-   "drive": -0.0337,
+   "proxy_gap": -0.0335,
+   "drive": -0.0335,
    "names": [
     {
      "t": "APA",
@@ -35,7 +35,7 @@
     },
     {
      "t": "OXY",
-     "gap": -0.013,
+     "gap": -0.0116,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.58
@@ -63,7 +63,7 @@
     },
     {
      "t": "CVX",
-     "gap": -0.0087,
+     "gap": -0.0107,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
