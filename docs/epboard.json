@@ -1,23 +1,76 @@
 {
  "date": "2026-12-23",
- "asof": "2026-12-23T07:10",
+ "asof": "2026-12-23T07:21",
  "data_date": "2026-12-22",
- "longs": [],
- "shorts": [],
+ "longs": [
+  {
+   "t": "SA",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "Seabridge Gold, Inc.",
+   "sub": null,
+   "gap": 0.0804,
+   "gap_adr": 1.45,
+   "rs": 17.0,
+   "off_hi": -0.4531,
+   "adr": 5.54,
+   "dv": 22,
+   "score": 1,
+   "why": [
+    "EP-size gap +8%"
+   ],
+   "warn": [
+    "-45% off its high"
+   ],
+   "earn": null,
+   "news": null
+  }
+ ],
+ "shorts": [
+  {
+   "t": "KBH",
+   "side": "short",
+   "cats": [],
+   "ncat": 0,
+   "extra": false,
+   "name": "KB Home",
+   "sub": "Homebuilders",
+   "gap": -0.0393,
+   "gap_adr": -1.02,
+   "rs": 15.0,
+   "off_hi": -0.4273,
+   "adr": 3.86,
+   "dv": 51,
+   "score": 4,
+   "why": [
+    "gap -3.9%",
+    "RS 15",
+    "downtrend, -43% off high",
+    "Homebuilders weak (#144)"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  }
+ ],
  "top": [],
- "need_why": [],
+ "need_why": [
+  "SA"
+ ],
  "drivers": [
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0112,
+   "gap": -0.0104,
    "same": 1.0,
    "n": 9,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0315,
-   "drive": -0.0315,
+   "proxy_gap": -0.0318,
+   "drive": -0.0318,
    "names": [
     {
      "t": "APA",
@@ -35,7 +88,7 @@
     },
     {
      "t": "OXY",
-     "gap": -0.0126,
+     "gap": -0.0139,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.58
@@ -63,7 +116,7 @@
     },
     {
      "t": "CVX",
-     "gap": -0.0104,
+     "gap": -0.0068,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
@@ -77,7 +130,7 @@
     },
     {
      "t": "SLB",
-     "gap": -0.0102,
+     "gap": -0.0054,
      "how": "oilfield services",
      "tie": "major",
      "beta": 0.33
@@ -85,7 +138,10 @@
    ]
   }
  ],
- "seen": [],
+ "seen": [
+  "KBH",
+  "SA"
+ ],
  "reported": null,
  "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first."
 }
