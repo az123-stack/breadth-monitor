@@ -1,42 +1,31 @@
 {
- "for_date": "2026-12-22",
- "written": "2026-12-23T12:04Z",
- "headline": "Hot-inflation backdrop with the 10-year near 5%: November PCE at 8:30 AM ET today is the key risk in a thin pre-Christmas tape.",
- "risk": "high",
- "rates": "The 10-year sits just under 5% (4.98% on Dec 18) with the 2-year near 4.81% and the 30-year about 5.38%.",
- "fed": "The Fed hiked to 4.00%-4.25% on Dec 9 and CME FedWatch shows about an 83% chance of another quarter-point hike in January, with no Fed decision this week.",
- "oil": "WTI settled just above $76 on Dec 15, a four-month low, on glut worries even as Hormuz tanker attacks continue.",
- "geo": "Iran-war related tanker attacks around the Strait of Hormuz persist, though crude flows are holding up.",
+ "for_date": "2026-12-23",
+ "written": "2026-12-24T12:04Z",
+ "headline": "Hot November PCE keeps the Fed on a hiking path with the 10-year near 5%, but stocks are firm into a thin holiday session with a 1 PM ET close today and markets shut Friday.",
+ "risk": "medium",
+ "rates": "The 10-year Treasury yield is about 5.03% (2-year about 4.86%, 30-year about 5.42%), near its highest in weeks after a hotter-than-expected November PCE.",
+ "fed": "Traders price at least two more Fed hikes in 2027 and Citi calls a January hike very likely; the next FOMC meeting is January 26-27 and the December 8-9 minutes are due next week.",
+ "oil": "Brent fell about 3.5% to roughly $88-91 and WTI to roughly $81 on Wednesday after a surprise EIA crude build and Trump saying there is no urgent Iran attack plan.",
+ "geo": "Congress passed a bill barring advanced US chips from China (Trump may veto, which whipsawed Nvidia), and tanker attacks near Basra and mines near Hormuz continue without halting exports.",
  "events": [
-  {
-   "date": "2026-12-23",
-   "time": "8:30 AM ET",
-   "name": "November PCE inflation (with personal income and spending)",
-   "impact": "high"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "8:30 AM ET",
-   "name": "Q3 GDP third estimate and durable goods",
-   "impact": "medium"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "8:30 AM ET",
-   "name": "Weekly jobless claims",
-   "impact": "medium"
-  },
   {
    "date": "2026-12-24",
    "time": "1:00 PM ET",
-   "name": "Christmas Eve early close for stocks",
+   "name": "US stock market early close (Christmas Eve); closed Dec 25",
+   "impact": "medium"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2:00 PM ET",
+   "name": "FOMC minutes (Dec 8-9 meeting)",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://political.org/2026/12/20/treasury-yields-hold-steady-near-5-as-holiday-shortened-week-begins-with-key-inflation-report-ahead/",
-  "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week",
-  "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026",
-  "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks"
+  "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/",
+  "https://strategitz.substack.com/p/global-markets-close-122326-chips",
+  "https://tradingeconomics.com/articles/12182026183700.htm",
+  "https://thriveinmarkets.com/calendar/2026-12-28/",
+  "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
  ]
 }
