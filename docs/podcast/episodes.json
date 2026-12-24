@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-23T13:13:38Z",
+ "updated": "2026-12-24T13:16:53Z",
  "episodes": [
+  {
+   "id": "2026-12-24-am",
+   "date": "2026-12-24",
+   "slot": "am",
+   "format": "two_host",
+   "format_name": "Two-host show",
+   "title": "Half-day Christmas Eve: money back, security leads",
+   "name": "2026-12-24-am-two_host-130921.mp3",
+   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-24-am-two_host-130921.mp3",
+   "bytes": 3060720,
+   "seconds": 510,
+   "words": 1336,
+   "summary": "Where we are. B: money is coming back, and Wednesday's official close confirms the estimate. Only 21.0 percent of dollar volume sat in falling stocks (net plus 273 billion dollars), with 89 stocks up 4 percent+ against 43 down and 36 new highs against 35 lows. T2108 is 41.8. The washout-thrust setup is still live, but a calm bounce is not a second day of proof. Official numbers are current. Futures are quiet before the 1:00 PM early close: S and P plus 0.24 percent, Nasdaq one hundred plus 0.29",
+   "published": "2026-12-24T13:16:53Z"
+  },
   {
    "id": "2026-12-23-am",
    "date": "2026-12-23",
@@ -195,21 +210,6 @@
    "words": 1232,
    "summary": "Where we are. Scenario A: money is still leaving held. Friday's official close: 63.0 percent of dollar volume in falling stocks (net about minus 172 billion dollars), 90 stocks up 4 percent+ against 166 down, 134 new highs versus 36 lows. The washout-then-thrust setup is still live, but the 10-day average share is 44 percent, so nothing is confirmed. Pre-market (7:48 AM): S and P futures minus 0.23 percent, Nasdaq one hundred minus 0.83 percent, Russell minus 0.02 percent, Dow plus 0.15 percent.",
    "published": "2026-12-07T13:12:58Z"
-  },
-  {
-   "id": "2026-12-04-am",
-   "date": "2026-12-04",
-   "slot": "am",
-   "format": "two_host",
-   "format_name": "Two-host show",
-   "title": "OpenAI miss hits AI chips; software beats gap up",
-   "name": "2026-12-04-am-two_host-130858.mp3",
-   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-04-am-two_host-130858.mp3",
-   "bytes": 3064032,
-   "seconds": 511,
-   "words": 1309,
-   "summary": "Data today. 8:30 AM November jobs report: about 93K jobs expected, unemployment 4.1 percent, wages plus 0.3 percent. Written before it; a Dec 9 hike is priced near certain so a hot number would press growth and small caps further. Where we are. Still W: selling paused, and a new AI shock hits this morning. Thursday: 44.6 percent of dollar volume in falling stocks (net plus 74 billion dollars), 192 up 4 percent+ versus 129 down. Pre-market: Nasdaq one hundred futures minus 1.60 percent, S and P",
-   "published": "2026-12-04T13:17:38Z"
   }
  ]
 }
