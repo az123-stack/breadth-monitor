@@ -910,16 +910,16 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-12-15,REPL,watch,kq,weak,Washed out,Focus,0.262,99.0,Oncology Biotech,92.0,steady,,0.0,0.0,,,,"Micron earnings (results after close, call 4:30 PM) 2026-12-17",,,,,,high,3,1,24.04,23.43,-0.02537,0.06148,closed
 2026-12-15,RSKD,watch,kq,weak,Washed out,Focus,0.262,98.0,Identity & Security Tools,99.0,confirmed,,0.0,0.0,,,,"Micron earnings (results after close, call 4:30 PM) 2026-12-17","Q3 revenue grew 41% and full-year guidance was raised again, but insiders and a director sold large blocks in early December.",full,mixed,real,heavy insider selling,high,3,1,10.18,10.61,0.04224,0.06148,closed
 2026-12-15,ZS,watch,kq,weak,Washed out,Focus,0.262,94.0,Cybersecurity Platforms,97.0,confirmed,,3.14,6.14,+1% dollar → +2.6%,,,"Micron earnings (results after close, call 4:30 PM) 2026-12-17",,,,,,high,3,1,263.995,287.24,0.08805,0.06148,closed
-2026-12-16,ATRC,cand,rotation,weak,Deteriorating,Focus,0.211,95.0,Medical Devices,85.3,new,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,,,,,,high,3,1,,,,,pending
-2026-12-16,AZTA,cand,rotation,weak,Deteriorating,Focus,0.211,96.0,Life Science Tools,91.0,fading,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,,,,,,high,2,1,,,,,pending
-2026-12-16,GKOS,cand,rotation,weak,Deteriorating,Focus,0.211,99.0,Medical Devices,85.3,new,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,,,,,,high,3,1,,,,,pending
-2026-12-16,LIVN,cand,rotation,weak,Deteriorating,Focus,0.211,91.0,Medical Devices,85.3,new,,0.44,2.2,+10bp 10-yr yield → -1.1%,,,Micron (MU) earnings 2026-12-17,,,,,,high,3,1,,,,,pending
-2026-12-16,NET,cand,rotation,weak,Deteriorating,Focus,0.211,92.0,Cybersecurity Platforms,97.8,confirmed,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
-2026-12-16,ZS,pick1,kq,weak,Deteriorating,Focus,0.239,94.0,Cybersecurity Platforms,97.8,confirmed,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
-2026-12-16,OKTA,pick2,kq,weak,Deteriorating,Focus,0.239,97.0,Identity & Security Tools,99.4,confirmed,,5.12,8.19,+1% dollar → +2.7%,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
-2026-12-16,QLYS,watch,kq,weak,Deteriorating,Focus,0.239,96.0,Identity & Security Tools,99.4,confirmed,,0.99,4.91,+10bp 10-yr yield → -2.4%,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
-2026-12-16,REPL,watch,kq,weak,Deteriorating,Focus,0.239,99.0,Oncology Biotech,83.0,steady,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,,,,,,high,3,1,,,,,pending
-2026-12-16,TENB,watch,kq,weak,Deteriorating,Focus,0.239,98.0,Identity & Security Tools,99.4,confirmed,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
+2026-12-16,ATRC,cand,rotation,weak,Deteriorating,Focus,0.211,95.0,Medical Devices,85.3,new,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,,,,,,high,3,1,63.88,60.19,-0.05776,0.05011,closed
+2026-12-16,AZTA,cand,rotation,weak,Deteriorating,Focus,0.211,96.0,Life Science Tools,91.0,fading,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,,,,,,high,2,1,49.75,50.76,0.0203,0.05011,closed
+2026-12-16,GKOS,cand,rotation,weak,Deteriorating,Focus,0.211,99.0,Medical Devices,85.3,new,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,,,,,,high,3,1,271.0,279.22,0.03033,0.05011,closed
+2026-12-16,LIVN,cand,rotation,weak,Deteriorating,Focus,0.211,91.0,Medical Devices,85.3,new,,0.44,2.2,+10bp 10-yr yield → -1.1%,,,Micron (MU) earnings 2026-12-17,,,,,,high,3,1,96.54,96.04,-0.00518,0.05011,closed
+2026-12-16,NET,cand,rotation,weak,Deteriorating,Focus,0.211,92.0,Cybersecurity Platforms,97.8,confirmed,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,358.27,396.92,0.10788,0.05011,closed
+2026-12-16,ZS,pick1,kq,weak,Deteriorating,Focus,0.239,94.0,Cybersecurity Platforms,97.8,confirmed,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,267.01,289.42,0.08393,0.05011,closed
+2026-12-16,OKTA,pick2,kq,weak,Deteriorating,Focus,0.239,97.0,Identity & Security Tools,99.4,confirmed,,5.12,8.19,+1% dollar → +2.7%,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,215.86,230.47,0.06768,0.05011,closed
+2026-12-16,QLYS,watch,kq,weak,Deteriorating,Focus,0.239,96.0,Identity & Security Tools,99.4,confirmed,,0.99,4.91,+10bp 10-yr yield → -2.4%,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,226.44,237.87,0.05048,0.05011,closed
+2026-12-16,REPL,watch,kq,weak,Deteriorating,Focus,0.239,99.0,Oncology Biotech,83.0,steady,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,,,,,,high,3,1,23.91,23.52,-0.01631,0.05011,closed
+2026-12-16,TENB,watch,kq,weak,Deteriorating,Focus,0.239,98.0,Identity & Security Tools,99.4,confirmed,,0.0,0.0,,,,Micron (MU) earnings 2026-12-17,earnings date check only,earnings_only,none,unknown,,high,3,1,52.7,56.62,0.07438,0.05011,closed
 2026-12-17,ADPT,cand,rotation,thrust,Breadth thrust,Focus,0.276,96.0,Genomics & Diagnostics,83.0,new,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,3,0,,,,,pending
 2026-12-17,AMPL,cand,rotation,thrust,Breadth thrust,Focus,0.276,98.0,Data & Observability,71.0,neutral,warming,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
 2026-12-17,CRL,cand,rotation,thrust,Breadth thrust,Focus,0.276,95.0,CROs,94.9,fading,,0.0,0.0,,,,PCE inflation and Q3 GDP 2026-12-23,,,,,,medium,2,0,,,,,pending
@@ -1011,3 +1011,18 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-12-23,WAT,cand,round,thrust,Choppy / mixed,Focus,0.213,85.0,Life Science Tools,84.0,fading,,0.0,0.0,,,,,,,,,,medium,1,0,,,,,pending
 2026-12-23,RBRK,pick1,round,thrust,Choppy / mixed,Focus,0.213,97.0,Cybersecurity Platforms,98.2,confirmed,warming,0.0,0.0,,,,,"Fell ~16% Dec 1 on slower ARR growth despite earnings beat; partial rebound since (up Dec 4, move Dec 10).",full,mixed,real,slower ARR growth; guidance concern,medium,3,0,,,,,pending
 2026-12-23,KNSA,pick2,pullback,thrust,Choppy / mixed,Focus,0.175,97.0,Immunology & Inflammation,88.1,fading,,-1.81,-8.33,+10bp 10-yr yield → -1.8%; +1% dollar → -2.5%,,,,,,,,,medium,2,0,,,,,pending
+2026-12-24,AMRX,cand,rotation,thrust,Choppy / mixed,Focus,0.284,92.0,Large-cap Pharma,64.4,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
+2026-12-24,ATEX,cand,pullback,thrust,Choppy / mixed,Focus,0.177,99.0,Wireless Carriers,71.6,confirmed,,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
+2026-12-24,BTSG,cand,pullback,thrust,Choppy / mixed,Focus,0.177,90.0,Healthcare Providers,90.8,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
+2026-12-24,KNSA,cand,pullback,thrust,Choppy / mixed,Focus,0.177,97.0,Immunology & Inflammation,85.4,fading,,-1.1,-8.79,+10bp 10-yr yield → -1.9%; +1% dollar → -2.3%,,,,,,,,,medium,2,0,,,,,pending
+2026-12-24,LFST,cand,pullback,thrust,Choppy / mixed,Focus,0.177,95.0,Healthcare Providers,90.8,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
+2026-12-24,LIVN,cand,pullback,thrust,Choppy / mixed,Focus,0.177,88.0,Medical Devices,77.5,fading,,-0.63,-1.97,+10bp 10-yr yield → -1.1%,,,,,,,,,medium,1,0,,,,,pending
+2026-12-24,LSCC,cand,round,thrust,Choppy / mixed,Focus,0.217,96.0,Post-Quantum Security,45.2,confirmed,,1.19,3.98,+10bp 10-yr yield → +1.8%; +1% oil → -0.3%,,,,,,,,,medium,3,0,,,,,pending
+2026-12-24,OKTA,cand,round,thrust,Choppy / mixed,Focus,0.217,97.0,Identity & Security Tools,98.2,confirmed,warming,0.03,7.4,+1% dollar → +3.2%,,,,,,,,,medium,3,0,,,,,pending
+2026-12-24,PRCH,cand,rotation,thrust,Choppy / mixed,Focus,0.284,98.0,P&C Insurers,67.1,fading,,0.14,0.62,+1% oil → -0.2%,,,,,,,,,medium,2,0,,,,,pending
+2026-12-24,PUBM,cand,round,thrust,Choppy / mixed,Focus,0.217,98.0,Social & Ad Platforms,83.3,confirmed,,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
+2026-12-24,SAIL,cand,round,thrust,Choppy / mixed,Focus,0.217,95.0,Identity & Security Tools,98.2,confirmed,warming,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
+2026-12-24,U,cand,rotation,thrust,Choppy / mixed,Focus,0.284,96.0,Gaming Publishers & Platforms,76.6,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
+2026-12-24,ZETA,cand,rotation,thrust,Choppy / mixed,Focus,0.284,96.0,Social & Ad Platforms,83.3,confirmed,,0.02,5.23,+1% dollar → +2.3%,,,,,,,,,medium,3,0,,,,,pending
+2026-12-24,RBRK,pick1,round,thrust,Choppy / mixed,Focus,0.217,97.0,Cybersecurity Platforms,97.8,confirmed,warming,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
+2026-12-24,SPOT,pick2,rotation,thrust,Choppy / mixed,Focus,0.284,82.0,Streaming & Media,85.0,confirmed,ignition,-1.02,-3.23,+10bp 10-yr yield → -1.8%,,,,,,,,,medium,2,0,,,,,pending
