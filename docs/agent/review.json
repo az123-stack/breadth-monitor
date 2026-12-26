@@ -1,21 +1,21 @@
 {
- "for_date": "2026-12-18",
- "written": "2026-12-19T14:15Z",
- "summary": "No layer passed its test this week, so nothing should change the rankings. The macro-fit layer (rates, oil, dollar) still shows no edge: stocks with a tailwind did about the same as stocks with a headwind over 7,011 past signals. The forward log now has 884 settled ideas over 40 dates, enough to read but every layer's result flips sign between the first and second half, which is what noise looks like. The Top 2 scoreboard is flat to slightly negative (78 closed picks, avg -0.2%).",
+ "for_date": "2026-12-24",
+ "written": "2026-12-26T14:16Z",
+ "summary": "Nothing has earned a promotion this week. The macro-fit layer (rate/oil/dollar tailwinds) still shows no edge in the 7,040-signal backtest (t -0.36), and none of the agent-written layers (catalyst, red flags, earnings, macro brief) separate winners from losers in the 920 settled ideas over 44 dates. The sample is now big enough to say they don't clearly work yet, but it can't prove they never will. The Top 2 scoreboard is roughly flat: 85 closed picks average +0.1% each, 40% winners.",
  "findings": [
-  "macro_fit (backtest, 7,011 signals): tailwind +0.50% vs headwind +0.63%, t -0.23, halves -1.3% / +0.9% - NOT PASSED, info only.",
-  "catalyst_positive (forward, n 68 vs 58): +0.5% vs -1.4%, t -0.34, halves +0.9% / -2.2% - not passed (sign flips).",
-  "red_flags (forward, n 90 vs 66): flagged names -0.0% vs unflagged -1.0%, t 0.21, halves flip - not passed; flags did not warn of weaker results.",
-  "earnings_in_hold (n 34 vs 25): +0.9% vs -0.2%, t -0.35, halves +3.2% / -5.1% - not passed, sample small.",
-  "macro_tailwind (forward, n 211 vs 159): -1.2% vs -0.1%, t 0.71, halves +3.0% / -0.9% - not passed (agrees with the backtest: no edge).",
-  "more_support (n 28 vs 462): +0.5% vs -0.05%, t 0.62 - not passed; only 28 ideas had 4+ supporting layers. no_warnings and brief_low_risk have too few rows for a t-test.",
-  "By role (settled 5-day results): pick1 +0.56% (n 40), pick2 +0.04% (n 40), watch +2.8% (n 149), other candidates -1.1% (n 655). Differences are not tested here; treat as descriptive.",
-  "Top 2 scoreboard: 78 closed picks, avg -0.2% (rank 1 +0.29%, rank 2 -0.74%); 12 had no fill. Setup review flag is ON: thrust on 12-17, ATH Magnet -0.31R and Leader Pullback -0.24R slumps, leadership rotated, setups last reviewed 69 days ago."
+  "Macro fit backtest (7,040 signals, Jun 2025-Dec 2026): 5-day tailwind +0.52% vs headwind +0.62%, t -0.36, halves -1.5% / +1.0%. NOT PASSED; information only.",
+  "Macro fit 20-day version: tailwind +0.67% vs headwind +0.71%, t -1.08, both halves negative. NOT PASSED. No setup type shows a usable split.",
+  "Forward log: 920 settled ideas over 44 dates (Oct 15-Dec 16). Enough to test, but no layer passed: catalyst_positive t -0.34, red_flags t 0.3, earnings_in_hold t -0.35, macro_tailwind t 0.71, more_support t 0.18. All NOT PASSED.",
+  "Red flags and macro tailwind point the wrong way or flip sign between halves (red_flags halves -1.5% / +2.2%; macro_tailwind +3.0% / -0.9%), so they are noise so far, not signal.",
+  "no_warnings (+1.97%, n 156 vs +0.53%, n 57) and brief_risk have no usable t-test: too few dates or no 'low risk' days (the brief said high risk on 726 of 920 rows). Not testable yet.",
+  "By role (5-day return): watch +2.0% (n 161), pick1 +0.2% (n 44), pick2 -1.1% (n 44), candidates -2.5% (n 671). Candidates trail SPY by 1.1% and watch names beat it by 2.5%; role is not a tested layer.",
+  "Top 2 scoreboard: 85 closed, avg +0.12%, 40% winners, 51% stopped out; #1 picks +0.72% (n 43), #2 picks -0.50% (n 42); 13 no-fills, 10 still open or pending.",
+  "Setup review flag is ON: 4 of the top 5 themes changed since the Oct 11 review and it is 76 days old. Regime now reads strong."
  ],
  "proposals": [
-  "No changes yet: no layer has PASSED (t = 2 over 20+ dates with the same sign in both halves), so no layer should move any ranking.",
-  "Keep macro_fit, catalyst, red flags and the macro brief as information only; do not use them to filter or re-rank picks.",
-  "For Adam to consider: the setup review flag has been on a long time (69 days since review). ATH Magnet and Leader Pullback are slumping while the post-thrust playbook favours Rotation Rookie, Round Number Magnet and VCP. A setup review is worth scheduling; this needs your approval.",
-  "Keep logging; re-check when high-support ideas reach roughly 60+ settled rows."
+  "No changes yet: no layer PASSED, so no ranking change is proposed. Keep macro fit, catalyst, red flags, earnings and brief as information only.",
+  "Consider acting on the setup review flag: re-run the Trade Setups review now that leadership has rotated and the last review is 76 days old (needs Adam's go-ahead).",
+  "Consider whether to keep paying for the catalyst and macro-brief agents: 44 dates in, neither shows an edge. Decide after the log reaches ~60 dates; this is Adam's call.",
+  "Possible fix for later: the macro brief calls 'high risk' on ~79% of ideas, so it can't discriminate. Worth asking the Integrator whether to recalibrate the wording (idea only, not evidence-based)."
  ]
 }
