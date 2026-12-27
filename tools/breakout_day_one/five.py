@@ -49,7 +49,7 @@ if 1:
     Z=pd.DataFrame({'Ticker':tk,'Breakout date':[x.date() for x in cal[p]],'Close':rc.values[p,s],'Gain that day %':(R[p,s]*100).round(1),'Volume vs 50-day avg':rv[p,s].round(1),'5-day span (own daily ranges)':t5[p,s].round(2),
      'Earnings that day':np.where(EV[p,s],'Yes',np.where(kn[p,s],'No','Unknown')),'News type':[best.get((a,b),'none found') if n else 'no data before May 2026' for a,b,n in zip(p,tk,nw_)],'Headline':[top1.get((a,b),'') if n else '' for a,b,n in zip(p,tk,nw_)],
      'Up 20% counting day one':np.where(own20[p,s],'Yes','No'),'Up 20% more after':np.where(nx20[p,s],'Yes','No'),'Next 5 sessions %':((CF[p+5,s]/C[p,s]-1)*100).round(1)}).sort_values('Breakout date',ascending=False)
-    Z['Headline']=[("'"+x if x[:1] in '=+-@' else x) for x in Z.Headline]
+    Z['Headline']=[("'"+x if x and x[0] in '=+-@' else x) for x in Z.Headline]
     f='/mnt/project-files/breakout-day-one/tight_range_breakouts.xlsx'
     with pd.ExcelWriter(f,engine='openpyxl') as w:
         Z.to_excel(w,index=False,sheet_name='Breakouts');a=w.sheets['Breakouts'];a.freeze_panes='C2';a.auto_filter.ref=a.dimensions
