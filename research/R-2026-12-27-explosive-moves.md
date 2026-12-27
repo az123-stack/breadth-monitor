@@ -6,7 +6,7 @@ status: mixed
 kind: stock
 horizon: 5 and 42 sessions
 sample: Alpaca daily bars 2016 - Dec 24 2026, 7,467 US stocks incl. 2,558 that stopped trading, $5+ and $20M+/day; 19,676 fast and 6,975 big moves; factors picked 2016 - Oct 2022, checked 2023 - 2026
-result: Daily range (ADR) predicts size, not direction - ADR 5%+ is 16% of stock-days but 67-80% of the moves, and falls of a third are as common as gains of half. Direction edge over same-range stocks, 42d - RS 80+ near high, 30%+ over the 200-day, not stretched, top-third sub-theme +6.1 / +6.5 pts (t 3.3 / 3.3). Stretched 50%+ over the 50-day -3.1 / -8.4 pts, 4x volume day -4.3 / -8.9. A model on all price/volume factors found no more +50% movers than ADR alone (24% vs 24% of its top 20 a day) but fewer crashes (36% vs 45%)
+result: SCREEN FAILED AS A SYSTEM 2023-2026 - +0.7%/yr, -47% drawdown vs SPY +18.3% / -19%; avg trade +2.5%, median -5.4%, month-paired edge over same-ADR stocks +0.7 pts (t 0.5). Daily range (ADR) predicts size, not direction - ADR 5%+ is 16% of stock-days but 67-80% of the moves, and falls of a third are as common as gains of half. Direction edge over same-range stocks, 42d - RS 80+ near high, 30%+ over the 200-day, not stretched, top-third sub-theme +6.1 / +6.5 pts (t 3.3 / 3.3). Stretched 50%+ over the 50-day -3.1 / -8.4 pts, 4x volume day -4.3 / -8.9. A model on all price/volume factors found no more +50% movers than ADR alone (24% vs 24% of its top 20 a day) but fewer crashes (36% vs 45%)
 halves: signs agree in both periods for sub-theme, 30-80% over the 200-day and every warning sign; RS 80+ alone faded (+1.3 to +0.6)
 layers: [theme_strength, rs_rating, washout_thrust, ep_board]
 integrated: no
@@ -30,4 +30,10 @@ Factors and combinations fixed on 2016-04 to 2022-10, then run on 2023-01 to 202
 +1 to +2 pts, t < 2. The "just popped" and peer tests were added after the check period was opened. 42-day windows overlap, so t values run high.
 No costs. No float, short interest or past market cap.
 
-**How it could be used.** A screen: ADR 5-10%, leading sub-theme, 30-80% over the 200-day, stretched names removed, plus a separate washout mode. Not built.
+**Screen backtest (same day).** ADR 5-10%, RS 80+, within 20% of the high, 30%+ over the 200-day, not stretched, sub-theme top third. Rule picked on
+2016-2022 from 32 entry / stop / exit combinations plus market filters: next open, stop 2 ADR, exit on a close under the 50-day, only with SPY over its
+200-day; 1% risk, max 15% a name, 0.15% cost a side. 2023-2026: 1,074 trades, +2.5% avg, 31% winners, best 1% of trades = 78% of the gain, portfolio
++0.7%/yr. With point-in-time peers instead of today's sub-themes +0.7% avg, +1.0%/yr. Buying the washout turn (T2108 back over 30) beat SPY in 4 of 11.
+The factor edge above counts every stock-day, so long runs of a few names dominate it; it did not survive as trades.
+
+**How it could be used.** A watchlist filter and an avoid list at most. Don't use it as a signal. Next worth testing: catalysts, which need an earnings history.
