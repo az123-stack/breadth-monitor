@@ -8,3 +8,4 @@ Run from an empty working folder with a `data/` subfolder and Alpaca access:
 3. `build.py` (features + outcomes), `cat.py` (list of moves), `prep.py` (duplicates removed, $5+ / $20M+ panel).
 4. `fac.py`, `deep.py` (2016 to Oct 2022 only), `lock.py` (fixed factors, both periods), `more.py ev|wash|peer|gbm`, `more2.py`, `news.py`, `ind.py` (independent recompute).
 5. `bt.py`, `port.py disc`, `gate.py` (rule choice, 2016 to 2022), `val.py` (locked rule, 2023 to 2026), `chk.py` (independent replay of the trades).
+6. `dolt.py` (earnings from DoltHub, saved as `earn/hist.parquet` and `earn/cal.parquet`), `earntest.py`, `earntest2.py`, `earntest3.py`.

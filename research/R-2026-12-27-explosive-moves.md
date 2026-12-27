@@ -36,4 +36,9 @@ No costs. No float, short interest or past market cap.
 +0.7%/yr. With point-in-time peers instead of today's sub-themes +0.7% avg, +1.0%/yr. Buying the washout turn (T2108 back over 30) beat SPY in 4 of 11.
 The factor edge above counts every stock-day, so long runs of a few names dominate it; it did not survive as trades.
 
-**How it could be used.** A watchlist filter and an avoid list at most. Don't use it as a signal. Next worth testing: catalysts, which need an earnings history.
+**Earnings surprises (same day).** DoltHub post-no-preference/earnings (free): estimate + reported EPS 2016+, report dates 2020+; 84,746 reports matched.
+Best day was an earnings day in 20% of big / 14% of fast moves (beats 7 to 1 over misses). No tradeable edge in ADR 5%+ stocks, 42d, 2020-22 / 2023-26:
+big beat +0.9 / -0.2 pts, big beat + jump -2.8 / +0.8, any day within 42 sessions of a big beat +2.1 (t 2.8) / +1.3 (t 1.4; recompute +0.4).
+Leader-screen trades with a recent big beat did no better in 2023-26 (+2.0% vs +3.8%). Revenue surprise and guidance not tested.
+
+**How it could be used.** A watchlist filter and an avoid list at most. Don't use it as a signal. 
