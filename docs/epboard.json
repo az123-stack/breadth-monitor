@@ -1,13 +1,520 @@
 {
- "date": "2026-12-24",
- "asof": "2026-12-24T09:21",
- "data_date": "2026-12-23",
- "longs": [],
- "shorts": [],
- "top": [],
- "need_why": [],
- "drivers": [],
- "seen": [],
+ "date": "2026-12-28",
+ "asof": "2026-12-28T05:49",
+ "data_date": "2026-12-24",
+ "longs": [
+  {
+   "t": "USAR",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Rare Earths & Critical Minerals moving together",
+     "detail": "group gapping +5.1%, #139 on Strength",
+     "peers": [
+      {
+       "t": "USAR",
+       "gap": 0.1025
+      },
+      {
+       "t": "UAMY",
+       "gap": 0.0693
+      },
+      {
+       "t": "NB",
+       "gap": 0.0486
+      },
+      {
+       "t": "MP",
+       "gap": 0.0318
+      },
+      {
+       "t": "TMC",
+       "gap": 0.0044
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "USA Rare Earth, Inc.",
+   "sub": "Rare Earths & Critical Minerals",
+   "gap": 0.1025,
+   "gap_adr": 0.89,
+   "rs": 1.0,
+   "off_hi": -0.8142,
+   "adr": 11.48,
+   "dv": 144,
+   "score": 0,
+   "why": [
+    "EP-size gap +10%",
+    "second catalyst: Rare Earths & Critical Minerals gapping +5.1%"
+   ],
+   "warn": [
+    "ADR 11%: spiky",
+    "-81% off its high"
+   ],
+   "earn": null,
+   "news": null
+  }
+ ],
+ "shorts": [
+  {
+   "t": "ORCL",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "driver",
+     "label": "OpenAI",
+     "detail": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
+     "tie": "critical",
+     "beta": 0.83,
+     "rank": 2,
+     "of": 8,
+     "driver_gap": -0.0321,
+     "proxy": null,
+     "proxy_gap": null,
+     "peers": [
+      {
+       "t": "CRWV",
+       "tie": "critical",
+       "beta": 1.53,
+       "gap": -0.0538
+      },
+      {
+       "t": "ORCL",
+       "tie": "critical",
+       "beta": 0.83,
+       "gap": -0.0345
+      },
+      {
+       "t": "AMD",
+       "tie": "major",
+       "beta": 1.13,
+       "gap": -0.0296
+      },
+      {
+       "t": "AVGO",
+       "tie": "major",
+       "beta": 0.67,
+       "gap": -0.0121
+      },
+      {
+       "t": "NBIS",
+       "tie": "partial",
+       "beta": 1.56,
+       "gap": -0.0491
+      },
+      {
+       "t": "ARM",
+       "tie": "partial",
+       "beta": 1.18,
+       "gap": -0.038
+      },
+      {
+       "t": "NVDA",
+       "tie": "partial",
+       "beta": 0.93,
+       "gap": -0.0289
+      },
+      {
+       "t": "MSFT",
+       "tie": "partial",
+       "beta": 0.17,
+       "gap": -0.0105
+      }
+     ]
+    },
+    {
+     "kind": "group",
+     "label": "Hyperscalers moving together",
+     "detail": "group gapping -1.3%, #57 on Strength",
+     "peers": [
+      {
+       "t": "ORCL",
+       "gap": -0.0345
+      },
+      {
+       "t": "GOOGL",
+       "gap": -0.0166
+      },
+      {
+       "t": "META",
+       "gap": -0.0134
+      },
+      {
+       "t": "MSFT",
+       "gap": -0.0105
+      },
+      {
+       "t": "AMZN",
+       "gap": -0.0101
+      }
+     ]
+    }
+   ],
+   "ncat": 2,
+   "extra": false,
+   "name": "Oracle Corp",
+   "sub": "Hyperscalers",
+   "gap": -0.0345,
+   "gap_adr": -0.77,
+   "rs": 20.0,
+   "off_hi": -0.5203,
+   "adr": 4.49,
+   "dv": 4531,
+   "score": 8,
+   "why": [
+    "gap -3.4%",
+    "tied to OpenAI (critical tie: multi-year ~$300B cloud compute contract, the bulk of its contracted backlog)",
+    "RS 20",
+    "downtrend, -52% off high",
+    "Hyperscalers gapping -1.3%",
+    "$4.5B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "COIN",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "driver",
+     "label": "Bitcoin",
+     "detail": "crypto exchange",
+     "tie": "major",
+     "beta": 1.11,
+     "rank": 6,
+     "of": 7,
+     "driver_gap": -0.0413,
+     "proxy": "IBIT",
+     "proxy_gap": -0.0295,
+     "peers": [
+      {
+       "t": "MSTR",
+       "tie": "critical",
+       "beta": 1.54,
+       "gap": -0.0454
+      },
+      {
+       "t": "MARA",
+       "tie": "critical",
+       "beta": 1.32,
+       "gap": -0.0449
+      },
+      {
+       "t": "CLSK",
+       "tie": "critical",
+       "beta": 1.12,
+       "gap": -0.0378
+      },
+      {
+       "t": "RIOT",
+       "tie": "critical",
+       "beta": 0.81,
+       "gap": -0.0289
+      },
+      {
+       "t": "GLXY",
+       "tie": "major",
+       "beta": 1.23,
+       "gap": -0.0505
+      },
+      {
+       "t": "COIN",
+       "tie": "major",
+       "beta": 1.11,
+       "gap": -0.0468
+      },
+      {
+       "t": "HOOD",
+       "tie": "partial",
+       "beta": 0.94,
+       "gap": -0.0346
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Coinbase Global, Inc.",
+   "sub": "Crypto Exchanges & Brokers",
+   "gap": -0.0468,
+   "gap_adr": -0.83,
+   "rs": 4.0,
+   "off_hi": -0.6133,
+   "adr": 5.67,
+   "dv": 952,
+   "score": 7,
+   "why": [
+    "gap -4.7%",
+    "tied to Bitcoin (major tie: crypto exchange)",
+    "RS 4",
+    "downtrend, -61% off high",
+    "$1.0B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "SMCI",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "AI Servers & Integrators moving together",
+     "detail": "group gapping -4.0%, #125 on Strength",
+     "peers": [
+      {
+       "t": "SMCI",
+       "gap": -0.0607
+      },
+      {
+       "t": "WYFI",
+       "gap": -0.0577
+      },
+      {
+       "t": "TTMI",
+       "gap": -0.0399
+      },
+      {
+       "t": "CLS",
+       "gap": -0.0226
+      },
+      {
+       "t": "PLXS",
+       "gap": -0.0177
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Super Micro Computer, Inc.",
+   "sub": "AI Servers & Integrators",
+   "gap": -0.0607,
+   "gap_adr": -1.06,
+   "rs": 28.0,
+   "off_hi": -0.4615,
+   "adr": 5.7,
+   "dv": 1105,
+   "score": 5,
+   "why": [
+    "gap -6.1%",
+    "RS 28",
+    "downtrend, -46% off high",
+    "AI Servers & Integrators gapping -4.0%",
+    "$1.1B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  },
+  {
+   "t": "CCL",
+   "side": "short",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Hotels & Cruise Lines moving together",
+     "detail": "group gapping -2.3%, #33 on Strength",
+     "peers": [
+      {
+       "t": "CCL",
+       "gap": -0.0344
+      },
+      {
+       "t": "RCL",
+       "gap": -0.0305
+      },
+      {
+       "t": "NCLH",
+       "gap": -0.0271
+      },
+      {
+       "t": "MAR",
+       "gap": -0.0004
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Carnival Corporation Ltd.",
+   "sub": "Hotels & Cruise Lines",
+   "gap": -0.0344,
+   "gap_adr": -1.14,
+   "rs": 78.0,
+   "off_hi": -0.1034,
+   "adr": 3.01,
+   "dv": 571,
+   "score": 2,
+   "why": [
+    "gap -3.4%",
+    "Hotels & Cruise Lines gapping -2.3%",
+    "$0.6B/day"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  }
+ ],
+ "top": [
+  "ORCL",
+  "COIN",
+  "SMCI"
+ ],
+ "need_why": [
+  "USAR",
+  "ORCL",
+  "COIN",
+  "SMCI"
+ ],
+ "drivers": [
+  {
+   "name": "Bitcoin",
+   "why": "bitcoin's price drives miners, exchanges and treasury companies",
+   "gap": -0.0413,
+   "same": 1.0,
+   "n": 7,
+   "fires": true,
+   "dir": "down",
+   "proxy": "IBIT",
+   "proxy_gap": -0.0295,
+   "drive": -0.0295,
+   "names": [
+    {
+     "t": "MSTR",
+     "gap": -0.0454,
+     "how": "bitcoin treasury company: its value is mostly bitcoin",
+     "tie": "critical",
+     "beta": 1.54
+    },
+    {
+     "t": "MARA",
+     "gap": -0.0449,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 1.32
+    },
+    {
+     "t": "CLSK",
+     "gap": -0.0378,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 1.12
+    },
+    {
+     "t": "RIOT",
+     "gap": -0.0289,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 0.81
+    },
+    {
+     "t": "GLXY",
+     "gap": -0.0505,
+     "how": "crypto financial services",
+     "tie": "major",
+     "beta": 1.23
+    },
+    {
+     "t": "COIN",
+     "gap": -0.0468,
+     "how": "crypto exchange",
+     "tie": "major",
+     "beta": 1.11
+    },
+    {
+     "t": "HOOD",
+     "gap": -0.0346,
+     "how": "crypto trading revenue; also stocks and options",
+     "tie": "partial",
+     "beta": 0.94
+    }
+   ]
+  },
+  {
+   "name": "OpenAI",
+   "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
+   "gap": -0.0321,
+   "same": 1.0,
+   "n": 8,
+   "fires": true,
+   "dir": "down",
+   "proxy": null,
+   "proxy_gap": null,
+   "drive": -0.0321,
+   "names": [
+    {
+     "t": "CRWV",
+     "gap": -0.0538,
+     "how": "multibillion-dollar compute contracts, a top customer",
+     "tie": "critical",
+     "beta": 1.53
+    },
+    {
+     "t": "ORCL",
+     "gap": -0.0345,
+     "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
+     "tie": "critical",
+     "beta": 0.83
+    },
+    {
+     "t": "AMD",
+     "gap": -0.0296,
+     "how": "multi-year GPU supply deal with share warrants",
+     "tie": "major",
+     "beta": 1.13
+    },
+    {
+     "t": "AVGO",
+     "gap": -0.0121,
+     "how": "custom AI chip partnership",
+     "tie": "major",
+     "beta": 0.67
+    },
+    {
+     "t": "NBIS",
+     "gap": -0.0491,
+     "how": "AI cloud capacity tied to frontier-lab demand",
+     "tie": "partial",
+     "beta": 1.56
+    },
+    {
+     "t": "ARM",
+     "gap": -0.038,
+     "how": "SoftBank-linked; Stargate partner ecosystem",
+     "tie": "partial",
+     "beta": 1.18
+    },
+    {
+     "t": "NVDA",
+     "gap": -0.0289,
+     "how": "supply and investment partnership; many other buyers",
+     "tie": "partial",
+     "beta": 0.93
+    },
+    {
+     "t": "MSFT",
+     "gap": -0.0105,
+     "how": "largest outside shareholder, Azure partner; diversified",
+     "tie": "partial",
+     "beta": 0.17
+    }
+   ]
+  }
+ ],
+ "seen": [
+  "CCL",
+  "COIN",
+  "ORCL",
+  "SMCI",
+  "USAR"
+ ],
  "reported": null,
  "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first."
 }
