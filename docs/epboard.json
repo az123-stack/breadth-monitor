@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "asof": "2026-12-28T08:15",
+ "asof": "2026-12-28T08:26",
  "data_date": "2026-12-24",
  "longs": [
   {
@@ -10,23 +10,23 @@
     {
      "kind": "group",
      "label": "Rare Earths & Critical Minerals moving together",
-     "detail": "group gapping +6.2%, #139 on Strength",
+     "detail": "group gapping +6.3%, #139 on Strength",
      "peers": [
       {
        "t": "USAR",
-       "gap": 0.0976
+       "gap": 0.0911
       },
       {
        "t": "UAMY",
-       "gap": 0.0839
+       "gap": 0.0876
       },
       {
        "t": "NB",
-       "gap": 0.0607
+       "gap": 0.0648
       },
       {
        "t": "MP",
-       "gap": 0.0513
+       "gap": 0.0537
       },
       {
        "t": "TMC",
@@ -39,16 +39,16 @@
    "extra": false,
    "name": "USA Rare Earth, Inc.",
    "sub": "Rare Earths & Critical Minerals",
-   "gap": 0.0976,
-   "gap_adr": 0.85,
+   "gap": 0.0911,
+   "gap_adr": 0.79,
    "rs": 1.0,
    "off_hi": -0.8142,
    "adr": 11.48,
    "dv": 144,
    "score": 0,
    "why": [
-    "EP-size gap +10%",
-    "second catalyst: Rare Earths & Critical Minerals gapping +6.2%"
+    "EP-size gap +9%",
+    "second catalyst: Rare Earths & Critical Minerals gapping +6.3%"
    ],
    "warn": [
     "ADR 11%: spiky",
@@ -60,119 +60,25 @@
  ],
  "shorts": [
   {
-   "t": "HOOD",
-   "side": "short",
-   "cats": [
-    {
-     "kind": "driver",
-     "label": "Bitcoin",
-     "detail": "crypto trading revenue; also stocks and options",
-     "tie": "partial",
-     "beta": 0.94,
-     "rank": 8,
-     "of": 8,
-     "driver_gap": -0.041,
-     "proxy": "IBIT",
-     "proxy_gap": -0.0274,
-     "peers": [
-      {
-       "t": "MSTR",
-       "tie": "critical",
-       "beta": 1.54,
-       "gap": -0.0431
-      },
-      {
-       "t": "MARA",
-       "tie": "critical",
-       "beta": 1.32,
-       "gap": -0.0408
-      },
-      {
-       "t": "CLSK",
-       "tie": "critical",
-       "beta": 1.12,
-       "gap": -0.0416
-      },
-      {
-       "t": "HUT",
-       "tie": "critical",
-       "beta": 0.98,
-       "gap": -0.043
-      },
-      {
-       "t": "RIOT",
-       "tie": "critical",
-       "beta": 0.81,
-       "gap": -0.036
-      },
-      {
-       "t": "GLXY",
-       "tie": "major",
-       "beta": 1.23,
-       "gap": -0.0467
-      },
-      {
-       "t": "COIN",
-       "tie": "major",
-       "beta": 1.11,
-       "gap": -0.0386
-      },
-      {
-       "t": "HOOD",
-       "tie": "partial",
-       "beta": 0.94,
-       "gap": -0.0381
-      }
-     ]
-    },
-    {
-     "kind": "news",
-     "label": "News",
-     "detail": "Down with crypto: November operating data showed options and crypto volumes falling; stock is down about 39% in 2026 as crypto revenue halves."
-    }
-   ],
-   "ncat": 2,
-   "extra": false,
-   "name": "Robinhood Markets, Inc.",
-   "sub": "Crypto Exchanges & Brokers",
-   "gap": -0.0381,
-   "gap_adr": -0.77,
-   "rs": 16.0,
-   "off_hi": -0.3953,
-   "adr": 4.94,
-   "dv": 1490,
-   "score": 5,
-   "why": [
-    "gap -3.8%",
-    "tied to Bitcoin (partial tie: crypto trading revenue; also stocks and options)",
-    "RS 16",
-    "downtrend, -40% off high",
-    "$1.5B/day"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": "Down with crypto: November operating data showed options and crypto volumes falling; stock is down about 39% in 2026 as crypto revenue halves."
-  },
-  {
    "t": "SMCI",
    "side": "short",
    "cats": [
     {
      "kind": "group",
      "label": "AI Servers & Integrators moving together",
-     "detail": "group gapping -3.4%, #125 on Strength",
+     "detail": "group gapping -3.2%, #125 on Strength",
      "peers": [
       {
-       "t": "WYFI",
-       "gap": -0.0577
+       "t": "SMCI",
+       "gap": -0.0571
       },
       {
-       "t": "SMCI",
-       "gap": -0.0573
+       "t": "WYFI",
+       "gap": -0.043
       },
       {
        "t": "TTMI",
-       "gap": -0.0393
+       "gap": -0.0348
       },
       {
        "t": "CLS",
@@ -201,8 +107,8 @@
    "extra": false,
    "name": "Super Micro Computer, Inc.",
    "sub": "AI Servers & Integrators",
-   "gap": -0.0573,
-   "gap_adr": -1.01,
+   "gap": -0.0571,
+   "gap_adr": -1.0,
    "rs": 28.0,
    "off_hi": -0.4615,
    "adr": 5.7,
@@ -212,7 +118,7 @@
     "gap -5.7%",
     "RS 28",
     "downtrend, -46% off high",
-    "AI Servers & Integrators gapping -3.4%",
+    "AI Servers & Integrators gapping -3.2%",
     "$1.1B/day"
    ],
    "warn": [],
@@ -230,15 +136,15 @@
      "peers": [
       {
        "t": "RCL",
-       "gap": -0.0471
+       "gap": -0.0434
       },
       {
        "t": "CCL",
-       "gap": -0.0413
+       "gap": -0.0423
       },
       {
        "t": "NCLH",
-       "gap": -0.0341
+       "gap": -0.0356
       },
       {
        "t": "MAR",
@@ -251,15 +157,15 @@
    "extra": false,
    "name": "Royal Caribbean Group",
    "sub": "Hotels & Cruise Lines",
-   "gap": -0.0471,
-   "gap_adr": -1.51,
+   "gap": -0.0434,
+   "gap_adr": -1.39,
    "rs": 73.0,
    "off_hi": -0.1317,
    "adr": 3.12,
    "dv": 618,
    "score": 4,
    "why": [
-    "gap -4.7%",
+    "gap -4.3%",
     "downtrend, under the 50 EMA",
     "Hotels & Cruise Lines gapping -3.2%",
     "$0.6B/day"
@@ -279,15 +185,15 @@
      "peers": [
       {
        "t": "RCL",
-       "gap": -0.0471
+       "gap": -0.0434
       },
       {
        "t": "CCL",
-       "gap": -0.0413
+       "gap": -0.0423
       },
       {
        "t": "NCLH",
-       "gap": -0.0341
+       "gap": -0.0356
       },
       {
        "t": "MAR",
@@ -300,15 +206,15 @@
    "extra": false,
    "name": "Carnival Corporation Ltd.",
    "sub": "Hotels & Cruise Lines",
-   "gap": -0.0413,
-   "gap_adr": -1.37,
+   "gap": -0.0423,
+   "gap_adr": -1.4,
    "rs": 78.0,
    "off_hi": -0.1034,
    "adr": 3.01,
    "dv": 571,
    "score": 3,
    "why": [
-    "gap -4.1%",
+    "gap -4.2%",
     "Hotels & Cruise Lines gapping -3.2%",
     "$0.6B/day"
    ],
@@ -318,7 +224,6 @@
   }
  ],
  "top": [
-  "HOOD",
   "SMCI"
  ],
  "need_why": [
@@ -329,67 +234,67 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.041,
+   "gap": -0.039,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0274,
-   "drive": -0.0274,
+   "proxy_gap": -0.0235,
+   "drive": -0.0235,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0431,
+     "gap": -0.0396,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.54
     },
     {
      "t": "MARA",
-     "gap": -0.0408,
+     "gap": -0.0367,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.32
     },
     {
      "t": "CLSK",
-     "gap": -0.0416,
+     "gap": -0.0435,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.12
     },
     {
      "t": "HUT",
-     "gap": -0.043,
+     "gap": -0.0433,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.98
     },
     {
      "t": "RIOT",
-     "gap": -0.036,
+     "gap": -0.0357,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.81
     },
     {
      "t": "GLXY",
-     "gap": -0.0467,
+     "gap": -0.0481,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.23
     },
     {
      "t": "COIN",
-     "gap": -0.0386,
+     "gap": -0.0347,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.11
     },
     {
      "t": "HOOD",
-     "gap": -0.0381,
+     "gap": -0.0305,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.94
@@ -399,67 +304,67 @@
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": -0.0272,
+   "gap": -0.0268,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": null,
    "proxy_gap": null,
-   "drive": -0.0272,
+   "drive": -0.0268,
    "names": [
     {
      "t": "CRWV",
-     "gap": -0.0456,
+     "gap": -0.0435,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.53
     },
     {
      "t": "ORCL",
-     "gap": -0.0312,
+     "gap": -0.0299,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.83
     },
     {
      "t": "AMD",
-     "gap": -0.0252,
+     "gap": -0.0259,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": -0.0085,
+     "gap": -0.0086,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.67
     },
     {
      "t": "NBIS",
-     "gap": -0.0442,
+     "gap": -0.042,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.56
     },
     {
      "t": "ARM",
-     "gap": -0.0367,
+     "gap": -0.0372,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.18
     },
     {
      "t": "NVDA",
-     "gap": -0.0199,
+     "gap": -0.0204,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.93
     },
     {
      "t": "MSFT",
-     "gap": -0.0067,
+     "gap": -0.0065,
      "how": "largest outside shareholder, Azure partner; diversified",
      "tie": "partial",
      "beta": 0.17
@@ -469,18 +374,18 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": -0.021,
+   "gap": -0.02,
    "same": 1.0,
    "n": 7,
    "fires": true,
    "dir": "down",
    "proxy": "GLD",
-   "proxy_gap": -0.0105,
-   "drive": -0.0105,
+   "proxy_gap": -0.0118,
+   "drive": -0.0118,
    "names": [
     {
      "t": "AU",
-     "gap": -0.0189,
+     "gap": -0.0192,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.86
@@ -501,7 +406,7 @@
     },
     {
      "t": "KGC",
-     "gap": -0.0208,
+     "gap": -0.0165,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.71
@@ -515,7 +420,7 @@
     },
     {
      "t": "WPM",
-     "gap": -0.0199,
+     "gap": -0.0172,
      "how": "precious-metals streamer",
      "tie": "major",
      "beta": 1.87
