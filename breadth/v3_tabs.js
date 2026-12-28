@@ -309,11 +309,19 @@ function focusTag(r) {
     : r.zone ? '<span class="tg sow-nuzzle">🔵 In the 9/21 EMAs</span>' : r.near ? '<span class="tg sow-pop">Near the EMAs</span>'
     : r.d21 != null && r.d21 > 2 ? '<span class="tg sow-riding">Extended: wait</span>' : r.d21 != null && r.d21 < -0.5 ? '<span class="tg">Below the 21 EMA</span>' : '<span class="tg sow-riding">Wait</span>';
 }
+// ⬇ button (Dec 27, 2026; Adam: "a button to download the tickers for the don't miss list"): TradingView watchlist file, one ###section per
+// group (same format as the other ⬇ lists; import in TradingView: watchlist menu → Import list). Names in two groups are listed once, in the first.
+function focusDownload() {
+  const X = focusRows(); if (!X) return; const seen = new Set();
+  tsDownload("dont-miss", X.groups.map(g => ({ name: g.name, ticks: g.tickers.filter(t => !seen.has(t) && seen.add(t)) })));
+}
+if (!window.__focusDl) { window.__focusDl = true; document.addEventListener("click", (e) => { if (e.target.closest(".focusdl")) { e.preventDefault(); focusDownload(); } }); }
 function focusCard() {
   const X = focusRows(); if (!X) return null;
   const n = X.groups.reduce((k, g) => k + g.rows.filter(r => r.over || r.zone).length, 0);
   return $(`<section class="card focuscard" style="margin-top:10px;padding:12px 14px;border-left:4px solid var(--accent, #3b6fd8)">
-    <h2 style="margin:0 0 4px">📌 Don't miss <span class="meta">· your focus list for ${X.F.for ? shortDate(X.F.for) : "the next session"} · ${n} in a buy zone now</span></h2>
+    <h2 style="margin:0 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline">📌 Don't miss <span class="meta">· your focus list for ${X.F.for ? shortDate(X.F.for) : "the next session"} · ${n} in a buy zone now</span>
+      <button class="xopen focusdl" style="margin-left:auto" title="TradingView watchlist file, one section per group">⬇ Don't-miss list</button></h2>
     ${X.groups.map(g => `<div style="margin-top:10px"><b>${esc(g.name)}</b>${g.why ? ` <span class="meta">· ${esc(g.why)}</span>` : ""}
       <div class="scroll"><table class="grid" style="margin-top:4px"><thead><tr><th class="l">Stock</th><th class="l">State</th><th>Price</th><th>Buy over</th><th>Stop</th><th>vs 21 EMA</th><th>RS</th></tr></thead><tbody>${
         g.rows.map(r => r.missing ? `<tr><td class="l"><b>${esc(r.t)}</b></td><td class="l">${focusTag(r)}</td><td colspan="5"></td></tr>` :
@@ -327,7 +335,8 @@ function focusRail() {
   const X = focusRows(); if (!X) return "";
   return `<section><h4>📌 Don't miss${X.F.for ? " · " + shortDate(X.F.for) : ""}</h4>${X.groups.map(g => `<div class="ri"><b class="rt" style="font-size:14px">${esc(g.name)}</b><small>${
     g.rows.map(r => `<a class="tkl" data-t="${esc(r.t)}"><b>${esc(r.t)}</b></a>${r.missing ? "" : r.over || r.zone ? " 🟢" : r.near ? " 🔵" : ""}`).join(" · ")}</small></div>`).join("")}
-    <small class="meta">🟢 in a buy zone · 🔵 near the EMAs · details on Brief → Trade now</small></section>`;
+    <small class="meta">🟢 in a buy zone · 🔵 near the EMAs · details on Brief → Trade now</small>
+    <div style="margin-top:6px"><button class="xopen focusdl" title="TradingView watchlist file, one section per group">⬇ Don't-miss list</button></div></section>`;
 }
 
 /* ---------- What to trade (Nov 24, 2026; Adam: "tell me what type of setup I should be trading in any given market condition") —
