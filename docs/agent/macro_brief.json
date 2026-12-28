@@ -1,31 +1,36 @@
 {
- "for_date": "2026-12-23",
- "written": "2026-12-24T12:04Z",
- "headline": "Hot November PCE keeps the Fed on a hiking path with the 10-year near 5%, but stocks are firm into a thin holiday session with a 1 PM ET close today and markets shut Friday.",
+ "for_date": "2026-12-24",
+ "written": "2026-12-28T12:03Z",
+ "headline": "Thin holiday-week trading with Fed hike pricing, Gulf shipping attacks and FOMC minutes Wednesday as the main macro swing factors.",
  "risk": "medium",
- "rates": "The 10-year Treasury yield is about 5.03% (2-year about 4.86%, 30-year about 5.42%), near its highest in weeks after a hotter-than-expected November PCE.",
- "fed": "Traders price at least two more Fed hikes in 2027 and Citi calls a January hike very likely; the next FOMC meeting is January 26-27 and the December 8-9 minutes are due next week.",
- "oil": "Brent fell about 3.5% to roughly $88-91 and WTI to roughly $81 on Wednesday after a surprise EIA crude build and Trump saying there is no urgent Iran attack plan.",
- "geo": "Congress passed a bill barring advanced US chips from China (Trump may veto, which whipsawed Nvidia), and tanker attacks near Basra and mines near Hormuz continue without halting exports.",
+ "rates": "The 2-year yield was near 4.82% and the 10-year near 4.98% on Dec 21, with futures pricing about 58bp of Fed tightening in 2027.",
+ "fed": "FOMC minutes from the December meeting (after the recent hike) are due Wednesday Dec 30 at 2:00 PM ET; NY Fed's Williams recently framed inflation as demand-driven, a case for tighter policy.",
+ "oil": "Brent settled at $90.80 and WTI at $80.93 on Dec 24, with Trump easing Iran escalation fears and a 2027 surplus outlook offset by ongoing Gulf tanker attacks.",
+ "geo": "Attacks on Gulf shipping near Oman and Houthi strikes claimed on Saudi sites continue, while Trump said there is no immediate plan for further military action on Iran.",
  "events": [
   {
-   "date": "2026-12-24",
-   "time": "1:00 PM ET",
-   "name": "US stock market early close (Christmas Eve); closed Dec 25",
+   "date": "2026-12-29",
+   "time": "10:00 AM ET",
+   "name": "House price index (FHFA/Case-Shiller)",
    "impact": "medium"
   },
   {
    "date": "2026-12-30",
    "time": "2:00 PM ET",
-   "name": "FOMC minutes (Dec 8-9 meeting)",
+   "name": "FOMC minutes",
+   "impact": "high"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "8:30 AM ET",
+   "name": "Initial jobless claims",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/",
-  "https://strategitz.substack.com/p/global-markets-close-122326-chips",
-  "https://tradingeconomics.com/articles/12182026183700.htm",
-  "https://thriveinmarkets.com/calendar/2026-12-28/",
-  "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  "https://www.nationthailand.com/news/world/40075037",
+  "https://www.brecorder.com/news/amp/40454553",
+  "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027",
+  "https://tradingeconomics.com/articles/12242026175241.htm"
  ]
 }
