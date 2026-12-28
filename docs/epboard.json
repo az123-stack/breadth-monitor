@@ -1,8 +1,63 @@
 {
  "date": "2026-12-28",
- "asof": "2026-12-28T07:30",
+ "asof": "2026-12-28T07:41",
  "data_date": "2026-12-24",
- "longs": [],
+ "longs": [
+  {
+   "t": "USAR",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Rare Earths & Critical Minerals moving together",
+     "detail": "group gapping +4.9%, #139 on Strength",
+     "peers": [
+      {
+       "t": "USAR",
+       "gap": 0.0844
+      },
+      {
+       "t": "UAMY",
+       "gap": 0.0693
+      },
+      {
+       "t": "MP",
+       "gap": 0.0426
+      },
+      {
+       "t": "NB",
+       "gap": 0.0405
+      },
+      {
+       "t": "TMC",
+       "gap": 0.0092
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "USA Rare Earth, Inc.",
+   "sub": "Rare Earths & Critical Minerals",
+   "gap": 0.0844,
+   "gap_adr": 0.74,
+   "rs": 1.0,
+   "off_hi": -0.8142,
+   "adr": 11.48,
+   "dv": 144,
+   "score": 0,
+   "why": [
+    "EP-size gap +8%",
+    "second catalyst: Rare Earths & Critical Minerals gapping +4.9%"
+   ],
+   "warn": [
+    "ADR 11%: spiky",
+    "-81% off its high"
+   ],
+   "earn": null,
+   "news": "Rose about 5% on Christmas Eve even as a US-China truce extension sank other rare-earth stocks overnight; Stillwater magnet plant has begun commercial sales."
+  }
+ ],
  "shorts": [
   {
    "t": "ORCL",
@@ -16,7 +71,7 @@
      "beta": 0.83,
      "rank": 2,
      "of": 8,
-     "driver_gap": -0.033,
+     "driver_gap": -0.0321,
      "proxy": null,
      "proxy_gap": null,
      "peers": [
@@ -24,76 +79,76 @@
        "t": "CRWV",
        "tie": "critical",
        "beta": 1.53,
-       "gap": -0.0531
+       "gap": -0.0496
       },
       {
        "t": "ORCL",
        "tie": "critical",
        "beta": 0.83,
-       "gap": -0.0342
+       "gap": -0.0345
       },
       {
        "t": "AMD",
        "tie": "major",
        "beta": 1.13,
-       "gap": -0.0326
+       "gap": -0.0314
       },
       {
        "t": "AVGO",
        "tie": "major",
        "beta": 0.67,
-       "gap": -0.012
+       "gap": -0.0131
       },
       {
        "t": "NBIS",
        "tie": "partial",
        "beta": 1.56,
-       "gap": -0.0495
+       "gap": -0.0489
       },
       {
        "t": "ARM",
        "tie": "partial",
        "beta": 1.18,
-       "gap": -0.0465
+       "gap": -0.044
       },
       {
        "t": "NVDA",
        "tie": "partial",
        "beta": 0.93,
-       "gap": -0.027
+       "gap": -0.0264
       },
       {
        "t": "MSFT",
        "tie": "partial",
        "beta": 0.17,
-       "gap": -0.0093
+       "gap": -0.0088
       }
      ]
     },
     {
      "kind": "group",
      "label": "Hyperscalers moving together",
-     "detail": "group gapping -1.3%, #57 on Strength",
+     "detail": "group gapping -1.4%, #57 on Strength",
      "peers": [
       {
        "t": "ORCL",
-       "gap": -0.0342
+       "gap": -0.0345
       },
       {
        "t": "GOOGL",
-       "gap": -0.0171
+       "gap": -0.0176
       },
       {
        "t": "META",
-       "gap": -0.0142
-      },
-      {
-       "t": "MSFT",
-       "gap": -0.0093
+       "gap": -0.0144
       },
       {
        "t": "AMZN",
-       "gap": -0.0091
+       "gap": -0.0106
+      },
+      {
+       "t": "MSFT",
+       "gap": -0.0088
       }
      ]
     },
@@ -107,8 +162,8 @@
    "extra": false,
    "name": "Oracle Corp",
    "sub": "Hyperscalers",
-   "gap": -0.0342,
-   "gap_adr": -0.76,
+   "gap": -0.0345,
+   "gap_adr": -0.77,
    "rs": 20.0,
    "off_hi": -0.5203,
    "adr": 4.49,
@@ -119,7 +174,7 @@
     "tied to OpenAI (critical tie: multi-year ~$300B cloud compute contract, the bulk of its contracted backlog)",
     "RS 20",
     "downtrend, -52% off high",
-    "Hyperscalers gapping -1.3%",
+    "Hyperscalers gapping -1.4%",
     "$4.5B/day"
    ],
    "warn": [],
@@ -138,27 +193,27 @@
      "beta": 1.11,
      "rank": 7,
      "of": 8,
-     "driver_gap": -0.0442,
+     "driver_gap": -0.0417,
      "proxy": "IBIT",
-     "proxy_gap": -0.0302,
+     "proxy_gap": -0.027,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.54,
-       "gap": -0.0478
+       "gap": -0.0445
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.32,
-       "gap": -0.0429
+       "gap": -0.0388
       },
       {
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.12,
-       "gap": -0.043
+       "gap": -0.0391
       },
       {
        "t": "HUT",
@@ -170,7 +225,7 @@
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.81,
-       "gap": -0.034
+       "gap": -0.0306
       },
       {
        "t": "GLXY",
@@ -182,13 +237,13 @@
        "t": "COIN",
        "tie": "major",
        "beta": 1.11,
-       "gap": -0.0458
+       "gap": -0.0433
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.94,
-       "gap": -0.0394
+       "gap": -0.0373
       }
      ]
     }
@@ -197,15 +252,15 @@
    "extra": false,
    "name": "Coinbase Global, Inc.",
    "sub": "Crypto Exchanges & Brokers",
-   "gap": -0.0458,
-   "gap_adr": -0.81,
+   "gap": -0.0433,
+   "gap_adr": -0.76,
    "rs": 4.0,
    "off_hi": -0.6133,
    "adr": 5.67,
    "dv": 952,
    "score": 7,
    "why": [
-    "gap -4.6%",
+    "gap -4.3%",
     "tied to Bitcoin (major tie: crypto exchange)",
     "RS 4",
     "downtrend, -61% off high",
@@ -227,27 +282,27 @@
      "beta": 0.94,
      "rank": 8,
      "of": 8,
-     "driver_gap": -0.0442,
+     "driver_gap": -0.0417,
      "proxy": "IBIT",
-     "proxy_gap": -0.0302,
+     "proxy_gap": -0.027,
      "peers": [
       {
        "t": "MSTR",
        "tie": "critical",
        "beta": 1.54,
-       "gap": -0.0478
+       "gap": -0.0445
       },
       {
        "t": "MARA",
        "tie": "critical",
        "beta": 1.32,
-       "gap": -0.0429
+       "gap": -0.0388
       },
       {
        "t": "CLSK",
        "tie": "critical",
        "beta": 1.12,
-       "gap": -0.043
+       "gap": -0.0391
       },
       {
        "t": "HUT",
@@ -259,7 +314,7 @@
        "t": "RIOT",
        "tie": "critical",
        "beta": 0.81,
-       "gap": -0.034
+       "gap": -0.0306
       },
       {
        "t": "GLXY",
@@ -271,13 +326,13 @@
        "t": "COIN",
        "tie": "major",
        "beta": 1.11,
-       "gap": -0.0458
+       "gap": -0.0433
       },
       {
        "t": "HOOD",
        "tie": "partial",
        "beta": 0.94,
-       "gap": -0.0394
+       "gap": -0.0373
       }
      ]
     },
@@ -291,15 +346,15 @@
    "extra": false,
    "name": "Robinhood Markets, Inc.",
    "sub": "Crypto Exchanges & Brokers",
-   "gap": -0.0394,
-   "gap_adr": -0.8,
+   "gap": -0.0373,
+   "gap_adr": -0.76,
    "rs": 16.0,
    "off_hi": -0.3953,
    "adr": 4.94,
    "dv": 1490,
    "score": 5,
    "why": [
-    "gap -3.9%",
+    "gap -3.7%",
     "tied to Bitcoin (partial tie: crypto trading revenue; also stocks and options)",
     "RS 16",
     "downtrend, -40% off high",
@@ -316,11 +371,11 @@
     {
      "kind": "group",
      "label": "AI Servers & Integrators moving together",
-     "detail": "group gapping -3.5%, #125 on Strength",
+     "detail": "group gapping -3.7%, #125 on Strength",
      "peers": [
       {
        "t": "SMCI",
-       "gap": -0.0655
+       "gap": -0.0625
       },
       {
        "t": "WYFI",
@@ -332,7 +387,11 @@
       },
       {
        "t": "CLS",
-       "gap": -0.0371
+       "gap": -0.0338
+      },
+      {
+       "t": "SANM",
+       "gap": -0.0286
       },
       {
        "t": "JBL",
@@ -341,10 +400,6 @@
       {
        "t": "PLXS",
        "gap": -0.0122
-      },
-      {
-       "t": "SANM",
-       "gap": -0.0103
       }
      ]
     }
@@ -353,18 +408,18 @@
    "extra": false,
    "name": "Super Micro Computer, Inc.",
    "sub": "AI Servers & Integrators",
-   "gap": -0.0655,
-   "gap_adr": -1.15,
+   "gap": -0.0625,
+   "gap_adr": -1.1,
    "rs": 28.0,
    "off_hi": -0.4615,
    "adr": 5.7,
    "dv": 1105,
    "score": 5,
    "why": [
-    "gap -6.5%",
+    "gap -6.2%",
     "RS 28",
     "downtrend, -46% off high",
-    "AI Servers & Integrators gapping -3.5%",
+    "AI Servers & Integrators gapping -3.7%",
     "$1.1B/day"
    ],
    "warn": [],
@@ -378,19 +433,19 @@
     {
      "kind": "group",
      "label": "Hotels & Cruise Lines moving together",
-     "detail": "group gapping -2.7%, #33 on Strength",
+     "detail": "group gapping -2.6%, #33 on Strength",
      "peers": [
       {
-       "t": "RCL",
-       "gap": -0.0374
+       "t": "CCL",
+       "gap": -0.0347
       },
       {
-       "t": "CCL",
-       "gap": -0.0357
+       "t": "RCL",
+       "gap": -0.0324
       },
       {
        "t": "NCLH",
-       "gap": -0.0299
+       "gap": -0.0298
       },
       {
        "t": "MAR",
@@ -403,17 +458,17 @@
    "extra": false,
    "name": "Royal Caribbean Group",
    "sub": "Hotels & Cruise Lines",
-   "gap": -0.0374,
-   "gap_adr": -1.2,
+   "gap": -0.0324,
+   "gap_adr": -1.04,
    "rs": 73.0,
    "off_hi": -0.1317,
    "adr": 3.12,
    "dv": 618,
    "score": 3,
    "why": [
-    "gap -3.7%",
+    "gap -3.2%",
     "downtrend, under the 50 EMA",
-    "Hotels & Cruise Lines gapping -2.7%",
+    "Hotels & Cruise Lines gapping -2.6%",
     "$0.6B/day"
    ],
    "warn": [],
@@ -427,19 +482,19 @@
     {
      "kind": "group",
      "label": "Hotels & Cruise Lines moving together",
-     "detail": "group gapping -2.7%, #33 on Strength",
+     "detail": "group gapping -2.6%, #33 on Strength",
      "peers": [
       {
-       "t": "RCL",
-       "gap": -0.0374
+       "t": "CCL",
+       "gap": -0.0347
       },
       {
-       "t": "CCL",
-       "gap": -0.0357
+       "t": "RCL",
+       "gap": -0.0324
       },
       {
        "t": "NCLH",
-       "gap": -0.0299
+       "gap": -0.0298
       },
       {
        "t": "MAR",
@@ -452,16 +507,16 @@
    "extra": false,
    "name": "Carnival Corporation Ltd.",
    "sub": "Hotels & Cruise Lines",
-   "gap": -0.0357,
-   "gap_adr": -1.19,
+   "gap": -0.0347,
+   "gap_adr": -1.15,
    "rs": 78.0,
    "off_hi": -0.1034,
    "adr": 3.01,
    "dv": 571,
    "score": 2,
    "why": [
-    "gap -3.6%",
-    "Hotels & Cruise Lines gapping -2.7%",
+    "gap -3.5%",
+    "Hotels & Cruise Lines gapping -2.6%",
     "$0.6B/day"
    ],
    "warn": [],
@@ -476,6 +531,7 @@
   "SMCI"
  ],
  "need_why": [
+  "USAR",
   "COIN",
   "SMCI"
  ],
@@ -483,32 +539,32 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": -0.0442,
+   "gap": -0.0417,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "IBIT",
-   "proxy_gap": -0.0302,
-   "drive": -0.0302,
+   "proxy_gap": -0.027,
+   "drive": -0.027,
    "names": [
     {
      "t": "MSTR",
-     "gap": -0.0478,
+     "gap": -0.0445,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.54
     },
     {
      "t": "MARA",
-     "gap": -0.0429,
+     "gap": -0.0388,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.32
     },
     {
      "t": "CLSK",
-     "gap": -0.043,
+     "gap": -0.0391,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.12
@@ -522,7 +578,7 @@
     },
     {
      "t": "RIOT",
-     "gap": -0.034,
+     "gap": -0.0306,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.81
@@ -536,14 +592,14 @@
     },
     {
      "t": "COIN",
-     "gap": -0.0458,
+     "gap": -0.0433,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.11
     },
     {
      "t": "HOOD",
-     "gap": -0.0394,
+     "gap": -0.0373,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.94
@@ -553,67 +609,67 @@
   {
    "name": "OpenAI",
    "why": "OpenAI's revenue and spending plans fund a large share of AI data-center orders",
-   "gap": -0.033,
+   "gap": -0.0321,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": null,
    "proxy_gap": null,
-   "drive": -0.033,
+   "drive": -0.0321,
    "names": [
     {
      "t": "CRWV",
-     "gap": -0.0531,
+     "gap": -0.0496,
      "how": "multibillion-dollar compute contracts, a top customer",
      "tie": "critical",
      "beta": 1.53
     },
     {
      "t": "ORCL",
-     "gap": -0.0342,
+     "gap": -0.0345,
      "how": "multi-year ~$300B cloud compute contract, the bulk of its contracted backlog",
      "tie": "critical",
      "beta": 0.83
     },
     {
      "t": "AMD",
-     "gap": -0.0326,
+     "gap": -0.0314,
      "how": "multi-year GPU supply deal with share warrants",
      "tie": "major",
      "beta": 1.13
     },
     {
      "t": "AVGO",
-     "gap": -0.012,
+     "gap": -0.0131,
      "how": "custom AI chip partnership",
      "tie": "major",
      "beta": 0.67
     },
     {
      "t": "NBIS",
-     "gap": -0.0495,
+     "gap": -0.0489,
      "how": "AI cloud capacity tied to frontier-lab demand",
      "tie": "partial",
      "beta": 1.56
     },
     {
      "t": "ARM",
-     "gap": -0.0465,
+     "gap": -0.044,
      "how": "SoftBank-linked; Stargate partner ecosystem",
      "tie": "partial",
      "beta": 1.18
     },
     {
      "t": "NVDA",
-     "gap": -0.027,
+     "gap": -0.0264,
      "how": "supply and investment partnership; many other buyers",
      "tie": "partial",
      "beta": 0.93
     },
     {
      "t": "MSFT",
-     "gap": -0.0093,
+     "gap": -0.0088,
      "how": "largest outside shareholder, Azure partner; diversified",
      "tie": "partial",
      "beta": 0.17
@@ -623,14 +679,14 @@
   {
    "name": "Gold",
    "why": "the gold price drives miners' margins",
-   "gap": -0.0212,
+   "gap": -0.0213,
    "same": 1.0,
-   "n": 5,
+   "n": 7,
    "fires": true,
    "dir": "down",
    "proxy": "GLD",
-   "proxy_gap": -0.0103,
-   "drive": -0.0212,
+   "proxy_gap": -0.0109,
+   "drive": -0.0109,
    "names": [
     {
      "t": "AU",
@@ -638,6 +694,13 @@
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.86
+    },
+    {
+     "t": "AEM",
+     "gap": -0.0215,
+     "how": "gold miner",
+     "tie": "critical",
+     "beta": 1.85
     },
     {
      "t": "GFI",
@@ -648,7 +711,7 @@
     },
     {
      "t": "KGC",
-     "gap": -0.0219,
+     "gap": -0.0235,
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.71
@@ -659,6 +722,13 @@
      "how": "gold miner",
      "tie": "critical",
      "beta": 1.63
+    },
+    {
+     "t": "WPM",
+     "gap": -0.0199,
+     "how": "precious-metals streamer",
+     "tie": "major",
+     "beta": 1.87
     },
     {
      "t": "RGLD",
