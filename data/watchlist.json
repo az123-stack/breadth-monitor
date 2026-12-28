@@ -1,4 +1,69 @@
 {
  "about": "Adam's own buy-alert watchlist (Dec 4 2026: \"set an alert to let me know when to buy tenb, qlys ospn and rpd\"). These names always get live buy alerts (dip into the 9/21 EMAs, over yesterday's high, or a break out of a tight flag), even outside a BUY group or on a hold-off day. Edit the list to change it.",
- "tickers": ["TENB", "QLYS", "OSPN", "RPD"]
+ "tickers": [
+  "TENB",
+  "QLYS",
+  "OSPN",
+  "RPD"
+ ],
+ "focus": {
+  "about": "Adam's names not to miss (Dec 27 2026: \"I want to make sure I don't miss tomorrow ... add them to the dashboard brief and front page so I don't forget\"). Shown at the top of Brief -> Trade now and on the Front page with live buy states. No phone alerts (those stay on `tickers`). Replace the groups to change it.",
+  "set": "2026-12-27",
+  "for": "2026-12-28",
+  "groups": [
+   {
+    "name": "Rare earths \u00b7 China / Cuba headlines",
+    "why": "China rare-earth export-ban talk and the Cuba buildup; headline-driven, trade as EPs",
+    "tickers": [
+     "MP",
+     "UUUU"
+    ]
+   },
+   {
+    "name": "E-commerce",
+    "why": "SHOP: RS 88, 2% off its high",
+    "tickers": [
+     "SHOP"
+    ]
+   },
+   {
+    "name": "AI storage",
+    "why": "Enterprise AI infrastructure: new on the post-thrust board",
+    "tickers": [
+     "NTAP",
+     "P"
+    ]
+   },
+   {
+    "name": "AI-revenue pullbacks",
+    "why": "Strong AI-revenue names near their 21 EMA (Dec 27 list)",
+    "tickers": [
+     "CRWD",
+     "TENB",
+     "OKTA",
+     "ZS",
+     "ZETA",
+     "FROG",
+     "U",
+     "CACI",
+     "SPOT",
+     "BAH"
+    ]
+   },
+   {
+    "name": "Megacaps",
+    "why": "The index heavyweights: watch whether they confirm the thrust",
+    "tickers": [
+     "NVDA",
+     "MSFT",
+     "AAPL",
+     "AMZN",
+     "GOOGL",
+     "META",
+     "AVGO",
+     "TSLA"
+    ]
+   }
+  ]
+ }
 }

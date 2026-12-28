@@ -288,7 +288,46 @@ function renderTradeNow(app) {
     wrap.append(d);
   });
   app.append($(`<section class="card regcard"><h2 style="margin:0">Trade now <span class="meta">· EP board, your watchlist and Base watch in one place · one section open at a time</span></h2></section>`));
+  const fc = focusCard(); if (fc) app.append(fc);
   app.append(wrap);
+}
+
+/* ---------- Focus list (Dec 27, 2026; Adam: "I want to make sure I don't miss tomorrow ... add them to the dashboard brief and front page so
+   I don't forget") — data/watchlist.json "focus" → lifecycle.focus → DATA.themes.lifecycle.focus / focus_rows. Live buy state per name
+   (lineupState: in the 9/21 EMAs, over yesterday's high, near the EMAs, or extended / wait). Shown always-open at the top of Brief → Trade now
+   and in the Front page rail. No phone alerts (those stay on the watchlist tickers). ---------- */
+function focusRows() {
+  const LC = (DATA.themes || {}).lifecycle || {}, F = LC.focus;
+  if (!F || !(F.groups || []).length) return null;
+  const by = {}; [...(LC.live || []).filter(x => x.focus), ...(LC.focus_rows || [])].forEach(x => { by[x.t] = lineupState(x); });
+  return { F, groups: F.groups.map(g => ({ ...g, rows: g.tickers.map(t => by[t] || { t, missing: true }) })) };
+}
+function focusTag(r) {
+  if (r.missing) return '<span class="tg">no data yet</span>';
+  const fl = r.fhi && r.live && r.p > r.fhi && r.p <= r.fhi * (1 + (r.adr || 0));
+  return r.over ? '<span class="tg sow-breakout">🟢 Over yesterday\'s high</span>' : fl ? `<span class="tg sow-breakout">🟢 Broke its ${r.fk}-day flag</span>`
+    : r.zone ? '<span class="tg sow-nuzzle">🔵 In the 9/21 EMAs</span>' : r.near ? '<span class="tg sow-pop">Near the EMAs</span>'
+    : r.d21 != null && r.d21 > 2 ? '<span class="tg sow-riding">Extended: wait</span>' : r.d21 != null && r.d21 < -0.5 ? '<span class="tg">Below the 21 EMA</span>' : '<span class="tg sow-riding">Wait</span>';
+}
+function focusCard() {
+  const X = focusRows(); if (!X) return null;
+  const n = X.groups.reduce((k, g) => k + g.rows.filter(r => r.over || r.zone).length, 0);
+  return $(`<section class="card focuscard" style="margin-top:10px;padding:12px 14px;border-left:4px solid var(--accent, #3b6fd8)">
+    <h2 style="margin:0 0 4px">📌 Don't miss <span class="meta">· your focus list for ${X.F.for ? shortDate(X.F.for) : "the next session"} · ${n} in a buy zone now</span></h2>
+    ${X.groups.map(g => `<div style="margin-top:10px"><b>${esc(g.name)}</b>${g.why ? ` <span class="meta">· ${esc(g.why)}</span>` : ""}
+      <div class="scroll"><table class="grid" style="margin-top:4px"><thead><tr><th class="l">Stock</th><th class="l">State</th><th>Price</th><th>Buy over</th><th>Stop</th><th>vs 21 EMA</th><th>RS</th></tr></thead><tbody>${
+        g.rows.map(r => r.missing ? `<tr><td class="l"><b>${esc(r.t)}</b></td><td class="l">${focusTag(r)}</td><td colspan="5"></td></tr>` :
+          `<tr><td class="l"><a class="tkl" data-t="${esc(r.t)}"><b>${esc(r.t)}</b></a></td><td class="l">${focusTag(r)}</td><td class="num">$${(+r.p).toFixed(2)}</td>
+           <td class="num">${r.zone || r.over ? "$" + (+r.trig).toFixed(2) : "–"}</td><td class="num">${r.zone || r.over ? "$" + (+r.stop).toFixed(2) : "–"}</td>
+           <td class="num">${r.d21 != null ? (r.d21 >= 0 ? "+" : "") + r.d21.toFixed(1) + " ADR" : "–"}</td><td class="num ${rsTint(r.rs)}">${r.rs ?? "–"}</td></tr>`).join("")
+      }</tbody></table></div></div>`).join("")}
+    <p class="meta" style="margin:8px 0 0">Set ${X.F.set ? shortDate(X.F.set) : ""}. Buy over / stop show when a name is in its 9/21 EMAs (the Lined-up rule). Ask Claude to change the list (data/watchlist.json → focus).</p></section>`);
+}
+function focusRail() {
+  const X = focusRows(); if (!X) return "";
+  return `<section><h4>📌 Don't miss${X.F.for ? " · " + shortDate(X.F.for) : ""}</h4>${X.groups.map(g => `<div class="ri"><b class="rt" style="font-size:14px">${esc(g.name)}</b><small>${
+    g.rows.map(r => `<a class="tkl" data-t="${esc(r.t)}"><b>${esc(r.t)}</b></a>${r.missing ? "" : r.over || r.zone ? " 🟢" : r.near ? " 🔵" : ""}`).join(" · ")}</small></div>`).join("")}
+    <small class="meta">🟢 in a buy zone · 🔵 near the EMAs · details on Brief → Trade now</small></section>`;
 }
 
 /* ---------- What to trade (Nov 24, 2026; Adam: "tell me what type of setup I should be trading in any given market condition") —
@@ -1163,6 +1202,7 @@ function renderFrontPage(app) {
         ${i < CH.length - 1 ? `<button class="nback nlatest">← Back to the latest edition</button>` : ""}
       </article>
       <aside class="rail">
+        ${focusRail()}
         <section><h4>Trade stories</h4>${SS.length ? SS.map(s => `<div class="ri nstory" data-id="${esc(s.id)}"><span class="npill ${esc(s.status)}">${esc(s.status)}</span>
           <b class="rt">${esc(s.title)}</b><small>${esc(s.changed || s.summary || "")}</small></div>`).join("") : `<small class="meta">${STORIES_ERR ? esc(STORIES_ERR) : "Loading…"}</small>`}</section>
         ${calU.length ? `<section><h4>Coming up</h4><div class="ncal">${calU.map(k => `<span class="d">${shortDate(k.date)}</span><span>${esc(k.name)}${k.time ? ` <span class="w">· ${esc(k.time)}</span>` : ""}</span>`).join("")}</div></section>` : ""}

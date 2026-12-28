@@ -336,6 +336,21 @@ def watchlist():
         return []
 
 
+def focus():
+    """Adam's 'don't miss' focus list (data/watchlist.json "focus", Dec 27 2026): {set, for, groups:[{name, why, tickers}]} or None.
+    Shown on Brief -> Trade now and the Front page with live buy states; no phone alerts (those stay on `tickers`)."""
+    try:
+        import json
+        from . import config
+        F = json.loads((config.ROOT / "data" / "watchlist.json").read_text()).get("focus") or None
+        if not F:
+            return None
+        F["groups"] = [{**g, "tickers": [str(t).upper() for t in g.get("tickers") or []]} for g in F.get("groups") or []]
+        return F
+    except Exception:
+        return None
+
+
 def flag(h, l, c, a, kmin=3, kmax=10, width=1.5, near=1.0):
     """Tightest recent flag: the longest run of the last 3-10 sessions whose high-low range is within `width` ADRs and whose
     close sits within `near` ADR of that run's high. Returns {fhi, flo, fk} (fhi None when there is no flag)."""
@@ -355,7 +370,9 @@ def build(adjusted, theme_data, history, evidence_on=True, ledger=False):
     subs = {r["theme"]: r for r in T.get("subthemes") or []}
     members = {g: r.get("members") or [] for g, r in subs.items()}
     mine = watchlist()
-    tick = sorted({t for v in members.values() for t in v} | {config.BENCHMARK} | set(mine))
+    FOC = focus()
+    fgrp = {t: g["name"] for g in (FOC or {}).get("groups") or [] for t in g["tickers"]}
+    tick = sorted({t for v in members.values() for t in v} | {config.BENCHMARK} | set(mine) | set(fgrp))
     w = _wide(adjusted, tick)
     close, vol = w["c"], w["v"]
     if config.BENCHMARK not in close.columns or len(close) < CFG["warm"] + 30:
@@ -439,19 +456,26 @@ def build(adjusted, theme_data, history, evidence_on=True, ledger=False):
     # Adam's own watchlist (data/watchlist.json, Dec 4 2026): always listed (kind "buy", mine=True) with a tight-flag high, so the
     # live pass alerts on a dip into the 9/21 EMAs, a move over yesterday's high, or a break out of the flag.
     g_of = {t: g for g, v in members.items() for t in v}
-    for t in mine:
+    frows = {}
+    for t in list(dict.fromkeys(mine + list(fgrp))):
         if t not in P["c"].columns or P["c"][t].iloc[:i + 1].dropna().empty or P["adr"][t].iat[i] != P["adr"][t].iat[i]:
             continue
         a = P["adr"][t].iat[i]
-        if t not in live:
+        # focus-only names (not on the alert list and not already lined up) go to `frows`, not `live`, so the Lined-up card and the
+        # phone alerts never see them
+        dest = live if (t in mine or t in live) else frows
+        if t not in dest:
             rs = (stocks.get(t) or {}).get("rsr")
-            live[t] = {"t": t, "g": g_of.get(t) or "Watchlist", "kind": "buy", "lead": False, "stage": "", "rs": _r(rs, 0) if rs is not None else None,
+            dest[t] = {"t": t, "g": g_of.get(t) or "Watchlist", "kind": "buy", "lead": False, "stage": "", "rs": _r(rs, 0) if rs is not None else None,
                        "c": _r(P["c"][t].iat[i], 4), "hi": _r(P["h"][t].iat[i], 4), "lo": _r(P["l"][t].iat[i], 4),
                        "e9": _r(P["e9"][t].iat[i], 4), "e21": _r(P["e21"][t].iat[i], 4), "adr": _r(a, 4),
                        "t3": bool(P["touch"][t].iloc[i - CFG["fresh"] + 1:i + 1].any()), "t0": bool(P["touch"][t].iat[i]),
                        "f0": False, "earn": earn.get(t)}
-        live[t]["mine"] = True
-        live[t].update(flag(P["h"][t].iloc[:i + 1], P["l"][t].iloc[:i + 1], P["c"][t].iat[i], a))
+        if t in mine:
+            dest[t]["mine"] = True
+        if t in fgrp:
+            dest[t]["focus"] = fgrp[t]
+        dest[t].update(flag(P["h"][t].iloc[:i + 1], P["l"][t].iloc[:i + 1], P["c"][t].iat[i], a))
     rows.sort(key=lambda r: (not r["ready"], not r["watch"], not r["new"], -(r["strength"] or 0)))
     # Compact stage map for EVERY sub-theme (Adam, Oct 28 2026: a "Stage" column on the stair-step table). Groups that fit no
     # stage today get "Between stages" plus the last stage they held (within 60 sessions) and how long ago, so a leader that
@@ -476,7 +500,7 @@ def build(adjusted, theme_data, history, evidence_on=True, ledger=False):
     out = {"date": dates[i].strftime("%Y-%m-%d"), "cfg": CFG, "stages": [{"n": n, "k": k, "name": nm} for n, k, nm in STAGES],
            "rows": rows, "all": all_st, "counts": counts, "alerts": alerts, "act": act, "weak": weak, "size": size,
            "ratio10": _r(G["r10"].iat[i], 2), "regime": str(G["regime"].iat[i]),
-           "live": sorted(live.values(), key=lambda x: (rank[x["kind"]], -(x["rs"] or 0)))}
+           "live": sorted(live.values(), key=lambda x: (rank[x["kind"]], -(x["rs"] or 0))), "focus": FOC, "focus_rows": list(frows.values())}
     if ledger:
         try:   # live record of the Lined-up buys rule (signals frozen from official closes, settled on daily bars)
             df = ledger_record(ledger_load(), out["date"], out["live"])
