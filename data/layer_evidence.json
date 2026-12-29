@@ -74,34 +74,34 @@
   }
  },
  "log": {
-  "asof": "2026-12-28",
-  "closed": 920,
-  "dates": 44,
+  "asof": "2026-12-29",
+  "closed": 944,
+  "dates": 45,
   "catalyst_positive": {
-   "n_good": 71,
-   "n_bad": 58,
-   "avg_good": 0.00239,
-   "avg_bad": -0.014,
-   "dates": 12,
-   "diff": 0.01639,
-   "t": -0.34,
+   "n_good": 74,
+   "n_bad": 59,
+   "avg_good": 0.00315,
+   "avg_bad": -0.01351,
+   "dates": 13,
+   "diff": 0.01666,
+   "t": -0.31,
    "halves": [
     0.00926,
-    -0.02183
+    -0.01783
    ],
    "passed": false
   },
   "red_flags": {
-   "n_good": 93,
-   "n_bad": 68,
-   "avg_good": -0.01162,
-   "avg_bad": -5e-05,
-   "dates": 19,
-   "diff": -0.01157,
-   "t": 0.3,
+   "n_good": 95,
+   "n_bad": 70,
+   "avg_good": -0.01153,
+   "avg_bad": 0.00129,
+   "dates": 20,
+   "diff": -0.01282,
+   "t": 0.1,
    "halves": [
-    -0.01544,
-    0.02226
+    -0.01934,
+    0.0223
    ],
    "passed": false
   },
@@ -120,40 +120,40 @@
    "passed": false
   },
   "macro_tailwind": {
-   "n_good": 220,
-   "n_bad": 159,
-   "avg_good": -0.01136,
-   "avg_bad": -0.00062,
-   "dates": 22,
-   "diff": -0.01074,
-   "t": 0.71,
+   "n_good": 224,
+   "n_bad": 165,
+   "avg_good": -0.01109,
+   "avg_bad": -0.0015,
+   "dates": 23,
+   "diff": -0.00959,
+   "t": 0.79,
    "halves": [
     0.02978,
-    -0.00884
+    -0.0057
    ],
    "passed": false
   },
   "more_support": {
-   "n_good": 31,
-   "n_bad": 474,
-   "avg_good": -0.00144,
-   "avg_bad": -0.00042,
-   "dates": 15,
-   "diff": -0.00102,
-   "t": 0.18,
+   "n_good": 32,
+   "n_bad": 483,
+   "avg_good": -0.00232,
+   "avg_bad": -0.00072,
+   "dates": 16,
+   "diff": -0.0016,
+   "t": 0.13,
    "halves": [
-    0.00035,
-    0.00495
+    0.00613,
+    -0.00257
    ],
    "passed": false
   },
   "no_warnings": {
-   "n_good": 156,
+   "n_good": 180,
    "n_bad": 57,
-   "avg_good": 0.01973,
+   "avg_good": 0.01609,
    "avg_bad": 0.00526,
    "dates": 0,
-   "diff": 0.01447,
+   "diff": 0.01083,
    "t": null,
    "halves": [],
    "passed": false
