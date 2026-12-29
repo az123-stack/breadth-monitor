@@ -1,13 +1,42 @@
 {
  "date": "2026-12-29",
- "asof": "2026-12-29T05:50",
+ "asof": "2026-12-29T06:01",
  "data_date": "2026-12-28",
- "longs": [],
+ "longs": [
+  {
+   "t": "AGLT",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "Agility Robotics, Inc. Common Stock",
+   "sub": null,
+   "gap": 0.0908,
+   "gap_adr": 0.6,
+   "rs": null,
+   "off_hi": null,
+   "adr": 15.01,
+   "dv": 77,
+   "score": 0,
+   "why": [
+    "EP-size gap +9%"
+   ],
+   "warn": [
+    "ADR 15%: spiky"
+   ],
+   "earn": null,
+   "news": null
+  }
+ ],
  "shorts": [],
  "top": [],
- "need_why": [],
+ "need_why": [
+  "AGLT"
+ ],
  "drivers": [],
- "seen": [],
+ "seen": [
+  "AGLT"
+ ],
  "reported": null,
  "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first."
 }
