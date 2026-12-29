@@ -1,62 +1,8 @@
 {
  "date": "2026-12-29",
- "asof": "2026-12-29T09:12",
+ "asof": "2026-12-29T09:24",
  "data_date": "2026-12-28",
  "longs": [
-  {
-   "t": "AVAH",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Healthcare Providers moving together",
-     "detail": "group gapping +1.3%, #4 on Strength",
-     "peers": [
-      {
-       "t": "AVAH",
-       "gap": 0.0579
-      },
-      {
-       "t": "LFST",
-       "gap": 0.0193
-      },
-      {
-       "t": "HCA",
-       "gap": 0.0117
-      },
-      {
-       "t": "BTSG",
-       "gap": 0.0014
-      },
-      {
-       "t": "PACS",
-       "gap": -0.0244
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Aveanna Healthcare Holdings Inc.",
-   "sub": "Healthcare Providers",
-   "gap": 0.0579,
-   "gap_adr": 1.55,
-   "rs": 92.0,
-   "off_hi": -0.0959,
-   "adr": 3.73,
-   "dv": 28,
-   "score": 5,
-   "why": [
-    "gap +5.8%",
-    "RS 92",
-    "#4 group (Healthcare Providers)",
-    "near its high",
-    "second catalyst: Healthcare Providers gapping +1.3%"
-   ],
-   "warn": [],
-   "earn": null,
-   "news": null
-  },
   {
    "t": "IONQ",
    "side": "long",
@@ -64,15 +10,15 @@
     {
      "kind": "group",
      "label": "Quantum Computing moving together",
-     "detail": "group gapping +4.1%, #144 on Strength",
+     "detail": "group gapping +3.6%, #144 on Strength",
      "peers": [
       {
        "t": "IONQ",
-       "gap": 0.0923
+       "gap": 0.0857
       },
       {
        "t": "RGTI",
-       "gap": 0.0448
+       "gap": 0.0411
       },
       {
        "t": "QUBT",
@@ -80,11 +26,11 @@
       },
       {
        "t": "QBTS",
-       "gap": 0.0308
+       "gap": 0.0237
       },
       {
        "t": "QNT",
-       "gap": 0.03
+       "gap": 0.0209
       },
       {
        "t": "QMCO",
@@ -97,8 +43,8 @@
    "extra": false,
    "name": "IonQ, Inc.",
    "sub": "Quantum Computing",
-   "gap": 0.0923,
-   "gap_adr": 1.02,
+   "gap": 0.0857,
+   "gap_adr": 0.95,
    "rs": 12.0,
    "off_hi": -0.5985,
    "adr": 9.05,
@@ -106,7 +52,7 @@
    "score": 2,
    "why": [
     "EP-size gap +9%",
-    "second catalyst: Quantum Computing gapping +4.1%"
+    "second catalyst: Quantum Computing gapping +3.6%"
    ],
    "warn": [
     "-60% off its high"
@@ -116,11 +62,8 @@
   }
  ],
  "shorts": [],
- "top": [
-  "AVAH"
- ],
+ "top": [],
  "need_why": [
-  "AVAH",
   "IONQ"
  ],
  "drivers": [],
