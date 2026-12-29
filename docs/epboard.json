@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "asof": "2026-12-29T08:16",
+ "asof": "2026-12-29T08:28",
  "data_date": "2026-12-28",
  "longs": [
   {
@@ -11,15 +11,15 @@
    "extra": false,
    "name": "Aveanna Healthcare Holdings Inc.",
    "sub": "Healthcare Providers",
-   "gap": 0.0596,
-   "gap_adr": 1.6,
+   "gap": 0.0642,
+   "gap_adr": 1.72,
    "rs": 92.0,
    "off_hi": -0.0959,
    "adr": 3.73,
    "dv": 28,
    "score": 4,
    "why": [
-    "gap +6.0%",
+    "gap +6.4%",
     "RS 92",
     "#4 group (Healthcare Providers)",
     "near its high"
