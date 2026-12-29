@@ -1,11 +1,70 @@
 {
  "date": "2026-12-29",
- "asof": "2026-12-29T08:39",
+ "asof": "2026-12-29T08:50",
  "data_date": "2026-12-28",
- "longs": [],
+ "longs": [
+  {
+   "t": "AVAH",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Healthcare Providers moving together",
+     "detail": "group gapping +1.0%, #4 on Strength",
+     "peers": [
+      {
+       "t": "AVAH",
+       "gap": 0.0571
+      },
+      {
+       "t": "LFST",
+       "gap": 0.0193
+      },
+      {
+       "t": "BTSG",
+       "gap": 0.0014
+      },
+      {
+       "t": "HCA",
+       "gap": -0.0016
+      },
+      {
+       "t": "PACS",
+       "gap": -0.0244
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Aveanna Healthcare Holdings Inc.",
+   "sub": "Healthcare Providers",
+   "gap": 0.0571,
+   "gap_adr": 1.53,
+   "rs": 92.0,
+   "off_hi": -0.0959,
+   "adr": 3.73,
+   "dv": 28,
+   "score": 5,
+   "why": [
+    "gap +5.7%",
+    "RS 92",
+    "#4 group (Healthcare Providers)",
+    "near its high",
+    "second catalyst: Healthcare Providers gapping +1.0%"
+   ],
+   "warn": [],
+   "earn": null,
+   "news": null
+  }
+ ],
  "shorts": [],
- "top": [],
- "need_why": [],
+ "top": [
+  "AVAH"
+ ],
+ "need_why": [
+  "AVAH"
+ ],
  "drivers": [],
  "seen": [
   "AGLT",
