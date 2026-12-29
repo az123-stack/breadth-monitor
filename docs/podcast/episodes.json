@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-28T13:16:14Z",
+ "updated": "2026-12-29T13:16:53Z",
  "episodes": [
+  {
+   "id": "2026-12-29-am",
+   "date": "2026-12-29",
+   "slot": "am",
+   "format": "two_host",
+   "format_name": "Two-host show",
+   "title": "Quantum bounces on index news; 10-year back over 5%",
+   "name": "2026-12-29-am-two_host-130908.mp3",
+   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-29-am-two_host-130908.mp3",
+   "bytes": 2966688,
+   "seconds": 494,
+   "words": 1334,
+   "summary": "Where we are. W: selling paused, waiting for the market to pick a side. Official data through Monday: 58.6 percent of dollar volume in falling stocks (net minus 69 billion dollars), 52 stocks up 4 percent+ against 94 down, 30 new highs against 17 lows. The washout-thrust setup is live, but no second day of proof yet. Futures at 7:43 AM: S and P minus 0.08 percent, Nasdaq one hundred minus 0.26 percent, Russell minus 0.30 percent, and the 10-year yield is back above 5 percent for the first time s",
+   "published": "2026-12-29T13:16:53Z"
+  },
   {
    "id": "2026-12-28-am",
    "date": "2026-12-28",
@@ -195,21 +210,6 @@
    "words": 1240,
    "summary": "Data today. 2:00 PM Fed decision, 2:30 PM Warsh press conference. A 25-basis points hike to 4.00 to 4.25 percent is about 95 percent priced. Written before the decision. A priced-in hike makes the dot plot and Warsh's tone the real news, and expensive growth stocks feel that most. Where we are. Scenario W: selling paused holds. Tuesday's official close: 49.0 percent of dollar volume in falling stocks (net plus 11 billion dollars), 102 stocks up 4 percent+ versus 124 down, 46 new highs versus 13",
    "published": "2026-12-09T13:14:34Z"
-  },
-  {
-   "id": "2026-12-08-am",
-   "date": "2026-12-08",
-   "slot": "am",
-   "format": "two_host",
-   "format_name": "Two-host show",
-   "title": "Chips try a bounce; Toll and AT&T break before the Fed",
-   "name": "2026-12-08-am-two_host-130847.mp3",
-   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-08-am-two_host-130847.mp3",
-   "bytes": 2987712,
-   "seconds": 498,
-   "words": 1349,
-   "summary": "Where we are. Scenario A: money is still leaving held and got heavier. Monday's official close: 73.5 percent of dollar volume in falling stocks (net minus 297 billion dollars), 74 stocks up 4 percent+ versus 312 down. Today opens with a bounce: S and P futures plus 0.42 percent, Nasdaq one hundred plus 0.72 percent, Russell plus 0.19 percent. The trade: Software over Clean Energy, on, 50 sessions above its 20-day average (relabeled by the code since last night). 8/21 cross. small caps (I W M) ma",
-   "published": "2026-12-08T13:13:37Z"
   }
  ]
 }
