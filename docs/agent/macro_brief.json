@@ -1,36 +1,29 @@
 {
- "for_date": "2026-12-24",
- "written": "2026-12-28T12:03Z",
- "headline": "Thin holiday-week trading with Fed hike pricing, Gulf shipping attacks and FOMC minutes Wednesday as the main macro swing factors.",
+ "for_date": "2026-12-28",
+ "written": "2026-12-29T12:04Z",
+ "headline": "Holiday-thin week: Fed minutes Wednesday follow December's unanimous hike, with Iran-war oil risk still in the background.",
  "risk": "medium",
- "rates": "The 2-year yield was near 4.82% and the 10-year near 4.98% on Dec 21, with futures pricing about 58bp of Fed tightening in 2027.",
- "fed": "FOMC minutes from the December meeting (after the recent hike) are due Wednesday Dec 30 at 2:00 PM ET; NY Fed's Williams recently framed inflation as demand-driven, a case for tighter policy.",
- "oil": "Brent settled at $90.80 and WTI at $80.93 on Dec 24, with Trump easing Iran escalation fears and a 2027 surplus outlook offset by ongoing Gulf tanker attacks.",
- "geo": "Attacks on Gulf shipping near Oman and Houthi strikes claimed on Saudi sites continue, while Trump said there is no immediate plan for further military action on Iran.",
+ "rates": "The Fed raised rates in December and Wall Street expects another hike in January, with inflation above 3% on every measure.",
+ "fed": "Minutes of the December meeting, where officials signaled more hikes could come, are due Wednesday Dec 30.",
+ "oil": "Brent is near $90 and WTI near $81, choppy on Middle East tanker attacks and Hormuz shipping risk against bearish 2027 surplus forecasts.",
+ "geo": "The U.S.-Iran conflict that began in February continues to disrupt Hormuz shipping, with Houthi strikes on Saudi energy facilities adding risk.",
  "events": [
-  {
-   "date": "2026-12-29",
-   "time": "10:00 AM ET",
-   "name": "House price index (FHFA/Case-Shiller)",
-   "impact": "medium"
-  },
   {
    "date": "2026-12-30",
    "time": "2:00 PM ET",
-   "name": "FOMC minutes",
-   "impact": "high"
+   "name": "FOMC minutes (December meeting)",
+   "impact": "medium"
   },
   {
    "date": "2026-12-31",
    "time": "8:30 AM ET",
-   "name": "Initial jobless claims",
+   "name": "Weekly jobless claims",
    "impact": "medium"
   }
  ],
  "sources": [
-  "https://www.nationthailand.com/news/world/40075037",
-  "https://www.brecorder.com/news/amp/40454553",
-  "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027",
-  "https://tradingeconomics.com/articles/12242026175241.htm"
+  "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244",
+  "https://tradingeconomics.com/articles/12242026175241.htm",
+  "https://www.brecorder.com/news/amp/40454679"
  ]
 }
