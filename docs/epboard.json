@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "asof": "2026-12-30T09:00",
+ "asof": "2026-12-30T09:12",
  "data_date": "2026-12-29",
  "longs": [
   {
@@ -11,8 +11,8 @@
    "extra": true,
    "name": "Cypherpunk Technologies Inc. Common Stock",
    "sub": null,
-   "gap": 0.0957,
-   "gap_adr": 0.63,
+   "gap": 0.1033,
+   "gap_adr": 0.68,
    "rs": 93.0,
    "off_hi": -0.6104,
    "adr": 15.22,
@@ -28,38 +28,12 @@
    ],
    "earn": null,
    "news": null
-  },
-  {
-   "t": "SHAZ",
-   "side": "long",
-   "cats": [],
-   "ncat": 0,
-   "extra": true,
-   "name": "SharonAI Holdings, Inc. Class A Common Stock",
-   "sub": null,
-   "gap": 0.0833,
-   "gap_adr": 0.68,
-   "rs": 13.0,
-   "off_hi": -0.6709,
-   "adr": 12.2,
-   "dv": 89,
-   "score": -1,
-   "why": [
-    "EP-size gap +8%"
-   ],
-   "warn": [
-    "ADR 12%: spiky",
-    "-67% off its high"
-   ],
-   "earn": null,
-   "news": null
   }
  ],
  "shorts": [],
  "top": [],
  "need_why": [
-  "CYPH",
-  "SHAZ"
+  "CYPH"
  ],
  "drivers": [
   {
@@ -71,8 +45,8 @@
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0218,
-   "drive": -0.0218,
+   "proxy_gap": -0.0205,
+   "drive": -0.0205,
    "names": [
     {
      "t": "APA",
