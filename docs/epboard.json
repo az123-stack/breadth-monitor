@@ -1,27 +1,62 @@
 {
  "date": "2026-12-30",
- "asof": "2026-12-30T07:07",
+ "asof": "2026-12-30T07:19",
  "data_date": "2026-12-29",
- "longs": [],
+ "longs": [
+  {
+   "t": "SHAZ",
+   "side": "long",
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "SharonAI Holdings, Inc. Class A Common Stock",
+   "sub": null,
+   "gap": 0.0892,
+   "gap_adr": 0.73,
+   "rs": 13.0,
+   "off_hi": -0.6709,
+   "adr": 12.2,
+   "dv": 89,
+   "score": -1,
+   "why": [
+    "EP-size gap +9%"
+   ],
+   "warn": [
+    "ADR 12%: spiky",
+    "-67% off its high"
+   ],
+   "earn": null,
+   "news": null
+  }
+ ],
  "shorts": [],
  "top": [],
- "need_why": [],
+ "need_why": [
+  "SHAZ"
+ ],
  "drivers": [
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0064,
+   "gap": -0.0072,
    "same": 1.0,
-   "n": 6,
+   "n": 7,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0269,
-   "drive": -0.0269,
+   "proxy_gap": -0.0246,
+   "drive": -0.0246,
    "names": [
     {
+     "t": "APA",
+     "gap": -0.0062,
+     "how": "oil and gas producer",
+     "tie": "critical",
+     "beta": 0.73
+    },
+    {
      "t": "DVN",
-     "gap": -0.0059,
+     "gap": -0.0129,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.59
@@ -35,28 +70,28 @@
     },
     {
      "t": "OXY",
-     "gap": -0.0082,
+     "gap": -0.0109,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.55
     },
     {
      "t": "XOM",
-     "gap": -0.0058,
+     "gap": -0.0088,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
     },
     {
      "t": "CVX",
-     "gap": -0.0038,
+     "gap": -0.0053,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
     },
     {
      "t": "HAL",
-     "gap": -0.0109,
+     "gap": -0.0022,
      "how": "oilfield services: drilling activity follows oil",
      "tie": "major",
      "beta": 0.43
@@ -65,7 +100,8 @@
   }
  ],
  "seen": [
-  "CYPH"
+  "CYPH",
+  "SHAZ"
  ],
  "reported": null,
  "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first."
