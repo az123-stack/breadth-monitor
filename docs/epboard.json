@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "asof": "2026-12-30T08:04",
+ "asof": "2026-12-30T08:15",
  "data_date": "2026-12-29",
  "longs": [
   {
@@ -11,15 +11,15 @@
    "extra": true,
    "name": "Cypherpunk Technologies Inc. Common Stock",
    "sub": null,
-   "gap": 0.1073,
-   "gap_adr": 0.71,
+   "gap": 0.1043,
+   "gap_adr": 0.69,
    "rs": 93.0,
    "off_hi": -0.6104,
    "adr": 15.22,
    "dv": 25,
    "score": 1,
    "why": [
-    "EP-size gap +11%",
+    "EP-size gap +10%",
     "RS 93"
    ],
    "warn": [
@@ -37,15 +37,15 @@
    "extra": true,
    "name": "SharonAI Holdings, Inc. Class A Common Stock",
    "sub": null,
-   "gap": 0.0983,
-   "gap_adr": 0.81,
+   "gap": 0.118,
+   "gap_adr": 0.97,
    "rs": 13.0,
    "off_hi": -0.6709,
    "adr": 12.2,
    "dv": 89,
    "score": -1,
    "why": [
-    "EP-size gap +10%"
+    "EP-size gap +12%"
    ],
    "warn": [
     "ADR 12%: spiky",
@@ -65,18 +65,18 @@
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0097,
+   "gap": -0.01,
    "same": 1.0,
    "n": 8,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.024,
-   "drive": -0.024,
+   "proxy_gap": -0.023,
+   "drive": -0.023,
    "names": [
     {
      "t": "APA",
-     "gap": -0.0135,
+     "gap": -0.0167,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.73
@@ -97,7 +97,7 @@
     },
     {
      "t": "OXY",
-     "gap": -0.0128,
+     "gap": -0.012,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.55
