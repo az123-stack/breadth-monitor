@@ -1041,23 +1041,23 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-12-28,ZETA,cand,pullback,thrust,Choppy / mixed,Focus,0.177,96.0,Social & Ad Platforms,80.0,steady,,0.23,5.08,+1% dollar → +2.2%,,,,earnings date check only,earnings_only,none,unknown,,medium,3,0,,,,,pending
 2026-12-28,RBRK,pick1,round,thrust,Choppy / mixed,Focus,0.221,97.0,Cybersecurity Platforms,97.7,confirmed,warming,0.0,0.0,,,,,Shares slid about 17% on its latest report as slower ARR growth overshadowed an earnings beat; some bounce since.,full,mixed,real,Slower ARR growth after earnings,medium,3,0,,,,,pending
 2026-12-28,SPOT,pick2,rotation,thrust,Choppy / mixed,Focus,0.285,82.0,Streaming & Media,85.0,confirmed,ignition,-1.01,-1.77,+10bp 10-yr yield → -1.8%,,,,earnings date check only,earnings_only,none,unknown,,medium,2,0,,,,,pending
-2026-12-29,AIZ,cand,rotation,thrust,Choppy / mixed,Focus,0.28,81.0,P&C Insurers,72.1,fading,,-0.39,-1.02,+10bp 10-yr yield → -0.7%,,,,,,,,,medium,1,0,,,,,pending
-2026-12-29,ANF,cand,round,thrust,Choppy / mixed,Focus,0.22,96.0,Consumer Brands,70.2,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
-2026-12-29,BJRI,cand,rotation,thrust,Choppy / mixed,Focus,0.28,90.0,Restaurants,78.4,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
-2026-12-29,BOX,cand,pullback,thrust,Choppy / mixed,Focus,0.177,95.0,Enterprise SaaS,59.4,outflow,,0.0,0.0,,,,,,,,,,medium,2,1,,,,,pending
-2026-12-29,BTSG,cand,pullback,thrust,Choppy / mixed,Focus,0.177,90.0,Healthcare Providers,89.6,confirmed,,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
-2026-12-29,CCEP,cand,vcp,thrust,Choppy / mixed,Focus,0.156,78.0,Beverages,51.0,outflow,,-0.47,-1.22,+10bp 10-yr yield → -0.9%,,,,,,,,,medium,1,1,,,,,pending
-2026-12-29,GWW,cand,vcp,thrust,Choppy / mixed,Focus,0.156,80.0,Industrial Distribution & Rental,65.9,fading,,0.0,0.0,,,,,,,,,,medium,1,0,,,,,pending
-2026-12-29,KNSA,cand,pullback,thrust,Choppy / mixed,Focus,0.177,97.0,Immunology & Inflammation,82.0,fading,,-2.42,-7.96,+10bp 10-yr yield → -1.8%; +1% dollar → -2.3%,,,,,,,,,medium,2,0,,,,,pending
-2026-12-29,LFST,cand,pullback,thrust,Choppy / mixed,Focus,0.177,95.0,Healthcare Providers,89.6,confirmed,,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
-2026-12-29,LIVN,cand,pullback,thrust,Choppy / mixed,Focus,0.177,89.0,Medical Devices,74.8,fading,,-0.12,-1.06,+10bp 10-yr yield → -1.1%; +1% oil → -0.1%,,,,,,,,,medium,1,0,,,,,pending
-2026-12-29,OKTA,cand,round,thrust,Choppy / mixed,Focus,0.22,98.0,Identity & Security Tools,98.5,confirmed,warming,2.03,7.63,+1% dollar → +3.3%,,,,,,,,,medium,3,0,,,,,pending
-2026-12-29,PUBM,cand,round,thrust,Choppy / mixed,Focus,0.22,98.0,Social & Ad Platforms,74.9,steady,,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
-2026-12-29,REGN,cand,vcp,thrust,Choppy / mixed,Focus,0.156,92.0,Large-cap Biotech,71.5,fading,,-0.48,-1.25,+10bp 10-yr yield → -0.9%,,,,,,,,,medium,2,0,,,,,pending
-2026-12-29,SAIL,cand,round,thrust,Choppy / mixed,Focus,0.22,95.0,Identity & Security Tools,98.5,confirmed,warming,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
-2026-12-29,SG,cand,rotation,thrust,Choppy / mixed,Focus,0.28,97.0,Restaurants,78.4,fading,,0.0,0.0,,,,,,,,,,medium,2,0,,,,,pending
-2026-12-29,SLDE,cand,rotation,thrust,Choppy / mixed,Focus,0.28,87.0,P&C Insurers,72.1,fading,,0.0,0.0,,,,,,,,,,medium,1,0,,,,,pending
-2026-12-29,URI,cand,rotation,thrust,Choppy / mixed,Focus,0.28,81.0,Industrial Distribution & Rental,65.9,fading,,0.0,0.0,,,,,,,,,,medium,1,0,,,,,pending
-2026-12-29,ZETA,cand,pullback,thrust,Choppy / mixed,Focus,0.177,96.0,Social & Ad Platforms,74.9,steady,,1.36,5.14,+1% dollar → +2.2%,,,,,,,,,medium,3,0,,,,,pending
-2026-12-29,RPD,pick1,round,thrust,Choppy / mixed,Focus,0.22,99.0,Identity & Security Tools,98.5,confirmed,warming,1.39,6.98,+10bp 10-yr yield → -2.8%; +1% dollar → +4.7%,,,,,,,,,medium,3,0,,,,,pending
-2026-12-29,ATEX,pick2,pullback,thrust,Choppy / mixed,Focus,0.177,99.0,Wireless Carriers,72.4,confirmed,,0.0,0.0,,,,,,,,,,medium,3,0,,,,,pending
+2026-12-29,AIZ,cand,rotation,thrust,Choppy / mixed,Focus,0.28,81.0,P&C Insurers,72.1,fading,,-0.39,-1.02,+10bp 10-yr yield → -0.7%,,,,earnings date check only,earnings_only,none,unknown,,high,1,1,,,,,pending
+2026-12-29,ANF,cand,round,thrust,Choppy / mixed,Focus,0.22,96.0,Consumer Brands,70.2,fading,,0.0,0.0,,,,,earnings date check only,earnings_only,none,unknown,,high,2,1,,,,,pending
+2026-12-29,BJRI,cand,rotation,thrust,Choppy / mixed,Focus,0.28,90.0,Restaurants,78.4,fading,,0.0,0.0,,,,,earnings date check only,earnings_only,none,unknown,,high,2,1,,,,,pending
+2026-12-29,BOX,cand,pullback,thrust,Choppy / mixed,Focus,0.177,95.0,Enterprise SaaS,59.4,outflow,,0.0,0.0,,,,,earnings date check only,earnings_only,none,unknown,,high,2,2,,,,,pending
+2026-12-29,BTSG,cand,pullback,thrust,Choppy / mixed,Focus,0.177,90.0,Healthcare Providers,89.6,confirmed,,0.0,0.0,,,,,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
+2026-12-29,CCEP,cand,vcp,thrust,Choppy / mixed,Focus,0.156,78.0,Beverages,51.0,outflow,,-0.47,-1.22,+10bp 10-yr yield → -0.9%,,,,earnings date check only,earnings_only,none,unknown,,high,1,2,,,,,pending
+2026-12-29,GWW,cand,vcp,thrust,Choppy / mixed,Focus,0.156,80.0,Industrial Distribution & Rental,65.9,fading,,0.0,0.0,,,,,earnings date check only,earnings_only,none,unknown,,high,1,1,,,,,pending
+2026-12-29,KNSA,cand,pullback,thrust,Choppy / mixed,Focus,0.177,97.0,Immunology & Inflammation,82.0,fading,,-2.42,-7.96,+10bp 10-yr yield → -1.8%; +1% dollar → -2.3%,,,,earnings date check only,earnings_only,none,unknown,,high,2,1,,,,,pending
+2026-12-29,LFST,cand,pullback,thrust,Choppy / mixed,Focus,0.177,95.0,Healthcare Providers,89.6,confirmed,,0.0,0.0,,,,,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
+2026-12-29,LIVN,cand,pullback,thrust,Choppy / mixed,Focus,0.177,89.0,Medical Devices,74.8,fading,,-0.12,-1.06,+10bp 10-yr yield → -1.1%; +1% oil → -0.1%,,,,earnings date check only,earnings_only,none,unknown,,high,1,1,,,,,pending
+2026-12-29,OKTA,cand,round,thrust,Choppy / mixed,Focus,0.22,98.0,Identity & Security Tools,98.5,confirmed,warming,2.03,7.63,+1% dollar → +3.3%,,,,Up ~159% in 2026; sector rally on Wells Fargo call and SailPoint read-through (+11%) offset a Dec 1 post-Q3 drop on light Q4 guide.,full,mixed,real,Light Q4 guide; Slowing growth and margin pressure after big rally,high,3,1,,,,,pending
+2026-12-29,PUBM,cand,round,thrust,Choppy / mixed,Focus,0.22,98.0,Social & Ad Platforms,74.9,steady,,0.0,0.0,,,,,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
+2026-12-29,REGN,cand,vcp,thrust,Choppy / mixed,Focus,0.156,92.0,Large-cap Biotech,71.5,fading,,-0.48,-1.25,+10bp 10-yr yield → -0.9%,,,,earnings date check only,earnings_only,none,unknown,,high,2,1,,,,,pending
+2026-12-29,SAIL,cand,round,thrust,Choppy / mixed,Focus,0.22,95.0,Identity & Security Tools,98.5,confirmed,warming,0.0,0.0,,,,,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
+2026-12-29,SG,cand,rotation,thrust,Choppy / mixed,Focus,0.28,97.0,Restaurants,78.4,fading,,0.0,0.0,,,,,,,,,,high,2,1,,,,,pending
+2026-12-29,SLDE,cand,rotation,thrust,Choppy / mixed,Focus,0.28,87.0,P&C Insurers,72.1,fading,,0.0,0.0,,,,,,,,,,high,1,1,,,,,pending
+2026-12-29,URI,cand,rotation,thrust,Choppy / mixed,Focus,0.28,81.0,Industrial Distribution & Rental,65.9,fading,,0.0,0.0,,,,,,,,,,high,1,1,,,,,pending
+2026-12-29,ZETA,cand,pullback,thrust,Choppy / mixed,Focus,0.177,96.0,Social & Ad Platforms,74.9,steady,,1.36,5.14,+1% dollar → +2.2%,,,,,,,,,high,3,1,,,,,pending
+2026-12-29,RPD,pick1,round,thrust,Choppy / mixed,Focus,0.22,99.0,Identity & Security Tools,98.5,confirmed,warming,1.39,6.98,+10bp 10-yr yield → -2.8%; +1% dollar → +4.7%,,,,Riding the cybersecurity ETF record highs / sector rally into Christmas; no company-specific hard news found.,full,positive,weak,Prior activist (Jana) and takeover chatter is old news,high,3,1,,,,,pending
+2026-12-29,ATEX,pick2,pullback,thrust,Choppy / mixed,Focus,0.177,99.0,Wireless Carriers,72.4,confirmed,,0.0,0.0,,,,,"Spectrum/satellite-driven swings: big one-month rally then volatile (-11% Dec 11, +4% Dec 23, -5.5% Dec 25). Speculative, no hard fundamentals found.",full,mixed,weak,Very volatile spectrum-speculation trading,high,3,1,,,,,pending
