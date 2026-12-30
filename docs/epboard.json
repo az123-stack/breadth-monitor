@@ -1,61 +1,30 @@
 {
- "date": "2026-12-29",
- "asof": "2026-12-29T09:24",
- "data_date": "2026-12-28",
+ "date": "2026-12-30",
+ "asof": "2026-12-30T05:49",
+ "data_date": "2026-12-29",
  "longs": [
   {
-   "t": "IONQ",
+   "t": "CYPH",
    "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Quantum Computing moving together",
-     "detail": "group gapping +3.6%, #144 on Strength",
-     "peers": [
-      {
-       "t": "IONQ",
-       "gap": 0.0857
-      },
-      {
-       "t": "RGTI",
-       "gap": 0.0411
-      },
-      {
-       "t": "QUBT",
-       "gap": 0.0362
-      },
-      {
-       "t": "QBTS",
-       "gap": 0.0237
-      },
-      {
-       "t": "QNT",
-       "gap": 0.0209
-      },
-      {
-       "t": "QMCO",
-       "gap": 0.0104
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "IonQ, Inc.",
-   "sub": "Quantum Computing",
-   "gap": 0.0857,
-   "gap_adr": 0.95,
-   "rs": 12.0,
-   "off_hi": -0.5985,
-   "adr": 9.05,
-   "dv": 774,
-   "score": 2,
+   "cats": [],
+   "ncat": 0,
+   "extra": true,
+   "name": "Cypherpunk Technologies Inc. Common Stock",
+   "sub": null,
+   "gap": 0.1053,
+   "gap_adr": 0.69,
+   "rs": 93.0,
+   "off_hi": -0.6104,
+   "adr": 15.22,
+   "dv": 25,
+   "score": 1,
    "why": [
-    "EP-size gap +9%",
-    "second catalyst: Quantum Computing gapping +3.6%"
+    "EP-size gap +11%",
+    "RS 93"
    ],
    "warn": [
-    "-60% off its high"
+    "ADR 15%: spiky",
+    "-61% off its high"
    ],
    "earn": null,
    "news": null
@@ -64,13 +33,11 @@
  "shorts": [],
  "top": [],
  "need_why": [
-  "IONQ"
+  "CYPH"
  ],
  "drivers": [],
  "seen": [
-  "AGLT",
-  "AVAH",
-  "IONQ"
+  "CYPH"
  ],
  "reported": null,
  "note": "Kristjan's EP checklist as points, not a tested edge. Long: buy the opening-range high after 5-30 min, stop the day's low, skip if half the gap fills. Short: short a failed bounce under the opening-range low or VWAP, stop the day's high. Always check the news first."
