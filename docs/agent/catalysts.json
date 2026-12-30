@@ -1,37 +1,38 @@
 {
- "for_date": "2026-12-28",
- "written": "2026-12-29T12:14Z",
+ "for_date": "2026-12-29",
+ "written": "2026-12-30T12:14Z",
  "stocks": {
-  "NCLH": {
-   "why": "Cruise stock bounced on Travel Tuesday (Dec 1) after a Q3 beat and raised 2026 guidance in the fall; guidance still implies roughly flat net yields.",
-   "direction": "mixed",
-   "quality": "real",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "Flat 2026 net yield guide"
-   ],
-   "sources": [
-    "https://unusualwhales.com/news/norwegian-cruise-line-stock-rises-travel-tuesday-2026-12-01",
-    "https://www.nasdaq.com/articles/nclh-guides-flat-net-yields-2026-amid-execution-challenges"
-   ]
-  },
   "SBAC": {
-   "why": "No hard news; only a board appointment (Dec 10) and small daily moves; Q3 results in the fall updated the outlook.",
+   "why": "No clear catalyst found; stock has only edged up (+2% Dec 19) after a long multi-year decline, last hard news was Q3 results and a board appointment.",
    "direction": "none",
    "quality": "none",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.morningstar.com/news/business-wire/20261210076614/sba-communications-appoints-nicki-palmer-to-board-of-directors",
-    "https://journalarta.com/en/2026/12/19/sba-communications-rises-2-28-as-five-year-decline-keeps-cash-flow-in-focus/"
+    "https://journalarta.com/en/2026/12/19/sba-communications-rises-2-28-as-five-year-decline-keeps-cash-flow-in-focus/",
+    "https://finviz.com/news/432328/sba-communications-appoints-nicki-palmer-to-board-of-directors"
+   ]
+  },
+  "NCLH": {
+   "why": "Cruise stocks slid on Cuba strike headlines; earlier support from Q3 beat and raised 2026 guidance. Flat net yield guide and execution worries linger.",
+   "direction": "mixed",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [
+    "Cuba strike hit cruise/travel stocks",
+    "Flat net yield guidance"
+   ],
+   "sources": [
+    "https://finviz.com/news/436580/cuba-strike-sends-cruise-stocks-travel-sector-lower",
+    "https://finviz.com/news/411713/norwegian-cruise-line-shares-rise-55-as-q3-earnings-beat-forecasts-and-2026-guidance-increases"
    ]
   },
   "PRCT": {
-   "why": "Q3 revenue missed as US procedures stalled sequentially; guidance reaffirmed, leaving a steep Q4. UBS initiated at Buy and it presented at Piper Sandler (Dec 2).",
-   "direction": "mixed",
-   "quality": "real",
+   "why": "No fresh catalyst found; last hard news was Q3 (reaffirmed guidance but US procedures stalled sequentially, steep Q4 needed); UBS initiated at Buy; presented at Piper Sandler Dec 2.",
+   "direction": "none",
+   "quality": "weak",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
@@ -43,51 +44,54 @@
    ]
   },
   "RPD": {
-   "why": "Sector sympathy: gained about 14% as cybersecurity ETFs hit record highs on Christmas Eve.",
+   "why": "Riding the cybersecurity ETF record highs / sector rally into Christmas; no company-specific hard news found.",
    "direction": "positive",
    "quality": "weak",
    "depth": "full",
    "earnings_date": null,
-   "red_flags": [],
+   "red_flags": [
+    "Prior activist (Jana) and takeover chatter is old news"
+   ],
    "sources": [
-    "https://kalkine.com/news/technology/rapid7-nasdaqrpd-stock-gains-14-as-cybersecurity-etfs-hit-record-highs-on-christmas-eve"
+    "https://kalkine.com/news/technology/rapid7-nasdaqrpd-stock-gains-14-as-cybersecurity-etfs-hit-record-highs-on-christmas-eve",
+    "https://stockstory.org/us/stocks/nasdaq/panw/news/why-up-down/palo-alto-networks-qualys-rapid7-sentinelone-and-okta-shares-skyrocket-what-you-need-to-know"
    ]
   },
   "TENB": {
-   "why": "No hard catalyst; product news (AI model independence, Frost Radar visionary) plus the cybersecurity sector bid.",
+   "why": "Sector sympathy: cybersecurity stocks rallied in December on Wells Fargo's 2027-winner call and AI-security spending bets. Company news is minor (Frost Radar recognition, AI model independence launch).",
    "direction": "positive",
    "quality": "weak",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://finviz.com/news/434774/tenable-brings-ai-model-independence-to-exposure-management",
-    "https://finviz.com/news/435636/tenable-named-a-visionary-leader-in-frost-radar-for-exposure-assessment-prioritization-2026"
+    "https://finviz.com/news/435636/tenable-named-a-visionary-leader-in-frost-radar-for-exposure-assessment-prioritization-2026",
+    "https://stockstory.org/us/stocks/nasdaq/zs/news/why-up-down/zscaler-tenable-f5-fortinet-and-mitek-shares-are-soaring-what-you-need-to-know"
    ]
   },
   "NTSK": {
-   "why": "Early-December Q3 FY27 beat-and-raise sent it sharply higher; since then up strongly in a month. An 8-K disclosed a CFO transition and commentary flags decelerating revenue growth.",
+   "why": "Up strongly since Q3 FY27 beat-and-raise (early Dec); revenue growth is decelerating and a CFO transition 8-K was filed Dec 2.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "CFO transition (8-K Dec 2)",
-    "Decelerating revenue growth"
+    "CFO transition",
+    "Decelerating revenue growth after big run"
    ],
    "sources": [
-    "https://finviz.com/news/429341/netskope-announces-strong-third-quarter-fiscal-2027-financial-results",
+    "https://finviz.com/news/429480/netskope-matches-the-whisper-and-raises-again-but-a-stock-up-78-now-has-to-outrun-decelerating-revenue-growth",
     "https://unusualwhales.com/news/netskope-8-k-cfo-transition-third-quarter-fiscal-2027-results-2026-12-02"
    ]
   },
   "ATEX": {
-   "why": "Trading on satellite/spectrum-related reports: big rally, then an almost 11% drop Dec 12, then a ~4% bounce Dec 23. No hard company news found.",
+   "why": "Spectrum/satellite-driven swings: big one-month rally then volatile (-11% Dec 11, +4% Dec 23, -5.5% Dec 25). Speculative, no hard fundamentals found.",
    "direction": "mixed",
    "quality": "weak",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "Very volatile, spectrum-rumour driven"
+    "Very volatile spectrum-speculation trading"
    ],
    "sources": [
     "https://journalarta.com/en/2026/12/12/anterix-shares-sink-almost-11-friday/",
@@ -95,76 +99,50 @@
    ]
   },
   "OKTA": {
-   "why": "Q3 FY27 revenue +12% to $834M but a light Q4 forecast sent it down about 8% on Dec 2; it later rallied on SailPoint's results (identity-security read-through).",
+   "why": "Up ~159% in 2026; sector rally on Wells Fargo call and SailPoint read-through (+11%) offset a Dec 1 post-Q3 drop on light Q4 guide.",
    "direction": "mixed",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "Light Q4 guidance",
-    "Slower growth and margin pressure after large rally"
+    "Light Q4 guide",
+    "Slowing growth and margin pressure after big rally"
    ],
    "sources": [
-    "https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance",
-    "https://journalarta.com/en/2026/12/22/oktas-158-9-rally-faces-slower-growth-and-margin-pressure/"
+    "https://journalarta.com/en/2026/12/22/oktas-158-9-rally-faces-slower-growth-and-margin-pressure/",
+    "https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance"
    ]
   },
   "S": {
-   "why": "Q3 beat with raised full-year outlook sent it up 13-16% (Dec 4); it has more than doubled since April, with some pullback around Dec 11.",
+   "why": "Rose after Q3 beat and raised outlook (Dec 3-4), more than doubled since April; some analysts see a soft outlook and profit-taking risk.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "Already more than doubled since April"
+    "Extended after 100% run; soft outlook per some analysts"
    ],
    "sources": [
-    "https://finviz.com/news/430124/sentinelone-shares-surge-13-as-third-quarter-earnings-exceed-estimates-and-full-year-outlook-improves",
+    "https://fool.com/investing/2026/12/04/here-is-why-sentinelone-stock-surged-on-friday",
     "https://247wallst.com/investing/2026/12/04/sentinelone-stock-has-more-than-doubled-since-april-time-to-take-profits/"
    ]
   },
   "PANW": {
-   "why": "Cybersecurity sector surge: Wells Fargo raised its outlook (+7% Dec 19) and an NSA post-quantum encryption push; stock at 52-week highs and up about 154% in 2026.",
+   "why": "At 52-week highs; Wells Fargo raised outlook (+7% Dec 18-19), NSA post-quantum push, AI-attack demand. Up ~154% in 2026.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "Extended after a very large run"
+    "Extended after huge run"
    ],
    "sources": [
     "https://journalarta.com/en/2026/12/19/palo-alto-networks-jumps-7-41-after-wells-fargo-raises-its-outlook/",
     "https://www.tikr.com/blog/palo-alto-networks-is-up-154-in-2026-as-the-nsa-pushes-post-quantum-encryption"
    ]
   },
-  "QLYS": {
-   "why": "Moved up about 19% in a week as cyber stocks caught a bid; no company-specific news found beyond Q3 revenue +11% to $188M.",
-   "direction": "positive",
-   "quality": "weak",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://kalkine.com.au/news/technology/did-cybersecurity-peers-push-qualys-nasdaqqlys-up-1899-this-week",
-    "https://www.quiverquant.com/news/Qualys+Q3+Revenue+Rises+11%25+to+%24188+Million"
-   ]
-  },
-  "RBRK": {
-   "why": "Shares slid about 17% on its latest report as slower ARR growth overshadowed an earnings beat; some bounce since.",
-   "direction": "mixed",
-   "quality": "real",
-   "depth": "full",
-   "earnings_date": null,
-   "red_flags": [
-    "Slower ARR growth after earnings"
-   ],
-   "sources": [
-    "https://www.proactiveinvestors.com/companies/news/1102732/rubrik-shares-slide-17-as-slower-arr-growth-overshadows-earnings-beat-1102732.html",
-    "https://www.trefis.com/stock/rbrk/articles/633696/what-triggered-the-move-in-rubrik-stock/2026-12-10"
-   ]
-  },
   "OSPN": {
-   "why": "Hit a new 52-week high Dec 21 with the cyber sector; no fresh hard news found.",
+   "why": "Hit a new 52-week high Dec 21 in the sector rally; Q3 results reported earlier, no fresh company news found.",
    "direction": "positive",
    "quality": "weak",
    "depth": "full",
@@ -174,44 +152,58 @@
     "https://www.marketbeat.com/instant-alerts/price-onespan-nasdaq-ospn-hits-new-52-week-high-whats-next-2026-12-21/"
    ]
   },
-  "SAIL": {
-   "why": "Q3 FY27 beat: AI ARR topped its $120M target and ARR grew 25%; shares jumped, plus an NSA push and AWS deal lifted it further.",
+  "QLYS": {
+   "why": "Up ~19% in one week as cyber stocks caught a bid; sympathy move, no company-specific news found.",
    "direction": "positive",
-   "quality": "real",
+   "quality": "weak",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://journalarta.com/en/2026/12/09/sailpoint-q3-fiscal-2027-ai-arr-tops-target-shares-jump/",
-    "https://finviz.com/news/431251/sailpoint-shares-rise-as-third-quarter-earnings-exceed-estimates-and-annual-recurring-revenue-grows-25"
+    "https://kalkine.com.au/news/technology/did-cybersecurity-peers-push-qualys-nasdaqqlys-up-1899-this-week"
+   ]
+  },
+  "RBRK": {
+   "why": "Mixed: fell ~17% on slower ARR growth after Q3 earnings beat, then partly bounced; sector rally helped.",
+   "direction": "mixed",
+   "quality": "real",
+   "depth": "full",
+   "earnings_date": null,
+   "red_flags": [
+    "Slowing ARR growth"
+   ],
+   "sources": [
+    "https://www.proactiveinvestors.com/companies/news/1102732/rubrik-shares-slide-17-as-slower-arr-growth-overshadows-earnings-beat-1102732.html",
+    "https://www.trefis.com/stock/rbrk/articles/633696/what-triggered-the-move-in-rubrik-stock/2026-12-10"
    ]
   },
   "FTNT": {
-   "why": "Rebounding after a 20%+ plunge on Oct 29; Wells Fargo's outlook lifted it 8.8% on Dec 19 and a quantum-safe signal added to the sector bid.",
+   "why": "Up ~50% in a month after strong Q3 and sector rally (+8.8% Dec 18-19 on Wells Fargo outlook, quantum-safe signal); extended.",
    "direction": "positive",
    "quality": "real",
    "depth": "full",
    "earnings_date": null,
    "red_flags": [
-    "Fell 20%+ on Oct earnings"
+    "Extended after ~50% monthly rally"
    ],
    "sources": [
-    "https://journalarta.com/en/2026/12/19/fortinet-shares-jump-8-76-as-wells-fargos-outlook-lifts-cybersecurity-stocks/",
-    "https://www.fool.com/investing/2026/10/29/why-fortinet-stock-plunged-more-than-20-today/"
+    "https://journalarta.com/en/2026/12/29/fortinet-stock-gains-1-37-as-monthly-rally-reaches-49-78/",
+    "https://journalarta.com/en/2026/12/19/fortinet-shares-jump-8-76-as-wells-fargos-outlook-lifts-cybersecurity-stocks/"
    ]
   },
   "ZS": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
+   "why": "Up ~22% since last earnings; Wells Fargo raised target (+7%), launched AI agent monitoring tools with OpenAI and Nvidia models.",
+   "direction": "positive",
+   "quality": "real",
+   "depth": "full",
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://ir.zscaler.com/node/16386"
+    "https://www.fxstreet.com/news/zscaler-zs-up-221-since-last-earnings-report-can-it-continue-202612240830",
+    "https://www.tikr.com/blog/palo-alto-soars-5-zscaler-up-7-as-wells-fargo-tips-cybersecurity-as-a-2027-winner"
    ]
   },
-  "NET": {
+  "CON": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -219,10 +211,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://unusualwhales.com/stock/net/earnings"
+    "https://finviz.com/news/305153/tenet-healthcare-thc-q4-earnings-what-to-expect"
    ]
   },
-  "GEN": {
+  "SAIL": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -230,10 +222,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.barchart.com/story/news/3378983/here-s-what-to-expect-from-gen-digitals-next-earnings-report"
+    "https://smartcalendars.ai/en/feeds/cybersecurity-earnings-calendar"
    ]
   },
-  "ATI": {
+  "ACHC": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -241,139 +233,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.benzinga.com/quote/ATI/earnings"
-   ]
-  },
-  "CHKP": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://unusualwhales.com/stock/CHKP/earnings"
-   ]
-  },
-  "TLN": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.earningswhispers.com/stocks/TLN"
-   ]
-  },
-  "DIS": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.tipranks.com/stocks/dis/earnings"
-   ]
-  },
-  "SPOT": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.benzinga.com/quote/SPOT/earnings"
-   ]
-  },
-  "GE": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.earningswhispers.com/stocks/GE"
-   ]
-  },
-  "CRWD": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.benzinga.com/quote/CRWD/earnings"
-   ]
-  },
-  "ANF": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.benzinga.com/quote/ANF/earnings"
-   ]
-  },
-  "BJRI": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.earningswhispers.com/stocks/bjri"
-   ]
-  },
-  "BTSG": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.benzinga.com/quote/BTSG/earnings"
-   ]
-  },
-  "CCI": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://unusualwhales.com/stock/CCI/earnings"
-   ]
-  },
-  "CRL": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://unusualwhales.com/stock/CRL/earnings"
-   ]
-  },
-  "FROG": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.earningswhispers.com/stocks/FROG"
+    "https://finviz.com/news/305153/tenet-healthcare-thc-q4-earnings-what-to-expect"
    ]
   },
   "LFST": {
@@ -384,7 +244,260 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.nextearningsdate.com/lifestance-health-gr.html"
+    "https://finviz.com/news/305153/tenet-healthcare-thc-q4-earnings-what-to-expect"
+   ]
+  },
+  "NET": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://smartcalendars.ai/en/feeds/cybersecurity-earnings-calendar"
+   ]
+  },
+  "GEN": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://smartcalendars.ai/en/feeds/cybersecurity-earnings-calendar"
+   ]
+  },
+  "THC": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finviz.com/news/305153/tenet-healthcare-thc-q4-earnings-what-to-expect"
+   ]
+  },
+  "BTSG": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finviz.com/news/305153/tenet-healthcare-thc-q4-earnings-what-to-expect"
+   ]
+  },
+  "CHKP": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://smartcalendars.ai/en/feeds/cybersecurity-earnings-calendar"
+   ]
+  },
+  "PACS": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finviz.com/news/305153/tenet-healthcare-thc-q4-earnings-what-to-expect"
+   ]
+  },
+  "TRGP": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.nextearningsdate.com/202702.html"
+   ]
+  },
+  "TLN": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.nextearningsdate.com/202702.html"
+   ]
+  },
+  "DIS": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.nextearningsdate.com/202702.html"
+   ]
+  },
+  "LNG": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.nextearningsdate.com/202702.html"
+   ]
+  },
+  "SPOT": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.nextearningsdate.com/202702.html"
+   ]
+  },
+  "BEP": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.nextearningsdate.com/202702.html"
+   ]
+  },
+  "HCA": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://finviz.com/news/305153/tenet-healthcare-thc-q4-earnings-what-to-expect"
+   ]
+  },
+  "AKAM": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://smartcalendars.ai/en/feeds/cybersecurity-earnings-calendar"
+   ]
+  },
+  "VZ": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.nextearningsdate.com/202702.html"
+   ]
+  },
+  "CRWD": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://smartcalendars.ai/en/feeds/cybersecurity-earnings-calendar"
+   ]
+  },
+  "AIZ": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/aiz/earnings"
+   ]
+  },
+  "ANF": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/aiz/earnings"
+   ]
+  },
+  "BJRI": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/aiz/earnings"
+   ]
+  },
+  "BOX": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/aiz/earnings"
+   ]
+  },
+  "CCEP": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/aiz/earnings"
+   ]
+  },
+  "GWW": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/aiz/earnings"
+   ]
+  },
+  "KNSA": {
+   "why": "earnings date check only",
+   "direction": "none",
+   "quality": "unknown",
+   "depth": "earnings_only",
+   "earnings_date": null,
+   "red_flags": [],
+   "sources": [
+    "https://www.tipranks.com/stocks/aiz/earnings"
    ]
   },
   "LIVN": {
@@ -395,7 +508,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://unusualwhales.com/stock/LIVN/earnings"
+    "https://www.tipranks.com/stocks/aiz/earnings"
    ]
   },
   "PUBM": {
@@ -406,10 +519,10 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.nextearningsdate.com/pubmatic.html"
+    "https://www.tipranks.com/stocks/aiz/earnings"
    ]
   },
-  "U": {
+  "REGN": {
    "why": "earnings date check only",
    "direction": "none",
    "quality": "unknown",
@@ -417,18 +530,7 @@
    "earnings_date": null,
    "red_flags": [],
    "sources": [
-    "https://www.earningswhispers.com/stocks/U"
-   ]
-  },
-  "ZETA": {
-   "why": "earnings date check only",
-   "direction": "none",
-   "quality": "unknown",
-   "depth": "earnings_only",
-   "earnings_date": null,
-   "red_flags": [],
-   "sources": [
-    "https://www.earningswhispers.com/stocks/ZETA"
+    "https://www.tipranks.com/stocks/aiz/earnings"
    ]
   }
  }
