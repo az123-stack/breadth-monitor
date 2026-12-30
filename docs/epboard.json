@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "asof": "2026-12-30T06:22",
+ "asof": "2026-12-30T06:33",
  "data_date": "2026-12-29",
  "longs": [
   {
@@ -11,15 +11,15 @@
    "extra": true,
    "name": "Cypherpunk Technologies Inc. Common Stock",
    "sub": null,
-   "gap": 0.1028,
-   "gap_adr": 0.68,
+   "gap": 0.109,
+   "gap_adr": 0.72,
    "rs": 93.0,
    "off_hi": -0.6104,
    "adr": 15.22,
    "dv": 25,
    "score": 1,
    "why": [
-    "EP-size gap +10%",
+    "EP-size gap +11%",
     "RS 93"
    ],
    "warn": [
@@ -39,14 +39,14 @@
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0053,
+   "gap": -0.0052,
    "same": 1.0,
    "n": 6,
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0247,
-   "drive": -0.0247,
+   "proxy_gap": -0.0224,
+   "drive": -0.0224,
    "names": [
     {
      "t": "DVN",
@@ -57,7 +57,7 @@
     },
     {
      "t": "COP",
-     "gap": -0.0045,
+     "gap": -0.004,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.55
