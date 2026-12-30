@@ -1045,3 +1045,6 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   active minutes dropped); look-alikes needed scale with the share quoted (min 3); rows marked "Pre-market" (tentative, never saved); map
   re-fetches quotes every 2 min; live Google prices take over at the open.
   `cmLayout` is deterministic; labels never overlap. Headlines are "around then", never claimed as the cause. Upkeep = edit the JSON.
+
+- `eqhigh.py` **Equal highs** (Dec 29, 2026; Adam): `build(adjusted, theme_data)` → DATA.themes.eqhigh {rows, cfg}. Theme stocks $10+, $20M+/day, within MAX_OFF 8% of the true ATH (data/levels.json Yahoo monthly peaks + our bars' monthly highs), ≥ MIN_TESTS 2 months within BAND 5% of it, GAP_M 3 months apart. `growth` = sub-theme not in NON_GROWTH (utilities, insurers, banks, REITs, staples, rails, waste, midstream, chemicals, steel, airlines, US autos ...). Page: `renderEqHigh` / `eqTicks` in v3_tabs.js (V3_SETUPS key `eqhigh`), live price via liveRow, state Broke out / At the ceiling (within 2%) / Basing below. Info only, layer `eq_highs`.
+- Market Health chart (Dec 29, 2026; Adam: "a longer term trendline, 15 or 20, you choose"): dashed 20-day average of the score in `chartHealth` (full DATA.rows history, in the hover and the summary line).

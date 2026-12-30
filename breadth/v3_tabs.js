@@ -145,6 +145,44 @@ function rfLive(x) {
   if (L && x.stop && p < x.stop && x.st !== "zone") st = "stopped";
   return { ...x, p, chg: L ? L.chg : null, st };
 }
+/* ---------- Equal highs (Dec 29, 2026; Adam: "tickers within a close range of a formation of equal all time highs ... show this list in
+   the setups tab ... with a filter for growth vs non growth") — breadth/eqhigh.py → DATA.themes.eqhigh.rows. Live price when the session
+   is on: "Broke out" = above the ceiling (the all-time high). Growth = not in eqhigh.NON_GROWTH (utilities, insurers, banks, REITs,
+   staples, rails, waste, midstream …). Info only. ---------- */
+function eqRows() {
+  const X = (DATA.themes || {}).eqhigh; if (!X) return null;
+  return X.rows.map(r => { const L = liveActive() ? liveRow(r.t) : null, p = L && L.price ? L.price : r.c;
+    return { ...r, p, live: !!(L && L.price), offL: p / r.ath - 1 }; });
+}
+function eqTicks() {
+  const R = eqRows() || [];
+  return [{ name: "Equal highs - growth", ticks: R.filter(r => r.growth).map(r => r.t) }, { name: "Equal highs - non-growth", ticks: R.filter(r => !r.growth).map(r => r.t) }];
+}
+function renderEqHigh(app) {
+  const X = (DATA.themes || {}).eqhigh, R0 = eqRows();
+  if (!X || !R0) { app.append($('<div class="card empty">Equal highs appear after the next data run.</div>')); return; }
+  UI.eq = UI.eq || { f: lsGet("eqF", "growth"), rs: lsGet("eqRs", "80") };
+  const U = UI.eq, C = X.cfg || {};
+  const R = R0.filter(r => (U.f === "all" || (U.f === "growth") === r.growth) && (r.rs || 0) >= +U.rs);
+  const nG = R0.filter(r => r.growth).length, nN = R0.length - nG;
+  const st = (r) => r.offL > 0 ? '<span class="tg sow-breakout">🟢 Broke out</span>' : r.offL >= -0.02 ? '<span class="tg sow-pop">At the ceiling</span>' : '<span class="tg sow-riding">Basing below</span>';
+  const mth = (m) => { const [y, mo] = m.split("-"); return new Date(+y, +mo - 1, 1).toLocaleString("en-US", { month: "short" }) + " " + y; };
+  const seg = (key, opts) => `<span class="seg" style="display:inline-flex;gap:4px">${opts.map(([v, l]) => `<button class="xopen" data-${key}="${v}" aria-pressed="${U[key] === v}" style="${U[key] === v ? "background:var(--text-primary);color:var(--surface-0)" : ""}">${l}</button>`).join("")}</span>`;
+  const card = $(`<section class="card regcard"><h2 style="margin:0 0 6px">Equal highs <span class="meta">· within ${Math.round((C.max_off || .08) * 100)}% of an all-time high tested ${C.min_tests || 2}+ times · ${R0.length} stocks</span></h2>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 10px">${seg("f", [["growth", `Growth ${nG}`], ["non", `Non-growth ${nN}`], ["all", "All"]])}
+      ${seg("rs", [["80", "RS 80+"], ["0", "Any RS"]])}<button class="xopen eqdl" style="margin-left:auto">⬇ Equal highs</button></div>
+    ${R.length ? `<div class="scroll"><table class="grid"><thead><tr><th class="l">Stock</th><th class="l">Group</th><th>RS</th><th>Price</th><th>Ceiling (ATH)</th><th>Off ceiling</th><th class="l">Tests</th><th>vs 21 EMA</th><th class="l">State</th></tr></thead><tbody>${
+      R.map(r => `<tr><td class="l"><a class="tkl" data-t="${esc(r.t)}"><b>${esc(r.t)}</b></a></td><td class="l">${esc(r.sub || "–")}</td><td class="num ${rsTint(r.rs)}">${r.rs ?? "–"}</td>
+        <td class="num">$${(+r.p).toFixed(2)}${r.live ? ' <small class="meta">live</small>' : ""}</td><td class="num">$${(+r.ath).toFixed(2)} <small class="meta">${mth(r.ath_m)}</small></td>
+        <td class="num">${(r.offL * 100).toFixed(1)}%</td><td class="l"><small>${r.n}×: ${r.tests.map(mth).join(", ")}</small></td>
+        <td class="num">${r.e21 != null ? (r.e21 >= 0 ? "+" : "") + (r.e21 * 100).toFixed(1) + "%" : "–"}</td><td class="l">${st(r)}</td></tr>`).join("")}</tbody></table></div>`
+      : '<div class="empty" style="padding:10px 0">No stocks match these filters.</div>'}
+    <p class="meta" style="margin:8px 0 0">A ceiling = months whose high came within ${Math.round((C.band || .05) * 100)}% of the all-time high, at least ${C.gap_m || 3} months apart (Yahoo history + our bars, so old peaks like 2021 count). The setup is a close above the ceiling on volume; a short flag just under it is the cleaner entry. Our backtest: all-time-high breakouts averaged +0.27R in strong markets, +0.09R post-thrust. Non-growth = utilities, insurers, banks, REITs, staples, rails, waste, midstream and similar steady groups.</p></section>`);
+  card.querySelectorAll("button[data-f]").forEach(b => b.addEventListener("click", () => { U.f = b.dataset.f; lsSet("eqF", U.f); rerenderPanel(); }));
+  card.querySelectorAll("button[data-rs]").forEach(b => b.addEventListener("click", () => { U.rs = b.dataset.rs; lsSet("eqRs", U.rs); rerenderPanel(); }));
+  card.querySelector(".eqdl").addEventListener("click", () => tsDownload("equal-highs", [{ name: "Equal highs - " + (U.f === "all" ? "all" : U.f === "growth" ? "growth" : "non-growth"), ticks: R.map(r => r.t) }]));
+  app.append(card);
+}
 function rsfireTicks() {
   const R = (((DATA.themes || {}).rsfire || {}).rows || []).map(rfLive);
   return [{ name: "Fresh RS - undercut/reclaim", ticks: R.filter(r => ["reclaimed", "undercut", "triggered"].includes(r.st)).map(r => r.t) },
@@ -387,6 +425,7 @@ const V3_SETUPS = [
   }, epTicks],
   ["launch", "Launch list", (app) => { app.append(liveBar()); renderLaunch(app); }, launchTicks],
   ["trades", "Trade setups", (app) => renderTrades(app), tradeTicks],
+  ["eqhigh", "Equal highs", (app) => renderEqHigh(app), eqTicks],
   ["momentum", "Leaders & bursts", (app) => renderSetups(app), momentumTicks],
   ["hve", "Record volume", (app) => { app.append(liveBar()); app.append(DATA.themes && DATA.themes.hve ? hveCard(DATA.themes) : $('<div class="card empty">Record volume appears after the next data run.</div>')); }, hveTicks],
 ];

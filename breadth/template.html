@@ -2248,8 +2248,14 @@ function mhGauge(X, size = 92) {
 function chartHealth(rows) {
   const X = DATA.mhealth;
   const c = frame("Market Health Score · 0 terrible → 10 very strong",
-    MH_BANDS.map(([a, b, col]) => `<span><i style="background:${col}"></i>${a}–${b} ${["Terrible", "Weak", "Mixed", "Healthy", "Very strong"][a / 2]}</span>`).join(""));
+    MH_BANDS.map(([a, b, col]) => `<span><i style="background:${col}"></i>${a}–${b} ${["Terrible", "Weak", "Mixed", "Healthy", "Very strong"][a / 2]}</span>`).join("")
+    + '<span><i class="line" style="background:var(--text-primary);height:0;border-top:2px dashed var(--text-primary)"></i>20-day average</span>');
   c.el.id = "mhchart";
+  // 20-day average of the score (Dec 29, 2026; Adam: "add a longer term trendline ... 15 or 20, you choose"): 20 sessions ≈ one trading
+  // month, smooths the one-day jumps (e.g. the Dec 24 half-day). Built on the full history so the left edge of the window has values too.
+  const MH_AVG = 20, allR = (DATA.rows || rows), avgBy = {};
+  allR.forEach((r, i) => { const w = allR.slice(Math.max(0, i - MH_AVG + 1), i + 1).map(q => q.hs).filter(v => v != null);
+    if (w.length >= MH_AVG) avgBy[r.date] = w.reduce((a, b) => a + b, 0) / w.length; });
   const y = (v) => M.t + (1 - v / 10) * (c.h - M.t - M.b);
   MH_BANDS.forEach(([a, b, col]) => S("rect", { x: M.l, y: y(b), width: W - M.l - M.r, height: y(a) - y(b), fill: col, opacity: 0.09 }, c.svg));
   const x = axes(c, rows, y, [0, 2, 4, 6, 8, 10], v => v);
@@ -2258,11 +2264,14 @@ function chartHealth(rows) {
     if (a == null || b == null) continue;
     S("line", { x1: x(i - 1), y1: y(a), x2: x(i), y2: y(b), stroke: mhColor((a + b) / 2), "stroke-width": 2.5, "stroke-linecap": "round" }, c.svg);
   }
+  const avgPts = rows.map((r, i) => avgBy[r.date] != null ? `${x(i).toFixed(1)},${y(avgBy[r.date]).toFixed(1)}` : null);
+  let seg = [];
+  avgPts.concat([null]).forEach(p => { if (p) seg.push(p); else { if (seg.length > 1) S("polyline", { points: seg.join(" "), fill: "none", stroke: "var(--text-primary)", "stroke-width": 1.6, "stroke-dasharray": "5 4", opacity: 0.75 }, c.svg); seg = []; } });
   endLabel(c.svg, x, y, rows, "hs", "", X ? mhColor(X.score) : "var(--s1)");
   warmup(c, rows, x, "hs", "the score needs 200 days of SPY/RSP history and the slower breadth measures");
   eventLines(c, x, false);
   const names = X ? X.names : [];
-  hover(c, rows, x, [["Score", r => r.hs != null ? r.hs.toFixed(1) + " / 10" : "–"], ...names.map((n, k) => [n, r => r.hsc && r.hsc[k] != null ? r.hsc[k] + "/10" : "–"])]);
+  hover(c, rows, x, [["Score", r => r.hs != null ? r.hs.toFixed(1) + " / 10" : "–"], ["20-day avg", r => avgBy[r.date] != null ? avgBy[r.date].toFixed(1) : "–"], ...names.map((n, k) => [n, r => r.hsc && r.hsc[k] != null ? r.hsc[k] + "/10" : "–"])]);
   if (X) {
     const bar = (f) => `<div style="display:grid;grid-template-columns:150px 1fr 44px;gap:8px;align-items:center;margin:3px 0">
       <span>${esc(f.label)} <small class="meta">${f.weight}%</small></span>
@@ -2270,7 +2279,7 @@ function chartHealth(rows) {
       <b style="text-align:right">${f.score == null ? "–" : f.score.toFixed(1)}</b><span></span><small class="meta" style="grid-column:2 / 4;margin-top:-2px">${esc(f.text)}</small></div>`;
     c.el.append($(`<div style="padding:10px 4px 2px;font-size:13px">
       <div style="margin-bottom:6px"><b style="font-size:16px;color:${mhColor(X.score)}">${X.score.toFixed(1)} · ${esc(X.label)}</b>
-        <span class="meta"> · ${X.pct != null ? `higher than ${X.pct}% of the last ${fmt(rows.filter(r => r.hs != null).length)} days` : ""}</span></div>
+        <span class="meta"> · ${X.pct != null ? `higher than ${X.pct}% of the last ${fmt(rows.filter(r => r.hs != null).length)} days` : ""}${(() => { const a = avgBy[(allR[allR.length - 1] || {}).date]; return a != null ? ` · 20-day average ${a.toFixed(1)} (score ${X.score >= a ? "above" : "below"} its trend)` : ""; })()}</span></div>
       <details class="mhhow"><summary style="cursor:pointer;font-weight:600;padding:4px 0">How the score is built · 8 factors and today's readings</summary>
       ${X.factors.map(bar).join("")}
       <p class="meta" style="margin:8px 0 0">Eight factors on fixed scales, weighted: breadth momentum (10-day 4% ratio), quarter breadth (25% movers), participation (T2108), new highs vs lows, S&P 500 and equal-weight (RSP) trend vs their 21 EMA / 50-day / 200-day, money flow (dollar volume in falling stocks) and risk appetite (VIX, credit). It describes how healthy the market is today. It is not a timing signal for the index: in our 2-year history low scores came near washout lows that bounced, but the odds of an up month rose with the score (52% under 2 → 69% at 8+).</p></details></div>`));

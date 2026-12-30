@@ -411,6 +411,11 @@ def recompute_and_publish(bars, splits, universe, state):
             theme_data["emacross"] = emacross.build(adjusted, theme_data)
         except Exception as e:  # optional; never block the page
             log.exception("ema cross failed: %s", e)
+        try:   # Equal-high ceilings: stocks near an all-time high tested 2+ times (Adam, Dec 29 2026; v3 Stocks -> Setups; info only)
+            from . import eqhigh
+            theme_data["eqhigh"] = eqhigh.build(adjusted, theme_data)
+        except Exception as e:  # optional; never block the page
+            log.exception("equal highs failed: %s", e)
         try:   # Base watch: hand-picked multi-year box breakouts, Tier A / B (Adam, Nov 27 2026; v3 Brief -> first tab; info only)
             from . import basewatch
             theme_data["basewatch"] = basewatch.build(adjusted, theme_data)
