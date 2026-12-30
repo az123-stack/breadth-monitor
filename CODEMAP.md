@@ -650,6 +650,7 @@ Read the entry for the module you're working on (grep for its file name). Add ne
   ~15 s) → `DATA.themes.oracle` {date, dates (181), windows [180,60,15], cohorts {d180,d60,d15,d5: top 30 tickers}, rows {t: name, sub, rsr,
   r [180,60,15,5 returns], c (181 closes)}, spy, spy_r, overlap (top-20 overlap between cohorts), universe}. Universe = theme stocks $5+,
   $10M+/day (50-day avg $ volume), 150+ closes in the window. Page `breadth/v3_oracle.js` `renderOracle`: chips Cohorts · Show top 10/20/30 ·
+  **Top RS cohort** (Dec 30, 2026; Adam: CROs are Strength #3 but only #27 on 30D return): OR_COH key `str` "Top RS" ranks sub-themes by Theme Strength (`DATA.themes.subthemes[].strength`) and stocks by RS Rating (`rsr`, ties by 60D return); built in the browser (`strRank`), works with Weakest, filters, buckets, search and paging; charts still 180/60/15 sessions.
   % / log scale (localStorage orCoh / orN / orLog); 3 SVG charts, each line rebased to 0% at the window start, bold = cohort median, dashed =
   SPY, top-5 legend per chart; hover / tap a ticker (line, legend or table row) highlights it in all three; table with 180/60/15/5D returns,
   ⬇ TradingView. Live: today's Google price appended as the last point (cohorts stay as of the close). Descriptive only. Test `test_oracle_cohorts`.

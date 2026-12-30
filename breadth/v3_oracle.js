@@ -3,7 +3,7 @@
    DATA.themes.oracle (breadth/oracle.py): cohorts {d180, d60, d15, d5: [tickers, best first]}, rows {t: {name, sub, rsr, r: [180,60,15,5 returns],
    c: last 181 closes}}, spy (181 closes), dates. Each chart rebases every line to 0% at its window start. Live: today's Google price is added as
    the last point (cohorts stay as of the last close). */
-const OR_COH = [["d180", "180D", 0], ["d60", "60D", 1], ["d30", "30D", 2], ["d15", "15 day", 3], ["d5", "5 day", 4], ["d1", "Today", 5]];   // 30D added Oct 31 (Adam); Today Nov 4
+const OR_COH = [["d180", "180D", 0], ["d60", "60D", 1], ["d30", "30D", 2], ["d15", "15 day", 3], ["d5", "5 day", 4], ["d1", "Today", 5], ["str", "Top RS", -1]];   // Top RS (Dec 30, 2026; Adam: CROs are Strength #3 but #27 on 30D return, "we should have a toggle for top RS"): sub-themes by Theme Strength, stocks by RS Rating   // 30D added Oct 31 (Adam); Today Nov 4
 // Nov 4 (Adam: "get the intraday / premarket data into the oracle"): before the open the Oracle reads Yahoo pre-market quotes (docs/premarket.json,
 // same rows as the Pre-market tab, via ROWS_OVERRIDE); in the session it reads the live Google sheet. Today's price is the last point on every
 // chart, the Today column shows the move, and the "Today" cohort ranks stocks / sub-themes by it. Thin pre-market quotes (< 3 active 5-min bars)
@@ -72,7 +72,12 @@ function renderOracleBody(app, S) {
   const todayRank = (sub) => { const src = sub ? O.subs : O.rows;
     return Object.keys(src).filter(t => sub || src[t].lq).map(t => [t, todayOf(t, sub)]).filter(x => x[1] != null).sort((a, b) => b[1] - a[1]).map(x => x[0]); };
   const T1 = U.coh === "d1" ? todayRank(subs) : null;
-  const withToday = (C, rev) => T1 ? Object.assign({}, C, { d1: (rev ? T1.slice().reverse() : T1).slice(0, 30) }) : C;
+  const strOf = Object.fromEntries(((DATA.themes || {}).subthemes || []).map(g => [g.theme, g.strength]));
+  const strRank = (sub) => sub ? Object.keys(O.subs).filter(g => strOf[g] != null).sort((a, b) => strOf[b] - strOf[a])
+    : Object.keys(O.rows).filter(t => O.rows[t].lq && O.rows[t].rsr != null).sort((a, b) => O.rows[b].rsr - O.rows[a].rsr || (O.rows[b].r[1] || 0) - (O.rows[a].r[1] || 0));
+  const STR = U.coh === "str" ? strRank(subs) : null;
+  const withToday = (C, rev) => { let X = C; if (T1) X = Object.assign({}, X, { d1: (rev ? T1.slice().reverse() : T1).slice(0, 30) });
+    if (STR) X = Object.assign({}, X, { str: (rev ? STR.slice().reverse() : STR).slice(0, 30) }); return X; };
   const COH = withToday(subs ? (weakSide ? O.wscohorts : O.scohorts) : (weakSide ? O.wcohorts : O.cohorts), weakSide);
   // Adam, Oct 31: "run through all the sub-themes 15 at a time" → sub-theme view pages through the full ranking (O.sall), 15 per page
   // stocks page too when a filter is on (O.rall = every liquid stock ranked); filters keep the cohort's order
@@ -86,7 +91,7 @@ function renderOracleBody(app, S) {
   const B = orBuckets(), bk = U.bk && B.m[U.bk] ? U.bk : "", bkSet = bk && !q ? new Set(B.m[bk]) : null;
   const bkHit = (k) => !bkSet || bkSet.has(subs ? k : (O.rows[k] || {}).sub);
   const fl = q ? "all" : (OR_FLT.some(x => x[0] === U.flt) ? U.flt : "all"), RK0 = subs ? O.sall : (fl !== "all" || q || bkSet ? O.rall : null);
-  const RK = RK0 && T1 ? Object.assign({}, RK0, { d1: T1 }) : RK0;
+  const RK = RK0 && (T1 || STR) ? Object.assign({}, RK0, T1 ? { d1: T1 } : {}, STR ? { str: STR } : {}) : RK0;
   const ALL = RK && RK[U.coh] ? (weakSide ? RK[U.coh].slice().reverse() : RK[U.coh]).filter(g => (subs ? O.subs : O.rows)[g] && orPass((subs ? O.subs : O.rows)[g].ac, fl) && qHit(g) && bkHit(g)) : null;
   const npg = ALL ? Math.ceil(ALL.length / OR_TOP) : 1, pg = Math.min(U.pg || 0, npg - 1), off = pg * OR_TOP;
   const SRC = subs ? O.subs : O.rows, list = (ALL ? ALL.slice(off, off + OR_TOP) : (COH[U.coh] || []).slice(0, OR_TOP)).filter(t => SRC[t]);
@@ -103,7 +108,7 @@ function renderOracleBody(app, S) {
   const what = subs ? "sub-themes" : "stocks";
   const head = $(`<section class="card orhead"><div class="orttl"><h2>Oracle <span class="meta">· ${rankTxt ? `${what} ${rankTxt} (${weakSide ? "weakest" : "strongest"} first)` : `the ${OR_TOP} ${weakSide ? "weakest" : "strongest"} ${what}`} of the ${esc(cname)} cohort, drawn over 180, 60 and 15 sessions</span></h2></div>
     <div class="filters"></div>
-    <div class="meta orsub">${subs ? "Cohort = sub-themes (3+ stocks with data) ranked by the return of their equal-weight index over that period" : `Cohort = our ${O.universe} liquid theme stocks ($5+, $10M+ a day, ADRs included) ranked by their return over that period`}${weakSide ? " (worst first)" : ""}, ${U.coh === "d1" ? `<b>Today</b> = ranked by the ${srcName}${subs ? " (average of the members)" : ""}${S === "pre" ? "; quotes with fewer than 3 active 5-minute bars are left out" : ""}` : `as of the ${shortDate(O.date)} close`}.
+    <div class="meta orsub">${subs ? "Cohort = sub-themes (3+ stocks with data) ranked by the return of their equal-weight index over that period" : `Cohort = our ${O.universe} liquid theme stocks ($5+, $10M+ a day, ADRs included) ranked by their return over that period`}${weakSide ? " (worst first)" : ""}, ${U.coh === "str" ? `<b>Top RS</b> = ranked by ${subs ? "Theme Strength (0–100: beating SPY over 5–90 days, share above the 21/50 EMAs, median RS)" : "RS Rating (1–99), ties by 60-day return"}, not by one period's return, so steady leaders show too` : U.coh === "d1" ? `<b>Today</b> = ranked by the ${srcName}${subs ? " (average of the members)" : ""}${S === "pre" ? "; quotes with fewer than 3 active 5-minute bars are left out" : ""}` : `as of the ${shortDate(O.date)} close`}.
     Each chart starts every line at 0% at the left edge. <b>Bold</b> = the cohort's median, dashed = SPY. Hover or tap a ticker to follow it across all three charts.${S === "pre" ? " Today's pre-market price is the last point." : live ? " Today's live price is the last point." : ""}</div></section>`);
   const f = head.querySelector(".filters"), save = () => { lsSet("orSide", U.side); lsSet("orCoh", U.coh); lsSet("orView", U.view); lsSet("orLog", U.log ? "1" : "0"); U.hl = null; U.pg = 0; rerenderPanel(); };
   f.append(chips("Side", [["strong", "Strongest"], ["weak", "Weakest"]], U, "side", save));
