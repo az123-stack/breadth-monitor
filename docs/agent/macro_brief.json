@@ -1,29 +1,48 @@
 {
- "for_date": "2026-12-28",
- "written": "2026-12-29T12:04Z",
- "headline": "Holiday-thin week: Fed minutes Wednesday follow December's unanimous hike, with Iran-war oil risk still in the background.",
- "risk": "medium",
- "rates": "The Fed raised rates in December and Wall Street expects another hike in January, with inflation above 3% on every measure.",
- "fed": "Minutes of the December meeting, where officials signaled more hikes could come, are due Wednesday Dec 30.",
- "oil": "Brent is near $90 and WTI near $81, choppy on Middle East tanker attacks and Hormuz shipping risk against bearish 2027 surplus forecasts.",
- "geo": "The U.S.-Iran conflict that began in February continues to disrupt Hormuz shipping, with Houthi strikes on Saudi energy facilities adding risk.",
+ "for_date": "2026-12-29",
+ "written": "2026-12-30T12:04Z",
+ "headline": "10-year yield back above 5% with a January Fed hike (~82-85% priced) and Hormuz-driven oil near $90 keep pressure on chips as the S&P 500 posts a death cross into today's 2 PM FOMC minutes.",
+ "risk": "high",
+ "rates": "The 10-year Treasury yield rose to about 5.06% Tuesday, its highest since early December, as traders price a January rate hike.",
+ "fed": "The Fed raised its target range to 4.00%-4.25% on Dec 9 (12-0), and the Dec 8-9 FOMC minutes are due today at 2:00 PM ET, with CME FedWatch showing roughly 82-85% odds of another 25 bp hike on Jan 27.",
+ "oil": "Brent is near $88-91 (the March contract is now front month after the Feb roll) as Iran-linked tanker attacks and mines in the Strait of Hormuz and Houthi strikes on Saudi energy sites keep supply risk elevated.",
+ "geo": "The Iran war and Hormuz shipping attacks continue, the US struck Cuba (called 'phase one' by Trump), and a new chip export law has stocks watching China's response.",
  "events": [
   {
    "date": "2026-12-30",
    "time": "2:00 PM ET",
-   "name": "FOMC minutes (December meeting)",
+   "name": "FOMC minutes (Dec 8-9 meeting)",
    "impact": "medium"
   },
   {
    "date": "2026-12-31",
-   "time": "8:30 AM ET",
-   "name": "Weekly jobless claims",
+   "time": "2:00 PM ET",
+   "name": "Bond market early close; last session of 2026",
    "impact": "medium"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "All day",
+   "name": "US markets closed (New Year's Day)",
+   "impact": "medium"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "8:30 AM ET",
+   "name": "December payrolls",
+   "impact": "high"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "2:00 PM ET",
+   "name": "FOMC rate decision (Jan 26-27 meeting)",
+   "impact": "high"
   }
  ],
  "sources": [
-  "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244",
-  "https://tradingeconomics.com/articles/12242026175241.htm",
-  "https://www.brecorder.com/news/amp/40454679"
+  "https://analysisofficial.substack.com/p/global-macro-week-ahead-dec-28-2026jan",
+  "https://www.indexbox.io/blog/fed-minutes-and-jobless-claims-in-focus-as-2026-ends/",
+  "https://financefeeds.com/brent-crude-near-91-last-week-of-2026/",
+  "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
  ]
 }
