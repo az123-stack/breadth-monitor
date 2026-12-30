@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "asof": "2026-12-30T06:45",
+ "asof": "2026-12-30T06:56",
  "data_date": "2026-12-29",
  "longs": [
   {
@@ -11,15 +11,15 @@
    "extra": true,
    "name": "Cypherpunk Technologies Inc. Common Stock",
    "sub": null,
-   "gap": 0.1084,
-   "gap_adr": 0.71,
+   "gap": 0.0953,
+   "gap_adr": 0.63,
    "rs": 93.0,
    "off_hi": -0.6104,
    "adr": 15.22,
    "dv": 25,
    "score": 1,
    "why": [
-    "EP-size gap +11%",
+    "EP-size gap +10%",
     "RS 93"
    ],
    "warn": [
@@ -45,8 +45,8 @@
    "fires": true,
    "dir": "down",
    "proxy": "USO",
-   "proxy_gap": -0.0246,
-   "drive": -0.0246,
+   "proxy_gap": -0.0259,
+   "drive": -0.0259,
    "names": [
     {
      "t": "DVN",
@@ -71,7 +71,7 @@
     },
     {
      "t": "XOM",
-     "gap": -0.0056,
+     "gap": -0.0058,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
