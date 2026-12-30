@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-29T13:16:53Z",
+ "updated": "2026-12-30T13:14:18Z",
  "episodes": [
+  {
+   "id": "2026-12-30-am",
+   "date": "2026-12-30",
+   "slot": "am",
+   "format": "two_host",
+   "format_name": "Two-host show",
+   "title": "Security gaps up again; FOMC minutes at 2 PM",
+   "name": "2026-12-30-am-two_host-130903.mp3",
+   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-30-am-two_host-130903.mp3",
+   "bytes": 3034656,
+   "seconds": 506,
+   "words": 1320,
+   "summary": "Data today. 2:00 PM FOMC minutes (December meeting). It is the only major item, on the last trading day of the year, with the 10-year yield back above 5 percent. A hawkish read hurts growth and AI names; a soft one helps them. Where we are. Yesterday's close tipped the scenario to A: money is leaving, and official data confirms it: 67.8 percent of dollar volume in falling stocks (net minus 147 billion dollars), 77 stocks up 4 percent+ against 63 down, 41 new highs against 21 lows. It is a quiet",
+   "published": "2026-12-30T13:14:18Z"
+  },
   {
    "id": "2026-12-29-am",
    "date": "2026-12-29",
@@ -195,21 +210,6 @@
    "words": 1331,
    "summary": "Data today. 8:30 AM November CPI (consensus headline minus 0.1 percent m/m, core plus 0.3 percent). Written before the release; the about 8:45 data card covers the reaction. After yesterday's hike, core inflation is the number that matters. Where we are. Scenario B: money is coming back holds. Wednesday's official close: 39.0 percent of dollar volume in falling stocks (net plus 143 billion dollars), 263 stocks up 4 percent+ versus 69 down, the best count since Nov 30. New lows (84) still beat h",
    "published": "2026-12-10T13:14:16Z"
-  },
-  {
-   "id": "2026-12-09-am",
-   "date": "2026-12-09",
-   "slot": "am",
-   "format": "two_host",
-   "format_name": "Two-host show",
-   "title": "Fed hike at 2 PM; cyber cools, Navan gaps up",
-   "name": "2026-12-09-am-two_host-130923.mp3",
-   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-09-am-two_host-130923.mp3",
-   "bytes": 2851200,
-   "seconds": 475,
-   "words": 1240,
-   "summary": "Data today. 2:00 PM Fed decision, 2:30 PM Warsh press conference. A 25-basis points hike to 4.00 to 4.25 percent is about 95 percent priced. Written before the decision. A priced-in hike makes the dot plot and Warsh's tone the real news, and expensive growth stocks feel that most. Where we are. Scenario W: selling paused holds. Tuesday's official close: 49.0 percent of dollar volume in falling stocks (net plus 11 billion dollars), 102 stocks up 4 percent+ versus 124 down, 46 new highs versus 13",
-   "published": "2026-12-09T13:14:34Z"
   }
  ]
 }
