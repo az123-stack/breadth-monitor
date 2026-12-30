@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "asof": "2026-12-30T09:12",
+ "asof": "2026-12-30T09:23",
  "data_date": "2026-12-29",
  "longs": [
   {
@@ -11,15 +11,15 @@
    "extra": true,
    "name": "Cypherpunk Technologies Inc. Common Stock",
    "sub": null,
-   "gap": 0.1033,
-   "gap_adr": 0.68,
+   "gap": 0.1053,
+   "gap_adr": 0.69,
    "rs": 93.0,
    "off_hi": -0.6104,
    "adr": 15.22,
    "dv": 25,
    "score": 1,
    "why": [
-    "EP-size gap +10%",
+    "EP-size gap +11%",
     "RS 93"
    ],
    "warn": [
@@ -37,72 +37,72 @@
  ],
  "drivers": [
   {
-   "name": "Oil",
-   "why": "crude oil prices drive producers' cash flow",
-   "gap": -0.0086,
+   "name": "Bitcoin",
+   "why": "bitcoin's price drives miners, exchanges and treasury companies",
+   "gap": 0.0179,
    "same": 1.0,
    "n": 8,
    "fires": true,
-   "dir": "down",
-   "proxy": "USO",
-   "proxy_gap": -0.0205,
-   "drive": -0.0205,
+   "dir": "up",
+   "proxy": "IBIT",
+   "proxy_gap": 0.0229,
+   "drive": 0.0229,
    "names": [
     {
-     "t": "APA",
-     "gap": -0.0116,
-     "how": "oil and gas producer",
+     "t": "MSTR",
+     "gap": 0.0286,
+     "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
-     "beta": 0.73
+     "beta": 1.53
     },
     {
-     "t": "DVN",
-     "gap": -0.0107,
-     "how": "oil and gas producer",
+     "t": "MARA",
+     "gap": 0.0195,
+     "how": "bitcoin miner",
      "tie": "critical",
-     "beta": 0.59
+     "beta": 1.32
     },
     {
-     "t": "COP",
-     "gap": -0.0088,
-     "how": "oil and gas producer",
+     "t": "CLSK",
+     "gap": 0.0119,
+     "how": "bitcoin miner",
      "tie": "critical",
-     "beta": 0.55
+     "beta": 1.12
     },
     {
-     "t": "OXY",
-     "gap": -0.0111,
-     "how": "oil producer",
+     "t": "HUT",
+     "gap": 0.0162,
+     "how": "bitcoin miner",
      "tie": "critical",
-     "beta": 0.55
+     "beta": 0.98
     },
     {
-     "t": "XOM",
-     "gap": -0.0088,
-     "how": "integrated major; refining offsets",
-     "tie": "major",
-     "beta": 0.46
+     "t": "RIOT",
+     "gap": 0.0143,
+     "how": "bitcoin miner",
+     "tie": "critical",
+     "beta": 0.82
     },
     {
-     "t": "CVX",
-     "gap": -0.008,
-     "how": "integrated major; refining offsets",
+     "t": "GLXY",
+     "gap": 0.021,
+     "how": "crypto financial services",
      "tie": "major",
-     "beta": 0.46
+     "beta": 1.23
     },
     {
-     "t": "HAL",
-     "gap": -0.0067,
-     "how": "oilfield services: drilling activity follows oil",
+     "t": "COIN",
+     "gap": 0.0192,
+     "how": "crypto exchange",
      "tie": "major",
-     "beta": 0.43
+     "beta": 1.11
     },
     {
-     "t": "SLB",
-     "gap": -0.0034,
-     "how": "oilfield services",
-     "tie": "major",
-     "beta": 0.31
+     "t": "HOOD",
+     "gap": 0.0129,
+     "how": "crypto trading revenue; also stocks and options",
+     "tie": "partial",
+     "beta": 0.95
     }
    ]
   }
