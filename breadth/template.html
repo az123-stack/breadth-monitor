@@ -4730,11 +4730,14 @@ function renderPremarketCards(app, I, T, R) {
   // pool: theme stocks + index members, with avg volume and RS
   const pool = [];
   const seen = new Set();
-  const add = (t, extra) => { if (seen.has(t)) return; const r = liveRow(t); if (!r) return; seen.add(t);
-    const s = M[t] || {}, avg = r.volumeavg || s.v50 || null;
+  const add = (t, extra, alt) => { if (seen.has(t)) return; const r = liveRow(t); if (!r) return; seen.add(t);
+    const s = M[t] || alt || {}, avg = r.volumeavg || s.v50 || null;
     pool.push({ t, r, sub: s.sub || extra, rsr: s.rsr, adr: s.adr, avg, ours: !!M[t] }); };
   (T.stocks || []).filter(s => s.is_stock).forEach(s => add(s.t));
   ["SPX", "NDX"].forEach(k => ((I.members || {})[k] || []).forEach(([t, sec]) => add(t, sec)));
+  // Dec 30, 2026 (Adam: "why isn't CYPH on the premarket gappers?"): the ~900 liquid stocks outside the themes that the EP board already
+  // quotes (themes.ep_extra) join the gap lists too, labelled "not in a theme"; they don't count in the theme-stock breadth tiles (ours = false)
+  (T.ep_extra || []).forEach(s => add(s.t, "not in a theme", s));
   // Yahoo gives no pre-market volume, so "real" = traded in 6+ five-minute pre-market bars and within 30 min of the snapshot
   const asofMin = PM.asof ? +PM.asof.slice(11, 13) * 60 + +PM.asof.slice(14, 16) : null;
   const ago = (x) => x.r.last && asofMin != null ? asofMin - (+x.r.last.slice(0, 2) * 60 + +x.r.last.slice(3, 5)) : null;
