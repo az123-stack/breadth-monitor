@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-30T13:14:18Z",
+ "updated": "2026-12-31T13:14:13Z",
  "episodes": [
+  {
+   "id": "2026-12-31-am",
+   "date": "2026-12-31",
+   "slot": "am",
+   "format": "two_host",
+   "format_name": "Two-host show",
+   "title": "Copper tariff and Iran jolt tape; security holds",
+   "name": "2026-12-31-am-two_host-130932.mp3",
+   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-31-am-two_host-130932.mp3",
+   "bytes": 3070224,
+   "seconds": 512,
+   "words": 1338,
+   "summary": "Where we are. Yesterday said A: money is leaving, and official data confirms it: 75.8 percent of dollar volume in falling stocks (net minus 227 billion dollars), 60 stocks up 4 percent+ against 131 down, 57 new highs against 94 lows. The heaviest selling share in ten sessions, but no washout: the mid-December thrust setup has no second day of proof. Futures at 7:42 AM: S and P minus 1.31 percent, Nasdaq one hundred minus 1.28 percent, Russell minus 1.93 percent (gaps can change by the open). It",
+   "published": "2026-12-31T13:14:13Z"
+  },
   {
    "id": "2026-12-30-am",
    "date": "2026-12-30",
@@ -195,21 +210,6 @@
    "words": 1321,
    "summary": "Where we are. Scenario A: money is leaving held, and officially it was ugly. Thursday's official close: 89.8 percent of dollar volume in falling stocks (net minus 515 billion dollars), 44 stocks up 4 percent+ versus 492 down, 16 new highs versus 144 lows, T2108 at 31.9. That is a washout day, and the setup for a thrust is alive (a washout inside the last 10 sessions), but no thrust has printed. Pre-market (7:48 AM): S and P futures plus 0.15 percent, Nasdaq one hundred plus 0.33 percent, Russell",
    "published": "2026-12-11T13:13:23Z"
-  },
-  {
-   "id": "2026-12-10-am",
-   "date": "2026-12-10",
-   "slot": "am",
-   "format": "two_host",
-   "format_name": "Two-host show",
-   "title": "CPI day: bitcoin sinks, quantum security up, retail cracks",
-   "name": "2026-12-10-am-two_host-130909.mp3",
-   "url": "https://az123-stack.github.io/breadth-monitor/podcast/audio/2026-12-10-am-two_host-130909.mp3",
-   "bytes": 3010464,
-   "seconds": 502,
-   "words": 1331,
-   "summary": "Data today. 8:30 AM November CPI (consensus headline minus 0.1 percent m/m, core plus 0.3 percent). Written before the release; the about 8:45 data card covers the reaction. After yesterday's hike, core inflation is the number that matters. Where we are. Scenario B: money is coming back holds. Wednesday's official close: 39.0 percent of dollar volume in falling stocks (net plus 143 billion dollars), 263 stocks up 4 percent+ versus 69 down, the best count since Nov 30. New lows (84) still beat h",
-   "published": "2026-12-10T13:14:16Z"
   }
  ]
 }
