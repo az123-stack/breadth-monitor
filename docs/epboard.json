@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "asof": "2026-12-31T08:16",
+ "asof": "2026-12-31T08:27",
  "data_date": "2026-12-30",
  "longs": [
   {
@@ -10,35 +10,35 @@
     {
      "kind": "group",
      "label": "Copper Miners moving together",
-     "detail": "group gapping +9.6%, #150 on Strength",
+     "detail": "group gapping +9.4%, #150 on Strength",
      "peers": [
       {
        "t": "IE",
-       "gap": 0.1629
+       "gap": 0.1611
       },
       {
        "t": "TGB",
-       "gap": 0.1434
+       "gap": 0.1442
       },
       {
        "t": "HBM",
-       "gap": 0.099
+       "gap": 0.0946
       },
       {
        "t": "FCX",
-       "gap": 0.0883
-      },
-      {
-       "t": "SCCO",
-       "gap": 0.0706
-      },
-      {
-       "t": "ERO",
-       "gap": 0.0634
+       "gap": 0.0931
       },
       {
        "t": "TECK",
-       "gap": 0.0449
+       "gap": 0.0604
+      },
+      {
+       "t": "ERO",
+       "gap": 0.0577
+      },
+      {
+       "t": "SCCO",
+       "gap": 0.0494
       }
      ]
     }
@@ -47,8 +47,8 @@
    "extra": false,
    "name": "Trekor Metals Limited",
    "sub": "Copper Miners",
-   "gap": 0.1434,
-   "gap_adr": 3.87,
+   "gap": 0.1442,
+   "gap_adr": 3.9,
    "rs": 22.0,
    "off_hi": -0.4104,
    "adr": 3.7,
@@ -57,7 +57,7 @@
    "why": [
     "EP-size gap +14%",
     "3.9 ADRs",
-    "second catalyst: Copper Miners gapping +9.6%"
+    "second catalyst: Copper Miners gapping +9.4%"
    ],
    "warn": [
     "-41% off its high"
@@ -66,103 +66,41 @@
    "news": "Gapped up with the copper-miner group; no company-specific news found (sympathy move). Tariff decision around Jan 1 is the swing factor."
   },
   {
-   "t": "HBM",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Copper Miners moving together",
-     "detail": "group gapping +9.6%, #150 on Strength",
-     "peers": [
-      {
-       "t": "IE",
-       "gap": 0.1629
-      },
-      {
-       "t": "TGB",
-       "gap": 0.1434
-      },
-      {
-       "t": "HBM",
-       "gap": 0.099
-      },
-      {
-       "t": "FCX",
-       "gap": 0.0883
-      },
-      {
-       "t": "SCCO",
-       "gap": 0.0706
-      },
-      {
-       "t": "ERO",
-       "gap": 0.0634
-      },
-      {
-       "t": "TECK",
-       "gap": 0.0449
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Hudbay Minerals Inc.",
-   "sub": "Copper Miners",
-   "gap": 0.099,
-   "gap_adr": 3.0,
-   "rs": 20.0,
-   "off_hi": -0.4376,
-   "adr": 3.3,
-   "dv": 87,
-   "score": 3,
-   "why": [
-    "EP-size gap +10%",
-    "3.0 ADRs",
-    "second catalyst: Copper Miners gapping +9.6%"
-   ],
-   "warn": [
-    "-44% off its high"
-   ],
-   "earn": null,
-   "news": "Part of a copper-miner gap-up group; a specific company catalyst was not confirmed. Copper is down about 15% since Sept record, and a proposed 15% US refined-copper tariff starts Jan 1, 2027 pending a"
-  },
-  {
    "t": "FCX",
    "side": "long",
    "cats": [
     {
      "kind": "group",
      "label": "Copper Miners moving together",
-     "detail": "group gapping +9.6%, #150 on Strength",
+     "detail": "group gapping +9.4%, #150 on Strength",
      "peers": [
       {
        "t": "IE",
-       "gap": 0.1629
+       "gap": 0.1611
       },
       {
        "t": "TGB",
-       "gap": 0.1434
+       "gap": 0.1442
       },
       {
        "t": "HBM",
-       "gap": 0.099
+       "gap": 0.0946
       },
       {
        "t": "FCX",
-       "gap": 0.0883
-      },
-      {
-       "t": "SCCO",
-       "gap": 0.0706
-      },
-      {
-       "t": "ERO",
-       "gap": 0.0634
+       "gap": 0.0931
       },
       {
        "t": "TECK",
-       "gap": 0.0449
+       "gap": 0.0604
+      },
+      {
+       "t": "ERO",
+       "gap": 0.0577
+      },
+      {
+       "t": "SCCO",
+       "gap": 0.0494
       }
      ]
     }
@@ -171,16 +109,17 @@
    "extra": false,
    "name": "Freeport-McMoran Inc.",
    "sub": "Copper Miners",
-   "gap": 0.0883,
-   "gap_adr": 2.97,
+   "gap": 0.0931,
+   "gap_adr": 3.14,
    "rs": 23.0,
    "off_hi": -0.3765,
    "adr": 2.97,
    "dv": 693,
-   "score": 2,
+   "score": 3,
    "why": [
     "EP-size gap +9%",
-    "second catalyst: Copper Miners gapping +9.6%"
+    "3.1 ADRs",
+    "second catalyst: Copper Miners gapping +9.4%"
    ],
    "warn": [
     "-38% off its high"
@@ -189,126 +128,65 @@
    "news": "Part of a copper-miner gap-up group; a specific company catalyst was not confirmed. Copper is down about 15% since Sept record, and a proposed 15% US refined-copper tariff starts Jan 1, 2027 pending a"
   },
   {
-   "t": "SCCO",
+   "t": "HBM",
    "side": "long",
    "cats": [
     {
      "kind": "group",
      "label": "Copper Miners moving together",
-     "detail": "group gapping +9.6%, #150 on Strength",
+     "detail": "group gapping +9.4%, #150 on Strength",
      "peers": [
       {
        "t": "IE",
-       "gap": 0.1629
+       "gap": 0.1611
       },
       {
        "t": "TGB",
-       "gap": 0.1434
+       "gap": 0.1442
       },
       {
        "t": "HBM",
-       "gap": 0.099
+       "gap": 0.0946
       },
       {
        "t": "FCX",
-       "gap": 0.0883
-      },
-      {
-       "t": "SCCO",
-       "gap": 0.0706
-      },
-      {
-       "t": "ERO",
-       "gap": 0.0634
+       "gap": 0.0931
       },
       {
        "t": "TECK",
-       "gap": 0.0449
+       "gap": 0.0604
+      },
+      {
+       "t": "ERO",
+       "gap": 0.0577
+      },
+      {
+       "t": "SCCO",
+       "gap": 0.0494
       }
      ]
     }
    ],
    "ncat": 1,
    "extra": false,
-   "name": "Southern Copper Corporation",
+   "name": "Hudbay Minerals Inc.",
    "sub": "Copper Miners",
-   "gap": 0.0706,
-   "gap_adr": 2.47,
-   "rs": 23.0,
-   "off_hi": -0.361,
-   "adr": 2.86,
-   "dv": 209,
-   "score": 0,
+   "gap": 0.0946,
+   "gap_adr": 2.87,
+   "rs": 20.0,
+   "off_hi": -0.4376,
+   "adr": 3.3,
+   "dv": 87,
+   "score": 2,
    "why": [
-    "gap +7.1%",
-    "second catalyst: Copper Miners gapping +9.6%"
+    "EP-size gap +9%",
+    "second catalyst: Copper Miners gapping +9.4%"
    ],
    "warn": [
-    "-36% off its high"
+    "-44% off its high"
    ],
    "earn": null,
    "news": "Part of a copper-miner gap-up group; a specific company catalyst was not confirmed. Copper is down about 15% since Sept record, and a proposed 15% US refined-copper tariff starts Jan 1, 2027 pending a"
-  },
-  {
-   "t": "ERO",
-   "side": "long",
-   "cats": [
-    {
-     "kind": "group",
-     "label": "Copper Miners moving together",
-     "detail": "group gapping +9.6%, #150 on Strength",
-     "peers": [
-      {
-       "t": "IE",
-       "gap": 0.1629
-      },
-      {
-       "t": "TGB",
-       "gap": 0.1434
-      },
-      {
-       "t": "HBM",
-       "gap": 0.099
-      },
-      {
-       "t": "FCX",
-       "gap": 0.0883
-      },
-      {
-       "t": "SCCO",
-       "gap": 0.0706
-      },
-      {
-       "t": "ERO",
-       "gap": 0.0634
-      },
-      {
-       "t": "TECK",
-       "gap": 0.0449
-      }
-     ]
-    }
-   ],
-   "ncat": 1,
-   "extra": false,
-   "name": "Ero Copper Corp.",
-   "sub": "Copper Miners",
-   "gap": 0.0634,
-   "gap_adr": 1.55,
-   "rs": 9.0,
-   "off_hi": -0.529,
-   "adr": 4.08,
-   "dv": 32,
-   "score": 0,
-   "why": [
-    "gap +6.3%",
-    "second catalyst: Copper Miners gapping +9.6%"
-   ],
-   "warn": [
-    "-53% off its high"
-   ],
-   "earn": null,
-   "news": null
   },
   {
    "t": "TECK",
@@ -317,35 +195,35 @@
     {
      "kind": "group",
      "label": "Copper Miners moving together",
-     "detail": "group gapping +9.6%, #150 on Strength",
+     "detail": "group gapping +9.4%, #150 on Strength",
      "peers": [
       {
        "t": "IE",
-       "gap": 0.1629
+       "gap": 0.1611
       },
       {
        "t": "TGB",
-       "gap": 0.1434
+       "gap": 0.1442
       },
       {
        "t": "HBM",
-       "gap": 0.099
+       "gap": 0.0946
       },
       {
        "t": "FCX",
-       "gap": 0.0883
-      },
-      {
-       "t": "SCCO",
-       "gap": 0.0706
-      },
-      {
-       "t": "ERO",
-       "gap": 0.0634
+       "gap": 0.0931
       },
       {
        "t": "TECK",
-       "gap": 0.0449
+       "gap": 0.0604
+      },
+      {
+       "t": "ERO",
+       "gap": 0.0577
+      },
+      {
+       "t": "SCCO",
+       "gap": 0.0494
       }
      ]
     }
@@ -354,22 +232,83 @@
    "extra": false,
    "name": "Teck Resources Limited",
    "sub": "Copper Miners",
-   "gap": 0.0449,
-   "gap_adr": 1.7,
+   "gap": 0.0604,
+   "gap_adr": 2.29,
    "rs": 27.0,
    "off_hi": -0.3339,
    "adr": 2.64,
    "dv": 147,
    "score": 0,
    "why": [
-    "gap +4.5%",
-    "second catalyst: Copper Miners gapping +9.6%"
+    "gap +6.0%",
+    "second catalyst: Copper Miners gapping +9.4%"
    ],
    "warn": [
     "-33% off its high"
    ],
    "earn": null,
    "news": null
+  },
+  {
+   "t": "SCCO",
+   "side": "long",
+   "cats": [
+    {
+     "kind": "group",
+     "label": "Copper Miners moving together",
+     "detail": "group gapping +9.4%, #150 on Strength",
+     "peers": [
+      {
+       "t": "IE",
+       "gap": 0.1611
+      },
+      {
+       "t": "TGB",
+       "gap": 0.1442
+      },
+      {
+       "t": "HBM",
+       "gap": 0.0946
+      },
+      {
+       "t": "FCX",
+       "gap": 0.0931
+      },
+      {
+       "t": "TECK",
+       "gap": 0.0604
+      },
+      {
+       "t": "ERO",
+       "gap": 0.0577
+      },
+      {
+       "t": "SCCO",
+       "gap": 0.0494
+      }
+     ]
+    }
+   ],
+   "ncat": 1,
+   "extra": false,
+   "name": "Southern Copper Corporation",
+   "sub": "Copper Miners",
+   "gap": 0.0494,
+   "gap_adr": 1.73,
+   "rs": 23.0,
+   "off_hi": -0.361,
+   "adr": 2.86,
+   "dv": 209,
+   "score": 0,
+   "why": [
+    "gap +4.9%",
+    "second catalyst: Copper Miners gapping +9.4%"
+   ],
+   "warn": [
+    "-36% off its high"
+   ],
+   "earn": null,
+   "news": "Part of a copper-miner gap-up group; a specific company catalyst was not confirmed. Copper is down about 15% since Sept record, and a proposed 15% US refined-copper tariff starts Jan 1, 2027 pending a"
   }
  ],
  "shorts": [
@@ -381,15 +320,15 @@
    "extra": true,
    "name": "Annaly Capital Management. Inc.",
    "sub": null,
-   "gap": -0.0433,
-   "gap_adr": -2.0,
+   "gap": -0.0439,
+   "gap_adr": -2.02,
    "rs": 29.0,
    "off_hi": -0.2717,
    "adr": 2.17,
    "dv": 247,
-   "score": 3,
+   "score": 4,
    "why": [
-    "gap -4.3%",
+    "big gap -4.4% (-2.0 ADR)",
     "RS 29",
     "downtrend, -27% off high"
    ],
@@ -405,15 +344,15 @@
    "extra": true,
    "name": "STARWOOD PROPERTY TRUST, INC.",
    "sub": null,
-   "gap": -0.0326,
-   "gap_adr": -1.19,
+   "gap": -0.0363,
+   "gap_adr": -1.32,
    "rs": 13.0,
    "off_hi": -0.407,
    "adr": 2.75,
    "dv": 77,
    "score": 3,
    "why": [
-    "gap -3.3%",
+    "gap -3.6%",
     "RS 13",
     "downtrend, -41% off high"
    ],
@@ -425,21 +364,21 @@
  "top": [],
  "need_why": [
   "TGB",
-  "HBM",
-  "FCX"
+  "FCX",
+  "HBM"
  ],
  "drivers": [
   {
    "name": "Oil",
    "why": "crude oil prices drive producers' cash flow",
-   "gap": 0.0204,
+   "gap": 0.0209,
    "same": 1.0,
    "n": 10,
    "fires": true,
    "dir": "up",
    "proxy": "USO",
-   "proxy_gap": 0.0468,
-   "drive": 0.0468,
+   "proxy_gap": 0.0448,
+   "drive": 0.0448,
    "names": [
     {
      "t": "APA",
@@ -464,14 +403,14 @@
     },
     {
      "t": "COP",
-     "gap": 0.0228,
+     "gap": 0.0247,
      "how": "oil and gas producer",
      "tie": "critical",
      "beta": 0.56
     },
     {
      "t": "OXY",
-     "gap": 0.0229,
+     "gap": 0.0236,
      "how": "oil producer",
      "tie": "critical",
      "beta": 0.56
@@ -485,21 +424,21 @@
     },
     {
      "t": "XOM",
-     "gap": 0.0196,
+     "gap": 0.0193,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
     },
     {
      "t": "CVX",
-     "gap": 0.0154,
+     "gap": 0.0175,
      "how": "integrated major; refining offsets",
      "tie": "major",
      "beta": 0.46
     },
     {
      "t": "HAL",
-     "gap": 0.0137,
+     "gap": 0.0144,
      "how": "oilfield services: drilling activity follows oil",
      "tie": "major",
      "beta": 0.45
@@ -516,32 +455,32 @@
   {
    "name": "Bitcoin",
    "why": "bitcoin's price drives miners, exchanges and treasury companies",
-   "gap": 0.0195,
-   "same": 0.75,
+   "gap": 0.0177,
+   "same": 0.88,
    "n": 8,
    "fires": true,
    "dir": "up",
    "proxy": "IBIT",
-   "proxy_gap": 0.0568,
-   "drive": 0.0568,
+   "proxy_gap": 0.0542,
+   "drive": 0.0542,
    "names": [
     {
      "t": "MSTR",
-     "gap": 0.0671,
+     "gap": 0.063,
      "how": "bitcoin treasury company: its value is mostly bitcoin",
      "tie": "critical",
      "beta": 1.53
     },
     {
      "t": "MARA",
-     "gap": 0.0201,
+     "gap": 0.0153,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.32
     },
     {
      "t": "CLSK",
-     "gap": 0.0,
+     "gap": 0.0021,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 1.12
@@ -555,28 +494,28 @@
     },
     {
      "t": "RIOT",
-     "gap": 0.0041,
+     "gap": 0.0035,
      "how": "bitcoin miner",
      "tie": "critical",
      "beta": 0.82
     },
     {
      "t": "GLXY",
-     "gap": 0.0085,
+     "gap": 0.0074,
      "how": "crypto financial services",
      "tie": "major",
      "beta": 1.23
     },
     {
      "t": "COIN",
-     "gap": 0.0385,
+     "gap": 0.0353,
      "how": "crypto exchange",
      "tie": "major",
      "beta": 1.09
     },
     {
      "t": "HOOD",
-     "gap": 0.0188,
+     "gap": 0.0166,
      "how": "crypto trading revenue; also stocks and options",
      "tie": "partial",
      "beta": 0.94
