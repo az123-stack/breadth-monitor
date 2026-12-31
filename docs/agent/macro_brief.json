@@ -1,48 +1,49 @@
 {
- "for_date": "2026-12-29",
- "written": "2026-12-30T12:04Z",
- "headline": "10-year yield back above 5% with a January Fed hike (~82-85% priced) and Hormuz-driven oil near $90 keep pressure on chips as the S&P 500 posts a death cross into today's 2 PM FOMC minutes.",
+ "for_date": "2026-12-30",
+ "written": "2026-12-31T12:03Z",
+ "headline": "Year-end session with the 10-year Treasury yield above 5% and a Fed hike priced for January 27, while Hormuz ship attacks and the Cuba strike keep geopolitical risk elevated.",
  "risk": "high",
- "rates": "The 10-year Treasury yield rose to about 5.06% Tuesday, its highest since early December, as traders price a January rate hike.",
- "fed": "The Fed raised its target range to 4.00%-4.25% on Dec 9 (12-0), and the Dec 8-9 FOMC minutes are due today at 2:00 PM ET, with CME FedWatch showing roughly 82-85% odds of another 25 bp hike on Jan 27.",
- "oil": "Brent is near $88-91 (the March contract is now front month after the Feb roll) as Iran-linked tanker attacks and mines in the Strait of Hormuz and Houthi strikes on Saudi energy sites keep supply risk elevated.",
- "geo": "The Iran war and Hormuz shipping attacks continue, the US struck Cuba (called 'phase one' by Trump), and a new chip export law has stocks watching China's response.",
+ "rates": "The 10-year yield was about 5.05% on Dec 29, closing above 5% every day since Dec 21, and a close above 5% today would be the first year-end above that level since 2001.",
+ "fed": "The Fed raised to 4.00%-4.25% on Dec 9 and signaled two more hikes in 2027; CME FedWatch showed about an 83% chance of a quarter-point hike on Jan 27, and December minutes were due Dec 30.",
+ "oil": "Brent was roughly $87-91 in late December, with drone attacks on ships in the Strait of Hormuz (43 in the month through Dec 29, a 2026 high) limiting the downside in thin holiday trading.",
+ "geo": "The US struck a Havana shipyard and military site on Dec 28 and Trump said more strikes are possible, and stocks dipped; the Hormuz attacks continue and the EU Russian LNG ban starts Jan 1.",
  "events": [
   {
-   "date": "2026-12-30",
-   "time": "2:00 PM ET",
-   "name": "FOMC minutes (Dec 8-9 meeting)",
-   "impact": "medium"
-  },
-  {
    "date": "2026-12-31",
-   "time": "2:00 PM ET",
-   "name": "Bond market early close; last session of 2026",
+   "time": "9:30 AM ET",
+   "name": "Last trading day of 2026; US markets closed Jan 1",
    "impact": "medium"
   },
   {
-   "date": "2027-01-01",
-   "time": "All day",
-   "name": "US markets closed (New Year's Day)",
+   "date": "2027-01-05",
+   "time": "10:00 AM ET",
+   "name": "ISM Manufacturing (Dec) and JOLTS (Nov)",
+   "impact": "medium"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "8:15 AM ET",
+   "name": "ADP Employment (Dec)",
+   "impact": "medium"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "10:00 AM ET",
+   "name": "ISM Services (Dec)",
    "impact": "medium"
   },
   {
    "date": "2027-01-08",
    "time": "8:30 AM ET",
-   "name": "December payrolls",
-   "impact": "high"
-  },
-  {
-   "date": "2027-01-27",
-   "time": "2:00 PM ET",
-   "name": "FOMC rate decision (Jan 26-27 meeting)",
+   "name": "December jobs report (nonfarm payrolls)",
    "impact": "high"
   }
  ],
  "sources": [
-  "https://analysisofficial.substack.com/p/global-macro-week-ahead-dec-28-2026jan",
-  "https://www.indexbox.io/blog/fed-minutes-and-jobless-claims-in-focus-as-2026-ends/",
-  "https://financefeeds.com/brent-crude-near-91-last-week-of-2026/",
-  "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+  "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/",
+  "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+  "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike",
+  "https://www.fxstreet.com/analysis/whats-driving-markets-as-we-move-into-the-end-of-the-year-202612291440",
+  "https://www.earningswhispers.com/economic-calendar/20270104"
  ]
 }
