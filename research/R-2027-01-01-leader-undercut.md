@@ -50,3 +50,9 @@ off 15% / 1.5 ADR +0.97R n 236 t 4.7; off 20% / 1.5 ADR +1.02R n 278 t 5.5; **of
 halves +0.88 / +1.16 (shipped)**; breakout over the prior high on the same names -0.08R. Re-run by condition (conditions.py, n 295): leading
 sub-theme +1.31R vs +0.58R; top-half close +1.29R vs bottom-half +0.25R; close rule (sell weak closes at the close) +1.05R, 72% win, t 6.8 (weak
 closes +0.25R held vs +0.46R sold); still best in mixed/weak tapes (+0.82R / +1.89R) and fine post-thrust (+0.73R). S Dec 15 +16.0R.
+
+**Stop placement (Jan 1, 2027).** The backtest stop is the rally day's low, but never closer than 0.3 ADR under the entry: the median undercut
+is only 1.3% under the reclaim level, so in ~2 of 3 trades the 0.3-ADR floor set the stop. Same signals (engine.py, 290 trades): floor 0.3 ADR
++1.06R, 36% stopped out, +2.52% a trade; stop exactly at the day's low 48% stopped out, +2.63% a trade (R looks huge only because the risk is
+tiny); floor 0.5 ADR +0.69R, 23% stopped, +2.47% a trade. Return per trade barely moves; the stop mainly sets size and how often you're shaken
+out. The page and alerts show the floored stop since Jan 1.
