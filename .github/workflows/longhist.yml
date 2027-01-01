@@ -1,0 +1,44 @@
+name: Leader undercut long history
+
+# Yahoo daily bars since 2000 for today's US stocks -> leader undercut & rally backtest by year and month
+# (tools/leader_undercut/longhist.py; Adam, Jan 1 2027). Manual only. Commits research/leader_undercut_longhist/.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: longhist
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt pyarrow
+      - name: Fetch daily bars
+        run: python tools/leader_undercut/longhist.py fetch
+      - name: Backtest
+        run: python tools/leader_undercut/longhist.py run
+      - uses: actions/upload-artifact@v4
+        with:
+          name: longhist-bars
+          path: /tmp/lh/bars.parquet
+          retention-days: 30
+      - name: Commit
+        run: |
+          git config user.name "breadth-bot"
+          git config user.email "breadth-bot@users.noreply.github.com"
+          git add research/leader_undercut_longhist
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -qm "Leader undercut long-history backtest $(TZ=America/New_York date +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git push -q && break
+            git pull -q --rebase -X theirs || { git rebase --abort; break; }
+          done
