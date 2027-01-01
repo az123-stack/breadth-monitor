@@ -167,7 +167,9 @@ function lbLive(r) {
   const p = L.price, lo = L.low != null && L.low > 0 ? Math.min(L.low, p) : (L.open ? Math.min(L.open, p) : p);
   let st = r.watch ? "watch" : "";
   if (r.watch && r.level && lo < r.level) st = p > r.level * 1.001 ? "rally" : "undercut";
-  return { ...r, live: true, p, dlo: lo, st };
+  const hi = L.high != null && L.high > 0 ? Math.max(L.high, p) : null;
+  const pos = hi != null && hi > lo ? (p - lo) / (hi - lo) : null;   // where price sits in today's range (0 = low, 1 = high)
+  return { ...r, live: true, p, dlo: lo, dhi: hi, pos, st };
 }
 function leaderRows() { return (((DATA.themes || {}).absleaders || {}).rows || []).map(lbLive); }
 function leaderTicks() {
@@ -188,7 +190,8 @@ function renderLeaders(app) {
   const R = R0.filter(r => U.f === "all" || (U.f === "abs" ? r.tier === "abs" : r.st));
   const money = (x) => x == null ? "–" : "$" + (+x).toFixed(2);
   const TL = { rally: ["🟢 Undercut rallied: entry at the reclaim", "sow-breakout"], undercut: ["🟠 Undercutting: wait for the reclaim", "sow-pop"], watch: ["👀 Watch: pulled back from a spike", "sow-nuzzle"] };
-  const plan = (r) => r.st === "rally" ? `buy ~${money(r.level)} · stop ${money(r.dlo)} (${((1 - r.dlo / r.level) * 100).toFixed(1)}%)`
+  const rule = (r) => r.pos == null ? "" : r.pos >= 0.5 ? ` · <b style="color:var(--success)">top half of today's range (${Math.round(r.pos * 100)}%)</b>` : ` · <b style="color:var(--danger)">bottom half (${Math.round(r.pos * 100)}%): if it closes there, sell at the close</b>`;
+  const plan = (r) => r.st === "rally" ? `buy ~${money(r.level)} · stop ${money(r.dlo)} (${((1 - r.dlo / r.level) * 100).toFixed(1)}%)${rule(r)}<br><span class="meta">Rule: a rally day that closes in the bottom half of its range → sell at the close</span>`
     : r.st === "undercut" ? `reclaim ${money(r.level)} = entry · stop = today's low ${money(r.dlo)}`
     : r.st === "watch" ? `undercut line ${money(r.level)} (last low)` : (r.today === "rallied" ? "rallied at the close" : "");
   const seg = (key, opts) => `<span class="seg" style="display:inline-flex;gap:4px">${opts.map(([v, l]) => `<button class="xopen" data-${key}="${v}" aria-pressed="${U[key] === v}" style="${U[key] === v ? "background:var(--text-primary);color:var(--surface-0)" : ""}">${l}</button>`).join("")}</span>`;
@@ -205,7 +208,7 @@ function renderLeaders(app) {
         <td class="l"><small>${plan(r)}</small></td></tr>`; }).join("")}</tbody></table></div>`
       : '<div class="empty" style="padding:10px 0">No leader is pulling back from a spike right now. Switch to “All leaders” to see the list.</div>'}
     <p class="meta" style="margin:8px 0 0"><b>Leader</b> = RS ${C.rs}+ now and RS 85+ on ${Math.round(C.p85 * 100)}%+ of the last 60 sessions (“Leader days”), within ${Math.round(C.off * 100)}% of the 52-week high, above the 50 EMA, $10+, $20M+/day. ★ <b>Absolute</b> = RS ${C.abs_rs}+, ${Math.round(C.abs_p85 * 100)}%+ of sessions, within ${Math.round(C.abs_off * 100)}% of the high, rising 50 EMA.
-    <b>Watch</b> = a spike day (up ${Math.round(C.spike * 100)}%+ or ${C.spike_adr} ADRs on ${C.spike_vol}× volume) in the last ${C.spike_win} sessions, then a pullback of ${C.pull_adr}+ ADR to within ${C.near8_adr} ADR of the 8 EMA. <b>Undercut</b> = today's low under the last session's low; <b>rally</b> = back above it: buy the reclaim, stop today's low, trail the 10 EMA.
+    <b>Watch</b> = a spike day (up ${Math.round(C.spike * 100)}%+ or ${C.spike_adr} ADRs on ${C.spike_vol}× volume) in the last ${C.spike_win} sessions, then a pullback of ${C.pull_adr}+ ADR to within ${C.near8_adr} ADR of the 8 EMA. <b>Undercut</b> = today's low under the last session's low; <b>rally</b> = back above it: buy the reclaim, stop today's low, trail the 10 EMA. <b>Close rule</b>: if the rally day closes in the bottom half of its range, sell at the close (with it: +0.79R, 69% win; without: +0.62R).
     Backtest (2 years): undercut & rally ${ra.avg_r >= 0 ? "+" : ""}${ra.avg_r}R a trade, ${Math.round(ra.win * 100)}% win, n ${ra.n} over ${ra.dates} dates (t ${ra.t}); buying the breakout over the prior high on the same names ${bo.avg_r}R. Phone alerts: scheduled task “Market Monitor · leader undercut alerts”, hourly 10:05–4:05 ET.</p></section>`);
   card.querySelectorAll("button[data-f]").forEach(b => b.addEventListener("click", () => { U.f = b.dataset.f; lsSet("lbF", U.f); rerenderPanel(); }));
   card.querySelector(".lbdl").addEventListener("click", () => tsDownload("leaders", leaderTicks()));

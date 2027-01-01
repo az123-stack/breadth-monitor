@@ -1062,3 +1062,6 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   the live sheet via `write_sheet_csv` extra (R2K-only names get flag 3 so column L low is fetched). Study tools/leader_undercut/study.py
   (+0.71R, t 3.1; breakout over prior high −0.26R). Test `test_leader_undercut`. Alerts: scheduled task reads docs/absleaders.json + the sheet,
   dedupes in the Alert Log sheet (types leader_watch / leader_undercut / leader_rally).
+  Close rule (Jan 1, 2027; card R-2027-01-01-leader-undercut "By condition"): a rally day that closes in the bottom half of its range → sell at
+  the close (+0.79R, 69% win with it). Sheet column M `high` (=GOOGLEFINANCE high, rows 4-3600) feeds `lbLive` `dhi` / `pos` (0 = day low,
+  1 = day high) on rally rows; scheduled task "Market Monitor · leader rally close check" (3:50 PM ET) pushes sell/hold for today's rallies.

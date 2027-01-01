@@ -37,6 +37,7 @@ RS Ratings, Theme Strength, setups and a TradingView export.
   by `intraday.write_sheet_csv`: pulse symbols, sector ETFs, theme stocks, S&P 500 + Nasdaq-100, Russell 2000), so ticker changes
   reach the sheet on their own. D:I formulas (rows 4-3600) ask GOOGLEFINANCE for column C (`symbol`);
   marketcap/volumeavg only where index = 1, open skipped where index = 2 (Russell 2000 rows). Formulas run to row 3600; if the list passes ~3,590 rows, extend them.
+  Column L `low` (Oct 24) and M `high` (Jan 1, 2027, leader close rule), same formula pattern, rows 4-3600.
   The page parser reads the header, so old 2-column sheets still work.
   Columns J:K `at10` / `at11` freeze each row at the first recalc after 10:00 / 11:00 ET on a weekday, using iterative calculation
   (File → Settings → Calculation, max 1 iteration — must stay ON) and self-referencing formulas. **Date-stamped since Oct 26, 2026**:
