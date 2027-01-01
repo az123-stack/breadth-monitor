@@ -191,7 +191,7 @@ function renderLeaders(app) {
   const money = (x) => x == null ? "–" : "$" + (+x).toFixed(2);
   const TL = { rally: ["🟢 Undercut rallied: entry at the reclaim", "sow-breakout"], undercut: ["🟠 Undercutting: wait for the reclaim", "sow-pop"], watch: ["👀 Watch: pulled back from a spike", "sow-nuzzle"] };
   const rule = (r) => r.pos == null ? "" : r.pos >= 0.5 ? ` · <b style="color:var(--success)">top half of today's range (${Math.round(r.pos * 100)}%)</b>` : ` · <b style="color:var(--danger)">bottom half (${Math.round(r.pos * 100)}%): if it closes there, sell at the close</b>`;
-  const plan = (r) => r.st === "rally" ? `buy ~${money(r.level)} · stop ${money(r.dlo)} (${((1 - r.dlo / r.level) * 100).toFixed(1)}%)${rule(r)}<br><span class="meta">Rule: a rally day that closes in the bottom half of its range → sell at the close</span>`
+  const plan = (r) => r.st === "rally" ? `buy ~${money(r.level)} · stop ${money(r.dlo)} (${((1 - r.dlo / r.level) * 100).toFixed(1)}%)${rule(r)}<br><span class="meta">Rule: a rally day that closes in the bottom half of its range → sell at the close. Why: in the backtest those weak closes averaged −0.15R if held but +0.48R if sold at the close; top-half closes averaged +0.90R held.</span>`
     : r.st === "undercut" ? `reclaim ${money(r.level)} = entry · stop = today's low ${money(r.dlo)}`
     : r.st === "watch" ? `undercut line ${money(r.level)} (last low)` : (r.today === "rallied" ? "rallied at the close" : "");
   const seg = (key, opts) => `<span class="seg" style="display:inline-flex;gap:4px">${opts.map(([v, l]) => `<button class="xopen" data-${key}="${v}" aria-pressed="${U[key] === v}" style="${U[key] === v ? "background:var(--text-primary);color:var(--surface-0)" : ""}">${l}</button>`).join("")}</span>`;
