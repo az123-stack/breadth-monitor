@@ -80,7 +80,10 @@ def build(adjusted, theme_data, universe, names=None, write=True):
 
     last = N - 1
     rows = []
+    stock_ok = set(universe) | {k for k, x in S.items() if x.get('is_stock')}   # common stocks only (no ETFs like HACK)
     for t in c.columns:
+        if t not in stock_ok:
+            continue
         r_, ci = rs.get(t), c[t].iloc[last]
         if not (np.isfinite(ci) and r_ is not None and np.isfinite(r_)) or r_ < RS_MIN or ci < MIN_PX:
             continue
