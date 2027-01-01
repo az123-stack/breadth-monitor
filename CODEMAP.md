@@ -1056,11 +1056,11 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
   recomputed for the last 62 sessions with `strength.rs_ratings`) → `DATA.themes.absleaders` and docs/absleaders.json {date, stats, cfg, rows
   [t, name, sub, tier abs/lead, rs, p85 (share of last 60 sessions RS 85+), off (from the highest CLOSE, 252 sessions), c, lo, hi, e8/e10/e21, adr,
   dv ($M), watch, new_watch, was_watch, today (rallied/undercut, only if on watch yesterday), spike_date/ret/ago, post_hi, pull, level = last low]}.
-  Leader: RS 90+, p85 ≥ 0.7, off ≤ 15%, > 50 EMA, $10+, $20M/day; ★ absolute: RS 95, p85 0.9, off 10%, rising 50 EMA. Watch: spike (max(8%, 2.5
-  ADR) on 1.5× vol) in 15 sessions, close 1+ ADR under the post-spike high close and within 1.5 ADR of the 8 EMA. Page `renderLeaders` / `lbLive`
+  Leader: RS 90+, p85 ≥ 0.7, off ≤ 25% (was 15%, Jan 1 after MRNA), > 50 EMA, $10+, $20M/day; ★ absolute: RS 95, p85 0.9, off 10%, rising 50 EMA. Watch: spike (max(8%, 1.5
+  ADR; was 2.5) on 1.5× vol) in 15 sessions, close 1+ ADR under the post-spike high close and within 1.5 ADR of the 8 EMA. Page `renderLeaders` / `lbLive`
   (live: watch name with today's low < level = undercut, price > level × 1.001 = rally) / `leaderTicks`, V3_SETUPS after rsfire. Leaders go onto
   the live sheet via `write_sheet_csv` extra (R2K-only names get flag 3 so column L low is fetched). Study tools/leader_undercut/study.py
-  (+0.71R, t 3.1; breakout over prior high −0.26R). Test `test_leader_undercut`. Alerts: scheduled task reads docs/absleaders.json + the sheet,
+  (+1.02R, t 5.8 after the Jan 1 loosening; breakout over prior high −0.08R). Test `test_leader_undercut`. Alerts: scheduled task reads docs/absleaders.json + the sheet,
   dedupes in the Alert Log sheet (types leader_watch / leader_undercut / leader_rally).
   Close rule (Jan 1, 2027; card R-2027-01-01-leader-undercut "By condition"): a rally day that closes in the bottom half of its range → sell at
   the close (+0.79R, 69% win with it). Sheet column M `high` (=GOOGLEFINANCE high, rows 4-3600) feeds `lbLive` `dhi` / `pos` (0 = day low,

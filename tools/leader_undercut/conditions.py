@@ -16,10 +16,10 @@ hi = c.rolling(252, min_periods=120).max()
 e8, e10, e21, e50 = (c.ewm(span=n, adjust=False).mean() for n in (8, 10, 21, 50))
 dv = (c * v).rolling(50, min_periods=30).mean(); adr = (h / l - 1).rolling(20, min_periods=15).mean()
 ret = c / c.shift(1) - 1
-spike = (ret >= np.maximum(0.08, 2.5 * adr.shift(1))) & (v >= 1.5 * v.rolling(50, min_periods=30).mean().shift(1))
+spike = (ret >= np.maximum(0.08, 1.5 * adr.shift(1))) & (v >= 1.5 * v.rolling(50, min_periods=30).mean().shift(1))
 sp = spike.to_numpy()
 stock = pd.Series(c.columns.isin(list(uni)), index=c.columns)
-leader = (R >= 90) & (p85 >= 0.7) & (c >= hi * 0.85) & (c > e50) & (c >= 10) & (dv >= 20e6) & stock
+leader = (R >= 90) & (p85 >= 0.7) & (c >= hi * 0.75) & (c > e50) & (c >= 10) & (dv >= 20e6) & stock
 absl = (R >= 95) & (p85 >= 0.9) & (c >= hi * 0.90) & (e50 > e50.shift(10))
 spike15 = spike.astype(float).rolling(15, min_periods=1).max() > 0
 hc15 = c.rolling(15, min_periods=1).max()

@@ -738,12 +738,12 @@
    "owner": "daily update + alert task",
    "status": "info",
    "where": "v3 Stocks -> Setups -> Leaders · undercuts; scheduled task 'Market Monitor · leader undercut alerts'",
-   "what": "Leader pool (RS 90+, RS 85+ on 70% of 60 sessions, within 15% of the closing high); watch = spike in 15 sessions + 1 ADR pullback near the 8 EMA; undercut of the last low, rally = reclaim (entry) with stop at the day's low",
+   "what": "Leader pool (RS 90+, RS 85+ on 70% of 60 sessions, within 25% of the closing high); watch = spike (max(8%, 1.5 ADR), 1.5x vol) in 15 sessions + 1 ADR pullback near the 8 EMA; undercut of the last low, rally = reclaim (entry), stop day's low; close rule: weak close = sell at the close",
    "affects_picks": false,
    "evidence": [
     "R-2027-01-01-leader-undercut"
    ],
-   "notes": "Dec 2026 backtest +0.71R, t 3.1; forward log in the Alert Log sheet"
+   "notes": "Apr-Dec 2026 backtest +1.02R, t 5.8 (close rule +1.05R, 72% win); forward log in the Alert Log sheet"
   }
  ]
 }

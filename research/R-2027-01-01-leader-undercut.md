@@ -5,9 +5,9 @@ date: 2027-01-01
 status: works        # works | doesnt | mixed | untested | process
 kind: setup             # market | group | setup | stock | exit | sizing | macro | news | data | process
 horizon: up to 20 sessions (10 EMA trail)
-sample: Feb-Dec 2026 (RS needs a year of bars first), 138 signals over 82 dates, 43 names on watch
-result: undercut & rally +0.71R a trade, 51% win, t 3.1; breakout over the prior high on the same names -0.26R, t -3.5
-halves: +0.37R / +1.09R
+sample: Apr-Dec 2026 (RS needs a year of bars first), 305 signals over 121 dates (rules loosened Jan 1; first version 138)
+result: undercut & rally +1.02R a trade, 53% win, t 5.8; with the close rule +1.05R, 72% win; breakout over the prior high -0.08R
+halves: +0.88R / +1.16R
 layers: [leader_undercut]
 integrated: yes
 source: chat Jan 1, 2027 (Adam's SentinelOne chart); tools/leader_undercut/study.py
@@ -42,3 +42,11 @@ alerts (Alert Log sheet) is the next check.
 2-6 sessions +0.40R (34% win); absolute tier +0.94R (n 32). No difference: undercut depth. Biggest split: the rally day's close - top half of
 the day's range +0.90R (58% win, t 3.5), bottom half -0.15R. As an exit rule (sell at the close if the rally day closes in the bottom half):
 all trades +0.79R, 69% win, t 4.1, halves +0.54 / +1.04; the weak-close trades go from -0.15R held to +0.48R sold.
+
+**Rules loosened (Jan 1, 2027, after Adam's MRNA chart).** MRNA spiked +177% on Aug 19 (27x volume), pulled back to the 21 EMA and on Sep 10
+undercut the Sep 9 low (135.5) and closed back over it: +10.1R. The old pool missed it twice: the pullback sat 22% off the closing high (limit was
+15%) and, for volatile names, a 2.5-ADR spike bar was too high. Variants (undercut & rally, same exits): off 15% / 2.5 ADR +0.71R n 138 t 3.1;
+off 15% / 1.5 ADR +0.97R n 236 t 4.7; off 20% / 1.5 ADR +1.02R n 278 t 5.5; **off 25% / 1.5 ADR +1.02R, 53% win, n 305 over 121 dates, t 5.8,
+halves +0.88 / +1.16 (shipped)**; breakout over the prior high on the same names -0.08R. Re-run by condition (conditions.py, n 295): leading
+sub-theme +1.31R vs +0.58R; top-half close +1.29R vs bottom-half +0.25R; close rule (sell weak closes at the close) +1.05R, 72% win, t 6.8 (weak
+closes +0.25R held vs +0.46R sold); still best in mixed/weak tapes (+0.82R / +1.89R) and fine post-thrust (+0.73R). S Dec 15 +16.0R.

@@ -3,14 +3,14 @@ longest time. We should have alerted this undercut to me", then "a list of absol
 for leaders pulling back from big spikes, an alert for tickers undercutting, and a third for when an undercut rallies").
 
 Pool (tested, tools/leader_undercut/study.py, card R-2027-01-01-leader-undercut):
-  leader    = RS Rating 90+, RS 85+ on 70%+ of the last 60 sessions, within 15% of the 52-week high, above the 50 EMA, $10+, $20M+/day
+  leader    = RS Rating 90+, RS 85+ on 70%+ of the last 60 sessions, within 25% of the highest close of 252 sessions, above the 50 EMA, $10+, $20M+/day
   absolute  = the stricter tier shown first: RS 95+, RS 85+ on 90%+ of 60 sessions, within 10% of the high, 50 EMA rising
-  spike     = a day up max(8%, 2.5 ADR) on 1.5x+ the 50-day volume, within the last 15 sessions
+  spike     = a day up max(8%, 1.5 ADR) on 1.5x+ the 50-day volume, within the last 15 sessions
   watch     = leader + spike + pulled back 1+ ADR from the highest close since + within 1.5 ADR of the 8 EMA (alert 1, when new)
 Live (page + scheduled task "Market Monitor · leader undercut alerts"): on a watch name, today's low under the last session's low =
   UNDERCUT (alert 2); price back above that low = RALLY (alert 3): entry at the reclaim, stop at today's low.
-Study (Feb-Dec 2026; RS needs a year of bars first): undercut & rally +0.71R a trade, 51% win, n 138 over 82 dates, t 3.1, both halves
-  positive; buying the breakout over the prior high on the same names lost (-0.26R, t -3.5). Distance from the high = from the highest CLOSE. Info only (layer `leader_undercut`). Writes docs/absleaders.json for the alert task.
+Study (Apr-Dec 2026; RS needs a year of bars first): undercut & rally +1.02R a trade, 53% win, n 305 over 121 dates, t 5.8, both halves
+  positive; buying the breakout over the prior high on the same names -0.08R. Close rule (weak close = sell at the close) +1.05R, 72% win. Distance from the high = from the highest CLOSE. Info only (layer `leader_undercut`). Writes docs/absleaders.json for the alert task.
 """
 from __future__ import annotations
 
@@ -22,13 +22,14 @@ import pandas as pd
 from . import config as C
 from . import strength
 
-RS_MIN, P85_MIN, OFF_MAX = 90, 0.70, 0.15
+RS_MIN, P85_MIN, OFF_MAX = 90, 0.70, 0.25   # 25% (Jan 1: MRNA's Sep pullback after a +177% spike sat 22% off the high)
 ABS_RS, ABS_P85, ABS_OFF = 95, 0.90, 0.10
-SPIKE_MIN, SPIKE_ADR, SPIKE_VOL, SPIKE_WIN = 0.08, 2.5, 1.5, 15
+SPIKE_MIN, SPIKE_ADR, SPIKE_VOL, SPIKE_WIN = 0.08, 1.5, 1.5, 15   # 1.5 ADR (was 2.5: too strict for volatile names)
 PULL_ADR, NEAR8_ADR = 1.0, 1.5
 MIN_PX, MIN_DV = 10.0, 20e6
-STATS = {"rally": {"avg_r": 0.71, "win": 0.51, "n": 138, "dates": 82, "t": 3.1},
-         "breakout": {"avg_r": -0.26, "win": 0.24, "n": 220, "dates": 107, "t": -3.5}}
+STATS = {"rally": {"avg_r": 1.02, "win": 0.53, "n": 305, "dates": 121, "t": 5.8},
+         "breakout": {"avg_r": -0.08, "win": 0.33, "n": 509, "dates": 142, "t": -1.5},
+         "close_rule": {"avg_r": 1.05, "win": 0.72, "weak_held": 0.25, "weak_sold": 0.46, "strong_held": 1.29}}
 OUT = C.DOCS_DIR / "absleaders.json"
 
 

@@ -20,7 +20,7 @@ dv = (c * v).rolling(50, min_periods=30).mean()
 adr = ((h / l - 1)).rolling(20, min_periods=15).mean()
 leader = (R >= 95) & (p85 >= 0.9) & (c >= hi * 0.90) & (c > e50) & (e50 > e50.shift(10)) & (c >= 10) & (dv >= 20e6)
 ret = c / c.shift(1) - 1
-spike = (ret >= np.maximum(0.08, 2.5 * adr.shift(1))) & (v >= 1.5 * v.rolling(50, min_periods=30).mean().shift(1))
+spike = (ret >= np.maximum(0.08, 1.5 * adr.shift(1)))   # shipped Jan 1 (was 2.5 ADR) & (v >= 1.5 * v.rolling(50, min_periods=30).mean().shift(1))
 spike15 = spike.astype(float).rolling(15, min_periods=1).max() > 0
 hc15 = c.rolling(15, min_periods=1).max()
 # watch at the close of day t: leader, spiked in the last 15 sessions, pulled back >= 1 ADR from the post-spike high close, within 1.5 ADR of the 8 EMA
@@ -61,7 +61,7 @@ print("--- S check Dec 1-16:");
 for d in c.index[-25:-10]:
     print(d.date(), 'R', R.at[d,'S'], 'p85', round(p85.at[d,'S'],2) if pd.notna(p85.at[d,'S']) else None, 'lead', bool(leader.at[d,'S']), 'spk', bool(spike.at[d,'S']), 'spk15', bool(spike15.at[d,'S']), 'watch', bool(watch.at[d,'S']), 'ret', round(ret.at[d,'S'],3))
 print("--- looser: RS>=90, p85>=0.7, within 15% of high")
-leader = (R >= 90) & (p85 >= 0.7) & (c >= hi * 0.85) & (c > e50) & (c >= 10) & (dv >= 20e6)
+leader = (R >= 90) & (p85 >= 0.7) & (c >= hi * 0.75) & (c > e50) & (c >= 10) & (dv >= 20e6)   # shipped: within 25%
 watch = leader & spike15 & (c <= hc15 * (1 - adr)) & ((c / e8 - 1).abs() <= 1.5 * adr)
 u2 = run(lambda i, j, H, L, Cc: (L[i-1, j], L[i, j]) if L[i, j] < L[i-1, j] and Cc[i, j] > L[i-1, j] else None, "undercut & rally (loose)")
 b2 = run(lambda i, j, H, L, Cc: (H[i-1, j], L[i-1, j]) if H[i, j] > H[i-1, j] else None, "breakout over prior high (loose)")
