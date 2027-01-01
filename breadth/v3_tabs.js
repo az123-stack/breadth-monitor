@@ -158,6 +158,59 @@ function eqTicks() {
   const R = eqRows() || [];
   return [{ name: "Equal highs - growth", ticks: R.filter(r => r.growth).map(r => r.t) }, { name: "Equal highs - non-growth", ticks: R.filter(r => !r.growth).map(r => r.t) }];
 }
+// Leaders · spike pullbacks and undercuts (Jan 1, 2027; Adam's SentinelOne chart: "we should have alerted this undercut to me").
+// breadth/absleaders.py → DATA.themes.absleaders. Live: on a name that was on watch at the last close, today's low under the last
+// session's low = undercut; price back over that low = rally (entry at the reclaim, stop today's low). Alerts: scheduled task.
+function lbLive(r) {
+  const L = typeof liveRow === "function" && liveActive() ? liveRow(r.t) : null;
+  if (!L || !(L.price > 0)) return { ...r, live: false, p: r.c, st: r.watch ? "watch" : "" };
+  const p = L.price, lo = L.low != null && L.low > 0 ? Math.min(L.low, p) : (L.open ? Math.min(L.open, p) : p);
+  let st = r.watch ? "watch" : "";
+  if (r.watch && r.level && lo < r.level) st = p > r.level * 1.001 ? "rally" : "undercut";
+  return { ...r, live: true, p, dlo: lo, st };
+}
+function leaderRows() { return (((DATA.themes || {}).absleaders || {}).rows || []).map(lbLive); }
+function leaderTicks() {
+  const R = leaderRows();
+  return [{ name: "Leaders - undercut rallied", ticks: R.filter(r => r.st === "rally").map(r => r.t) },
+    { name: "Leaders - undercutting", ticks: R.filter(r => r.st === "undercut").map(r => r.t) },
+    { name: "Leaders - watch (spike pullback)", ticks: R.filter(r => r.st === "watch").map(r => r.t) },
+    { name: "Absolute leaders", ticks: R.filter(r => r.tier === "abs").map(r => r.t) },
+    { name: "Leaders", ticks: R.filter(r => r.tier !== "abs").map(r => r.t) }];
+}
+function renderLeaders(app) {
+  const X = (DATA.themes || {}).absleaders;
+  if (!X || !X.rows) { app.append($('<div class="card empty">Leaders appear after the next data run.</div>')); return; }
+  app.append(liveBar());
+  UI.lb = UI.lb || { f: lsGet("lbF", "alerts") };
+  const U = UI.lb, C = X.cfg || {}, S = X.stats || {}, R0 = leaderRows();
+  const nA = R0.filter(r => r.st).length, nAbs = R0.filter(r => r.tier === "abs").length;
+  const R = R0.filter(r => U.f === "all" || (U.f === "abs" ? r.tier === "abs" : r.st));
+  const money = (x) => x == null ? "–" : "$" + (+x).toFixed(2);
+  const TL = { rally: ["🟢 Undercut rallied: entry at the reclaim", "sow-breakout"], undercut: ["🟠 Undercutting: wait for the reclaim", "sow-pop"], watch: ["👀 Watch: pulled back from a spike", "sow-nuzzle"] };
+  const plan = (r) => r.st === "rally" ? `buy ~${money(r.level)} · stop ${money(r.dlo)} (${((1 - r.dlo / r.level) * 100).toFixed(1)}%)`
+    : r.st === "undercut" ? `reclaim ${money(r.level)} = entry · stop = today's low ${money(r.dlo)}`
+    : r.st === "watch" ? `undercut line ${money(r.level)} (last low)` : (r.today === "rallied" ? "rallied at the close" : "");
+  const seg = (key, opts) => `<span class="seg" style="display:inline-flex;gap:4px">${opts.map(([v, l]) => `<button class="xopen" data-${key}="${v}" aria-pressed="${U[key] === v}" style="${U[key] === v ? "background:var(--text-primary);color:var(--surface-0)" : ""}">${l}</button>`).join("")}</span>`;
+  const ra = S.rally || {}, bo = S.breakout || {};
+  const card = $(`<section class="card regcard"><h2 style="margin:0 0 6px">Leaders · spike pullbacks and undercuts <span class="meta">· ${R0.length} leaders (${nAbs} absolute) as of ${shortDate(X.date)}</span></h2>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 10px">${seg("f", [["alerts", `Watch & alerts ${nA}`], ["abs", `Absolute ${nAbs}`], ["all", "All leaders"]])}
+      <button class="xopen lbdl" style="margin-left:auto">⬇ Leaders</button></div>
+    ${R.length ? `<div class="scroll"><table class="grid"><thead><tr><th class="l">Stock</th><th class="l">Group</th><th>RS</th><th>Leader days</th><th>Price</th><th>Off high</th><th class="l">Spike</th><th>Pullback</th><th>8 EMA</th><th class="l">State</th><th class="l">Plan</th></tr></thead><tbody>${
+      R.map(r => { const tl = TL[r.st]; return `<tr><td class="l"><a class="tkl" data-t="${esc(r.t)}"><b>${esc(r.t)}</b></a>${r.tier === "abs" ? ' <small title="Absolute leader">★</small>' : ""}</td><td class="l">${esc(r.sub || "–")}</td>
+        <td class="num ${typeof rsTint === "function" ? rsTint(r.rs) : ""}">${r.rs}</td><td class="num">${Math.round((r.p85 || 0) * 100)}%</td>
+        <td class="num">${money(r.p)}${r.live ? ' <small class="meta">live</small>' : ""}</td><td class="num">${((r.off || 0) * 100).toFixed(1)}%</td>
+        <td class="l">${r.spike_date ? `<small>+${Math.round(r.spike_ret * 100)}% ${shortDate(r.spike_date)}</small>` : "–"}</td><td class="num">${r.pull != null ? (r.pull * 100).toFixed(1) + "%" : "–"}</td>
+        <td class="num">${money(r.e8)}</td><td class="l">${tl ? `<span class="tg ${tl[1]}">${tl[0]}</span>` : r.today === "rallied" ? '<span class="tg sow-riding">Rallied at the close</span>' : '<small class="meta">leader</small>'}</td>
+        <td class="l"><small>${plan(r)}</small></td></tr>`; }).join("")}</tbody></table></div>`
+      : '<div class="empty" style="padding:10px 0">No leader is pulling back from a spike right now. Switch to “All leaders” to see the list.</div>'}
+    <p class="meta" style="margin:8px 0 0"><b>Leader</b> = RS ${C.rs}+ now and RS 85+ on ${Math.round(C.p85 * 100)}%+ of the last 60 sessions (“Leader days”), within ${Math.round(C.off * 100)}% of the 52-week high, above the 50 EMA, $10+, $20M+/day. ★ <b>Absolute</b> = RS ${C.abs_rs}+, ${Math.round(C.abs_p85 * 100)}%+ of sessions, within ${Math.round(C.abs_off * 100)}% of the high, rising 50 EMA.
+    <b>Watch</b> = a spike day (up ${Math.round(C.spike * 100)}%+ or ${C.spike_adr} ADRs on ${C.spike_vol}× volume) in the last ${C.spike_win} sessions, then a pullback of ${C.pull_adr}+ ADR to within ${C.near8_adr} ADR of the 8 EMA. <b>Undercut</b> = today's low under the last session's low; <b>rally</b> = back above it: buy the reclaim, stop today's low, trail the 10 EMA.
+    Backtest (2 years): undercut & rally ${ra.avg_r >= 0 ? "+" : ""}${ra.avg_r}R a trade, ${Math.round(ra.win * 100)}% win, n ${ra.n} over ${ra.dates} dates (t ${ra.t}); buying the breakout over the prior high on the same names ${bo.avg_r}R. Phone alerts: scheduled task “Market Monitor · leader undercut alerts”, hourly 10:05–4:05 ET.</p></section>`);
+  card.querySelectorAll("button[data-f]").forEach(b => b.addEventListener("click", () => { U.f = b.dataset.f; lsSet("lbF", U.f); rerenderPanel(); }));
+  card.querySelector(".lbdl").addEventListener("click", () => tsDownload("leaders", leaderTicks()));
+  app.append(card);
+}
 function renderEqHigh(app) {
   const X = (DATA.themes || {}).eqhigh, R0 = eqRows();
   if (!X || !R0) { app.append($('<div class="card empty">Equal highs appear after the next data run.</div>')); return; }
@@ -412,6 +465,7 @@ function renderWhatToTrade(app) {
 const V3_SETUPS = [
   ["thrust", "Post-thrust board", (app) => renderThrustBoard(app), thrustTicks],
   ["rsfire", "Fresh RS → 21 EMA", (app) => renderRsFire(app), rsfireTicks],
+  ["leaders", "Leaders · undercuts", (app) => renderLeaders(app), leaderTicks],
   ["best", "Best setups", (app) => { if (typeof renderBest === "function") renderBest(app); }, bestTicks],
   ["lineup", "Lined-up buys", (app) => {
     const T = DATA.themes || {};

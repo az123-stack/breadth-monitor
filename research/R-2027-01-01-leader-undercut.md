@@ -1,0 +1,36 @@
+---
+id: R-2027-01-01-leader-undercut
+title: Leader undercut & rally: buy the reclaim of yesterday's low after a spike pullback
+date: 2027-01-01
+status: works        # works | doesnt | mixed | untested | process
+kind: setup             # market | group | setup | stock | exit | sizing | macro | news | data | process
+horizon: up to 20 sessions (10 EMA trail)
+sample: Feb-Dec 2026 (RS needs a year of bars first), 138 signals over 82 dates, 43 names on watch
+result: undercut & rally +0.71R a trade, 51% win, t 3.1; breakout over the prior high on the same names -0.26R, t -3.5
+halves: +0.37R / +1.09R
+layers: [leader_undercut]
+integrated: yes
+source: chat Jan 1, 2027 (Adam's SentinelOne chart); tools/leader_undercut/study.py
+---
+**Idea.** Adam's SentinelOne chart: a long-running leader spikes, builds a tight flag off the 8 EMA, undercuts the prior day's low and
+reclaims it. The reclaim is the entry and the undercut low is the stop. Lined-up buys caught S, but only as a breakout over the flag high
+(Dec 16 at 32.31, stop 30.46); the Dec 15 undercut reclaim (about 30.26, stop 29.69) was a third of the risk.
+
+**How it was tested.** Leader = RS 90+, RS 85+ on 70%+ of the last 60 sessions, within 15% of the highest close of the last 252 sessions,
+above the 50 EMA, $10+, $20M+/day. Spike = a day up max(8%, 2.5 ADR) on 1.5x the 50-day volume within 15 sessions. Watch at day t-1 close =
+leader + spike + pulled back 1 ADR from the highest close since + within 1.5 ADR of the 8 EMA. Signal on day t: low under day t-1's low and
+close back above it; entry at day t-1's low, stop day t's low (risk floored at 0.3 ADR); exit on the stop, a close under the 10 EMA, or 20
+sessions. Everything known at the close of t-1 except the day-t trigger; the fill at the level assumes a reclaim through it (slippage not
+modelled). Stricter tier (RS 95, 90% of sessions, within 10%): +0.94R, n 32, t 1.7 (too few to pass alone).
+
+**Result.** Undercut & rally +0.71R, median +0.03R, 51% win, avg return +1.5%, both halves positive. Same watch names: buying the breakout over
+the prior day's high -0.26R (t -3.5); buying any watch day's close with a 1 ADR stop -0.12R; undercuts that did not reclaim, bought at the close,
+about 0R. The edge is in the reclaim, not in the names alone. Replay: S flagged watch Dec 11, undercut Dec 14, rally Dec 15 at 30.26 / stop 29.69.
+
+**Caveats.** One year of signals, mostly a strong tape for leaders; the second half carries more of the result. Fills at the exact level are
+optimistic on fast reclaims. Overlaps with Fresh RS -> 21 EMA (that one waits for the 21 EMA; this one acts at the 8 EMA) and Dip buys (different
+pool). Distance from the high uses the highest close (Adam, Jan 1: wick-based distance overstated it).
+
+**How it could be used.** v3 Stocks -> Setups -> "Leaders · undercuts" (breadth/absleaders.py, docs/absleaders.json) + scheduled task
+"Market Monitor · leader undercut alerts": watch (new), undercut, rally push alerts, hourly 10:05-4:05 ET. Info only; a forward log of the
+alerts (Alert Log sheet) is the next check.

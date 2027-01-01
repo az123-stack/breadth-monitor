@@ -416,6 +416,11 @@ def recompute_and_publish(bars, splits, universe, state):
             theme_data["eqhigh"] = eqhigh.build(adjusted, theme_data)
         except Exception as e:  # optional; never block the page
             log.exception("equal highs failed: %s", e)
+        try:   # Leaders: spike pullbacks, undercuts and rallies (Adam, Jan 1 2027; v3 Stocks -> Setups + alert task; info only)
+            from . import absleaders
+            theme_data["absleaders"] = absleaders.build(adjusted, theme_data, universe, names=store.load_names())
+        except Exception as e:  # optional; never block the page
+            log.exception("leaders undercut failed: %s", e)
         try:   # Base watch: hand-picked multi-year box breakouts, Tier A / B (Adam, Nov 27 2026; v3 Brief -> first tab; info only)
             from . import basewatch
             theme_data["basewatch"] = basewatch.build(adjusted, theme_data)
@@ -454,7 +459,7 @@ def recompute_and_publish(bars, splits, universe, state):
     site.build(history, theme_data, kq_data, macro_data)
     try:
         from . import dips
-        intraday.write_sheet_csv(dips.tickers((theme_data or {}).get("dips")))
+        intraday.write_sheet_csv(set(dips.tickers((theme_data or {}).get("dips"))) | set((r["t"] for r in ((theme_data or {}).get("absleaders") or {}).get("rows", []))))
     except Exception as e:  # never block the page on this
         log.warning("live sheet ticker list skipped: %s", e)
     return history

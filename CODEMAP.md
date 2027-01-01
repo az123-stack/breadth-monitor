@@ -1050,3 +1050,15 @@ than the previous weekday after 6 AM ET. Test: asserted in the e2e build test.
 - `eqhigh.py` **Equal highs** (Dec 29, 2026; Adam): `build(adjusted, theme_data)` → DATA.themes.eqhigh {rows, cfg}. Theme stocks $10+, $20M+/day, within MAX_OFF 8% of the true ATH (data/levels.json Yahoo monthly peaks + our bars' monthly highs), ≥ MIN_TESTS 2 months within BAND 5% of it, GAP_M 3 months apart. `growth` = sub-theme not in NON_GROWTH (utilities, insurers, banks, REITs, staples, rails, waste, midstream, chemicals, steel, airlines, US autos ...). Page: `renderEqHigh` / `eqTicks` in v3_tabs.js (V3_SETUPS key `eqhigh`), live price via liveRow, state Broke out / At the ceiling (within 2%) / Basing below. Info only, layer `eq_highs`.
 - Market Health chart (Dec 29, 2026; Adam: "a longer term trendline, 15 or 20, you choose"): dashed 20-day average of the score in `chartHealth` (full DATA.rows history, in the hover and the summary line).
 - Pre-market gappers (Dec 30, 2026; Adam: "why isn't CYPH on the premarket gappers?"): `renderPremarket`'s pool now adds `themes.ep_extra` (the ~900 liquid stocks outside the themes that premarket.py already quotes), labelled "not in a theme" (ours = false, so the theme-stock breadth tiles don't count them).
+
+- `absleaders.py` **Leaders · spike pullbacks and undercuts** (Jan 1, 2027; Adam's SentinelOne chart: "we should have alerted this undercut",
+  then "a list of absolute leaders first" + three alerts). `build(adjusted, theme_data, universe, names)` (after eqhigh in update.py; RS
+  recomputed for the last 62 sessions with `strength.rs_ratings`) → `DATA.themes.absleaders` and docs/absleaders.json {date, stats, cfg, rows
+  [t, name, sub, tier abs/lead, rs, p85 (share of last 60 sessions RS 85+), off (from the highest CLOSE, 252 sessions), c, lo, hi, e8/e10/e21, adr,
+  dv ($M), watch, new_watch, was_watch, today (rallied/undercut, only if on watch yesterday), spike_date/ret/ago, post_hi, pull, level = last low]}.
+  Leader: RS 90+, p85 ≥ 0.7, off ≤ 15%, > 50 EMA, $10+, $20M/day; ★ absolute: RS 95, p85 0.9, off 10%, rising 50 EMA. Watch: spike (max(8%, 2.5
+  ADR) on 1.5× vol) in 15 sessions, close 1+ ADR under the post-spike high close and within 1.5 ADR of the 8 EMA. Page `renderLeaders` / `lbLive`
+  (live: watch name with today's low < level = undercut, price > level × 1.001 = rally) / `leaderTicks`, V3_SETUPS after rsfire. Leaders go onto
+  the live sheet via `write_sheet_csv` extra (R2K-only names get flag 3 so column L low is fetched). Study tools/leader_undercut/study.py
+  (+0.71R, t 3.1; breakout over prior high −0.26R). Test `test_leader_undercut`. Alerts: scheduled task reads docs/absleaders.json + the sheet,
+  dedupes in the Alert Log sheet (types leader_watch / leader_undercut / leader_rally).

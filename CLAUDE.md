@@ -137,6 +137,7 @@ One line per module. Before changing a module, read its entry in **CODEMAP.md** 
 - `health.py` **Breadth data check** (Nov 20, 2026; Adam: "missing data in our breadth graphs, make sure it doesn't happen again"): skipped sessions, missing bar files, metrics blank after they started, latest row missing a core metric → `DATA.health` ⚠ banner on Breadth + red `daily.yml` step. Empty starts of 52-week charts are warm-up (a year of history needed; bars reach Nov 2024 → starts Oct 15, 2025), shaded + labelled by `warmup()`. Test `test_breadth_health`.
 - `catmap.py` + `v3_catmap.js` **Catalyst map** (Dec 16, 2026; Adam: music-map.com for catalysts, "only what is heavily in play, be very ruthless") v3 Groups → Catalyst map (`renderCatMap`); watch pool = data/catalyst_map.json; info only, layer `catalyst_map`. CODEMAP.md
 - `eqhigh.py` **Equal highs** (Dec 29, 2026; Adam: SHOP / AMZN / PLTR "equal all time highs") v3 Stocks → Setups → Equal highs (`renderEqHigh`, growth / non-growth filter, RS 80+ toggle, ⬇ list); info only, layer `eq_highs`. CODEMAP.md
+- `absleaders.py` **Leaders · undercuts** (Jan 1, 2027; Adam's SentinelOne undercut) v3 Stocks → Setups (`renderLeaders`) + docs/absleaders.json for the alert task "Market Monitor · leader undercut alerts" (watch / undercut / rally); layer `leader_undercut`, card R-2027-01-01-leader-undercut. CODEMAP.md
 - `tools/` build_themes, build_subthemes, evaluate (v1 vs v2) · `tests/test_pipeline.py` (run directly)
 
 ## Definitions

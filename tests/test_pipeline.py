@@ -2612,6 +2612,49 @@ def test_catalyst_map():
     return "ok"
 
 
+def test_leader_undercut():
+    """absleaders: a steady leader that spikes, pulls back to the 8 EMA and undercuts yesterday's low is on watch the day before,
+    flags 'rallied' when it closes back over that low, and the v3 tab is wired."""
+    import numpy as np
+    from breadth import absleaders as A
+    from breadth.site import TEMPLATE
+    days = pd.bdate_range("2025-01-02", periods=330)
+    rows = []
+    rng = np.random.default_rng(3)
+    for k in range(60):   # a field of slow stocks (RS needs 50+) so the leader ranks on top
+        p = 50.0
+        for d in days:
+            p *= 1 + rng.normal(0.0002, 0.01)
+            rows.append((d, f"X{k}", p * 1.01, p * 0.99, p, 2e6))
+    p = 20.0
+    for i, d in enumerate(days):
+        if i == 318:
+            p *= 1.15                         # spike day on big volume
+        elif 318 < i < 322:
+            p *= 1.01
+        elif 322 <= i < 329:
+            p *= 0.99                         # drift back toward the 8 EMA
+        else:
+            p *= 1.004
+        hi_, lo_ = p * 1.015, p * 0.985
+        vol = 9e6 if i == 318 else 3e6
+        if i == 329:
+            lo_ = rows[-1][3] * 0.98          # undercut yesterday's low, close back above it
+            p = rows[-1][3] * 1.01
+            hi_ = p * 1.01
+        rows.append((d, "LDR", hi_, lo_, p, vol))
+    adj = pd.DataFrame(rows, columns=["date", "ticker", "h", "l", "c", "v"])
+    X = A.build(adj, {"stocks": []}, set(adj.ticker), write=False)
+    r = [x for x in X["rows"] if x["t"] == "LDR"]
+    assert r, "leader missing"
+    r = r[0]
+    assert r["was_watch"] and r["today"] == "rallied", r
+    assert r["spike_ago"] == 11 and r["level"] == r["lo"]
+    js = (Path(__file__).resolve().parent.parent / "breadth" / "v3_tabs.js").read_text()
+    assert '"leaders", "Leaders · undercuts"' in js and "function renderLeaders" in js
+    return f"{len(X['rows'])} leaders, LDR {r['today']}"
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
