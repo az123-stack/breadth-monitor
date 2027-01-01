@@ -1079,23 +1079,23 @@ date,t,role,setup,state,regime,setup_verdict,setup_avg_r,rsr,sub,grp_str,flow_ti
 2026-12-30,CHKP,pick1,round,thrust,Choppy / mixed,Focus,0.209,91.0,Cybersecurity Platforms,98.6,confirmed,warming,-0.64,-0.03,+10bp 10-yr yield → -1.4%,,,December jobs report (nonfarm payrolls) 2027-01-08,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
 2026-12-30,OSPN,pick2,round,thrust,Choppy / mixed,Focus,0.209,98.0,Identity & Security Tools,99.0,confirmed,warming,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,earnings date check only,earnings_only,none,unknown,,high,3,1,,,,,pending
 2026-12-30,ZBH,watch,vcp,thrust,Choppy / mixed,Focus,0.171,78.0,Medical Devices,75.8,fading,,-0.55,-0.02,+10bp 10-yr yield → -1.2%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,1,1,,,,,pending
-2026-12-31,AMPL,cand,rotation,thrust,Choppy / mixed,Focus,0.266,98.0,Data & Observability,82.6,confirmed,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
-2026-12-31,AZTA,cand,rotation,thrust,Choppy / mixed,Focus,0.266,96.0,Life Science Tools,87.2,fading,,2.31,5.67,+1% dollar → +2.3%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
-2026-12-31,BOX,cand,rotation,thrust,Choppy / mixed,Focus,0.266,95.0,Enterprise SaaS,71.0,outflow,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,2,,,,,pending
-2026-12-31,CHKP,cand,round,thrust,Choppy / mixed,Focus,0.208,90.0,Cybersecurity Platforms,98.9,confirmed,,-2.52,-1.81,+10bp 10-yr yield → -1.5%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
+2026-12-31,AMPL,cand,rotation,thrust,Choppy / mixed,Focus,0.273,98.0,Data & Observability,82.6,confirmed,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
+2026-12-31,AZTA,cand,rotation,thrust,Choppy / mixed,Focus,0.273,96.0,Life Science Tools,87.2,fading,,2.31,5.67,+1% dollar → +2.3%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
+2026-12-31,BOX,cand,rotation,thrust,Choppy / mixed,Focus,0.273,95.0,Enterprise SaaS,71.0,outflow,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,2,,,,,pending
+2026-12-31,CHKP,cand,round,thrust,Choppy / mixed,Focus,0.204,90.0,Cybersecurity Platforms,98.9,confirmed,,-2.52,-1.81,+10bp 10-yr yield → -1.5%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
 2026-12-31,CRL,cand,pullback,thrust,Choppy / mixed,Focus,0.173,95.0,CROs,93.1,fading,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
-2026-12-31,DGX,cand,vcp,thrust,Choppy / mixed,Focus,0.161,89.0,Genomics & Diagnostics,72.4,outflow,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,1,2,,,,,pending
-2026-12-31,DOCU,cand,rotation,thrust,Choppy / mixed,Focus,0.266,93.0,Enterprise SaaS,71.0,outflow,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,2,,,,,pending
-2026-12-31,FFIV,cand,round,thrust,Choppy / mixed,Focus,0.208,90.0,Data Center Networking,92.8,confirmed,,2.52,6.2,+1% dollar → +2.5%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
-2026-12-31,LH,cand,vcp,thrust,Choppy / mixed,Focus,0.161,90.0,Genomics & Diagnostics,72.4,outflow,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,2,,,,,pending
-2026-12-31,OSPN,cand,round,thrust,Choppy / mixed,Focus,0.208,98.0,Identity & Security Tools,99.4,confirmed,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
-2026-12-31,PACS,cand,round,thrust,Choppy / mixed,Focus,0.208,86.0,Healthcare Providers,87.2,confirmed,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
-2026-12-31,PD,cand,rotation,thrust,Choppy / mixed,Focus,0.266,95.0,Data & Observability,82.6,confirmed,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
-2026-12-31,PRCH,cand,round,thrust,Choppy / mixed,Focus,0.208,98.0,P&C Insurers,72.2,fading,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
+2026-12-31,DGX,cand,vcp,thrust,Choppy / mixed,Focus,0.153,89.0,Genomics & Diagnostics,72.4,outflow,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,1,2,,,,,pending
+2026-12-31,DOCU,cand,rotation,thrust,Choppy / mixed,Focus,0.273,93.0,Enterprise SaaS,71.0,outflow,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,2,,,,,pending
+2026-12-31,FFIV,cand,round,thrust,Choppy / mixed,Focus,0.204,90.0,Data Center Networking,92.8,confirmed,,2.52,6.2,+1% dollar → +2.5%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
+2026-12-31,LH,cand,vcp,thrust,Choppy / mixed,Focus,0.153,90.0,Genomics & Diagnostics,72.4,outflow,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,2,,,,,pending
+2026-12-31,OSPN,cand,round,thrust,Choppy / mixed,Focus,0.204,98.0,Identity & Security Tools,99.4,confirmed,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
+2026-12-31,PACS,cand,round,thrust,Choppy / mixed,Focus,0.204,86.0,Healthcare Providers,87.2,confirmed,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
+2026-12-31,PD,cand,rotation,thrust,Choppy / mixed,Focus,0.273,95.0,Data & Observability,82.6,confirmed,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
+2026-12-31,PRCH,cand,round,thrust,Choppy / mixed,Focus,0.204,98.0,P&C Insurers,72.2,fading,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
 2026-12-31,U,cand,pullback,thrust,Choppy / mixed,Focus,0.173,95.0,Gaming Publishers & Platforms,83.4,confirmed,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,3,1,,,,,pending
 2026-12-31,ZETA,cand,pullback,thrust,Choppy / mixed,Focus,0.173,95.0,Social & Ad Platforms,79.1,fading,,2.24,5.49,+1% dollar → +2.2%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
 2026-12-31,SPOT,pick1,pullback,thrust,Choppy / mixed,Focus,0.173,85.0,Streaming & Media,84.3,confirmed,,-2.88,-2.07,+10bp 10-yr yield → -1.7%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
-2026-12-31,PUBM,pick2,round,thrust,Choppy / mixed,Focus,0.208,98.0,Social & Ad Platforms,79.1,fading,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
-2026-12-31,A,watch,vcp,thrust,Choppy / mixed,Focus,0.161,88.0,Life Science Tools,87.2,fading,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,1,1,,,,,pending
-2026-12-31,AMGN,watch,vcp,thrust,Choppy / mixed,Focus,0.161,86.0,Large-cap Pharma,65.8,fading,,-1.47,-1.06,+10bp 10-yr yield → -0.9%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,1,1,,,,,pending
-2026-12-31,RVTY,watch,rotation,thrust,Choppy / mixed,Focus,0.266,91.0,Life Science Tools,87.2,fading,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
+2026-12-31,PUBM,pick2,round,thrust,Choppy / mixed,Focus,0.204,98.0,Social & Ad Platforms,79.1,fading,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
+2026-12-31,A,watch,vcp,thrust,Choppy / mixed,Focus,0.153,88.0,Life Science Tools,87.2,fading,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,1,1,,,,,pending
+2026-12-31,AMGN,watch,vcp,thrust,Choppy / mixed,Focus,0.153,86.0,Large-cap Pharma,65.8,fading,,-1.47,-1.06,+10bp 10-yr yield → -0.9%,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,1,1,,,,,pending
+2026-12-31,RVTY,watch,rotation,thrust,Choppy / mixed,Focus,0.273,91.0,Life Science Tools,87.2,fading,,0.0,0.0,,,,December jobs report (nonfarm payrolls) 2027-01-08,,,,,,high,2,1,,,,,pending
