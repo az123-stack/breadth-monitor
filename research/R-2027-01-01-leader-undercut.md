@@ -34,3 +34,11 @@ pool). Distance from the high uses the highest close (Adam, Jan 1: wick-based di
 **How it could be used.** v3 Stocks -> Setups -> "Leaders · undercuts" (breadth/absleaders.py, docs/absleaders.json) + scheduled task
 "Market Monitor · leader undercut alerts": watch (new), undercut, rally push alerts, hourly 10:05-4:05 ET. Info only; a forward log of the
 alerts (Alert Log sheet) is the next check.
+
+**By condition (Jan 1, 2027; tools/leader_undercut/conditions.py, 134 trades Apr 22 - Dec 29, 2026).** Market state the day before: thrust
++0.31R (n 52, first half -0.02), strong +0.51R (n 7), mixed +0.62R (n 49, t 3.1), weak +1.27R (n 26, first half -1.00); SPY under its 21 EMA
++1.11R vs over +0.32R. So it did NOT need a good tape: leaders that undercut and reclaim in a soft market did best (small samples, treat as
+"works in any state", not "prefer weak"). Helped: leading sub-theme (top 30% on 60D return) +0.76R vs +0.39R; spike 7-14 sessions ago +0.71R vs
+2-6 sessions +0.40R (34% win); absolute tier +0.94R (n 32). No difference: undercut depth. Biggest split: the rally day's close - top half of
+the day's range +0.90R (58% win, t 3.5), bottom half -0.15R. As an exit rule (sell at the close if the rally day closes in the bottom half):
+all trades +0.79R, 69% win, t 4.1, halves +0.54 / +1.04; the weak-close trades go from -0.15R held to +0.48R sold.
