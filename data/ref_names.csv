@@ -148,6 +148,7 @@ AIBF,iShares Future AI Beneficiaries ETF,ETF,ARCX
 AIBN,Defiance AI Infrastructure Bond ETF,ETF,ARCX
 AIBU,Direxion Daily AI and Big Data Bull 2X ETF,ETF,ARCX
 AICH,China AI ETF,ETF,XNAS
+AIDI,Aligned Pathway International Equity Strategy ETF,ETF,ARCX
 AIED,Defiance LLM Catalyst Momentum ETF,ETF,ARCX
 AIEQ,Amplify AI Powered Equity ETF,ETF,ARCX
 AIFD,TCW Artificial Intelligence ETF,ETF,XNAS
@@ -173,7 +174,6 @@ AIX,Defiance US 100 Tech AI Moat ETF,ETF,XNAS
 AIXI,XIAO-I Corporation American Depositary Shares,ADRC,XNAS
 AJAN,Innovator Equity Defined Protection ETF - 2 Yr to January 2028,ETF,BATS
 AJUL,Innovator Equity Defined Protection ETF - 2 Yr to July 2028,ETF,BATS
-AKAF,The Frontier Economic Fund,ETF,XNYS
 AKAL,T-REX 2X Long AKAM Daily Target ETF,ETF,BATS
 AKO.A,Embotelladora Andina S.A. Series A,ADRC,XNYS
 AKO.B,Embotelladora Andina S.A. Series B,ADRC,XNYS
@@ -294,6 +294,7 @@ ARKD,ARK DIET Q1 Buffer ETF,ETF,BATS
 ARKE,ARK DIET Q3 Buffer ETF,ETF,BATS
 ARKF,ARK Blockchain & Fintech Innovation ETF,ETF,BATS
 ARKG,ARK Genomic Revolution ETF,ETF,BATS
+ARKH,ARK Biotech Innovation ETF,ETF,BATS
 ARKI,ARK DIET Q2 Buffer ETF,ETF,BATS
 ARKK,ARK Innovation ETF,ETF,BATS
 ARKQ,ARK Autonomous Technology & Robotics ETF,ETF,BATS
@@ -354,6 +355,8 @@ AUGU,AllianzIM U.S. Equity Buffer15 Uncapped Aug ETF,ETF,BATS
 AUGW,AllianzIM U.S. Equity Buffer20 Aug ETF,ETF,BATS
 AUGZ,TrueShares Structured Outcome (August) ETF,ETF,BATS
 AUMI,Themes Gold Miners ETF,ETF,XNAS
+AUSB,Aligned Pathway U.S. Bond Strategy ETF,ETF,ARCX
+AUSE,Aligned Pathway U.S. Equity Strategy ETF,ETF,ARCX
 AUSF,Global X Adaptive U.S. Factor ETF,ETF,ARCX
 AUSM,Allspring Ultra Short Municipal ETF,ETF,ARCX
 AUTL,Autolus Therapeutics plc American Depositary Share,ADRC,XNAS
@@ -816,6 +819,7 @@ CATH,Global X S&P 500 Catholic Values ETF,ETF,XNAS
 CAUG,Corgi U.S. Equities 15% Structured Buffer ETF - August Series,ETF,BATS
 CAV,VanEck California 0-5 Year Muni Ladder ETF,ETF,BATS
 CAYN,Calamos Least-Of Autocallable Income ETF,ETF,ARCX
+CBIF,Manning & Napier Callodine BDC Income ETF,ETF,ARCX
 CBIL,Corgi 3-12 Month T-Bill ETF,ETF,BATS
 CBLS,Clough Hedged Equity ETF,ETF,ARCX
 CBOA,Calamos Bitcoin Structured Alt Protection ETF - April,ETF,BATS
@@ -1007,7 +1011,6 @@ COWS,Amplify Cash Flow Dividend Leaders ETF,ETF,XNAS
 COWZ,Pacer US Cash Cows 100 ETF,ETF,BATS
 COYY,GraniteShares YieldBOOST COIN ETF,ETF,XNAS
 COZX,Tradr 2X Long CORZ Daily ETF,ETF,BATS
-CPAC,CEMENTOS PACASMAYO S.A.A.,ADRC,XNYS
 CPAG,F/m Compoundr U.S. Aggregate Bond ETF,ETF,XNAS
 CPAI,Counterpoint Quantitative Equity ETF,ETF,XNYS
 CPII,American Beacon Ionic Inflation Protection ETF,ETF,ARCX
@@ -1199,7 +1202,6 @@ DECW,AllianzIM U.S. Equity Buffer20 Dec ETF,ETF,BATS
 DECZ,TrueShares Structured Outcome (December) ETF,ETF,BATS
 DEED,First Trust Securitized Plus ETF,ETF,ARCX
 DEEF,Xtrackers FTSE Developed ex US Multifactor ETF,ETF,ARCX
-DEEP,Acquirers Small and Micro Deep Value ETF,ETF,ARCX
 DEFR,Aptus Deferred Income ETF,ETF,BATS
 DEHP,Dimensional Emerging Markets High Profitability ETF,ETF,ARCX
 DEM,WisdomTree Emerging Markets High Dividend Fund,ETF,ARCX
@@ -2113,7 +2115,7 @@ GDEC,FT Vest U.S. Equity Moderate Buffer ETF - December,ETF,BATS
 GDIV,Harbor Dividend Growth Leaders ETF,ETF,XNYS
 GDMA,Gadsden Dynamic Multi-Asset ETF,ETF,BATS
 GDMN,WisdomTree Efficient Gold Plus Gold Miners Strategy Fund,ETF,BATS
-GDOC,Goldman Sachs Future Health Care Equity ETF,ETF,ARCX
+GDOC,Goldman Sachs Health Care Opportunities ETF,ETF,ARCX
 GDS,GDS Holdings Limited ADS,ADRC,XNAS
 GDT,WisdomTree Efficient TIPS Plus Gold Fund,ETF,BATS
 GDX,VanEck Gold Miners ETF,ETF,ARCX
@@ -2273,7 +2275,7 @@ GSVF,Guidestone Funds Value Equity Index ETF,ETF,ARCX
 GSWO,Goldman Sachs ActiveBeta World Equity ETF,ETF,BATS
 GSXF,Guidestone Funds International Equity Index ETF,ETF,ARCX
 GSY,Invesco Ultra Short Duration ETF,ETF,ARCX
-GTEK,Goldman Sachs Future Tech Leaders Equity ETF,ETF,ARCX
+GTEK,Goldman Sachs Global Tech Innovation ETF,ETF,ARCX
 GTIP,Goldman Sachs Access Inflation Protected USD Bond ETF,ETF,BATS
 GTND,Goaltender ETF,ETF,ARCX
 GTO,Invesco Total Return Bond ETF,ETF,ARCX
@@ -2295,7 +2297,7 @@ GVAL,Cambria Global Value ETF,ETF,BATS
 GVI,iShares Intermediate Government/Credit Bond ETF,ETF,BATS
 GVIP,Goldman Sachs Hedge Industry VIP ETF,ETF,ARCX
 GVLE,Goldman Sachs Value Opportunities ETF,ETF,XNAS
-GVLU,Gotham 1000 Value ETF,ETF,ARCX
+GVLU,Gotham 1000 ETF,ETF,ARCX
 GVUS,Goldman Sachs MarketBeta Russell 1000 Value Equity ETF,ETF,
 GWTT,Northern Trust US Gigawatt ETF,ETF,XNAS
 GWX,State Street SPDR S&P International Small Cap ETF,ETF,ARCX
@@ -4473,7 +4475,6 @@ RSSL,Global X Russell 2000 ETF,ETF,ARCX
 RSST,Return Stacked U.S. Stocks & Managed Futures ETF,ETF,BATS
 RSSX,Return Stacked U.S. Stocks & Gold/Bitcoin ETF,ETF,BATS
 RSSY,Return Stacked U.S. Stocks & Futures Yield ETF,ETF,BATS
-RTAI,Rareview Tax Advantaged Income ETF,ETF,BATS
 RTH,VanEck Retail ETF,ETF,XNAS
 RTHY,F/m Long-Term Treasury Inflation-Protected Security (TIPS) ETF,ETF,XNAS
 RTO,Rentokil Initial plc American Depositary Shares (each representing five (5) Ordinary Shares),ADRC,XNYS
@@ -4839,6 +4840,7 @@ SPCU,Defiance Daily Target 2X Long SPCX ETF,ETF,BATS
 SPD,Simplify US Equity PLUS Downside Convexity ETF,ETF,ARCX
 SPDF,Defender Risk Adaptive 500 ETF,ETF,BATS
 SPDG,State Street SPDR Portfolio S&P Sector Neutral Dividend ETF,ETF,ARCX
+SPDI,SP Funds Equity Income ETF,ETF,ARCX
 SPDN,Direxion Daily S&P 500 Bear 1X ETF,ETF,ARCX
 SPDV,AAM S&P 500 High Dividend Value ETF,ETF,ARCX
 SPDW,State Street SPDR Portfolio Developed World ex-US ETF,ETF,ARCX
@@ -4875,6 +4877,7 @@ SPTM,State Street SPDR Portfolio S&P 1500 Composite Stock Market ETF,ETF,ARCX
 SPTS,State Street SPDR Portfolio Short Term Treasury Index ETF,ETF,ARCX
 SPTU,State Street SPDR Portfolio Ultra Short TBill Index ETF,ETF,ARCX
 SPUC,Simplify US Equity Income ETF,ETF,ARCX
+SPUR,SP Funds S&P U.S. Small Cap ETF,ETF,ARCX
 SPUS,SP Funds S&P 500 Sharia  ETF,ETF,ARCX
 SPUT,Innovator Equity Premium Income - Daily PutWrite ETF,ETF,ARCX
 SPUU,Direxion Daily S&P 500 Bull 2X ETF,ETF,ARCX
@@ -5015,6 +5018,7 @@ TAXS,Northern Trust Short-Term Tax-Exempt Bond ETF,ETF,XNAS
 TAXT,Northern Trust Tax-Exempt Bond ETF,ETF,XNAS
 TAXX,BondBloxx IR+M Tax Aware Short Duration ETF,ETF,ARCX
 TBF,ProShares Short 20+ Year Treasury ETF,ETF,ARCX
+TBFB,The Brinsmere Fund - Balanced ETF,ETF,ARCX
 TBFC,The Brinsmere Fund  Conservative ETF,ETF,ARCX
 TBFG,The Brinsmere Fund  Growth ETF,ETF,ARCX
 TBG,TBG Dividend Focus ETF,ETF,ARCX
@@ -5491,7 +5495,6 @@ VBCJ,Vanguard Target Maturity 2036 Corporate Bond ETF,ETF,XNAS
 VBIL,Vanguard 0-3 Month Treasury Bill ETF,ETF,XNAS
 VBK,Vanguard Morningstar Small-Cap Growth ETF,ETF,ARCX
 VBNB,VanEck BNB ETF Common Shares of Beneficial Interest,ETF,XNAS
-VBND,Vident U.S. Bond Strategy ETF,ETF,ARCX
 VBR,Vanguard Morningstar Small-Cap Value ETF,ETF,ARCX
 VCEB,Vanguard ESG U.S. Corporate Bond ETF,ETF,BATS
 VCHY,Vanguard U.S. High-Yield Corporate Bond Index ETF,ETF,BATS
@@ -5546,7 +5549,6 @@ VGUS,Vanguard Ultra-Short Treasury ETF,ETF,XNAS
 VGVT,Vanguard Government Securities Active ETF,ETF,ARCX
 VHT,Vanguard Health Care ETF,ETF,ARCX
 VIAG,Leverage Shares 2X Long VIAV Daily ETF,ETF,BATS
-VIDI,Vident International Equity Strategy,ETF,ARCX
 VIG,Vanguard Dividend Appreciation ETF,ETF,ARCX
 VIGI,Vanguard International Dividend Appreciation ETF,ETF,XNAS
 VIOG,Vanguard S&P Small-Cap 600 Growth ETF,ETF,ARCX
@@ -5634,7 +5636,6 @@ VTWV,Vanguard Russell 2000 Value ETF,ETF,XNAS
 VUG,Vanguard Morningstar Growth ETF,ETF,ARCX
 VUS,Virtus US Dividend ETF,ETF,ARCX
 VUSB,Vanguard Ultra-Short Bond ETF,ETF,BATS
-VUSE,Vident U.S. Equity Strategy ETF,ETF,ARCX
 VUSG,Vanguard Wellington U.S. Growth Active ETF,ETF,BATS
 VUSI,Voya Ultra Short Income ETF,ETF,ARCX
 VUSM,Vanguard U.S. Small-Mid Cap Active ETF,ETF,ARCX
