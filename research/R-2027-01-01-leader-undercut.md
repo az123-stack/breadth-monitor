@@ -56,3 +56,12 @@ is only 1.3% under the reclaim level, so in ~2 of 3 trades the 0.3-ADR floor set
 +1.06R, 36% stopped out, +2.52% a trade; stop exactly at the day's low 48% stopped out, +2.63% a trade (R looks huge only because the risk is
 tiny); floor 0.5 ADR +0.69R, 23% stopped, +2.47% a trade. Return per trade barely moves; the stop mainly sets size and how often you're shaken
 out. The page and alerts show the floored stop since Jan 1.
+
+**Long history, 2001-2026 (Jan 2, 2027; tools/leader_undercut/longhist.py via .github/workflows/longhist.yml, Yahoo daily bars for the 5,274
+stocks listed today; results in research/leader_undercut_longhist/).** 2,725 rallies on 820 names, avg +1.40R (median +0.16R; +1.03R with each
+trade capped at 10R), t 15.7, halves +1.32 / +1.47, every year positive (weakest 2001 +0.24R n 4, 2015 +0.38R, 2010 +0.54R). Passed the first-
+day test: 1,992, 58% won, +1.61R. Failed: 733; 274 still gained if held, 95 ran 2R+; **held +0.82R vs sold at the close +0.43R**, so over the
+long run the close rule LOWERS average R (+1.29R vs +1.40R) while lifting the win rate (69% vs 53%). 2026 alone pointed the other way (+0.11R
+held vs +0.48R sold). SPY above its 21 EMA +1.32R, below +1.50R. Stops: median risk 1.1% of price, 38% stopped out, +2.8% a trade. Big caveat:
+survivorship (only today's listed stocks; delisted collapses are missing and RS is ranked among survivors), so absolute R is optimistic; the
+year-by-year shape and the passed-vs-failed comparison are the useful parts. Single-name outliers (STLA +73.8R in 2017) come from tiny risk.
