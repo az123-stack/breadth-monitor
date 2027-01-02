@@ -27,7 +27,7 @@ def fetch():
     import requests
     from breadth import store
     TMP.mkdir(parents=True, exist_ok=True)
-    tick = sorted(set(store.load_universe())) + ["SPY"]
+    tick = sorted(t for t in set(store.load_universe()) if isinstance(t, str) and t) + ["SPY"]   # skip NaN (a ticker like "NA" reads as NaN)
     s = requests.Session()
     rows, bad = [], []
     for n, t in enumerate(tick):
