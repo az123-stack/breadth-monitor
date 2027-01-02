@@ -1,0 +1,35 @@
+{
+ "built": "2027-01-02",
+ "tickers": 5274,
+ "first_signal": "2001-05-24",
+ "last_signal": "2026-12-29",
+ "watch_days": 11567,
+ "total": {
+  "rallies": 2725,
+  "passed": 1992,
+  "passed_won": 1160,
+  "passed_lost": 832,
+  "passed_win_pct": 58,
+  "passed_avg_R": 1.61,
+  "passed_total_R": 3203.5,
+  "failed": 733,
+  "failed_gained_if_held": 274,
+  "failed_ran_2R": 95,
+  "failed_avg_R_held": 0.82,
+  "failed_avg_R_sold": 0.43,
+  "all_won": 1434,
+  "all_avg_R": 1.4,
+  "all_total_R": 3801.9,
+  "rule_avg_R": 1.29,
+  "rule_total_R": 3519.5,
+  "rule_win_pct": 69,
+  "best": "STLA +73.8R"
+ },
+ "halves_avg_R": [
+  1.32,
+  1.47
+ ],
+ "t": 15.7,
+ "spy21_above_avg_R": 1.32,
+ "spy21_below_avg_R": 1.5
+}
