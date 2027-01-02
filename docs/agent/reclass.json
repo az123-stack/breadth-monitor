@@ -1,8 +1,34 @@
 {
- "for_date": "2026-12-24",
- "written": "2026-12-26T13:39Z",
- "summary": "Checked 16 tickers: all 7 stale names were acquired (Roku, Bio-Techne, Valaris, Integer, Organon, Personalis, Iridium), so I propose removing them. I also propose 9 high-RS additions to existing sub-themes (e.g. RDWR to Cybersecurity, ICLR to CROs, MOH to Managed Care). The poor-fit and the remaining ~85 unclassified names were not researched this run.",
+ "for_date": "2026-12-31",
+ "written": "2027-01-02T13:39Z",
+ "summary": "Checked 33 tickers: all 8 stale names and the top 25 unclassified. All 8 stale tickers are gone (acquired or merged): BEPC, IRDM, ITGR, OGN, PSNL, ROKU, TECH, VAL. Proposed adding 25 unclassified strong stocks to existing sub-themes; poor-fit members were not reviewed this run.",
  "moves": [
+  {
+   "t": "BEPC",
+   "action": "remove",
+   "from": "Residential Solar & Yieldcos",
+   "to": null,
+   "theme_add": null,
+   "confidence": "high",
+   "why": "Brookfield Renewable completed its corporate simplification Dec 22, 2026, folding BEPC and BEP into one company (BEP Inc), so BEPC no longer trades.",
+   "sources": [
+    "https://www.morningstar.com/news/globe-newswire/9900401/brookfield-renewable-announces-completion-of-corporate-simplification"
+   ],
+   "id": 1
+  },
+  {
+   "t": "IRDM",
+   "action": "remove",
+   "from": "Satellite Connectivity & Imaging",
+   "to": null,
+   "theme_add": null,
+   "confidence": "high",
+   "why": "Rocket Lab completed its takeover of Iridium; final quote $48.46, no longer trading.",
+   "sources": [
+    "https://kalkine.com/corporate-actions/merger-acquisitionma/what-does-rocket-labs-completed-takeover-mean-for-iridium-nasdaqirdm-holders-after-a-final-quote-of-4846"
+   ],
+   "id": 2
+  },
   {
    "t": "ITGR",
    "action": "remove",
@@ -10,11 +36,11 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "KKR completed its $5.7B acquisition of Integer; last trade Nov 16.",
+   "why": "KKR completed its $5.7B acquisition of Integer Holdings; taken private.",
    "sources": [
-    "https://finviz.com/news/424040/integer-announces-completion-of-acquisition-by-kkr"
+    "https://menafn.com/1111976140/Integer-Announces-Completion-Of-Acquisition-By-KKR"
    ],
-   "id": 1
+   "id": 3
   },
   {
    "t": "OGN",
@@ -23,11 +49,11 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "Sun Pharma completed its $14/share acquisition of Organon.",
+   "why": "Sun Pharma completed its ~$11.75B acquisition of Organon.",
    "sources": [
-    "https://pulse2.com/sun-pharma-completes-organon-acquisition-for-14-per-share-creating-top-25-global-pharmaceutical-company/"
+    "https://nasdaq.com/articles/sun-pharma-completes-acquisition-organon-co"
    ],
-   "id": 2
+   "id": 4
   },
   {
    "t": "ROKU",
@@ -36,11 +62,11 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "Fox completed its $22B acquisition of Roku; it left Nasdaq.",
+   "why": "Fox completed its acquisition of Roku; Roku left Nasdaq and ended standalone operations.",
    "sources": [
     "https://www.panabee.com/news/fox-completes-acquisition-of-roku-ending-standalone-operations"
    ],
-   "id": 3
+   "id": 5
   },
   {
    "t": "TECH",
@@ -49,11 +75,11 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "Merck KGaA's acquisition of Bio-Techne closed Dec 2, 2026 with delisting.",
+   "why": "Merck KGaA closed its ~$11.3B acquisition of Bio-Techne on about Dec 2, 2026, with delisting.",
    "sources": [
     "https://unusualwhales.com/news/bio-techne-8-k-merck-kgaa-acquisition-closes-change-in-control-delisting-2026-12-02"
    ],
-   "id": 4
+   "id": 6
   },
   {
    "t": "VAL",
@@ -62,24 +88,11 @@
    "to": null,
    "theme_add": null,
    "confidence": "high",
-   "why": "Transocean closed its $5.8B acquisition of Valaris Dec 1, 2026.",
+   "why": "Transocean completed its $5.8B all-stock acquisition of Valaris.",
    "sources": [
-    "https://worldoil.com/news/2026/12/1/transocean-closes-valaris-acquisition-bringing-fleet-to-68-drilling-units/"
+    "https://www.offshore-technology.com/news/transocean-completes-5-8bn-acquisition-valaris/"
    ],
-   "id": 5
-  },
-  {
-   "t": "IRDM",
-   "action": "remove",
-   "from": "Satellite Connectivity & Imaging",
-   "to": null,
-   "theme_add": null,
-   "confidence": "medium",
-   "why": "Rocket Lab agreed to acquire Iridium (stockholders approved); last trade Dec 16, so the deal has likely closed.",
-   "sources": [
-    "https://finviz.com/news/395424/iridium-stockholders-approve-acquisition-by-rocket-lab"
-   ],
-   "id": 6
+   "id": 7
   },
   {
    "t": "PSNL",
@@ -88,35 +101,22 @@
    "to": null,
    "theme_add": null,
    "confidence": "medium",
-   "why": "Tempus AI agreed (Jul 2026) to acquire Personalis for about $1.5B; no trades since Nov 30.",
+   "why": "Tempus AI agreed in July 2026 to buy Personalis for $1.5B ($16.25/share); last trade Nov 30 suggests the deal has closed (closing not confirmed in my search).",
    "sources": [
-    "https://www.barchart.com/story/news/3372918/tempus-ai-to-acquire-personalis-in-1-5-billion-deal-to-expand-precision-oncology-platform"
-   ],
-   "id": 7
-  },
-  {
-   "t": "RDWR",
-   "action": "add",
-   "from": null,
-   "to": "Cybersecurity Platforms",
-   "theme_add": null,
-   "confidence": "high",
-   "why": "Radware sells DDoS protection, WAF and application security.",
-   "sources": [
-    "https://www.radware.com/about"
+    "https://www.rttnews.com/3668414/tempus-ai-to-buy-personalis-for-16-25-share-stock-down-over-4-in-pre-market.aspx?type=maa"
    ],
    "id": 8
   },
   {
-   "t": "ICLR",
+   "t": "RCEL",
    "action": "add",
    "from": null,
-   "to": "CROs",
+   "to": "Medical Devices",
    "theme_add": null,
    "confidence": "high",
-   "why": "ICON is a global contract research organization running clinical trials.",
+   "why": "Avita makes the RECELL skin-regeneration device for burns and wounds.",
    "sources": [
-    "https://www.globaldata.com/company-profile/ICON-Plc/"
+    "https://stockanalysis.com/stocks/rcel/company/"
    ],
    "id": 9
   },
@@ -127,90 +127,311 @@
    "to": "Healthcare Providers",
    "theme_add": null,
    "confidence": "high",
-   "why": "Surgery Partners operates ambulatory surgical centers and surgical hospitals.",
+   "why": "Surgery Partners owns and operates surgical facilities.",
    "sources": [
-    "https://surgerypartners.com/about-us"
+    "https://stockanalysis.com/stocks/sgry/company/"
    ],
    "id": 10
   },
   {
-   "t": "MOH",
+   "t": "RDWR",
    "action": "add",
    "from": null,
-   "to": "Managed Care",
+   "to": "Cybersecurity Platforms",
    "theme_add": null,
    "confidence": "high",
-   "why": "Molina is a Medicaid and Medicare managed-care insurer.",
+   "why": "Radware sells DDoS protection, web application and API security.",
    "sources": [
-    "https://www.globaldata.com/company-profile/molina-healthcare-inc/"
+    "https://stockanalysis.com/stocks/rdwr/company/"
    ],
    "id": 11
   },
   {
-   "t": "EAT",
+   "t": "ARDT",
    "action": "add",
    "from": null,
-   "to": "Restaurants",
+   "to": "Healthcare Providers",
    "theme_add": null,
    "confidence": "high",
-   "why": "Brinker owns Chili's and Maggiano's restaurants.",
+   "why": "Ardent Health runs hospitals and clinics.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Brinker_International"
+    "https://stockanalysis.com/stocks/ardt/company/"
    ],
    "id": 12
   },
   {
-   "t": "RYTM",
+   "t": "LQDA",
    "action": "add",
    "from": null,
-   "to": "Obesity & Metabolic",
+   "to": "Mid-cap Biotech",
    "theme_add": null,
    "confidence": "high",
-   "why": "Rhythm develops setmelanotide for rare genetic and hypothalamic obesity.",
+   "why": "Liquidia develops and sells inhaled pulmonary hypertension drugs (Yutrepia).",
    "sources": [
-    "https://ir.rhythmtx.com/corporate-profile"
+    "https://stockanalysis.com/stocks/lqda/company/"
    ],
    "id": 13
   },
   {
-   "t": "PCOR",
+   "t": "ALKS",
    "action": "add",
    "from": null,
-   "to": "Enterprise SaaS",
+   "to": "Mid-cap Biotech",
    "theme_add": null,
    "confidence": "high",
-   "why": "Procore sells cloud construction-management software.",
+   "why": "Alkermes is a commercial-stage neuroscience drug company.",
    "sources": [
-    "https://stockanalysis.com/stocks/pcor/company/"
+    "https://stockanalysis.com/stocks/alks/company/"
    ],
    "id": 14
+  },
+  {
+   "t": "AXGN",
+   "action": "add",
+   "from": null,
+   "to": "Medical Devices",
+   "theme_add": null,
+   "confidence": "high",
+   "why": "Axogen makes nerve repair products.",
+   "sources": [
+    "https://stockanalysis.com/stocks/axgn/company/"
+   ],
+   "id": 15
+  },
+  {
+   "t": "GTN",
+   "action": "add",
+   "from": null,
+   "to": "Media, Live Events & Advertising",
+   "theme_add": null,
+   "confidence": "high",
+   "why": "Gray Media owns local TV stations.",
+   "sources": [
+    "https://stockanalysis.com/stocks/gtn/company/"
+   ],
+   "id": 16
+  },
+  {
+   "t": "BRBR",
+   "action": "add",
+   "from": null,
+   "to": "Packaged Foods",
+   "theme_add": null,
+   "confidence": "high",
+   "why": "BellRing makes Premier Protein shakes and Dymatize powders.",
+   "sources": [
+    "https://stockanalysis.com/stocks/brbr/company/"
+   ],
+   "id": 17
+  },
+  {
+   "t": "LIFE",
+   "action": "add",
+   "from": null,
+   "to": "Life Insurers",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Ethos sells life insurance online (insurtech broker/platform).",
+   "sources": [
+    "https://stockanalysis.com/stocks/life/company/"
+   ],
+   "id": 18
+  },
+  {
+   "t": "SLGL",
+   "action": "add",
+   "from": null,
+   "to": "Mid-cap Biotech",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Sol-Gel Technologies is an Israeli dermatology drug developer (ticker name on worklist says Therapeutics).",
+   "sources": [
+    "https://stockanalysis.com/stocks/slgl/company/"
+   ],
+   "id": 19
+  },
+  {
+   "t": "TLS",
+   "action": "add",
+   "from": null,
+   "to": "Identity & Security Tools",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Telos sells identity, credentialing and cybersecurity software/services to government.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tls/company/"
+   ],
+   "id": 20
+  },
+  {
+   "t": "VRDN",
+   "action": "add",
+   "from": null,
+   "to": "Immunology & Inflammation",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Viridian develops antibody drugs for thyroid eye disease and autoimmune conditions.",
+   "sources": [
+    "https://stockanalysis.com/stocks/vrdn/company/"
+   ],
+   "id": 21
   },
   {
    "t": "ATEN",
    "action": "add",
    "from": null,
+   "to": "Cybersecurity Platforms",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "A10 Networks sells application delivery and DDoS/security products.",
+   "sources": [
+    "https://stockanalysis.com/stocks/aten/company/"
+   ],
+   "id": 22
+  },
+  {
+   "t": "EVC",
+   "action": "add",
+   "from": null,
+   "to": "Media, Live Events & Advertising",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Entravision is a Hispanic-focused media and digital advertising company.",
+   "sources": [
+    "https://stockanalysis.com/stocks/evc/company/"
+   ],
+   "id": 23
+  },
+  {
+   "t": "CRCT",
+   "action": "add",
+   "from": null,
+   "to": "Consumer Hardware",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Cricut makes cutting machines and craft consumables.",
+   "sources": [
+    "https://stockanalysis.com/stocks/crct/company/"
+   ],
+   "id": 24
+  },
+  {
+   "t": "TRAX",
+   "action": "add",
+   "from": null,
+   "to": "Mid-cap Biotech",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "First Tracks Biotherapeutics is a clinical-stage biotech.",
+   "sources": [
+    "https://stockanalysis.com/stocks/trax/company/"
+   ],
+   "id": 25
+  },
+  {
+   "t": "SILC",
+   "action": "add",
+   "from": null,
    "to": "Data Center Networking",
    "theme_add": null,
    "confidence": "medium",
-   "why": "A10 Networks makes application delivery controllers and DDoS/security gear for data centers and service providers.",
+   "why": "Silicom makes server network interface cards and edge networking hardware.",
    "sources": [
-    "https://www.a10networks.com/company/"
+    "https://stockanalysis.com/stocks/silc/company/"
    ],
-   "id": 15
+   "id": 26
   },
   {
-   "t": "VAC",
+   "t": "CVLT",
    "action": "add",
    "from": null,
-   "to": "Hotels & Cruise Lines",
+   "to": "Cybersecurity Platforms",
    "theme_add": null,
    "confidence": "medium",
-   "why": "Marriott Vacations Worldwide is a timeshare and vacation ownership operator, closest to hotels and leisure travel.",
+   "why": "Commvault sells data protection and cyber resilience software.",
    "sources": [
-    "https://marriottvacationsworldwide.com/our-company"
+    "https://stockanalysis.com/stocks/cvlt/company/"
    ],
-   "id": 16
+   "id": 27
+  },
+  {
+   "t": "PGNY",
+   "action": "add",
+   "from": null,
+   "to": "Managed Care",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Progyny manages fertility benefits for employers.",
+   "sources": [
+    "https://stockanalysis.com/stocks/pgny/company/"
+   ],
+   "id": 28
+  },
+  {
+   "t": "CARS",
+   "action": "add",
+   "from": null,
+   "to": "Used Autos",
+   "theme_add": null,
+   "confidence": "medium",
+   "why": "Cars.com is an online auto marketplace serving dealers.",
+   "sources": [
+    "https://stockanalysis.com/stocks/cars/company/"
+   ],
+   "id": 29
+  },
+  {
+   "t": "AVPT",
+   "action": "add",
+   "from": null,
+   "to": "Identity & Security Tools",
+   "theme_add": null,
+   "confidence": "low",
+   "why": "AvePoint sells SaaS for data governance, backup and security on Microsoft 365.",
+   "sources": [
+    "https://stockanalysis.com/stocks/avpt/company/"
+   ],
+   "id": 30
+  },
+  {
+   "t": "EXTR",
+   "action": "add",
+   "from": null,
+   "to": "Telecom Equipment & Test",
+   "theme_add": null,
+   "confidence": "low",
+   "why": "Extreme Networks sells campus/enterprise Wi-Fi and switching; closest existing fit.",
+   "sources": [
+    "https://stockanalysis.com/stocks/extr/company/"
+   ],
+   "id": 31
+  },
+  {
+   "t": "UPBD",
+   "action": "add",
+   "from": null,
+   "to": "Home Improvement & Specialty Retail",
+   "theme_add": null,
+   "confidence": "low",
+   "why": "Upbound (Rent-A-Center, Acima) is lease-to-own retail; judgment call.",
+   "sources": [
+    "https://stockanalysis.com/stocks/upbd/company/"
+   ],
+   "id": 32
+  },
+  {
+   "t": "CYPH",
+   "action": "add",
+   "from": null,
+   "to": "Ethereum Treasury Companies",
+   "theme_add": null,
+   "confidence": "low",
+   "why": "Cypherpunk is a Zcash treasury company, so it fits the alt-coin treasury group.",
+   "sources": [
+    "https://www.theblock.co/news/business/2025-11-12-winklevoss-backed-cypherpunk-targets-5-zcash-supply-58-million-treasury-seed-378582"
+   ],
+   "id": 33
   }
  ],
- "checked": 16
+ "checked": 33
 }
